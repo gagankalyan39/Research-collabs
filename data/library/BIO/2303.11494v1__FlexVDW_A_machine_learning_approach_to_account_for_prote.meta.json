@@ -1,0 +1,33 @@
+{
+  "title": "FlexVDW: A machine learning approach to account for protein flexibility in ligand docking",
+  "title_overridden": true,
+  "authors": [
+    "Patricia Suriana",
+    "Joseph M. Paggi",
+    "Ron O. Dror"
+  ],
+  "abstract": "Most widely used ligand docking methods assume a rigid protein structure. This leads to problems when the structure of the target protein deforms upon ligand binding. In particular, the ligand's true binding pose is often scored very unfavorably due to apparent clashes between ligand and protein atoms, which lead to extremely high values of the calculated van der Waals energy term. Traditionally, this problem has been addressed by explicitly searching for receptor conformations to account for the flexibility of the receptor in ligand binding. Here we present a deep learning model trained to take receptor flexibility into account implicitly when predicting van der Waals energy. We show that incorporating this machine-learned energy term into a state-of-the-art physics-based scoring function improves small molecule ligand pose prediction results in cases with substantial protein deformation, without degrading performance in cases with minimal protein deformation. This work demonstrates the feasibility of learning effects of protein flexibility on ligand binding without explicitly modeling changes in protein structure.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-03-20",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2303.11494v1__FlexVDW_A_machine_learning_approach_to_account_for_prote.pdf",
+  "doi": null,
+  "arxiv_id": "2303.11494v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2303.11494v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.LG",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "4ebf6dacd76dc78d50fc5fc25c2de05ddf4df441aa3b975f4e61dc00d00eb37c",
+  "page_count": 17
+}

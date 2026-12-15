@@ -1,0 +1,33 @@
+{
+  "title": "Long Short-Term Memory to predict 3D Amino acids Positions in GPCR Molecular Dynamics",
+  "title_overridden": true,
+  "authors": [
+    "Juan Manuel López-Correa",
+    "Caroline König",
+    "Alfredo Vellido"
+  ],
+  "abstract": "G-Protein Coupled Receptors (GPCRs) are a big family of eukaryotic cell transmembrane proteins, responsible for numerous biological processes. From a practical viewpoint around 34\\% of the drugs approved by the US Food and Drug Administration target these receptors. They can be analyzed from their simulated molecular dynamics, including the prediction of their behavior in the presence of drugs. In this paper, the capability of Long Short-Term Memory Networks (LSTMs) are evaluated to learn and predict the molecular dynamic trajectories of a receptor. Several models were trained with the 3D position of the amino acids of the receptor considering different transformations on the position of the amino acid, such as their centers of mass, the geometric centers and the position of the $α$--carbon for each amino acid. The error of the prediction of the position was evaluated by the mean average error (MAE) and root-mean-square deviation (RMSD). The LSTM models show a robust performance, with results comparable to the state-of-the-art in non-dynamic 3D predictions. The best MAE and RMSD values were found for the mass center of the amino acids with 0.078 Å and 0.156 Å respectively. This work shows the potential of LSTM to predict the molecular dynamics of GPRCs.",
+  "venue": "arXiv",
+  "published_year": 2022,
+  "published_date": "2022-06-02",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2207.05682v1__Long_Short-Term_Memory_to_predict_3D_Amino_acids_Positio.pdf",
+  "doi": null,
+  "arxiv_id": "2207.05682v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2207.05682v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.AI",
+    "cs.LG",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "acb8744ea478aaf270b9c65d7891e3ecb37ff0a483a867a2184f08ee6eb728b9",
+  "page_count": 9
+}

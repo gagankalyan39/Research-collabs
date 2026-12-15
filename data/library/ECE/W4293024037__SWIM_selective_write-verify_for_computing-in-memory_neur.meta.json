@@ -1,0 +1,47 @@
+{
+  "title": "SWIM: selective write-verify for computing-in-memory neural accelerators",
+  "title_overridden": true,
+  "authors": [
+    "Zheyu Yan",
+    "Xiaobo Sharon Hu",
+    "Yiyu Shi"
+  ],
+  "abstract": "Computing-in-Memory architectures based on non-volatile emerging memories have demonstrated great potential for deep neural network (DNN) acceleration thanks to their high energy efficiency. However, these emerging devices can suffer from significant variations during the mapping process (i.e., programming weights to the devices), and if left undealt with, can cause significant accuracy degradation. The non-ideality of weight mapping can be compensated by iterative programming with a write-verify scheme, i.e., reading the conductance and rewriting if necessary. In all existing works, such a practice is applied to every single weight of a DNN as it is being mapped, which requires extensive programming time. In this work, we show that it is only necessary to select a small portion of the weights for write-verify to maintain the DNN accuracy, thus achieving significant speedup. We further introduce a second derivative based technique SWIM, which only requires a single pass of forward and backpropagation, to efficiently select the weights that need write-verify. Experimental results on various DNN architectures for different datasets show that SWIM can achieve up to 10x programming speedup compared with conventional full-blown write-verify while attaining a comparable accuracy.",
+  "venue": "ACM/IEEE Design Automation Conference (DAC)",
+  "published_year": 2022,
+  "published_date": "2022-07-10",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W4293024037__SWIM_selective_write-verify_for_computing-in-memory_neur.pdf",
+  "doi": "10.1145/3489517.3530459",
+  "arxiv_id": "2202.08395",
+  "openalex_id": "W4293024037",
+  "source_url": "https://arxiv.org/pdf/2202.08395.pdf",
+  "department": "ECE",
+  "topics": [
+    "Advanced Memory and Neural Computing",
+    "Ferroelectric and Negative Capacitance Devices",
+    "Advanced Neural Network Applications",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 37,
+  "referenced_works": [
+    "W2194775991",
+    "W2442974303",
+    "W2518281301",
+    "W2604319603",
+    "W2795127895",
+    "W2906043559",
+    "W3003821665",
+    "W3005619596",
+    "W3013462594",
+    "W3022053993",
+    "W3085709740",
+    "W3127168173",
+    "W3201655817"
+  ],
+  "sha256": "098ca42eba589b117e0ec0db6f1d084c03fd7dff2919cbeb8a5c3b61a0e73436",
+  "page_count": 6
+}

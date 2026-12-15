@@ -1,0 +1,49 @@
+{
+  "title": "Wireless sensors networks for Internet of Things",
+  "title_overridden": true,
+  "authors": [
+    "Nacer Khalil",
+    "Mohamed Riduan Abid",
+    "Driss Benhaddou",
+    "Michael Gerndt"
+  ],
+  "abstract": "The Internet is smoothly migrating from an Internet of people towards an Internet of Things (IoT). By 2020, it is expected to have 50 billion things connected to the Internet. However, such a migration induces a strong level of complexity when handling interoperability between the heterogeneous Internet things, e.g., RFIDs (Radio Frequency Identification), mobile handheld devices, and wireless sensors. In this context, a couple of standards have been already set, e.g., IPv6, 6LoWPAN (IPv6 over Low power Wireless Personal Area Networks), and M2M (Machine to Machine communications). In this paper, we focus on the integration of wireless sensor networks into IoT, and shed further light on the subtleties of such integration. We present a real-world test bed deployment where wireless sensors are used to control electrical appliances in a smart building. Encountered problems are highlighted and suitable solutions are presented.",
+  "venue": "International Conference on Intelligent Sensors, Sensor Networks and Information Processing",
+  "published_year": 2014,
+  "published_date": "2014-04-01",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W1976539944__Wireless_sensors_networks_for_Internet_of_Things.pdf",
+  "doi": "10.1109/issnip.2014.6827681",
+  "arxiv_id": "1606.08407",
+  "openalex_id": "W1976539944",
+  "source_url": "https://arxiv.org/pdf/1606.08407.pdf",
+  "department": "ECE",
+  "topics": [
+    "IoT Networks and Protocols",
+    "Energy Efficient Wireless Sensor Networks",
+    "Wireless Sensor Networks and IoT",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 182,
+  "referenced_works": [
+    "W1570289766",
+    "W1965014858",
+    "W1991169814",
+    "W2029122708",
+    "W2044144580",
+    "W2092336046",
+    "W2099574482",
+    "W2115237615",
+    "W2118602800",
+    "W2155046348",
+    "W2167710260",
+    "W2564566221",
+    "W3145285351",
+    "W6637299978"
+  ],
+  "sha256": "e1630078120607efad8ed7d11514c189692f9a30c4421d3588f81971e1dc2b27",
+  "page_count": 6
+}

@@ -1,0 +1,46 @@
+{
+  "title": "RNNAccel: A Fusion Recurrent Neural Network Accelerator for Edge Intelligence",
+  "title_overridden": true,
+  "authors": [
+    "Chao-Yang Kao",
+    "Huang-Chih Kuo",
+    "Jianwen Chen",
+    "Chiung-Liang Lin",
+    "Pin-Han Chen",
+    "Youn-Long Lin"
+  ],
+  "abstract": "Many edge devices employ Recurrent Neural Networks (RNN) to enhance their product intelligence. However, the increasing computation complexity poses challenges for performance, energy efficiency and product development time. In this paper, we present an RNN deep learning accelerator, called RNNAccel, which supports Long Short-Term Memory (LSTM) network, Gated Recurrent Unit (GRU) network, and Fully Connected Layer (FC)/ Multiple-Perceptron Layer (MLP) networks. This RNN accelerator addresses (1) computing unit utilization bottleneck caused by RNN data dependency, (2) inflexible design for specific applications, (3) energy consumption dominated by memory access, (4) accuracy loss due to coefficient compression, and (5) unpredictable performance resulting from processor-accelerator integration. Our proposed RNN accelerator consists of a configurable 32-MAC array and a coefficient decompression engine. The MAC array can be scaled-up to meet throughput requirement and power budget. Its sophisticated off-line compression and simple hardware-friendly on-line decompression, called NeuCompression, reduces memory footprint up to 16x and decreases memory access power. Furthermore, for easy SOC integration, we developed a tool set for bit-accurate simulation and integration result validation. Evaluated using a keyword spotting application, the 32-MAC RNN accelerator achieves 90% MAC utilization, 1.27 TOPs/W at 40nm process, 8x compression ratio, and 90% inference accuracy.",
+  "venue": "arXiv",
+  "published_year": 2020,
+  "published_date": "2020-10-26",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W3110133069__RNNAccel_A_Fusion_Recurrent_Neural_Network_Accelerator_f.pdf",
+  "doi": "10.48550/arxiv.2010.13311",
+  "arxiv_id": "2010.13311",
+  "openalex_id": "W3110133069",
+  "source_url": "https://arxiv.org/pdf/2010.13311.pdf",
+  "department": "ECE",
+  "topics": [
+    "Advanced Neural Network Applications",
+    "Low-power high-performance VLSI design",
+    "Embedded Systems Design Techniques",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 8,
+  "referenced_works": [
+    "W2064675550",
+    "W2157331557",
+    "W2585720638",
+    "W2769912137",
+    "W2788838111",
+    "W2798487653",
+    "W2805707647",
+    "W2963820107",
+    "W4291141759"
+  ],
+  "sha256": "67ebc3543e02969c2057ce790a8265b8f5891ea1208f9f4f4c2be41d2454296b",
+  "page_count": 4
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Molecular Mechanics of Chitin-Protein Interface",
+  "title_overridden": true,
+  "authors": [
+    "Zechuan Yu",
+    "Denvid Lau"
+  ],
+  "abstract": "Chitin and protein are two main building blocks for many natural biomaterials. The interaction between chitin and protein critically determines the properties of the composite biological materials. As living organisms usually encounter complex ambient conditions like water, pH and ions are critical factors towards the structural integrity of biomaterials. It is therefore essential to study the chitin-protein interface under different environmental conditions. Here, an atomistic model consisting of a chitin substrate and a protein filament is constructed, which is regarded as a representative of the chitin-protein interface existing in many chitin-based biomaterials. Based on this model, the mechanical properties of chitin-protein interface under different moisture and pH values are investigated through molecular dynamics simulations. The results reveal a weakening effect of water towards the chitin-protein interface, as well as acidity, i.e. the protonated protein forms a stronger adhesion to chitin than that in the alkaline environment. In addition, the effect from side-chain of protein is studied and it is found that certain kinds of amino acid can form hydrophobic connections to chitin surface, which means that these peptides partly dodge the weakening effect of water. Our observation indicates that terminuses and side-chains in protein are of importance in forming interfacial hydrogen bonds. From our full atomistic models, we can observe some molecular mechanisms about how protein interacts with chitin in different conditions, which may spotlight the engineering on biomaterials with similar interfaces.",
+  "venue": "arXiv",
+  "published_year": 2016,
+  "published_date": "2016-07-13",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1607.04146v2__Molecular_Mechanics_of_Chitin-Protein_Interface.pdf",
+  "doi": null,
+  "arxiv_id": "1607.04146v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1607.04146v2",
+  "department": "BIO",
+  "topics": [
+    "cond-mat.mtrl-sci",
+    "physics.bio-ph",
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "943aa2c51fcd765d92cf11e6d73e8a68d24153650374e9daec73fb9e3bc97029",
+  "page_count": 6
+}

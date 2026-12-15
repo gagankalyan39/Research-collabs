@@ -1,0 +1,38 @@
+{
+  "title": "Building a Privacy-Preserving Smart Camera System",
+  "title_overridden": true,
+  "authors": [
+    "Yohan Beugin",
+    "Quinn Burke",
+    "Blaine Hoak",
+    "Ryan Sheatsley",
+    "Eric Pauley",
+    "Gang Tan",
+    "Syed Rafiul Hussain",
+    "Patrick McDaniel"
+  ],
+  "abstract": "Millions of consumers depend on smart camera systems to remotely monitor their homes and businesses. However, the architecture and design of popular commercial systems require users to relinquish control of their data to untrusted third parties, such as service providers (e.g., the cloud). Third parties therefore can (and in some instances have) access the video footage without the users' knowledge or consent -- violating the core tenet of user privacy. In this paper, we present CaCTUs, a privacy-preserving smart Camera system Controlled Totally by Users. CaCTUs returns control to the user; the root of trust begins with the user and is maintained through a series of cryptographic protocols, designed to support popular features, such as sharing, deleting, and viewing videos live. We show that the system can support live streaming with a latency of 2s at a frame rate of 10fps and a resolution of 480p. In so doing, we demonstrate that it is feasible to implement a performant smart-camera system that leverages the convenience of a cloud-based model while retaining the ability to control access to (private) data.",
+  "venue": "PoPETS (Proceedings on Privacy Enhancing Technologies Symposium) 2022",
+  "published_year": 2022,
+  "published_date": "2022-01-23",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2201.09338v1__Building_a_Privacy-Preserving_Smart_Camera_System.pdf",
+  "doi": null,
+  "arxiv_id": "2201.09338v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2201.09338v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus",
+    "zero-trust security"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "be43f7093945dc750858ae136f81e875c7f9ab39e92d35a95b2c7cf6692b65a4",
+  "page_count": 23
+}

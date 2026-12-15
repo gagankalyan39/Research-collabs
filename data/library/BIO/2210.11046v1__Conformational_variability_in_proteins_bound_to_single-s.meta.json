@@ -1,0 +1,32 @@
+{
+  "title": "Conformational variability in proteins bound to single-stranded DNA: a new benchmark for new docking perspectives",
+  "title_overridden": true,
+  "authors": [
+    "Dominique Mias-Lucquin",
+    "Isaure Chauvot de Beauchene"
+  ],
+  "abstract": "We explored the Protein DataBank (PDB) to collect protein-ssDNA structures and create a multiconformational docking benchmark including both bound and unbound protein structures. Due to ssDNA high flexibility when not bound, no ssDNA unbound structure is included in the benchmark. For the 91 sequence-identity groups identified as bound-unbound structures of the same protein, we studied the conformational changes in the protein induced by the ssDNA binding. Moreover, based on several bound or unbound protein structures in some groups, we also assessed the intrinsic conformational variability in either bound or unbound conditions, and compared it to the supposedly binding-induced modifications. To illustrate a use case of this benchmark, we performed docking experiments using ATTRACT docking software. This benchmark is, to our knowledge, the first one made to peruse available structures of ssDNA-protein interactions to such an extent, aiming to improve computational docking tools dedicated to this kind of molecular interactions.",
+  "venue": "Proteins - Structure, Function and Bioinformatics, Wiley, 2022",
+  "published_year": 2022,
+  "published_date": "2022-10-20",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2210.11046v1__Conformational_variability_in_proteins_bound_to_single-s.pdf",
+  "doi": null,
+  "arxiv_id": "2210.11046v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2210.11046v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.QM",
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "03fa8d48e6643cd7ed8cf661af17393058edbccd55c9dbe614db84663673dfa1",
+  "page_count": 8
+}

@@ -1,0 +1,48 @@
+{
+  "title": "NAS-Driven Hardware Accelerator Exploration for Edge AI and Quantization Effects on the Pareto Space",
+  "title_overridden": true,
+  "authors": [
+    "Eleftherios Mylonas",
+    "Angelos Kouprizas",
+    "Michael Birbas",
+    "Alexios N. Birbas"
+  ],
+  "abstract": "Edge AI deployment demands neural architectures that are simultaneously accurate, computationally efficient, and hardware-deployable - a challenge addressed by hardwareaware Neural Architecture Search (NAS). While recent works incorporate quantization directly into the NAS loop, these approaches expand search complexity and tightly couple architecture and quantization design. The simpler post-search quantization strategy has received little analytical attention: the effects of Post-Training Quantization (PTQ) on the NAS-discovered Pareto structure remain uncharacterised, and no framework combines quantized architecture mapping onto reconfigurable accelerators with automated hardware exploration. This paper addresses both gaps. First, a three-stage pipeline is proposed: a hardware-agnostic Pareto rank surrogate frontend on NAS-Bench-201, a quantization bridge with Pareto-aware filtering and feedback control, and an evolutionary Domain Space Exploration (DSE) backend on CGRA4ML for optimal hardware mapping. Second, an empirical study characterises how INT4 PTQ perturbs the NAS-Bench-201 Pareto space through formal stability metrics on ground-truth data for all 15,625 architectures, and demonstrates that an FP32 zero-shot surrogate outperforms a dedicated INT4-trained surrogate in Pareto space coverage across two standard search strategies.",
+  "venue": "IEEE International System-on-Chip Conference (SOCC)",
+  "published_year": 2026,
+  "published_date": "2026-09-01",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W7201984731__NAS-Driven_Hardware_Accelerator_Exploration_for_Edge_AI.pdf",
+  "doi": "10.1109/socc71045.2026.11773844",
+  "arxiv_id": "2608.13293",
+  "openalex_id": "W7201984731",
+  "source_url": "https://arxiv.org/pdf/2608.13293.pdf",
+  "department": "ECE",
+  "topics": [
+    "Advanced Neural Network Applications",
+    "Embedded Systems Design Techniques",
+    "Evolutionary Algorithms and Applications",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [
+    "W2982479999",
+    "W2998030011",
+    "W3035332806",
+    "W3125682525",
+    "W3126409283",
+    "W3213229701",
+    "W4315647171",
+    "W4317838087",
+    "W4390136312",
+    "W4402706267",
+    "W4402916174",
+    "W7124750561",
+    "W7133190675"
+  ],
+  "sha256": "dba8e4e870acca36e319f54f4267770244f5e0e000d6523ea8d09e6cbe7a2904",
+  "page_count": 6
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Federated Learning with Differential Privacy",
+  "title_overridden": true,
+  "authors": [
+    "Adrien Banse",
+    "Jan Kreischer",
+    "Xavier Oliva Jürgens"
+  ],
+  "abstract": "Federated learning (FL), as a type of distributed machine learning, is capable of significantly preserving client's private data from being shared among different parties. Nevertheless, private information can still be divulged by analyzing uploaded parameter weights from clients. In this report, we showcase our empirical benchmark of the effect of the number of clients and the addition of differential privacy (DP) mechanisms on the performance of the model on different types of data. Our results show that non-i.i.d and small datasets have the highest decrease in performance in a distributed and differentially private setting.",
+  "venue": "arXiv",
+  "published_year": 2024,
+  "published_date": "2024-02-03",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W4391590879__Federated_Learning_with_Differential_Privacy.pdf",
+  "doi": "10.48550/arxiv.2402.02230",
+  "arxiv_id": "2402.02230",
+  "openalex_id": "W4391590879",
+  "source_url": "https://arxiv.org/pdf/2402.02230.pdf",
+  "department": "CYB",
+  "topics": [
+    "Privacy-Preserving Technologies in Data",
+    "Stochastic Gradient Optimization Techniques",
+    "Machine Learning and Data Classification",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning"
+  ],
+  "cited_by_count": 27,
+  "referenced_works": [
+    "W2473418344",
+    "W2541884796",
+    "W2777914285",
+    "W2902113386",
+    "W3130198422"
+  ],
+  "sha256": "d85ec40d24c4a5b6326200e479757555e093d06413acdc9708ef37f23352823f",
+  "page_count": 4
+}

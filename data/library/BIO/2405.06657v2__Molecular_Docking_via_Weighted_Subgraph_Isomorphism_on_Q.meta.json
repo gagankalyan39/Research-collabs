@@ -1,0 +1,37 @@
+{
+  "title": "Molecular Docking via Weighted Subgraph Isomorphism on Quantum Annealers",
+  "title_overridden": true,
+  "authors": [
+    "Emanuele Triuzzi",
+    "Riccardo Mengoni",
+    "Francesco Micucci",
+    "Domenico Bonanni",
+    "Daniele Ottaviani",
+    "Andrea Beccari",
+    "Gianluca Palermo"
+  ],
+  "abstract": "Molecular docking is an essential step in the drug discovery process involving the detection of three-dimensional poses of a ligand inside the active site of the protein. In this paper, we address the Molecular Docking search phase by formulating the problem in QUBO terms, suitable for an annealing approach. We propose a problem formulation as a weighted subgraph isomorphism between the ligand graph and the grid of the target protein pocket. In particular, we applied a graph representation to the ligand embedding all the geometrical properties of the molecule including its flexibility, and we created a weighted spatial grid to the 3D space region inside the pocket. Results and performance obtained with quantum annealers are compared with classical simulated annealing solvers.",
+  "venue": "2025",
+  "published_year": 2024,
+  "published_date": "2024-04-19",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2405.06657v2__Molecular_Docking_via_Weighted_Subgraph_Isomorphism_on_Q.pdf",
+  "doi": "10.1088/2058-9565/ae0890",
+  "arxiv_id": "2405.06657v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2405.06657v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.CE",
+    "cs.ET",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "437d8346137bcde47f111984bcc48c047e0f526cd90aca4897c0b15d0c6b0b5f",
+  "page_count": 19
+}

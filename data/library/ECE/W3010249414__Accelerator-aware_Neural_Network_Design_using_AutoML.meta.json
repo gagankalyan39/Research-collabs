@@ -1,0 +1,43 @@
+{
+  "title": "Accelerator-aware Neural Network Design using AutoML",
+  "title_overridden": true,
+  "authors": [
+    "Suyog Gupta",
+    "Berkin Akin"
+  ],
+  "abstract": "While neural network hardware accelerators provide a substantial amount of raw compute throughput, the models deployed on them must be co-designed for the underlying hardware architecture to obtain the optimal system performance. We present a class of computer vision models designed using hardware-aware neural architecture search and customized to run on the Edge TPU, Google's neural network hardware accelerator for low-power, edge devices. For the Edge TPU in Coral devices, these models enable real-time image classification performance while achieving accuracy typically seen only with larger, compute-heavy models running in data centers. On Pixel 4's Edge TPU, these models improve the accuracy-latency tradeoff over existing SoTA mobile models.",
+  "venue": "arXiv",
+  "published_year": 2020,
+  "published_date": "2020-03-05",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W3010249414__Accelerator-aware_Neural_Network_Design_using_AutoML.pdf",
+  "doi": "10.48550/arxiv.2003.02838",
+  "arxiv_id": "2003.02838",
+  "openalex_id": "W3010249414",
+  "source_url": "https://arxiv.org/pdf/2003.02838.pdf",
+  "department": "ECE",
+  "topics": [
+    "Advanced Neural Network Applications",
+    "Machine Learning and Data Classification",
+    "IoT and Edge/Fog Computing",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 86,
+  "referenced_works": [
+    "W2002555321",
+    "W2194775991",
+    "W2612445135",
+    "W2736941579",
+    "W2886953980",
+    "W2902251695",
+    "W2946948417",
+    "W2963163009",
+    "W2967733054",
+    "W3035400692"
+  ],
+  "sha256": "439b916035104740676d0ad37bd20a756abb51526a90f88e7cf1ec38405a63d7",
+  "page_count": 5
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Differentially Private Federated Learning: A Client Level Perspective",
+  "title_overridden": true,
+  "authors": [
+    "Geyer, Robin C.",
+    "Tassilo Klein",
+    "Moin Nabi"
+  ],
+  "abstract": "Federated learning is a recent advance in privacy protection. In this context, a trusted curator aggregates parameters optimized in decentralized fashion by multiple clients. The resulting model is then distributed back to all clients, ultimately converging to a joint representative model without explicitly having to share the data. However, the protocol is vulnerable to differential attacks, which could originate from any party contributing during federated optimization. In such an attack, a client's contribution during training and information about their data set is revealed through analyzing the distributed model. We tackle this problem and propose an algorithm for client sided differential privacy preserving federated optimization. The aim is to hide clients' contributions during training, balancing the trade-off between privacy loss and model performance. Empirical studies suggest that given a sufficiently large number of participating clients, our proposed procedure can maintain client-level differential privacy at only a minor cost in model performance.",
+  "venue": "arXiv",
+  "published_year": 2017,
+  "published_date": "2017-12-20",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W2777914285__Differentially_Private_Federated_Learning_A_Client_Level.pdf",
+  "doi": "10.48550/arxiv.1712.07557",
+  "arxiv_id": "1712.07557",
+  "openalex_id": "W2777914285",
+  "source_url": "https://arxiv.org/pdf/1712.07557.pdf",
+  "department": "CYB",
+  "topics": [
+    "Privacy-Preserving Technologies in Data",
+    "Cloud Data Security Solutions",
+    "Cryptography and Data Security",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning"
+  ],
+  "cited_by_count": 2212,
+  "referenced_works": [
+    "W2135930857",
+    "W2163263459",
+    "W2473418344",
+    "W2541884796",
+    "W2593634001",
+    "W2784621220",
+    "W2911978475",
+    "W4205228770"
+  ],
+  "sha256": "6ae7c458cca4a6139dd6c518f17b171b40a6b8806f0e66a769203218d851e20b",
+  "page_count": 7
+}

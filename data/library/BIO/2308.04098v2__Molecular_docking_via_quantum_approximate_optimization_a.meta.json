@@ -1,0 +1,33 @@
+{
+  "title": "Molecular docking via quantum approximate optimization algorithm",
+  "title_overridden": true,
+  "authors": [
+    "Qi-Ming Ding",
+    "Yi-Ming Huang",
+    "Xiao Yuan"
+  ],
+  "abstract": "Molecular docking plays a pivotal role in drug discovery and precision medicine, enabling us to understand protein functions and advance novel therapeutics. Here, we introduce a potential alternative solution to this problem, the digitized-counterdiabatic quantum approximate optimization algorithm (DC-QAOA), which utilizes counterdiabatic driving and QAOA on a quantum computer. Our method was applied to analyze diverse biological systems, including the SARS-CoV-2 Mpro complex with PM-2-020B, the DPP-4 complex with piperidine fused imidazopyridine 34, and the HIV-1 gp120 complex with JP-III-048. The DC-QAOA exhibits superior performance, providing more accurate and biologically relevant docking results, especially for larger molecular docking problems. Moreover, QAOA-based algorithms demonstrate enhanced hardware compatibility in the noisy intermediate-scale quantum era, indicating their potential for efficient implementation under practical docking scenarios. Our findings underscore quantum computing's potential in drug discovery and offer valuable insights for optimizing protein-ligand docking processes.",
+  "venue": "Phys. Rev. Applied 21, 034036 (2024)",
+  "published_year": 2023,
+  "published_date": "2023-08-08",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2308.04098v2__Molecular_docking_via_quantum_approximate_optimization_a.pdf",
+  "doi": null,
+  "arxiv_id": "2308.04098v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2308.04098v2",
+  "department": "BIO",
+  "topics": [
+    "quant-ph",
+    "physics.chem-ph",
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "7707b197bf831d2b8e87da33cbf872473f40544d56ad84b1195879a375c32755",
+  "page_count": 23
+}

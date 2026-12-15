@@ -1,0 +1,41 @@
+{
+  "title": "Understanding the Performance and Power of LLM Inferencing on Edge Accelerators",
+  "title_overridden": true,
+  "authors": [
+    "Mayank Arya",
+    "Yogesh L. Simmhan"
+  ],
+  "abstract": "Large Language Models (LLMs) have demonstrated exceptional benefits to a wide range of domains, for tasks as diverse as code generation and robot navigation. While LLMs are usually served from cloud data centers, mission critical and privacy sensitive applications may require local hosting of open LLM models. Given the large GPU memory footprint needed for LLMs, edge accelerators such as Nvidia Jetson Orin AGX with 64GB of shared GPU–CPU RAM are a compelling choice. However, the feasibility and performance of LLM inference on edge accelerators is under-explored. This study presents a detailed evaluation of LLM inference on the NVIDIA Jetson Orin AGX, on four SOTA models ranging from 2.7B to 32.8B parameters, such as Meta Llama3.1, Microsoft-Phi2, Deepseek-R1-Qwen. We investigate the impact of varying batch sizes, sequence lengths, and quantization levels on latency, throughput and perplexity, and also explore various custom power modes on the Orin AGX to perform power and energy consumption analysis. Our findings offer interesting insights on the trade-offs between efficiency, inference speed and resource use, e.g., increasing the sequence length causes a decrease in token throughput and quantization causes smaller LLMs to be slower. These results can help optimize LLM serving on edge accelerators for practical applications.",
+  "venue": "IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum",
+  "published_year": 2025,
+  "published_date": "2025-06-03",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W4413144996__Understanding_the_Performance_and_Power_of_LLM_Inferenci.pdf",
+  "doi": "10.1109/ipdpsw66978.2025.00173",
+  "arxiv_id": "2506.09554",
+  "openalex_id": "W4413144996",
+  "source_url": "https://arxiv.org/pdf/2506.09554.pdf",
+  "department": "ECE",
+  "topics": [
+    "Parallel Computing and Optimization Techniques",
+    "Advanced Neural Network Applications",
+    "IoT and Edge/Fog Computing",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 25,
+  "referenced_works": [
+    "W3177813494",
+    "W4380669427",
+    "W4395065783",
+    "W4401211704",
+    "W4401415471",
+    "W4406164090",
+    "W4408100910",
+    "W7133198810"
+  ],
+  "sha256": "02f7ab296f32c95393ad6966d2ef4417c315a8695f6c5090b6772879bdb35e97",
+  "page_count": 18
+}

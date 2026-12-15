@@ -1,0 +1,32 @@
+{
+  "title": "On the `Semantics' of Differential Privacy: A Bayesian Formulation",
+  "title_overridden": true,
+  "authors": [
+    "Shiva Prasad Kasiviswanathan",
+    "Adam Smith"
+  ],
+  "abstract": "Differential privacy is a definition of \"privacy'\" for algorithms that analyze and publish information about statistical databases. It is often claimed that differential privacy provides guarantees against adversaries with arbitrary side information. In this paper, we provide a precise formulation of these guarantees in terms of the inferences drawn by a Bayesian adversary. We show that this formulation is satisfied by both \"vanilla\" differential privacy as well as a relaxation known as (epsilon,delta)-differential privacy. Our formulation follows the ideas originally due to Dwork and McSherry [Dwork 2006]. This paper is, to our knowledge, the first place such a formulation appears explicitly. The analysis of the relaxed definition is new to this paper, and provides some concrete guidance for setting parameters when using (epsilon,delta)-differential privacy.",
+  "venue": "Journal of Privacy and Confidentiality, 6 (1), 2014",
+  "published_year": 2008,
+  "published_date": "2008-03-27",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "0803.3946v4__On_the_Semantics_of_Differential_Privacy_A_Bayesian_Form.pdf",
+  "doi": "10.29012/jpc.v6i1.634",
+  "arxiv_id": "0803.3946v4",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/0803.3946v4",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "cs.DB",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "75e60f055e93ab18551da5ffef3bb264e5856b55072e744bbc7909e53f06b5b4",
+  "page_count": 14
+}

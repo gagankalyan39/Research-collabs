@@ -1,0 +1,35 @@
+{
+  "title": "Near-Field Signal Processing: Unleashing the Power of Proximity",
+  "title_overridden": true,
+  "authors": [
+    "Ahmet M. Elbir",
+    "Özlem Tuğfe Demir",
+    "Kumar Vijay Mishra",
+    "Symeon Chatzinotas",
+    "Martin Haardt"
+  ],
+  "abstract": "After nearly a century of specialized applications in optics, remote sensing, and acoustics, the near-field (NF) electromagnetic propagation zone is experiencing a resurgence in research interest. This renewed attention is fueled by the emergence of promising applications in various fields such as wireless communications, holography, medical imaging, and quantum-inspired systems. Signal processing within NF sensing and wireless communications environments entails addressing issues related to extended scatterers, range-dependent beampatterns, spherical wavefronts, mutual coupling effects, and the presence of both reactive and radiative fields. Recent investigations have focused on these aspects in the context of extremely large arrays and wide bandwidths, giving rise to novel challenges in channel estimation, beamforming, beam training, sensing, and localization. While NF optics has a longstanding history, advancements in NF phase retrieval techniques and their applications have lately garnered significant research attention. Similarly, utilizing NF localization with acoustic arrays represents a contemporary extension of established principles in NF acoustic array signal processing. This article aims to provide an overview of state-of-the-art signal processing techniques within the NF domain, offering a comprehensive perspective on recent advances in diverse applications.",
+  "venue": "arXiv",
+  "published_year": 2024,
+  "published_date": "2024-08-21",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2408.11434v2__Near-Field_Signal_Processing_Unleashing_the_Power_of_Pro.pdf",
+  "doi": null,
+  "arxiv_id": "2408.11434v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2408.11434v2",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "cs.IT",
+    "cs.SD",
+    "eess.AS",
+    "edge AI accelerators",
+    "model quantization"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "771cc391818ec6099eb002398460c30a7764f431d44efbba78b52950d03dc19e",
+  "page_count": 12
+}

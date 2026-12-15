@@ -1,0 +1,1902 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/eMiTxx47892qG2r0mkoR0hHnvfU</id>
+  <title>arXiv Query: search_query=cat:cs.DB AND (all:vector OR all:indexing OR all:lakehouse OR all:query)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:00:50Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.DB+AND+(all:vector+OR+(all:indexing+OR+(all:lakehouse+OR+all:query)))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>6138</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2603.13380v1</id>
+    <title>Querying Everything Everywhere All at Once: Supervaluationism for the Agentic Lakehouse</title>
+    <updated>2026-03-11T02:05:09Z</updated>
+    <link href="https://arxiv.org/abs/2603.13380v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.13380v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic analytics is turning the lakehouse into a multi-version system: swarms of (human or AI) producers materialize competing pipelines in data branches, while (human or AI) consumers need answers without knowing the underlying data life-cycle. We demonstrate a new system that answers questions across branches rather than at a single snapshot. Our prototype focuses on a novel query path that evaluates queries under supervaluationary semantics. In the absence of comparable multi-branch querying capabilities in mainstream OLAP systems, we open source the demo code as a concrete baseline for the OLAP community.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-11T02:05:09Z</published>
+    <arxiv:comment>Pre-print submission</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Jacopo Tagliabue</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.03705v1</id>
+    <title>GraphLake: A Purpose-Built Graph Compute Engine for Lakehouse</title>
+    <updated>2026-03-04T04:13:25Z</updated>
+    <link href="https://arxiv.org/abs/2603.03705v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.03705v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we introduce GraphLake, a purpose-built graph compute engine for Lakehouse. GraphLake is built on top of the commercial graph database TigerGraph. It maps Lakehouse tables to vertex and edge types in a labeled property graph and supports graph analytics over Lakehouse tables using GSQL. To minimize startup time, it loads only the graph topology. Furthermore, it introduces a series of techniques to ensure query efficiency over Lakehouse tables, including a graph-aware caching mechanism and two Lakehouse-optimized parallel primitives. Extensive experiments demonstrate that GraphLake significantly outperforms PuppyGraph, the current state-of-the-art graph compute engine for Lakehouse, by achieving both lower startup and query time.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-04T04:13:25Z</published>
+    <arxiv:comment>14 pages, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Shige Liu</name>
+    </author>
+    <author>
+      <name>Songting Chen</name>
+    </author>
+    <author>
+      <name>Chengjie Qin</name>
+    </author>
+    <author>
+      <name>Mingxi Wu</name>
+    </author>
+    <author>
+      <name>Jianguo Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.14648v1</id>
+    <title>Stop Indexing at Full Precision: Revisiting Clustering for Vector Embeddings</title>
+    <updated>2026-07-30T12:59:55Z</updated>
+    <link href="https://arxiv.org/abs/2608.14648v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.14648v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this study, we revisit three widely used techniques in vector search and utilize them to optimize vector embedding indexing through clustering: dimensionality reduction, quantization, and dimension pruning. We propose an indexing pipeline in which these techniques are applied before clustering, and we focus on how they affect storage footprint, clustering time, and the quality of the resulting centroids for vector search tasks. Our results reveal that using full-precision vectors for clustering is excessive, as even 1-bit codes can achieve near-optimal clustering quality (within 1% of ideal) while reducing storage requirements by 60x and delivering attractive performance gains (Figure 1). We open-source our implementations at https://github.com/cwida/SuperKMeans.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-30T12:59:55Z</published>
+    <arxiv:comment>VLDB 2026 Workshop: The 2nd Workshop on Vector Databases</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Leonardo Kuffo</name>
+    </author>
+    <author>
+      <name>Peter Boncz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.19872v1</id>
+    <title>Adaptive Indexing for Approximate Query Processing in Exploratory Data Analysis</title>
+    <updated>2025-05-26T11:57:47Z</updated>
+    <link href="https://arxiv.org/abs/2505.19872v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.19872v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Minimizing data-to-analysis time while enabling real-time interaction and efficient analytical computations on large datasets are fundamental objectives of contemporary exploratory systems. Although some of the recent adaptive indexing and on-the-fly processing approaches address most of these needs, there are cases, where they do not always guarantee reliable performance. Some examples of such cases include: exploring areas with a high density of objects; executing the first exploratory queries or exploring previously unseen areas (where the index has not yet adapted sufficiently); and working with very large data files on commodity hardware, such as low-specification laptops. In such demanding cases, approximate and incremental techniques can be exploited to ensure efficiency and scalability by allowing users to prioritize response time over result accuracy, acknowledging that exact results are not always necessary. Therefore, approximation mechanisms that enable smooth user interaction by defining the trade-off between accuracy and performance based on vital factors (e.g., task, preferences, available resources) are of great importance. Considering the aforementioned, in this work, we present an adaptive approximate query processing framework for interactive on-the-fly analysis (with out a preprocessing phase) over large raw data. The core component of the framework is a main-memory adaptive indexing scheme (VALINOR-A) that interoperates with user-driven sampling and incremental aggregation computations. Additionally, an effective error-bounded approximation strategy is designed and integrated in the query processing process. We conduct extensive experiments using both real and synthetic datasets, demonstrating the efficiency and effectiveness of the proposed framework.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-26T11:57:47Z</published>
+    <arxiv:comment>Keywords: Approximate aggregations, Incremental indexing, User-driven sampling, On-the-fly data analysis, Error-bounded queries, Data visualization, Visual analytics, Aggregation queries, Big data, Human-Data interaction</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Stavros Maroulis</name>
+    </author>
+    <author>
+      <name>Nikos Bikakis</name>
+    </author>
+    <author>
+      <name>Vassilis Stamatopoulos</name>
+    </author>
+    <author>
+      <name>George Papastefanatos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.12169v2</id>
+    <title>Transactional Data Change for Real-Time Analytics in Lakehouses</title>
+    <updated>2026-11-11T03:53:55Z</updated>
+    <link href="https://arxiv.org/abs/2611.12169v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.12169v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Real-time data analytics has become a key demand for lakehouses. It requires propagating data changes from the data source to the lakehouse in real time, while ensuring ACID guarantees and minimizing resource consumption and impact on analytical query performance. This is highly challenging for a data system according to the RUM conjecture, especially given the read-optimized immutable file storage layer in lakehouses. Existing lakehouses offer only git-style catalog version control on a single table, and they trade data freshness, query performance, and/or resource efficiency to achieve a barely acceptable data-change throughput. In this paper, we propose a novel data synchronization framework, Retina, that enables real-time, cost-efficient, query-performant, and fully transactional data changes in lakehouses. We implement and open-source Retina. Evaluations show that Retina delivers 10-millisecond-level data freshness and over 3.2 million row/s linear-scalable data-change throughput with low resource consumption and query-performance overhead, significantly outperforming state-of-the-art lakehouse systems and lake-compatible HTAP databases.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-09T10:23:17Z</published>
+    <arxiv:comment>Accepted by VLDB 2026 and to be published on PVLDB Vol.19 No.13, 14 pages, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Dongyang Geng</name>
+    </author>
+    <author>
+      <name>Haoqiong Bian</name>
+    </author>
+    <author>
+      <name>Zinuo Li</name>
+    </author>
+    <author>
+      <name>Haoyue Li</name>
+    </author>
+    <arxiv:doi>10.14778/3849398.3849411</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.14778/3849398.3849411" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.00472v1</id>
+    <title>General and Practical Tuning Method for Off-the-Shelf Graph-Based Index: SISAP Indexing Challenge Report by Team UTokyo</title>
+    <updated>2023-09-01T14:11:19Z</updated>
+    <link href="https://arxiv.org/abs/2309.00472v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.00472v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the efficacy of graph-based algorithms for Approximate Nearest Neighbor (ANN) searches, the optimal tuning of such systems remains unclear. This study introduces a method to tune the performance of off-the-shelf graph-based indexes, focusing on the dimension of vectors, database size, and entry points of graph traversal. We utilize a black-box optimization algorithm to perform integrated tuning to meet the required levels of recall and Queries Per Second (QPS). We applied our approach to Task A of the SISAP 2023 Indexing Challenge and got second place in the 10M and 30M tracks. It improves performance substantially compared to brute force methods. This research offers a universally applicable tuning method for graph-based indexes, extending beyond the specific conditions of the competition to broader uses.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-01T14:11:19Z</published>
+    <arxiv:comment>Accepted paper on 2nd place solution of SISAP 2023 Indexing Challenge Task A</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yutaro Oguri</name>
+    </author>
+    <author>
+      <name>Yusuke Matsui</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.05441v1</id>
+    <title>Filtered Vector Search in a Disaggregated Lakehouse: Composing Table-Format Pruning with Per-File ANN</title>
+    <updated>2026-08-05T22:20:01Z</updated>
+    <link href="https://arxiv.org/abs/2608.05441v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.05441v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Approximate nearest-neighbor (ANN) search increasingly runs alongside structured data - "find the 10 nearest documents where tenant='acme' AND lang='en'" - yet similarity and filtering are usually bolted together: a specialized vector index for one, a separate filter step for the other. We ask what happens when both live inside an open lakehouse table (Apache Iceberg over Parquet on object storage), where the engine already owns a mature file-pruning stack (partition pruning, zone-maps, a bitmap index). We embed an IVF index in place in each Parquet file's footer and make filtered vector queries fast not with a new filtering algorithm but by composing the table's existing file pruning with per-file ANN: the planner prunes data files by the predicate first, then runs IVF only over the survivors. The index is built distributed and non-destructively - a metadata-only Iceberg replace that every other engine still reads - and a rendezvous-hashed per-file cache keeps object-store read latency from swamping the algorithmic win. The payoff comes entirely from file pruning. On an 11.5M x 768 table, warm IVF search is ~32x faster than brute force at recall@10 &gt;= 0.90, a selective predicate having pruned 355 of 444 data files before ANN runs; on 5M real IBM Granite embeddings, a filter arriving across a join prunes four of five region partitions and runs nearly two orders of magnitude (~94x: 14.7 s -&gt; 157 ms) faster than the query-time join at identical top-k, once the reduction is materialized into a region-partitioned layout. We characterize when the composition pays off - it requires file-level locality on the filter column, and the residual predicate is only safe to push into the search over a provably pure (partitioned) column, not a merely sorted one - and report the failure modes we hit bolting ANN onto a lakehouse engine.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-05T22:20:01Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Rakesh Jain</name>
+      <arxiv:affiliation>IBM Research</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Thomas Griffin</name>
+      <arxiv:affiliation>IBM Research</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Syed Zawad</name>
+      <arxiv:affiliation>IBM Research</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1111.6084v1</id>
+    <title>Semantic Query Reformulation in Social PDMS</title>
+    <updated>2011-11-25T19:02:10Z</updated>
+    <link href="https://arxiv.org/abs/1111.6084v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1111.6084v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider social peer-to-peer data management systems (PDMS), where each peer maintains both semantic mappings between its schema and some acquaintances, and social links with peer friends. In this context, reformulating a query from a peer's schema into other peer's schemas is a hard problem, as it may generate as many rewritings as the set of mappings from that peer to the outside and transitively on, by eventually traversing the entire network. However, not all the obtained rewritings are relevant to a given query. In this paper, we address this problem by inspecting semantic mappings and social links to find only relevant rewritings. We propose a new notion of 'relevance' of a query with respect to a mapping, and, based on this notion, a new semantic query reformulation approach for social PDMS, which achieves great accuracy and flexibility. To find rapidly the most interesting mappings, we combine several techniques: (i) social links are expressed as FOAF (Friend of a Friend) links to characterize peer's friendship and compact mapping summaries are used to obtain mapping descriptions; (ii) local semantic views are special views that contain information about external mappings; and (iii) gossiping techniques improve the search of relevant mappings. Our experimental evaluation, based on a prototype on top of PeerSim and a simulated network demonstrate that our solution yields greater recall, compared to traditional query translation approaches proposed in the literature.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-11-25T19:02:10Z</published>
+    <arxiv:comment>29 pages, 8 figures, query rewriting in PDMS</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Angela Bonifati</name>
+    </author>
+    <author>
+      <name>Gianvito Summa</name>
+    </author>
+    <author>
+      <name>Esther Pacitti</name>
+    </author>
+    <author>
+      <name>Fady Draidi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.08319v1</id>
+    <title>GitLake: Git-for-data for the agentic lakehouse</title>
+    <updated>2026-07-09T10:03:36Z</updated>
+    <link href="https://arxiv.org/abs/2607.08319v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.08319v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present GitLake, a Git-for-data design for an agent-first lakehouse. The system lifts single-table Iceberg snapshots into lakehouse-wide commits, branches, and merges, letting agents work on isolated branches while humans review and publish changes. Pipelines run on temporary branches and publish through a final merge, so all outputs become visible atomically or none do. Finally, we report production lessons as well as correctness insights from a preliminary Alloy model of our core abstractions.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-09T10:03:36Z</published>
+    <arxiv:comment>Pre-print of the paper accepted at DASHSys, VLDB 2026, Boston, USA</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Weiming Sheng</name>
+    </author>
+    <author>
+      <name>Jinlang Wang</name>
+    </author>
+    <author>
+      <name>Manuel Barros</name>
+    </author>
+    <author>
+      <name>Aldrin Montana</name>
+    </author>
+    <author>
+      <name>Jacopo Tagliabue</name>
+    </author>
+    <author>
+      <name>Luca Bigon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.03328v1</id>
+    <title>Bitvector-aware Query Optimization for Decision Support Queries (extended version)</title>
+    <updated>2020-05-07T08:56:53Z</updated>
+    <link href="https://arxiv.org/abs/2005.03328v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.03328v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Bitvector filtering is an important query processing technique that can significantly reduce the cost of execution, especially for complex decision support queries with multiple joins. Despite its wide application, however, its implication to query optimization is not well understood.
+  In this work, we study how bitvector filters impact query optimization. We show that incorporating bitvector filters into query optimization straightforwardly can increase the plan space complexity by an exponential factor in the number of relations in the query. We analyze the plans with bitvector filters for star and snowflake queries in the plan space of right deep trees without cross products. Surprisingly, with some simplifying assumptions, we prove that, the plan of the minimal cost with bitvector filters can be found from a linear number of plans in the number of relations in the query. This greatly reduces the plan space complexity for such queries from exponential to linear.
+  Motivated by our analysis, we propose an algorithm that accounts for the impact of bitvector filters in query optimization. Our algorithm optimizes the join order for an arbitrary decision support query by choosing from a linear number of candidate plans in the number of relations in the query. We implement our algorithm in Microsoft SQL Server as a transformation rule. Our evaluation on both industry standard benchmarks and customer workload shows that, compared with the original Microsoft SQL Server, our technique reduces the total CPU execution time by 22%-64% for the workloads, with up to two orders of magnitude reduction in CPU execution time for individual queries.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-07T08:56:53Z</published>
+    <arxiv:comment>This technical report is an extended version of the ACM SIGMOD 2020 paper Bitvector-aware Query Optimization for Decision Support Queries</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Bailu Ding</name>
+    </author>
+    <author>
+      <name>Surajit Chaudhuri</name>
+    </author>
+    <author>
+      <name>Vivek Narasayya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.04899v1</id>
+    <title>Knowledge Graph Lakehouse: A Cloud-Native Architecture for Managing Enterprise Knowledge Graphs at Scale</title>
+    <updated>2026-11-03T13:45:40Z</updated>
+    <link href="https://arxiv.org/abs/2611.04899v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.04899v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern data architectures for integrating heterogeneous data sources to discover actionable knowledge include the data warehouse, the data lake, and the data lakehouse, which combines the flexibility of the data lake with the structured data management capabilities of the data warehouse through metadata, indexes, and caching. Enterprise knowledge graphs (KGs) offer an alternative approach to such integration for the purposes of data analysis, but handling them at scale must address the Three Vs of big data: volume, velocity, and variety. Contextualized KGs (CKGs) meet part of that challenge by enriching facts with contextual information, yet many applications require only a context-specific subset of that knowledge. We propose the Knowledge Graph Lakehouse (KG Lakehouse), a cloud-native microservice architecture that adapts the data lakehouse paradigm for management of CKGs at scale. The KG Lakehouse indexes incoming source documents along configurable context dimensions and stores these documents in a data lake, from which application-specific CKGs are constructed on demand instead of maintaining a single, monolithic KG. We realize the proposed architecture as a proof of concept, with independently deployable services built from established cloud technology; context dimensions and format-specific document handling enter as configuration, leaving the architecture independent of the application domain. We evaluate the implemented system in experiments on a distributed cluster deployment.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-03T13:45:40Z</published>
+    <arxiv:comment>25 pages, 13 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Bashar Ahmad</name>
+    </author>
+    <author>
+      <name>Christoph G. Schuetz</name>
+    </author>
+    <author>
+      <name>Loris Bozzato</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.02440v1</id>
+    <title>Online Sketch-based Query Optimization</title>
+    <updated>2021-02-04T06:43:36Z</updated>
+    <link href="https://arxiv.org/abs/2102.02440v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.02440v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cost-based query optimization remains a critical task in relational databases even after decades of research and industrial development. Query optimizers rely on a large range of statistical synopses -- including attribute-level histograms and table-level samples -- for accurate cardinality estimation. As the complexity of selection predicates and the number of join predicates increase, two problems arise. First, statistics cannot be incrementally composed to effectively estimate the cost of the sub-plans generated in plan enumeration. Second, small errors are propagated exponentially through join operators, which can lead to severely sub-optimal plans. In this paper, we introduce COMPASS, a novel query optimization paradigm for in-memory databases based on a single type of statistics -- Fast-AGMS sketches. In COMPASS, query optimization and execution are intertwined. Selection predicates and sketch updates are pushed-down and evaluated online during query optimization. This allows Fast-AGMS sketches to be computed only over the relevant tuples -- which enhances cardinality estimation accuracy. Plan enumeration is performed over the query join graph by incrementally composing attribute-level sketches -- not by building a separate sketch for every sub-plan. We prototype COMPASS in MapD -- an open-source parallel database -- and perform extensive experiments over the complete JOB benchmark. The results prove that COMPASS generates better execution plans -- both in terms of cardinality and runtime -- compared to four other database systems. Overall, COMPASS achieves a speedup ranging from 1.35X to 11.28X in cumulative query execution time over the considered competitors.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-04T06:43:36Z</published>
+    <arxiv:comment>Extended version of paper "COMPASS: Online Sketch-based Query Optimization for In-Memory Databases" accepted at SIGMOD 2021</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Yesdaulet Izenov</name>
+    </author>
+    <author>
+      <name>Asoke Datta</name>
+    </author>
+    <author>
+      <name>Florin Rusu</name>
+    </author>
+    <author>
+      <name>Jun Hyung Shin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.09567v1</id>
+    <title>Safe, Untrusted, "Proof-Carrying" AI Agents: toward the agentic lakehouse</title>
+    <updated>2025-10-10T17:18:36Z</updated>
+    <link href="https://arxiv.org/abs/2510.09567v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.09567v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data lakehouses run sensitive workloads, where AI-driven automation raises concerns about trust, correctness, and governance. We argue that API-first, programmable lakehouses provide the right abstractions for safe-by-design, agentic workflows. Using Bauplan as a case study, we show how data branching and declarative environments extend naturally to agents, enabling reproducibility and observability while reducing the attack surface. We present a proof-of-concept in which agents repair data pipelines using correctness checks inspired by proof-carrying code. Our prototype demonstrates that untrusted AI agents can operate safely on production data and outlines a path toward a fully agentic lakehouse.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-10T17:18:36Z</published>
+    <arxiv:comment>IEEE Big Data, Workshop on Secure and Safe AI Agents for Big Data Infrastructures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jacopo Tagliabue</name>
+    </author>
+    <author>
+      <name>Ciro Greco</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.08697v1</id>
+    <title>The Data Lakehouse: Data Warehousing and More</title>
+    <updated>2023-10-12T20:06:37Z</updated>
+    <link href="https://arxiv.org/abs/2310.08697v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.08697v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Relational Database Management Systems designed for Online Analytical Processing (RDBMS-OLAP) have been foundational to democratizing data and enabling analytical use cases such as business intelligence and reporting for many years. However, RDBMS-OLAP systems present some well-known challenges. They are primarily optimized only for relational workloads, lead to proliferation of data copies which can become unmanageable, and since the data is stored in proprietary formats, it can lead to vendor lock-in, restricting access to engines, tools, and capabilities beyond what the vendor offers. As the demand for data-driven decision making surges, the need for a more robust data architecture to address these challenges becomes ever more critical. Cloud data lakes have addressed some of the shortcomings of RDBMS-OLAP systems, but they present their own set of challenges. More recently, organizations have often followed a two-tier architectural approach to take advantage of both these platforms, leveraging both cloud data lakes and RDBMS-OLAP systems. However, this approach brings additional challenges, complexities, and overhead. This paper discusses how a data lakehouse, a new architectural approach, achieves the same benefits of an RDBMS-OLAP and cloud data lake combined, while also providing additional advantages. We take today's data warehousing and break it down into implementation independent components, capabilities, and practices. We then take these aspects and show how a lakehouse architecture satisfies them. Then, we go a step further and discuss what additional capabilities and benefits a lakehouse architecture provides over an RDBMS-OLAP.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-12T20:06:37Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Dipankar Mazumdar</name>
+    </author>
+    <author>
+      <name>Jason Hughes</name>
+    </author>
+    <author>
+      <name>JB Onofre</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.05368v1</id>
+    <title>Building a serverless Data Lakehouse from spare parts</title>
+    <updated>2023-08-10T06:24:25Z</updated>
+    <link href="https://arxiv.org/abs/2308.05368v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.05368v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recently proposed Data Lakehouse architecture is built on open file formats, performance, and first-class support for data transformation, BI and data science: while the vision stresses the importance of lowering the barrier for data work, existing implementations often struggle to live up to user expectations. At Bauplan, we decided to build a new serverless platform to fulfill the Lakehouse vision. Since building from scratch is a challenge unfit for a startup, we started by re-using (sometimes unconventionally) existing projects, and then investing in improving the areas that would give us the highest marginal gains for the developer experience. In this work, we review user experience, high-level architecture and tooling decisions, and conclude by sharing plans for future development.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-10T06:24:25Z</published>
+    <arxiv:comment>Paper accepted for the Second International Workshop on Composable Data Management Systems (@ VLDB 2023)</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Jacopo Tagliabue</name>
+    </author>
+    <author>
+      <name>Ciro Greco</name>
+    </author>
+    <author>
+      <name>Luca Bigon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.21449v1</id>
+    <title>Research on the efficiency of data loading and storage in Data Lakehouse architectures for the formation of analytical data systems</title>
+    <updated>2026-04-23T09:07:50Z</updated>
+    <link href="https://arxiv.org/abs/2604.21449v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.21449v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The paper presents a study of the efficiency of loading and storing data in the three most common Data Lakehouse systems, including Apache Hudi, Apache Iceberg, and Delta Lake, using Apache Spark as a distributed data processing platform. The study analyzes the behavior of each system when processing structured (CSV) and semi-structured (JSON) data of different sizes, including loading files up to 7 GB in size. The purpose of the work is to determine the most optimal Data Lakehouse architecture based on the type and volume of data sources, data loading performance using Apache Spark, and disk size of data for forming analytical data systems. The research covers the development of four sequential ETL processes, which include reading, transforming, and loading data into tables in each of the Data Lakehouse systems. The efficiency of each Lakehouse was evaluated according to two key criteria: data loading time and the volume of tables formed in the file system. For the first time, a comparison of performance and data storage in Apache Iceberg, Apache Hudi, and Delta Lake Data Lakehouse systems was conducted to select the most relevant architecture for building analytical data systems. The practical value of the study consists in the fact that it assists data engineers and architects in choosing the most appropriate Lakehouse architecture, understanding the balance between loading performance and storage efficiency. Experimental results showed that Delta Lake is the most optimal architecture for systems where the priority is the speed of loading data of any volume, while Apache Iceberg is most appropriate for systems where stability and disk space savings are critical. Apache Hudi proved ineffective in data loading and storage evaluation tasks but could potentially be effective in incremental update and streaming processing scenarios.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-23T09:07:50Z</published>
+    <arxiv:comment>9 pages, 2 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>No. 4 (2025): Information Technology: Computer Science, Software Engineering and Cyber Security</arxiv:journal_ref>
+    <author>
+      <name>Ivan Borodii</name>
+    </author>
+    <author>
+      <name>Halyna Osukhivska</name>
+    </author>
+    <arxiv:doi>10.32782/IT/2025-4-4</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.32782/IT/2025-4-4" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.18702v1</id>
+    <title>Partial Adaptive Indexing for Approximate Query Answering</title>
+    <updated>2024-07-26T12:35:25Z</updated>
+    <link href="https://arxiv.org/abs/2407.18702v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.18702v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In data exploration, users need to analyze large data files quickly, aiming to minimize data-to-analysis time. While recent adaptive indexing approaches address this need, they are cases where demonstrate poor performance. Particularly, during the initial queries, in regions with a high density of objects, and in very large files over commodity hardware. This work introduces an approach for adaptive indexing driven by both query workload and user-defined accuracy constraints to support approximate query answering. The approach is based on partial index adaptation which reduces the costs associated with reading data files and refining indexes. We leverage a hierarchical tile-based indexing scheme and its stored metadata to provide efficient query evaluation, ensuring accuracy within user-specified bounds. Our preliminary evaluation demonstrates improvement on query evaluation time, especially during initial user exploration.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-26T12:35:25Z</published>
+    <arxiv:comment>This article appears in 7th International Workshop on Big Data Visual Exploration and Analytics (BigVis 2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Stavros Maroulis</name>
+    </author>
+    <author>
+      <name>Nikos Bikakis</name>
+    </author>
+    <author>
+      <name>Vassilis Stamatopoulos</name>
+    </author>
+    <author>
+      <name>George Papastefanatos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.35751v2</id>
+    <title>ACTIVE: A Dynamic Pareto-Frontier-Based Unified Index for Dual-Vector Query</title>
+    <updated>2026-10-29T17:33:09Z</updated>
+    <link href="https://arxiv.org/abs/2610.35751v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.35751v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing approximate nearest neighbor search (ANNS) methods generally assume that each entity has a single vector. In many real-world applications, however, an entity is associated with more than one vector, and queries may jointly consider two attributes. With different queries assigning different weights to each attribute, Pareto-frontier-based indices provide an effective solution for dual-vector retrieval by connecting to approximate nearest neighbors under all possible query preferences. However, existing Pareto-frontier-based approaches suffer from substantial inefficiencies in both index construction and dynamic updates, limiting their practical applicability.
+  To address these issues, we propose ACTIVE, a dynamic Pareto-frontier-based DVQ index that supports efficient construction and updates while maintaining high retrieval performance under varying query preferences. It employs angle-constrained active-range computation and connectivity-loss-driven adaptive repair strategies to accelerate node insertion and deletion, respectively. Extensive experiments show that, at comparable (or slightly below) search accuracy, ACTIVE improves insertion throughput by $1.20$--$1.43\times$ over DEG, and deletion throughput by $1.64$--$2.06\times$ over neighbor-reconnection-based repair and by $22.64$--$39.51\times$ over reinsertion-based repair.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-26T17:00:56Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Shengyuan Lin</name>
+    </author>
+    <author>
+      <name>Shufeng Gong</name>
+    </author>
+    <author>
+      <name>Zheng Wang</name>
+    </author>
+    <author>
+      <name>Feng Yao</name>
+    </author>
+    <author>
+      <name>Shifu Li</name>
+    </author>
+    <author>
+      <name>Yanfeng Zhang</name>
+    </author>
+    <author>
+      <name>Ge Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.12638v1</id>
+    <title>RumbleML: program the lakehouse with JSONiq</title>
+    <updated>2021-12-23T15:24:30Z</updated>
+    <link href="https://arxiv.org/abs/2112.12638v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.12638v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Lakehouse systems have reached in the past few years unprecedented size and heterogeneity and have been embraced by many industry players. However, they are often difficult to use as they lack the declarative language and optimization possibilities of relational engines. This paper introduces RumbleML, a high-level, declarative library integrated into the RumbleDB engine and with the JSONiq language. RumbleML allows using a single platform for data cleaning, data preparation, training, and inference, as well as management of models and results. It does it using a purely declarative language (JSONiq) for all these tasks and without any performance loss over existing platforms (e.g. Spark). The key insights of the design of RumbleML are that training sets, evaluation sets, and test sets can be represented as homogeneous sequences of flat objects; that models can be seamlessly embodied in function items mapping input test sets into prediction-augmented result sets; and that estimators can be seamlessly embodied in function items mapping input training sets to models. We argue that this makes JSONiq a viable and seamless programming language for data lakehouses across all their features, whether database-related or machine-learning-related. While lakehouses bring Machine Learning and Data Wrangling on the same platform, RumbleML also brings them to the same language, JSONiq. In the paper, we present the first prototype and compare its performance to Spark showing the benefit of a huge functionality and productivity gain for cleaning up, normalizing, validating data, feeding it into Machine Learning pipelines, and analyzing the output, all within the same system and language and at scale.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-23T15:24:30Z</published>
+    <arxiv:comment>8 pages + references</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Ghislain Fourny</name>
+    </author>
+    <author>
+      <name>David Dao</name>
+    </author>
+    <author>
+      <name>Can Berker Cikis</name>
+    </author>
+    <author>
+      <name>Ce Zhang</name>
+    </author>
+    <author>
+      <name>Gustavo Alonso</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1108.1228v2</id>
+    <title>An index for regular expression queries: Design and implementation</title>
+    <updated>2011-08-15T13:50:00Z</updated>
+    <link href="https://arxiv.org/abs/1108.1228v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1108.1228v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The like regular expression predicate has been part of the SQL standard since at least 1989. However, despite its popularity and wide usage, database vendors provide only limited indexing support for regular expression queries which almost always require a full table scan.
+  In this paper we propose a rigorous and robust approach for providing indexing support for regular expression queries. Our approach consists of formulating the indexing problem as a combinatorial optimization problem. We begin with a database, abstracted as a collection of strings. From this data set we generate a query workload. The input to the optimization problem is the database and the workload. The output is a set of multigrams (substrings) which can be used as keys to records which satisfy the query workload. The multigrams can then be integrated with the data structure (like B+ trees) to provide indexing support for the queries. We provide a deterministic and a randomized approximation algorithm (with provable guarantees) to solve the optimization problem. Extensive experiments on synthetic data sets demonstrate that our approach is accurate and efficient.
+  We also present a case study on PROSITE patterns - which are complex regular expression signatures for classes of proteins. Again, we are able to demonstrate the utility of our indexing approach in terms of accuracy and efficiency. Thus, perhaps for the first time, there is a robust and practical indexing mechanism for an important class of database queries.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-08-04T23:14:25Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Dominic Tsang</name>
+    </author>
+    <author>
+      <name>Sanjay Chawla</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.22079v1</id>
+    <title>SIMQ: A Single Graph-based Index for Multi-Vector Query</title>
+    <updated>2026-11-17T02:01:39Z</updated>
+    <link href="https://arxiv.org/abs/2611.22079v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.22079v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-vector retrieval models such as ColBERT achieve state-of-the-art effectiveness by representing documents as sets of token-level vectors and scoring via MaxSim, but their high computational cost limits scalability to large corpora. Existing approximate methods face fundamental bottlenecks: centroid interaction matrix approaches require computing a full matrix at every query and rely on GPU-accelerated clustering, while data-oblivious compression methods yield unstable recall that requires repeated compensation. We propose SIMQ (Single graph Index for Multi-vector Query), a framework that bridges single-vector graph indices and multi-vector retrieval through data-aware sampling-based clustering and per-token graph navigation, simultaneously bypassing all aforementioned bottlenecks. SIMQ organizes all token vectors into fine-grained clusters via data-aware sampling, builds a single graph index over cluster centroids independently of PLAID's residual representation, and approximates the MaxSim score through per-token graph search without materializing any interaction matrix or relying on GPU acceleration. We provide theoretical analysis showing that, under a manifold assumption and successful cell retrieval, data-aware partitioning has a smaller expected approximation error than a data-oblivious partition. Building on this foundation, SIMQ+ further introduces count-based scoring and a dynamic candidate set to improve robustness across varying query conditions. Experiments on five benchmarks compare recall, throughput, and construction time against several baselines, primarily on CPU; large-scale PLAID k-means centroids are built on a separate GPU machine. SIMQ has been integrated into VSAG, an Ant Group's open-source vector search library.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-17T02:01:39Z</published>
+    <arxiv:comment>under ICDE 2027 review, 13 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yifan Lu</name>
+    </author>
+    <author>
+      <name>Jiabao Jin</name>
+    </author>
+    <author>
+      <name>Xiaoyao Zhong</name>
+    </author>
+    <author>
+      <name>Peng Cheng</name>
+    </author>
+    <author>
+      <name>Xiangyu Wang</name>
+    </author>
+    <author>
+      <name>Haotian Li</name>
+    </author>
+    <author>
+      <name>Hua Chen</name>
+    </author>
+    <author>
+      <name>Junqing Chen</name>
+    </author>
+    <author>
+      <name>Wei Xi</name>
+    </author>
+    <author>
+      <name>Heng Tao Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1903.10000v3</id>
+    <title>Approximate Query Processing using Deep Generative Models</title>
+    <updated>2019-11-18T20:05:13Z</updated>
+    <link href="https://arxiv.org/abs/1903.10000v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1903.10000v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data is generated at an unprecedented rate surpassing our ability to analyze them. The database community has pioneered many novel techniques for Approximate Query Processing (AQP) that could give approximate results in a fraction of time needed for computing exact results. In this work, we explore the usage of deep learning (DL) for answering aggregate queries specifically for interactive applications such as data exploration and visualization. We use deep generative models, an unsupervised learning based approach, to learn the data distribution faithfully such that aggregate queries could be answered approximately by generating samples from the learned model. The model is often compact - few hundred KBs - so that arbitrary AQP queries could be answered on the client side without contacting the database server. Our other contributions include identifying model bias and minimizing it through a rejection sampling based approach and an algorithm to build model ensembles for AQP for improved accuracy. Our extensive experiments show that our proposed approach can provide answers with high accuracy and low latency.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-03-24T15:21:19Z</published>
+    <arxiv:comment>Accepted to ICDE 2020 as "Approximate Query Processing for Data Exploration using Deep Generative Models"</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Saravanan Thirumuruganathan</name>
+    </author>
+    <author>
+      <name>Shohedul Hasan</name>
+    </author>
+    <author>
+      <name>Nick Koudas</name>
+    </author>
+    <author>
+      <name>Gautam Das</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.10874v1</id>
+    <title>Indexing Join Inputs for Fast Queries and Maintenance</title>
+    <updated>2025-02-15T18:12:49Z</updated>
+    <link href="https://arxiv.org/abs/2502.10874v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.10874v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In database systems, joins are often expensive despite many years of research producing numerous join algorithms. Precomputed and materialized join views deliver the best query performance, whereas traditional indexes, used as pre-sorted inputs for merge joins, permit very efficient maintenance. Neither traditional indexes nor materialized join views require blocking phases, in contrast to query-time sorting and transient indexes, e.g., hash tables in hash joins, that impose high memory requirements and possibly spill to temporary storage.
+  Here, we introduce a hybrid of traditional indexing and materialized join views. The *merged index* can be implemented with traditional b-trees, permits high-bandwidth maintenance using log-structured merge-forests, supports all join types (inner joins, all outer joins, all semi joins), and enables non-blocking query processing. Experiments across a wide range of scenarios confirm its query performance comparable to materialized join views and maintenance efficiency comparable to traditional indexes.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-15T18:12:49Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Wenhui Lyu</name>
+    </author>
+    <author>
+      <name>Goetz Graefe</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.04196v1</id>
+    <title>Puffin-Backed Vector Indexes: Attaching Approximate Nearest Neighbor Indexes to Apache Iceberg Snapshots for Compute-Disaggregated Query Engines</title>
+    <updated>2026-06-02T20:27:42Z</updated>
+    <link href="https://arxiv.org/abs/2606.04196v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.04196v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe a design pattern and concrete implementation for embedding distributed approximate nearest neighbor indexes inside the Apache Iceberg table format, using the Puffin sidecar file as the storage container and the snapshot summary as the binding mechanism. Modern analytical query engines increasingly adopt a compute disaggregated architecture: executors are stateless, scale elastically, and read all data from object storage. Adding vector similarity search to such an engine traditionally requires a dedicated index storage layer with its own lifecycle, consistency model, and operational surface breaking the disaggregation in variant. We show that the Puffin format, originally introduced portable level statistics and deletion vectors, is sufficient to carry full Vamana graphs at billion vector scale, and that linking these blobs through the existing statistics file snapshot summary property reduces ANN index management to standard Iceberg snapshot operations. We present a binary layout for sharded graph indexes inside Puffin, a coordinator executor protocol for distributed index build, probe, and incremental refresh, the integration into the existing optimistic-concurrency commit path of an Iceberg REST catalog, and a tiered probe strategy that places small centroid indexes on the coordinator and large DiskANN graphs on executor SSDs. The pattern inherits atomicity, time travel, multi engine read ability, and orphan file garbage collection from the table format at zero implementation cost. We discuss the recall/latency trade-offs introduced by the independent-shard design and quantify projected query and build performance for tables up to 109 vectors. Our implementation extends FlockDB, a distributed MPP engine built on DuckDB.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-02T20:27:42Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Artur Borycki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1511.05911v2</id>
+    <title>Behavior Query Discovery in System-Generated Temporal Graphs</title>
+    <updated>2015-11-19T16:39:41Z</updated>
+    <link href="https://arxiv.org/abs/1511.05911v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1511.05911v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Computer system monitoring generates huge amounts of logs that record the interaction of system entities. How to query such data to better understand system behaviors and identify potential system risks and malicious behaviors becomes a challenging task for system administrators due to the dynamics and heterogeneity of the data. System monitoring data are essentially heterogeneous temporal graphs with nodes being system entities and edges being their interactions over time. Given the complexity of such graphs, it becomes time-consuming for system administrators to manually formulate useful queries in order to examine abnormal activities, attacks, and vulnerabilities in computer systems.
+  In this work, we investigate how to query temporal graphs and treat query formulation as a discriminative temporal graph pattern mining problem. We introduce TGMiner to mine discriminative patterns from system logs, and these patterns can be taken as templates for building more complex queries. TGMiner leverages temporal information in graphs to prune graph patterns that share similar growth trend without compromising pattern quality. Experimental results on real system data show that TGMiner is 6-32 times faster than baseline methods. The discovered patterns were verified by system experts; they achieved high precision (97%) and recall (91%).</summary>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-11-18T19:03:41Z</published>
+    <arxiv:comment>The full version of the paper "Behavior Query Discovery in System-Generated Temporal Graphs", to appear in VLDB'16</arxiv:comment>
+    <arxiv:primary_category term="cs.SI"/>
+    <author>
+      <name>Bo Zong</name>
+    </author>
+    <author>
+      <name>Xusheng Xiao</name>
+    </author>
+    <author>
+      <name>Zhichun Li</name>
+    </author>
+    <author>
+      <name>Zhenyu Wu</name>
+    </author>
+    <author>
+      <name>Zhiyun Qian</name>
+    </author>
+    <author>
+      <name>Xifeng Yan</name>
+    </author>
+    <author>
+      <name>Ambuj K. Singh</name>
+    </author>
+    <author>
+      <name>Guofei Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.02335v3</id>
+    <title>Building a Correct-by-Design Lakehouse. Data Contracts, Versioning, and Transactional Pipelines for Humans and Agents</title>
+    <updated>2026-03-17T16:04:54Z</updated>
+    <link href="https://arxiv.org/abs/2602.02335v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.02335v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Lakehouses are now the default substrate for analytics and AI, but they remain fragile under concurrent, untrusted change: schema mismatches often surface only at runtime, development and production easily diverge, and multi-table pipelines can expose partial results after failure. We present Bauplan, a code-first lakehouse that aims to eliminate a broad class of these failures by construction. Bauplan builds on a storage substrate that already provides atomic single-table snapshot evolution, and adds three pipeline-level correctness mechanisms: typed table contracts to make transformation boundaries checkable, Git-like data versioning to support reproducible collaboration and review, and transactional runs that guarantee atomic publication of an entire pipeline execution. We describe the system design, show how these abstractions fit together into a unified programming model for humans and agents, and report early results from a lightweight Alloy model that both validates key intuitions and exposes subtle counterexamples around transactional branch visibility. Our experience suggests that correctness in the lakehouse is best addressed not by patching failures after the fact, but by restricting the programming model so that many illegal states become unrepresentable.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-02T16:58:38Z</published>
+    <arxiv:comment>Submission pre-print, data conference</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Weiming Sheng</name>
+    </author>
+    <author>
+      <name>Jinlang Wang</name>
+    </author>
+    <author>
+      <name>Manuel Barros</name>
+    </author>
+    <author>
+      <name>Aldrin Montana</name>
+    </author>
+    <author>
+      <name>Jacopo Tagliabue</name>
+    </author>
+    <author>
+      <name>Luca Bigon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.09550v1</id>
+    <title>HyEm: Query-Adaptive Hyperbolic Retrieval for Biomedical Ontologies via Euclidean Vector Indexing</title>
+    <updated>2026-01-26T07:04:46Z</updated>
+    <link href="https://arxiv.org/abs/2604.09550v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.09550v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation (RAG) for biomedical knowledge faces a hierarchy-aware ontology grounding challenge: resources like HPO, DO, and MeSH use deep ``is-a" taxonomies, yet production stacks rely on Euclidean embeddings and ANN indexes. While hyperbolic embeddings suit hierarchical representation, they face two barriers: (i) lack of native vector database support, and (ii) risk of underperforming on entity-centric queries where hierarchy is irrelevant. We present HyEm, a lightweight retrieval layer integrating hyperbolic ontology embeddings into existing Euclidean ANN infrastructure. HyEm learns radius-controlled hyperbolic embeddings, stores origin log-mapped vectors in standard Euclidean databases for candidate retrieval, then applies exact hyperbolic reranking. A query-adaptive gate outputs continuous mixing weights, combining Euclidean semantic similarity with hyperbolic hierarchy distance at reranking time. Our bi-Lipschitz analysis under radius constraints provides practical guidance for ANN oversampling and dimensionality.Experiments on biomedical ontology subsets demonstrate HyEm preserves 94-98% of Euclidean baseline performance on entity-centric queries while substantially improving hierarchy-navigation and mixed-intent queries, maintaining indexability at moderate oversampling.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-26T07:04:46Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ou Deng</name>
+    </author>
+    <author>
+      <name>Shoji Nishimura</name>
+    </author>
+    <author>
+      <name>Atsushi Ogihara</name>
+    </author>
+    <author>
+      <name>Qun Jin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.03079v2</id>
+    <title>Language-aware Indexing for Conjunctive Path Queries</title>
+    <updated>2021-12-27T10:32:25Z</updated>
+    <link href="https://arxiv.org/abs/2003.03079v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.03079v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Conjunctive path queries (CPQ) are one of the most frequently used queries for complex graph analysis. However, current graph indexes are not tailored to fully support the power of query languages to express CPQs. Consequently, current methods do not take advantage of significant pruning opportunities during \cpq{} evaluation, resulting in poor query processing performance. We propose the CPQ-aware path index CPQx, the first path index tailored to the expressivity of CPQ. CPQx is built on the partition of the set of source-target vertex pairs of paths in a graph based on the structural notion of path-bisimulation. Path-bisimulation is an equivalence relation on paths such that each partition block induced by the relation consists of paths in the graph indistinguishable with respect to CPQs. This language-aware partitioning of the graph can significantly reduce the cost of query evaluation. We present methods to support the full index life cycle: index construction, maintenance, and query processing with our index. We also develop interest-aware CPQx to reduce index size and index construction overhead while accelerating query evaluation for queries of interest. We demonstrate through extensive experiments on 14 real graphs that our methods accelerate query processing by up to multiple orders of magnitude over the state-of-the-art methods, with smaller index sizes. Our complete C++ codebase is available as open source for further research.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-06T08:50:10Z</published>
+    <arxiv:comment>14 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Yuya Sasaki</name>
+    </author>
+    <author>
+      <name>George Fletcher</name>
+    </author>
+    <author>
+      <name>Makoto Onizuka</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.16402v1</id>
+    <title>Trustworthy AI in the Agentic Lakehouse: from Concurrency to Governance</title>
+    <updated>2025-11-20T14:21:34Z</updated>
+    <link href="https://arxiv.org/abs/2511.16402v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.16402v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Even as AI capabilities improve, most enterprises do not consider agents trustworthy enough to work on production data. In this paper, we argue that the path to trustworthy agentic workflows begins with solving the infrastructure problem first: traditional lakehouses are not suited for agent access patterns, but if we design one around transactions, governance follows. In particular, we draw an operational analogy to MVCC in databases and show why a direct transplant fails in a decoupled, multi-language setting. We then propose an agent-first design, Bauplan, that reimplements data and compute isolation in the lakehouse. We conclude by sharing a reference implementation of a self-healing pipeline in Bauplan, which seamlessly couples agent reasoning with all the desired guarantees for correctness and trust.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-20T14:21:34Z</published>
+    <arxiv:comment>AAAI26, pre-print of paper accepted at the Trustworthy Agentic AI Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jacopo Tagliabue</name>
+    </author>
+    <author>
+      <name>Federico Bianchi</name>
+    </author>
+    <author>
+      <name>Ciro Greco</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.09695v4</id>
+    <title>Exqutor: Extended Query Optimizer for Vector-augmented Analytical Queries</title>
+    <updated>2026-03-29T07:26:56Z</updated>
+    <link href="https://arxiv.org/abs/2512.09695v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.09695v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vector similarity search is becoming increasingly important for data science pipelines, particularly in Retrieval-Augmented Generation (RAG), where it enhances large language model inference by enabling efficient retrieval of relevant external knowledge. As RAG expands with table-augmented generation to incorporate structured data, workloads integrating table and vector search are becoming more prevalent. However, efficiently executing such queries remains challenging due to inaccurate cardinality estimation for vector search components, leading to suboptimal query plans. In this paper, we propose Exqutor, an extended query optimizer for vector-augmented analytical queries. Exqutor is a pluggable cardinality estimation framework designed to address this issue, leveraging exact cardinality query optimization techniques to enhance estimation accuracy when vector indexes (e.g., HNSW, IVF) are available. In scenarios lacking these indexes, we employ a sampling-based approach with adaptive sampling size adjustment, dynamically tuning the sample size to balance estimation accuracy and sampling overhead. This allows Exqutor to efficiently approximate vector search cardinalities while minimizing computational costs. We integrate our framework into pgvector, VBASE, and DuckDB, demonstrating performance improvements of up to four orders of magnitude on vector-augmented analytical queries.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-10T14:42:52Z</published>
+    <arxiv:comment>Accepted to the 42nd IEEE International Conference on Data Engineering (ICDE 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Hyunjoon Kim</name>
+    </author>
+    <author>
+      <name>Chaerim Lim</name>
+    </author>
+    <author>
+      <name>Hyeonjun An</name>
+    </author>
+    <author>
+      <name>Rathijit Sen</name>
+    </author>
+    <author>
+      <name>Kwanghyun Park</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.07428v1</id>
+    <title>Indexing Temporal Relations for Range-Duration Queries</title>
+    <updated>2022-06-15T10:01:19Z</updated>
+    <link href="https://arxiv.org/abs/2206.07428v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.07428v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Temporal information plays a crucial role in many database applications, however support for queries on such data is limited. We present an index structure, termed RD-index, to support range-duration queries over interval timestamped relations, which constrain both the range of the tuples' positions on the timeline and their duration. RD-index is a grid structure in the two-dimensional space, representing the position on the timeline and the duration of timestamps, respectively. Instead of using a regular grid, we consider the data distribution for the construction of the grid in order to ensure that each grid cell contains approximately the same number of intervals. RD-index features provable bounds on the running time of all the operations, allow for a simple implementation, and supports very predictable query performance. We benchmark our solution on a variety of datasets and query workloads, investigating both the query rate and the behavior of the individual queries. The results show that RD-index performs better than the baselines on range-duration queries, for which it is explicitly designed. Furthermore, it outperforms specialized indexes also on workloads containing queries constraining either only the duration or the range.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-15T10:01:19Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Matteo Ceccarello</name>
+    </author>
+    <author>
+      <name>Anton Dignös</name>
+    </author>
+    <author>
+      <name>Johann Gamper</name>
+    </author>
+    <author>
+      <name>Christina Khnaisser</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.02129v3</id>
+    <title>Subspace Aggregation Query and Index Generation for Multidimensional Resource Space Model</title>
+    <updated>2026-05-25T17:47:16Z</updated>
+    <link href="https://arxiv.org/abs/2505.02129v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.02129v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Organizing large-scale resources in a multidimensional semantic space is an approach to efficiently managing and querying resources from different semantic dimensions. To support advanced applications, this paper proposes a resource space model for aggregation query on subspaces defined by a range within the partial order on the coordinate trees representing each dimension, where each point in the subspace contains resources aggregated along the paths of the partial order relations on the coordinate trees and the aggregated resources at each point can be measured, ranked and selected by applications. To efficiently locate non-empty points in a large subspace, an approach to generating graph index is proposed to build partial order relations on coordinates of dimensions to enable a subspace query to reach non-empty points through indexing links and aggregate resources along indexing paths to their super points. Generating such an index is costly as the number of children of an indexing node can be large so that the total number of indexing nodes can be very large (exponentially growing with the number of dimensions and scale of dimensions). The proposed approach adopts the a set of strategies to reduce the cost. Analysis and experiments show the effectiveness of the generated index in supporting subspace aggregation query.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-04T14:36:31Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Xiaoping Sun</name>
+    </author>
+    <author>
+      <name>Hai Zhuge</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.10331v2</id>
+    <title>Storage, Indexing, Query Processing, and Benchmarking in Centralized and Distributed RDF Engines: A Survey</title>
+    <updated>2020-09-23T15:57:01Z</updated>
+    <link href="https://arxiv.org/abs/2009.10331v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.10331v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recent advancements of the Semantic Web and Linked Data have changed the working of the traditional web. There is significant adoption of the Resource Description Framework (RDF) format for saving of web-based data. This massive adoption has paved the way for the development of various centralized and distributed RDF processing engines. These engines employ various mechanisms to implement critical components of the query processing engines such as data storage, indexing, language support, and query execution. All these components govern how queries are executed and can have a substantial effect on the query runtime. For example, the storage of RDF data in various ways significantly affects the data storage space required and the query runtime performance. The type of indexing approach used in RDF engines is critical for fast data lookup. The type of the underlying querying language (e.g., SPARQL or SQL) used for query execution is a crucial optimization component of the RDF storage solutions. Finally, query execution involving different join orders significantly affects the query response time. This paper provides a comprehensive review of centralized and distributed RDF engines in terms of storage, indexing, language support, and query execution.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-22T05:55:02Z</published>
+    <arxiv:comment>reference list is been updated</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Waqas Ali</name>
+    </author>
+    <author>
+      <name>Muhammad Saleem</name>
+    </author>
+    <author>
+      <name>Bin Yao</name>
+    </author>
+    <author>
+      <name>Aidan Hogan</name>
+    </author>
+    <author>
+      <name>Axel-Cyrille Ngonga Ngomo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1602.01537v2</id>
+    <title>TopCom: Index for Shortest Distance Query in Directed Graph</title>
+    <updated>2016-12-05T02:56:53Z</updated>
+    <link href="https://arxiv.org/abs/1602.01537v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1602.01537v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Finding shortest distance between two vertices in a graph is an important problem due to its numerous applications in diverse domains, including geo-spatial databases, social network analysis, and information retrieval. Classical algorithms (such as, Dijkstra) solve this problem in polynomial time, but these algorithms cannot provide real-time response for a large number of bursty queries on a large graph. So, indexing based solutions that pre-process the graph for efficiently answering (exactly or approximately) a large number of distance queries in real-time is becoming increasingly popular. Existing solutions have varying performance in terms of index size, index building time, query time, and accuracy. In this work, we propose T OP C OM , a novel indexing-based solution for exactly answering distance queries. Our experiments with two of the existing state-of-the-art methods (IS-Label and TreeMap) show the superiority of T OP C OM over these two methods considering scalability and query time. Besides, indexing of T OP C OM exploits the DAG (directed acyclic graph) structure in the graph, which makes it significantly faster than the existing methods if the SCCs (strongly connected component) of the input graph are relatively small.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-02-04T02:02:05Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Vachik S. Dave</name>
+    </author>
+    <author>
+      <name>Mohammad Al Hasan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.20082v2</id>
+    <title>Query Optimization in the Wild: Realities and Trends</title>
+    <updated>2026-03-23T23:20:53Z</updated>
+    <link href="https://arxiv.org/abs/2510.20082v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.20082v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For nearly half a century, the core design of query optimizers in industrial database systems has remained remarkably stable, relying on foundational principles from System R and the Volcano/Cascades framework. However, the rise of cloud computing, massive data volumes, and unified data platforms has exposed the limitations of this traditional, monolithic architecture. Taking an industrial perspective, this paper reviews the past and present of query optimization in production systems and identifies the challenges they face today. Then this paper highlights three key trends gaining momentum in the industry that promise to address these challenges. First, a tighter feedback loop between query optimization and query execution is being used to improve the robustness of query performance. Second, the scope of optimization is expanding from a single query to entire workloads through the convergence of query optimization and workload optimization. Third, and perhaps most transformatively, the industry is moving from monolithic designs to composable architectures that foster agility and cross-engine collaboration. Together, these trends chart a clear path toward a more dynamic, holistic, and adaptable future for query optimization in practice.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-22T23:54:14Z</published>
+    <arxiv:comment>7 pages, 3 figures. This paper is based on an invited talk given by Yuanyuan Tian at the Special EDBT/ICDT Joint Event on Theory &amp; Practice of Query Processing in EDBT 2026 (https://edbticdt2025.upc.edu/?contents=special_event.html). This paper will appear in SIGMOD Record 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Yuanyuan Tian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.05892v1</id>
+    <title>When Is One Query per Template Enough? Adapting Learned Cost Models to New Hardware</title>
+    <updated>2026-11-04T03:30:47Z</updated>
+    <link href="https://arxiv.org/abs/2611.05892v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.05892v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A learned cost model that predicts query runtimes is trained on measurements from one machine. When the database moves to other hardware, its plans stay the same but their runtimes change, each by its own factor. We ask how to adapt such a model from k queries measured on the new machine: which queries to run, how to use their runtimes, and how many are enough. On PostgreSQL we timed the same plans of 1,162 TPC-H and TPC-DS queries in six environments: a laptop and a server, each with all its processors or pinned to one, the server also pinned to two, and the laptop also with a small buffer pool. No single factor describes the slowdown between two environments: most of its variance lies between query templates, so a speed factor stops improving after a few queries. A correction that fits separate lines for serial and parallel plans and adds an offset for every measured template brings the moved model, with one measured query per template, to an error (geometric mean over templates of the median Q-error) of 1.10 on TPC-H and 1.19 on TPC-DS, close to the same correction on a model trained on the new machine; fine-tuning a DACE-style neural cost model on the same queries gains at most 2%. On templates never measured, no correction we tried is on average more than 2% better than the speed factor. We then fixed hypotheses and timed new data. On TPC-H at ten times the scale the errors follow these results, but two of five repeated tests miss. On the Join Order Benchmark, whose queries differ widely within a template, the model errs by 2.36 even when retrained on the new machine, no correction gains much, and only the test on new templates holds; boosted trees and a neural model fit these queries better, and correcting the neural model works as well as fine-tuning it. We report every test as registered.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-04T03:30:47Z</published>
+    <arxiv:comment>13 pages, 2 figures, 10 tables. Code and data: https://github.com/KrishPatel13/query-runtime-transfer</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Krish Patel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.10785v2</id>
+    <title>Deep Lake: a Lakehouse for Deep Learning</title>
+    <updated>2022-12-14T00:01:30Z</updated>
+    <link href="https://arxiv.org/abs/2209.10785v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.10785v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traditional data lakes provide critical data infrastructure for analytical workloads by enabling time travel, running SQL queries, ingesting data with ACID transactions, and visualizing petabyte-scale datasets on cloud storage. They allow organizations to break down data silos, unlock data-driven decision-making, improve operational efficiency, and reduce costs. However, as deep learning usage increases, traditional data lakes are not well-designed for applications such as natural language processing (NLP), audio processing, computer vision, and applications involving non-tabular datasets. This paper presents Deep Lake, an open-source lakehouse for deep learning applications developed at Activeloop. Deep Lake maintains the benefits of a vanilla data lake with one key difference: it stores complex data, such as images, videos, annotations, as well as tabular data, in the form of tensors and rapidly streams the data over the network to (a) Tensor Query Language, (b) in-browser visualization engine, or (c) deep learning frameworks without sacrificing GPU utilization. Datasets stored in Deep Lake can be accessed from PyTorch, TensorFlow, JAX, and integrate with numerous MLOps tools.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-22T05:04:09Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Sasun Hambardzumyan</name>
+    </author>
+    <author>
+      <name>Abhinav Tuli</name>
+    </author>
+    <author>
+      <name>Levon Ghukasyan</name>
+    </author>
+    <author>
+      <name>Fariz Rahman</name>
+    </author>
+    <author>
+      <name>Hrant Topchyan</name>
+    </author>
+    <author>
+      <name>David Isayan</name>
+    </author>
+    <author>
+      <name>Mark McQuade</name>
+    </author>
+    <author>
+      <name>Mikayel Harutyunyan</name>
+    </author>
+    <author>
+      <name>Tatevik Hakobyan</name>
+    </author>
+    <author>
+      <name>Ivo Stranic</name>
+    </author>
+    <author>
+      <name>Davit Buniatyan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.03542v2</id>
+    <title>Indexing Techniques for Graph Reachability Queries</title>
+    <updated>2025-06-28T14:47:12Z</updated>
+    <link href="https://arxiv.org/abs/2311.03542v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.03542v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We survey graph reachability indexing techniques for efficient processing of graph reachability queries in two types of popular graph models: plain graphs and edge-labeled graphs. Reachability queries are Boolean in nature, determining whether a directed path exists between a given source and target vertex. They form a core class of navigational queries in graph processing. Reachability indexes are specialized data structures designed to accelerate reachability query processing. Work on this topic goes back four decades -- we include 33 of the proposed techniques. Plain graphs contain only vertices and edges, with reachability queries checking path existence between a source and target vertex. Edge-labeled graphs, in contrast, augment plain graphs by adding edge labels. Reachability queries in edge-labeled graphs incorporate path constraints based on edge labels, assessing both path existence and compliance with path constraints.
+  We categorize techniques in both plain and edge-labeled graphs and discuss the approaches according to this classification, using existing techniques as exemplars. We discuss the main challenges within each class and how these might be addressed in other approaches. We conclude with a discussion of the open research challenges and future research directions, along the lines of integrating reachability indexes into modern graph database management systems. This survey serves as a comprehensive resource for researchers and practitioners interested in the advancements, techniques, and challenges on reachability indexing in graph analytics.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-06T21:27:32Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Chao Zhang</name>
+    </author>
+    <author>
+      <name>Angela Bonifati</name>
+    </author>
+    <author>
+      <name>M. Tamer Özsu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.07119v1</id>
+    <title>Curator: Efficient Indexing for Multi-Tenant Vector Databases</title>
+    <updated>2024-01-13T17:08:09Z</updated>
+    <link href="https://arxiv.org/abs/2401.07119v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.07119v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vector databases have emerged as key enablers for bridging intelligent applications with unstructured data, providing generic search and management support for embedding vectors extracted from the raw unstructured data. As multiple data users can share the same database infrastructure, multi-tenancy support for vector databases is increasingly desirable. This hinges on an efficient filtered search operation, i.e., only querying the vectors accessible to a particular tenant. Multi-tenancy in vector databases is currently achieved by building either a single, shared index among all tenants, or a per-tenant index. The former optimizes for memory efficiency at the expense of search performance, while the latter does the opposite. Instead, this paper presents Curator, an in-memory vector index design tailored for multi-tenant queries that simultaneously achieves the two conflicting goals, low memory overhead and high performance for queries, vector insertion, and deletion. Curator indexes each tenant's vectors with a tenant-specific clustering tree and encodes these trees compactly as sub-trees of a shared clustering tree. Each tenant's clustering tree adapts dynamically to its unique vector distribution, while maintaining a low per-tenant memory footprint. Our evaluation, based on two widely used data sets, confirms that Curator delivers search performance on par with per-tenant indexing, while maintaining memory consumption at the same level as metadata filtering on a single, shared index.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-13T17:08:09Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Yicheng Jin</name>
+    </author>
+    <author>
+      <name>Yongji Wu</name>
+    </author>
+    <author>
+      <name>Wenjun Hu</name>
+    </author>
+    <author>
+      <name>Bruce M. Maggs</name>
+    </author>
+    <author>
+      <name>Xiao Zhang</name>
+    </author>
+    <author>
+      <name>Danyang Zhuo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.14301v1</id>
+    <title>LOVO: Efficient Complex Object Query in Large-Scale Video Datasets</title>
+    <updated>2025-07-18T18:21:43Z</updated>
+    <link href="https://arxiv.org/abs/2507.14301v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.14301v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The widespread deployment of cameras has led to an exponential increase in video data, creating vast opportunities for applications such as traffic management and crime surveillance. However, querying specific objects from large-scale video datasets presents challenges, including (1) processing massive and continuously growing data volumes, (2) supporting complex query requirements, and (3) ensuring low-latency execution. Existing video analysis methods struggle with either limited adaptability to unseen object classes or suffer from high query latency. In this paper, we present LOVO, a novel system designed to efficiently handle comp$\underline{L}$ex $\underline{O}$bject queries in large-scale $\underline{V}$ide$\underline{O}$ datasets. Agnostic to user queries, LOVO performs one-time feature extraction using pre-trained visual encoders, generating compact visual embeddings for key frames to build an efficient index. These visual embeddings, along with associated bounding boxes, are organized in an inverted multi-index structure within a vector database, which supports queries for any objects. During the query phase, LOVO transforms object queries to query embeddings and conducts fast approximate nearest-neighbor searches on the visual embeddings. Finally, a cross-modal rerank is performed to refine the results by fusing visual features with detailed textual features. Evaluation on real-world video datasets demonstrates that LOVO outperforms existing methods in handling complex queries, with near-optimal query accuracy and up to 85x lower search latency, while significantly reducing index construction costs. This system redefines the state-of-the-art object query approaches in video analysis, setting a new benchmark for complex object queries with a novel, scalable, and efficient approach that excels in dynamic environments.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-18T18:21:43Z</published>
+    <arxiv:comment>@inproceedings{liu2025lovo,title={LOVO: Efficient Complex Object Query in Large-Scale Video Datasets},author={Liu, Yuxin and Peng, Yuezhang and Zhou, Hefeng and Liu, Hongze and Lu, Xinyu and Lou, Jiong and Wu, Chentao and Zhao, Wei and Li, Jie},booktitle={2025 IEEE 41st International Conference on Data Engineering (ICDE)},pages={1938--1951},year={2025},organization={IEEE Computer Society}}</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>2025 IEEE 41st International Conference on Data Engineering (ICDE)</arxiv:journal_ref>
+    <author>
+      <name>Yuxin Liu</name>
+    </author>
+    <author>
+      <name>Yuezhang Peng</name>
+    </author>
+    <author>
+      <name>Hefeng Zhou</name>
+    </author>
+    <author>
+      <name>Hongze Liu</name>
+    </author>
+    <author>
+      <name>Xinyu Lu</name>
+    </author>
+    <author>
+      <name>Jiong Lou</name>
+    </author>
+    <author>
+      <name>Chentao Wu</name>
+    </author>
+    <author>
+      <name>Wei Zhao</name>
+    </author>
+    <author>
+      <name>Jie Li</name>
+    </author>
+    <arxiv:doi>10.1109/ICDE65448.2025.00148</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ICDE65448.2025.00148" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.04070v1</id>
+    <title>Em-K Indexing for Approximate Query Matching in Large-scale ER</title>
+    <updated>2021-11-07T12:51:23Z</updated>
+    <link href="https://arxiv.org/abs/2111.04070v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.04070v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurate and efficient entity resolution (ER) is a significant challenge in many data mining and analysis projects requiring integrating and processing massive data collections. It is becoming increasingly important in real-world applications to develop ER solutions that produce prompt responses for entity queries on large-scale databases. Some of these applications demand entity query matching against large-scale reference databases within a short time. We define this as the query matching problem in ER in this work. Indexing or blocking techniques reduce the search space and execution time in the ER process. However, approximate indexing techniques that scale to very large-scale datasets remain open to research. In this paper, we investigate the query matching problem in ER to propose an indexing method suitable for approximate and efficient query matching.
+  We first use spatial mappings to embed records in a multidimensional Euclidean space that preserves the domain-specific similarity. Among the various mapping techniques, we choose multidimensional scaling. Then using a Kd-tree and the nearest neighbour search, the method returns a block of records that includes potential matches for a query. Our method can process queries against a large-scale dataset using only a fraction of the data $L$ (given the dataset size is $N$), with a $O(L^2)$ complexity where $L \ll N$. The experiments conducted on several datasets showed the effectiveness of the proposed method.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-07T12:51:23Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Samudra Herath</name>
+    </author>
+    <author>
+      <name>Matthew Roughan</name>
+    </author>
+    <author>
+      <name>Gary Glonek</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.02164v1</id>
+    <title>Catapults to the Rescue: Accelerating Vector Search by Exploiting Query Locality</title>
+    <updated>2026-03-02T18:27:56Z</updated>
+    <link href="https://arxiv.org/abs/2603.02164v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.02164v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graph-based indexing is the dominant approach for approximate nearest neighbor search in vector databases, offering high recall with low latency across billions of vectors. However, in such indices, the edge set of the proximity graph is only modified to reflect changes in the indexed data, never to adapt to the query workload. This is wasteful: real-world query streams exhibit strong spatial and temporal locality, yet every query must re-traverse the same intermediate hops from fixed or random entry points. We present CatapultDB, a lightweight mechanism that, for the first time, dynamically determines where to begin the search in an ANN index on the fly, therefore exploiting query locality. CatapultDB injects shortcut edges called catapults that connect query regions to frequently visited destination nodes. Catapults are maintained as an additional layer on top of the graph, so the standard vector search algorithm remains unchanged: queries are simply routed to a better starting point when an appropriate catapult exists. This transparent design preserves the full feature set of the underlying system, including filtered search, dynamic insertions, and disk-resident indices. We implement CatapultDB and evaluate it using four workloads with varying amounts of bias. Our experiments show that CatapultDB increases throughput by up to 2.51x compared to DiskANN at equivalent or better recall, matches the efficiency of LSH-based approaches without sacrificing filtering or requiring index reconstruction, and adapts gracefully to workload shifts, unlike cache-based alternatives.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-02T18:27:56Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Sami Abuzakuk</name>
+    </author>
+    <author>
+      <name>Anne-Marie Kermarrec</name>
+    </author>
+    <author>
+      <name>Rafael Pires</name>
+    </author>
+    <author>
+      <name>Mathis Randl</name>
+    </author>
+    <author>
+      <name>Martijn de Vos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.15975v1</id>
+    <title>Towards Unified File Management for Data Lakehouse Systems</title>
+    <updated>2026-11-11T20:24:29Z</updated>
+    <link href="https://arxiv.org/abs/2611.15975v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.15975v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data lakehouse systems have garnered widespread adoption, yet their metadata management systems face a fundamental architectural dilemma. File-based OTFs (Open Table Formats) scale well, but suffer from metadata bloat, high commit latencies, the absence of multi-table transactions, and unsafe garbage collection. On the other hand, catalogs relying entirely on a transactional database incur severe scalability bottlenecks due to analytic file-level metadata. To reconcile this tension, we present Raven, an operational catalog that stores transactional metadata within a database while offloading analytical metadata to underlying OTF structures. Based on this hybrid architecture, Raven introduces an extended Merge-on-Read (MoR) mechanism to reduce commit latency and mitigate metadata bloat, alongside multi-table transactions under snapshot isolation. Furthermore, Raven unifies core data lakehouse semantics including versioning and reference tracking under an extensible ER (Entity-Relationship) metadata model, enabling safe global garbage collection across diverse types of assets. Empirical evaluations demonstrate that Raven substantially reduces commit latency and metadata bloat when integrated with Apache Iceberg and Delta Lake, maintains a catalog storage footprint orders of magnitude smaller than database-only systems like DuckLake, and achieves scalable garbage collection with minimal disruption.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-11T20:24:29Z</published>
+    <arxiv:comment>Submitted to ICDE 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Keonwoo Oh</name>
+    </author>
+    <author>
+      <name>Akshay Mehra</name>
+    </author>
+    <author>
+      <name>Joshua Kimball</name>
+    </author>
+    <author>
+      <name>Amol Deshpande</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1205.0837v1</id>
+    <title>Indexing Reverse Top-k Queries</title>
+    <updated>2012-05-04T00:03:18Z</updated>
+    <link href="https://arxiv.org/abs/1205.0837v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1205.0837v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the recently introduced monochromatic reverse top-k queries which ask for, given a new tuple q and a dataset D, all possible top-k queries on D union {q} for which q is in the result. Towards this problem, we focus on designing indexes in two dimensions for repeated (or batch) querying, a novel but practical consideration. We present the insight that by representing the dataset as an arrangement of lines, a critical k-polygon can be identified and used exclusively to respond to reverse top-k queries. We construct an index based on this observation which has guaranteed worst-case query cost that is logarithmic in the size of the k-polygon.
+  We implement our work and compare it to related approaches, demonstrating that our index is fast in practice. Furthermore, we demonstrate through our experiments that a k-polygon is comprised of a small proportion of the original data, so our index structure consumes little disk space.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-05-04T00:03:18Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Sean Chester</name>
+    </author>
+    <author>
+      <name>Alex Thomo</name>
+    </author>
+    <author>
+      <name>S. Venkatesh</name>
+    </author>
+    <author>
+      <name>Sue Whitesides</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.02094v3</id>
+    <title>TensorBank: Tensor Lakehouse for Foundation Model Training</title>
+    <updated>2024-03-21T09:03:48Z</updated>
+    <link href="https://arxiv.org/abs/2309.02094v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.02094v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Storing and streaming high dimensional data for foundation model training became a critical requirement with the rise of foundation models beyond natural language. In this paper we introduce TensorBank, a petabyte scale tensor lakehouse capable of streaming tensors from Cloud Object Store (COS) to GPU memory at wire speed based on complex relational queries. We use Hierarchical Statistical Indices (HSI) for query acceleration. Our architecture allows to directly address tensors on block level using HTTP range reads. Once in GPU memory, data can be transformed using PyTorch transforms. We provide a generic PyTorch dataset type with a corresponding dataset factory translating relational queries and requested transformations as an instance. By making use of the HSI, irrelevant blocks can be skipped without reading them as those indices contain statistics on their content at different hierarchical resolution levels. This is an opinionated architecture powered by open standards and making heavy use of open-source technology. Although, hardened for production use using geospatial-temporal data, this architecture generalizes to other use case like computer vision, computational neuroscience, biological sequence analysis and more.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-05T10:00:33Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Romeo Kienzler</name>
+    </author>
+    <author>
+      <name>Leonardo Pondian Tizzei</name>
+    </author>
+    <author>
+      <name>Benedikt Blumenstiel</name>
+    </author>
+    <author>
+      <name>Zoltan Arnold Nagy</name>
+    </author>
+    <author>
+      <name>S. Karthik Mukkavilli</name>
+    </author>
+    <author>
+      <name>Johannes Schmude</name>
+    </author>
+    <author>
+      <name>Marcus Freitag</name>
+    </author>
+    <author>
+      <name>Michael Behrendt</name>
+    </author>
+    <author>
+      <name>Daniel Salles Civitarese</name>
+    </author>
+    <author>
+      <name>Naomi Simumba</name>
+    </author>
+    <author>
+      <name>Daiki Kimura</name>
+    </author>
+    <author>
+      <name>Hendrik Hamann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.01342v3</id>
+    <title>Don't Stir the Pot! Authorized Vector Data Retrieval via Access-Aware Indexing</title>
+    <updated>2026-06-02T21:03:40Z</updated>
+    <link href="https://arxiv.org/abs/2605.01342v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.01342v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vector databases increasingly enforce role-based access control, where each top-k approximate nearest neighbor query must return only vectors the querying role is authorized to access. Two extremes bracket the design space. A single global index built over all vectors avoids duplication but wastes search effort on unauthorized vectors and degrades recall, while an oracle index, built with all authorized vectors to the query roles, searches only authorized vectors but duplicates every shared vector between roles or queries. We present Veda and its efficient variant EffVeda, two indexing strategies built on an access-aware lattice to address access control in vector databases. The methods first partitions the dataset into disjoint data blocks by role combination, then leverage the structure of the access-aware lattice to apply copy and merge operations to group co-accessed blocks under a user-specified storage budget. Large nodes in the lattice are then indexed with HNSW, while small nodes are retained for linear scan. To facilitate query processing on the lattice, our methods construct a query plan that selects the minimal set of nodes that covers all authorized data for each role. At query time, coordinated search first queries pure (authorized-only) nodes to populate a global top-k heap, then leverages the resulting distance bound of the k-th data in the heap to prune exploration on impure nodes. Evaluations show that our methods deliver higher throughput at high recall while closely tracking the storage budget.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-02T09:26:04Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Shanshan Han</name>
+    </author>
+    <author>
+      <name>Vishal Chakraborty</name>
+    </author>
+    <author>
+      <name>Sharad Mehrotra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.01025v1</id>
+    <title>Fast Answering Pattern-Constrained Reachability Queries with Two-Dimensional Reachability Index</title>
+    <updated>2025-11-02T17:43:07Z</updated>
+    <link href="https://arxiv.org/abs/2511.01025v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.01025v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reachability queries ask whether there exists a path from the source vertex to the target vertex on a graph. Recently, several powerful reachability queries, such as Label-Constrained Reachability (LCR) queries and Regular Path Queries (RPQ), have been proposed for emerging complex edge-labeled digraphs. However, they cannot allow users to describe complex query requirements by composing query patterns. Here, we introduce composite patterns, a logical expression of patterns that can express complex constraints on the set of labels. Based on pattern, we propose pattern-constrained reachability queries (PCR queries). However, answering PCR queries is NP-hard. Thus, to improve the performance to answer PCR queries, we build a two-dimensional reachability (TDR for short) index which consists of a multi-way index (horizontal dimension) and a path index (vertical dimension). Because the number of combinations of both labels and vertices is exponential, it is very expensive to build full indices that contain all the reachability information. Thus, the reachable vertices of a vertex are decomposed into blocks, each of which is hashed into the horizontal dimension index and the vertical dimension index, respectively. The indices in the horizontal dimension and the vertical dimension serve as a global filter and a local filter, respectively, to prune the search space. Experimental results demonstrate that our index size and indexing time outperform the state-of-the-art label-constrained reachability indexing technique on 16 real datasets. TDR can efficiently answer pattern-constrained reachability queries, including label-constrained reachability queries.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-02T17:43:07Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Huihui Yang</name>
+    </author>
+    <author>
+      <name>Pingpeng Yuan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.08606v5</id>
+    <title>A Reachability Index for Recursive Label-Concatenated Graph Queries</title>
+    <updated>2022-07-20T08:21:41Z</updated>
+    <link href="https://arxiv.org/abs/2203.08606v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.08606v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reachability queries checking the existence of a path from a source node to a target node are fundamental operators for querying and processing graph data. Current approaches for index-based evaluation of reachability queries either focus on plain reachability or constraint-based reachability with alternation only. In this paper, for the first time we study the problem of index-based processing for recursive label-concatenated reachability queries, referred to as RLC queries. These queries check the existence of a path that can satisfy the constraint defined by a concatenation of at most k edge labels under the Kleene plus. Many practical graph database and network analysis applications exhibit RLC queries. However, their evaluation remains prohibitive in current graph database engines.
+  We introduce the RLC index, the first reachability index to efficiently process RLC queries. The RLC index checks whether the source vertex can reach an intermediate vertex that can also reach the target vertex under a recursive label-concatenated constraint. We propose an indexing algorithm to build the RLC index, which guarantees the soundness and the completeness of query execution and avoids recording redundant index entries. Comprehensive experiments on real-world graphs show that the RLC index can significantly reduce both the offline processing cost and the memory overhead of transitive closure while improving query processing up to six orders of magnitude over online traversals. Finally, our open-source implementation of the RLC index significantly outperforms current mainstream graph engines for evaluating RLC queries.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-16T13:25:20Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Chao Zhang</name>
+    </author>
+    <author>
+      <name>Angela Bonifati</name>
+    </author>
+    <author>
+      <name>Hugo Kapp</name>
+    </author>
+    <author>
+      <name>Vlad Ioan Haprian</name>
+    </author>
+    <author>
+      <name>Jean-Pierre Lozi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.13750v1</id>
+    <title>Eudoxia: a FaaS scheduling simulator for the composable lakehouse</title>
+    <updated>2025-05-19T21:53:13Z</updated>
+    <link href="https://arxiv.org/abs/2505.13750v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.13750v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Due to the variety of its target use cases and the large API surface area to cover, a data lakehouse (DLH) is a natural candidate for a composable data system. Bauplan is a composable DLH built on "spare data parts" and a unified Function-as-a-Service (FaaS) runtime for SQL queries and Python pipelines. While FaaS simplifies both building and using the system, it introduces novel challenges in scheduling and optimization of data workloads. In this work, starting from the programming model of the composable DLH, we characterize the underlying scheduling problem and motivate simulations as an effective tools to iterate on the DLH. We then introduce and release to the community Eudoxia, a deterministic simulator for scheduling data workloads as cloud functions. We show that Eudoxia can simulate a wide range of workloads and enables highly customizable user implementations of scheduling algorithms, providing a cheap mechanism for developers to evaluate different scheduling algorithms against their infrastructure.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-19T21:53:13Z</published>
+    <arxiv:comment>Database conference pre-print</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Tapan Srivastava</name>
+    </author>
+    <author>
+      <name>Jacopo Tagliabue</name>
+    </author>
+    <author>
+      <name>Ciro Greco</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.10651v1</id>
+    <title>On Distribution Dependent Sub-Logarithmic Query Time of Learned Indexing</title>
+    <updated>2023-06-19T00:00:37Z</updated>
+    <link href="https://arxiv.org/abs/2306.10651v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.10651v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A fundamental problem in data management is to find the elements in an array that match a query. Recently, learned indexes are being extensively used to solve this problem, where they learn a model to predict the location of the items in the array. They are empirically shown to outperform non-learned methods (e.g., B-trees or binary search that answer queries in $O(\log n)$ time) by orders of magnitude. However, success of learned indexes has not been theoretically justified. Only existing attempt shows the same query time of $O(\log n)$, but with a constant factor improvement in space complexity over non-learned methods, under some assumptions on data distribution. In this paper, we significantly strengthen this result, showing that under mild assumptions on data distribution, and the same space complexity as non-learned methods, learned indexes can answer queries in $O(\log\log n)$ expected query time. We also show that allowing for slightly larger but still near-linear space overhead, a learned index can achieve $O(1)$ expected query time. Our results theoretically prove learned indexes are orders of magnitude faster than non-learned methods, theoretically grounding their empirical success.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-19T00:00:37Z</published>
+    <arxiv:comment>Proceedings of 40th International Conference on Machine Learning, ICML 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Sepanta Zeighami</name>
+    </author>
+    <author>
+      <name>Cyrus Shahabi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.20336v1</id>
+    <title>GEM: A Native Graph-based Index for Multi-Vector Retrieval</title>
+    <updated>2026-03-20T08:44:21Z</updated>
+    <link href="https://arxiv.org/abs/2603.20336v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.20336v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In multi-vector retrieval, both queries and data are represented as sets of high-dimensional vectors, enabling finer-grained semantic matching and improving retrieval quality over single-vector approaches. However, its practical adoption is held back by the lack of effective indexing algorithms. Existing work, attempting to reuse standard single-vector indexes, often fails to preserve multi-vector semantics or remains slow. In this work, we present GEM, a native indexing framework for multi-vector representations. The core idea is to construct a proximity graph directly over vector sets, preserving their fine-grained semantics while enabling efficient navigation. First, GEM designs a set-level clustering scheme. It associates each vector set with only its most informative clusters, effectively reducing redundancy without hurting semantic coverage. Then, it builds local proximity graphs within clusters and bridges them into a globally navigable structure. To handle the non-metric nature of multi-vector similarity, GEM decouples the graph construction metric from the final relevance score and injects semantic shortcuts to guide efficient navigation toward relevant regions. At query time, GEM launches beam search from multiple entry points and prunes paths early using cluster cues. To further enhance efficiency, a quantized distance estimation technique is used for both indexing and search. Across in-domain, out-of-domain, and multi-modal benchmarks, GEM achieves up to 16x speedup over state-of-the-art methods while matching or improving accuracy.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-20T08:44:21Z</published>
+    <arxiv:comment>This paper has been accepted by SIGMOD 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yao Tian</name>
+    </author>
+    <author>
+      <name>Zhoujin Tian</name>
+    </author>
+    <author>
+      <name>Xi Zhao</name>
+    </author>
+    <author>
+      <name>Ruiyuan Zhang</name>
+    </author>
+    <author>
+      <name>Xiaofang Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.08546v1</id>
+    <title>Semantics and Multi-Query Optimization Algorithms for the Analyze Operator</title>
+    <updated>2026-02-09T11:46:36Z</updated>
+    <link href="https://arxiv.org/abs/2602.08546v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.08546v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In their hunt for highlights, i.e., interesting patterns in the data, data analysts have to issue groups of related queries and manually combine their results. To the extent that the analyst's goals are based on an intention on what to discover (e.g., contrast a query result to peer ones, verify a pattern to a broader range of data in the data space, etc), the integration of intentional query operators in analytical engines can enhance the efficiency of these analytical tasks. In this paper, we introduce, with well-defined semantics, the ANALYZE operator, a novel cube querying intentional operator that provides a 360 view of data. We define the semantics of an ANALYZE query as a tuple of five internal, facilitator cube queries, that (a) report on the specifics of a particular subset of the data space, which is part of the query specification, and to which we refer as the original query, (b) contrast the result with results from peer-subspaces, or sibling queries, and, (c) explore the data space in lower levels of granularity via drill-down queries. We introduce formal query semantics for the operator and we theoretically prove that we can obtain the exact same result by merging the facilitator cube queries into a smaller number of queries. This effectively introduces a multi-query optimization (MQO) strategy for executing an ANALYZE query. We propose three alternative algorithms, (a) a simple execution without optimizations (Min-MQO), (b) a total merging of all the facilitator queries to a single one (Max-MQO), and (c) an intermediate strategy, Mid-MQO, that merges only a subset of the facilitator queries. Our experimentation demonstrates that Mid-MQO achieves consistently strong performance across several contexts, Min-MQO always follows it, and Max-MQO excels for queries where the siblings are sizable and significantly overlap.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-09T11:46:36Z</published>
+    <arxiv:comment>A short version of this paper has been accepted at DOLAP 2026: M. Iakovidis, P. Vassiliadis. Multi-Query Optimization for the novel Analyze Operator. Accepted at 28th International Workshop on Design, Optimization, Languages and Analytical Processing of Big Data (DOLAP) co-located with EDBT/ICDT 2026, Tampere, Finland - March 24, 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Marios Iakovidis</name>
+    </author>
+    <author>
+      <name>Panos Vassiliadis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.19922v1</id>
+    <title>OpenHealth Lake: Designing and testing a data lakehouse platform for health applications</title>
+    <updated>2026-05-19T14:45:59Z</updated>
+    <link href="https://arxiv.org/abs/2605.19922v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.19922v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data management can be a complex challenge in fields such as bioinformatics and health sciences, which continuously generate extensive heterogeneous datasets. In the context of collaborative global health initiatives, secure storage and sharing of data are crucial to support impactful research. However, the absence of a unified data management platform complicates efficient data exchange and governance within these initiatives. In this paper, we introduce the design process of OpenHealth Lake, a data management prototype platform based on a data lakehouse architecture, data federation, and the FAIR principles. The platform is designed using open-source tools, guided by system requirements identified in previously published studies and complemented by insights from the existing literature. The current prototype platform comprises a user-friendly website, an open API, Python and R packages, allowing users to interact with the platform in multiple ways. Through a user study that included participants with varying technical backgrounds, we showed that our proposed data management prototype is both usable and useful. Our prototype design showcases the adaptability, scalability, and reproducibility of a lakehouse system that can be used by any organisation. It is designed as a flexible and complementary approach that allows organisations to customise data management systems to their specific requirements and resources, including cloud-based or self-hosted storage choices.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T14:45:59Z</published>
+    <arxiv:comment>16 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Danilo Silva</name>
+    </author>
+    <author>
+      <name>Monika Moir</name>
+    </author>
+    <author>
+      <name>Cheryl Baxter</name>
+    </author>
+    <author>
+      <name>Tulio de Oliveira</name>
+    </author>
+    <author>
+      <name>Joicymara Xavier</name>
+    </author>
+    <author>
+      <name>Marcel Dunaiski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.24552v1</id>
+    <title>BoomHQ: Learning to Boost Multiple Hybrid Queries on Vector DBMSs</title>
+    <updated>2026-04-27T14:44:52Z</updated>
+    <link href="https://arxiv.org/abs/2604.24552v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.24552v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hybrid queries, which combine vector nearest neighbor searches with scalar predicates, represent a fundamental challenge in managing vector databases. Existing methods often restrict the number of vector columns involved or the complexity of scalar predicates, thereby limiting their flexibility in handling diverse query patterns. Moreover, these approaches typically do not fully leverage the correlations between scalar and vector attributes, or the distributional patterns observed from query vector neighborhoods. To address these limitations, we introduce BoomHQ, a learning-based framework to boost multiple hybrid queries on vector DBMSs. First, BoomHQ models the correlation between vector and scalar attributes using an autoencoder-based architecture, which is also friendly to data updates. Second, BoomHQ captures prevailing query patterns, particularly using estimated selectivity of scalar predicates within the neighborhood of a query vector. Guided by these two key features, BoomHQ predicts the execution hints and rewrites the original query into an optimized version. Furthermore, we extend well-known benchmarks by introducing vector and scalar data with inherent correlations to better evaluate query execution. Experimental results demonstrate that for multiple hybrid queries at specified recall thresholds, our method achieves a 2x average and over 25x peak speedup compared to the state-of-the-art. Additionally, BoomHQ shows strong robustness against data updates and consistent optimization effectiveness across three representative vector database systems.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-27T14:44:52Z</published>
+    <arxiv:comment>27 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Ermu Qiu</name>
+    </author>
+    <author>
+      <name>Tianyi Chen</name>
+    </author>
+    <author>
+      <name>Jun Gao</name>
+    </author>
+    <author>
+      <name>Xing Wei</name>
+    </author>
+    <author>
+      <name>Yaofeng Tu</name>
+    </author>
+    <author>
+      <name>Yinjun Han</name>
+    </author>
+    <author>
+      <name>Yang Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.10319v1</id>
+    <title>A Tutorial on Visual Representations of Relational Queries</title>
+    <updated>2023-08-20T16:58:48Z</updated>
+    <link href="https://arxiv.org/abs/2308.10319v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.10319v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Query formulation is increasingly performed by systems that need to guess a user's intent (e.g. via spoken word interfaces). But how can a user know that the computational agent is returning answers to the "right" query? More generally, given that relational queries can become pretty complicated, how can we help users understand existing relational queries, whether human-generated or automatically generated? Now seems the right moment to revisit a topic that predates the birth of the relational model: developing visual metaphors that help users understand relational queries.
+  This lecture-style tutorial surveys the key visual metaphors developed for visual representations of relational expressions. We will survey the history and state-of-the art of relationally-complete diagrammatic representations of relational queries, discuss the key visual metaphors developed in over a century of investigating diagrammatic languages, and organize the landscape by mapping their used visual alphabets to the syntax and semantics of Relational Algebra (RA) and Relational Calculus (RC).</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-20T16:58:48Z</published>
+    <arxiv:comment>4 page tutorial paper at VLDB 2023, tutorial web page with slides to be posted in time: https://northeastern-datalab.github.io/visual-query-representation-tutorial/. arXiv admin note: text overlap with arXiv:2208.01613</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Wolfgang Gatterbauer</name>
+    </author>
+    <arxiv:doi>10.14778/3611540.3611578</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.14778/3611540.3611578" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.23345v1</id>
+    <title>HL-index: Fast Reachability Query in Hypergraphs</title>
+    <updated>2025-12-29T10:13:38Z</updated>
+    <link href="https://arxiv.org/abs/2512.23345v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.23345v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reachability in hypergraphs is essential for modeling complex groupwise interactions in real-world applications such as co-authorship, social network, and biological analysis, where relationships go beyond pairwise interactions. In this paper, we introduce the notion of s-reachability, where two vertices are s-reachable if there exists a sequence of hyperedges (i.e., a walk) connecting them, such that each pair of consecutive hyperedges shares at least s vertices. Moreover, we define the max-reachability query as a generalized form of the s-reachability problem, which aims to find the largest value of s that allows one vertex to reach another. To answer max-reachability queries in hypergraphs, we first analyze limitations of the existing vertex-to-vertex and hyperedge-to-hyperedge indexing techniques. We then introduce the HL-index, a compact vertex-to-hyperedge index tailored for the max-reachability problem. To both efficiently and effectively construct a minimal HL-index, we develop a fast covering relationship detection method to eliminate fruitless hypergraph traversals during index construction. A lightweight neighbor-index is further proposed to avoid repeatedly exploring neighbor relationships in hypergraphs and hence accelerate the construction. Extensive experiments on 20 datasets demonstrate the efficiency and scalability of our approach.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-29T10:13:38Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Peiting Xie</name>
+    </author>
+    <author>
+      <name>Xiangjun Zai</name>
+    </author>
+    <author>
+      <name>Yanping Wu</name>
+    </author>
+    <author>
+      <name>Xiaoyang Wang</name>
+    </author>
+    <author>
+      <name>Wenjie Zhang</name>
+    </author>
+    <author>
+      <name>Lu Qin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1907.11803v1</id>
+    <title>qwLSH: Cache-conscious Indexing for Processing Similarity Search Query Workloads in High-Dimensional Spaces</title>
+    <updated>2019-07-26T22:17:07Z</updated>
+    <link href="https://arxiv.org/abs/1907.11803v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1907.11803v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Similarity search queries in high-dimensional spaces are an important type of queries in many domains such as image processing, machine learning, etc. Since exact similarity search indexing techniques suffer from the well-known curse of dimensionality in high-dimensional spaces, approximate search techniques are often utilized instead. Locality Sensitive Hashing (LSH) has been shown to be an effective approximate search method for solving similarity search queries in high-dimensional spaces. Often times, queries in real-world settings arrive as part of a query workload. LSH and its variants are particularly designed to solve single queries effectively. They suffer from one major drawback while executing query workloads: they do not take into consideration important data characteristics for effective cache utilization while designing the index structures. In this paper, we present qwLSH, an index structure for efficiently processing similarity search query workloads in high-dimensional spaces. We intelligently divide a given cache during processing of a query workload by using novel cost models. Experimental results show that, given a query workload, qwLSH is able to perform faster than existing techniques due to its unique cost models and strategies.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-07-26T22:17:07Z</published>
+    <arxiv:comment>Extended version of the published work</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <arxiv:journal_ref>In Proceedings of ICMR '19, pp. 329-333. ACM, 2019</arxiv:journal_ref>
+    <author>
+      <name>Omid Jafari</name>
+    </author>
+    <author>
+      <name>John Ossorgin</name>
+    </author>
+    <author>
+      <name>Parth Nagarkar</name>
+    </author>
+    <arxiv:doi>10.1145/3323873.3325048</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3323873.3325048" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.00449v1</id>
+    <title>SpBench: An Agent-Native Framework for Cross-Engine Lakehouse Benchmarking</title>
+    <updated>2026-10-30T23:05:21Z</updated>
+    <link href="https://arxiv.org/abs/2611.00449v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.00449v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>SpBench is an agent-native framework for cross-engine lakehouse benchmarking, in production use for benchmarking Snowpark, Snowpark Connect for Apache Spark, and other execution environments across standardized suites -- such as TPCx-BB and TPC-DI -- and custom benchmarks distilled from production workload patterns. It runs continuously across a broad portfolio of workloads, guiding the performance roadmap and detecting regressions for production-scale data engines. Benchmarking has historically been an expensive investment requiring continuous cross-functional collaboration and domain expertise, making it difficult to obtain actionable performance insights. SpBench provides (i) a typed, code-generated benchmark substrate that compiles platform-agnostic benchmark definitions into fair, comparable platform-specific implementations; (ii) a structured-telemetry contract recording every run as queryable fact and dimension data, letting LLM agents query results deterministically; and (iii) an agent-native harness of three composable skills to expedite building benchmarks and analyzing results. This agent-native architecture enabled the rapid development of more than 400 benchmark queries that run on a regular cadence to detect performance regressions; catching these has directly led to improvements in production.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-30T23:05:21Z</published>
+    <arxiv:comment>4 pages, 4 figures. To appear at IEEE BigData 2026. Lyndon Shi, Nic Crouch, Yi Hu, and Zihao Ye contributed equally</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Lyndon Shi</name>
+    </author>
+    <author>
+      <name>Nic Crouch</name>
+    </author>
+    <author>
+      <name>Yi Hu</name>
+    </author>
+    <author>
+      <name>Zihao Ye</name>
+    </author>
+    <author>
+      <name>Choden Konigsmark</name>
+    </author>
+    <author>
+      <name>Eric Vandenberg</name>
+    </author>
+    <author>
+      <name>Dionysios Logothetis</name>
+    </author>
+    <author>
+      <name>Kuba Niemiec</name>
+    </author>
+    <author>
+      <name>Krzysztof Gadomski</name>
+    </author>
+    <author>
+      <name>Yuxiong He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1612.05858v1</id>
+    <title>Partitioning, Indexing and Querying Spatial Data on Cloud</title>
+    <updated>2016-12-18T06:24:06Z</updated>
+    <link href="https://arxiv.org/abs/1612.05858v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1612.05858v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The number of mobile devices (e.g., smartphones, wearable technologies) is rapidly growing. In line with this trend, a massive amount of spatial data is being collected since these devices allow users to geo-tag user-generated content. Clearly, a scalable computing infrastructure is needed to manage such large datasets. Meanwhile, Cloud Computing service providers (e.g., Amazon, Google, and Microsoft) allow users to lease computing resources. However, most of the existing spatial indexing techniques are designed for the centralized paradigm which is limited to the capabilities of a single sever. To address the scalability shortcomings of existing approaches, we provide a study that focus on generating a distributed spatial index structure that not only scales out to multiple servers but also scales up since it fully exploits the multi-core CPUs available on each server using Voronoi diagram as the partitioning and indexing technique which we also use to process spatial queries effectively. More specifically, since the data objects continuously move and issue position updates to the index structure, we collect the latest positions of objects and periodically generate a read-only index to eliminate costly distributed updates. Our approach scales near-linearly in index construction and query processing, and can efficiently construct an index for millions of objects within a few seconds. In addition to scalability and efficiency, we also aim to maximize the server utilization that can support the same workload with less number of servers. Server utilization is a crucial point while using Cloud Computing because users are charged based on the total amount of time they reserve each server, with no consideration of utilization.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-12-18T06:24:06Z</published>
+    <arxiv:comment>PhD Dissertation - University of Southern California</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Afsin Akdogan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.11789v1</id>
+    <title>Efficient Graph Indexing for Interval-Aware Vector Search</title>
+    <updated>2026-06-10T08:21:52Z</updated>
+    <link href="https://arxiv.org/abs/2606.11789v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.11789v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Interval-aware Approximate Nearest Neighbor (ANN) search arises in applications where each object is associated with a numeric value or interval, and queries must satisfy both vector-similarity and interval constraints. Existing methods are typically tailored to a single query semantics, such as interval-filtered ANN search, and therefore require multiple specialized indexes to support diverse workloads, leading to substantial indexing and memory overhead. To address this limitation, we propose the Unified Interval-aware Relative Neighborhood Graph (URNG), a unified graph framework for interval-aware ANN search. URNG preserves the monotonic searchability of relative-neighborhood-graph based ANN indexes while additionally ensuring structural heredity over query-induced subgraphs, enabling a single index to support multiple interval-aware query semantics. Building on this framework, we develop UG, a practical graph index that efficiently approximates URNG through unified interval-aware pruning and iterative repair, together with a query algorithm for interval-aware ANN search. Extensive experiments on 5 datasets show that UG consistently achieves a strong accuracy-efficiency trade-off across diverse interval-aware workloads while maintaining competitive index construction cost and memory usage.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-10T08:21:52Z</published>
+    <arxiv:comment>14 pages, 13 figures. Preprint version</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Siyuan Liang</name>
+    </author>
+    <author>
+      <name>Ziqi Yin</name>
+    </author>
+    <author>
+      <name>Qi Zhang</name>
+    </author>
+    <author>
+      <name>Ronghua Li</name>
+    </author>
+    <author>
+      <name>Guoren Wang</name>
+    </author>
+    <author>
+      <name>Kaiwen Xue</name>
+    </author>
+    <author>
+      <name>Daiyin Wang</name>
+    </author>
+    <author>
+      <name>Xubin Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.01823v2</id>
+    <title>Cracking Vector Search Indexes</title>
+    <updated>2025-11-01T11:29:12Z</updated>
+    <link href="https://arxiv.org/abs/2503.01823v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.01823v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval Augmented Generation (RAG) uses vector databases to expand the expertise of an LLM model without having to retrain it. The idea can be applied over data lakes, leading to the notion of embedding data lakes, i.e., a pool of vector databases ready to be used by RAGs. The key component in these systems is the indexes enabling Approximated Nearest Neighbor Search (ANNS). However, in data lakes, one cannot realistically expect to build indexes for every dataset. Thus, we propose an adaptive, partition-based index, CrackIVF, that performs much better than up-front index building. CrackIVF starts answering as a small index, and only expands to improve performance as it sees enough queries. It does so by progressively adapting the index to the query workload. That way, queries can be answered right away without having to build a full index first. After seeing enough queries, CrackIVF will produce an index comparable to those built with conventional techniques. CrackIVF can often answer more than 1 million queries before other approaches have even built the index, achieving 10-1000x faster initialization times. This makes it ideal for cold or infrequently used data and as a way to bootstrap access to unseen datasets.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-03T18:49:57Z</published>
+    <arxiv:comment>vldb camera ready update</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <arxiv:journal_ref>Proceedings of the VLDB Endowment 18 (2025) 3951-3964</arxiv:journal_ref>
+    <author>
+      <name>Vasilis Mageirakos</name>
+    </author>
+    <author>
+      <name>Bowen Wu</name>
+    </author>
+    <author>
+      <name>Gustavo Alonso</name>
+    </author>
+    <arxiv:doi>10.14778/3749646.3749666</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.14778/3749646.3749666" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.11754v1</id>
+    <title>Overlay Indexes: Efficiently Supporting Aggregate Range Queries and Authenticated Data Structures in Off-the-Shelf Databases</title>
+    <updated>2019-10-25T14:24:35Z</updated>
+    <link href="https://arxiv.org/abs/1910.11754v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.11754v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Commercial off-the-shelf DataBase Management Systems (DBMSes) are highly optimized to process a wide range of queries by means of carefully designed indexing and query planning. However, many aggregate range queries are usually performed by DBMSes using sequential scans, and certain needs, like storing Authenticated Data Structures (ADS), are not supported at all. Theoretically, these needs could be efficiently fulfilled adopting specific kinds of indexing, which however are normally ruled-out in DBMSes design.
+  We introduce the concept of overlay index: an index that is meant to be stored in a standard database, alongside regular data and managed by regular software, to complement DBMS capabilities. We show a data structure, that we call DB-tree, that realizes an overlay index to support a wide range of custom aggregate range queries as well as ADSes, efficiently. All DB-trees operations can be performed by executing a small number of queries to the DBMS, that can be issued in parallel in one or two query rounds, and involves a logarithmic amount of data. We experimentally evaluate the efficiency of DB-trees showing that our approach is effective, especially if data updates are limited.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-25T14:24:35Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <arxiv:journal_ref>IEEE Access, Volume 7, pages 175642 - 175670, year 2019</arxiv:journal_ref>
+    <author>
+      <name>Diego Pennino</name>
+    </author>
+    <author>
+      <name>Maurizio Pizzonia</name>
+    </author>
+    <author>
+      <name>Alessio Papi</name>
+    </author>
+    <arxiv:doi>10.1109/ACCESS.2019.2957346</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ACCESS.2019.2957346" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.20768v2</id>
+    <title>LakeVilla: A Modular and Non-Invasive Toolbox for Lakehouse Transactions</title>
+    <updated>2025-10-17T14:24:06Z</updated>
+    <link href="https://arxiv.org/abs/2504.20768v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.20768v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data lakehouses (LHs) are at the core of current cloud analytics stacks by providing elastic, relational compute on data in cloud data lakes across vendors. For relational semantics, they rely on open table formats (OTFs). Unfortunately, they have many missing features inherent to their metadata designs, like no support for multi-table transactions and recovery in case of an abort in concurrent, multi-query workloads. This, in turn, can lead to non-repeatable reads, stale data, and high costs in production cloud systems. In this work, we introduce LakeVilla, a modular toolbox that introduces recovery, complex transactions, and transaction isolation to state-of-the-art OTFs like Apache Iceberg and Delta Lake tables. We investigate its transactional guarantees and show it has minimal impact on performance (2% YCSB writes, 2.5% TPC-DS reads) and provides concurrency control for multiple readers and writers for arbitrary long transactions in OTFs in a non-invasive way.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-29T13:47:53Z</published>
+    <arxiv:comment>26 pages, 14 figures, 4 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Tobias Götz</name>
+    </author>
+    <author>
+      <name>Daniel Ritter</name>
+    </author>
+    <author>
+      <name>Jana Giceva</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1208.0092v1</id>
+    <title>Efficient Indexing and Querying over Syntactically Annotated Trees</title>
+    <updated>2012-08-01T03:57:16Z</updated>
+    <link href="https://arxiv.org/abs/1208.0092v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1208.0092v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Natural language text corpora are often available as sets of syntactically parsed trees. A wide range of expressive tree queries are possible over such parsed trees that open a new avenue in searching over natural language text. They not only allow for querying roles and relationships within sentences, but also improve search effectiveness compared to flat keyword queries. One major drawback of current systems supporting querying over parsed text is the performance of evaluating queries over large data. In this paper we propose a novel indexing scheme over unique subtrees as index keys. We also propose a novel root-split coding scheme that stores subtree structural information only partially, thus reducing index size and improving querying performance. Our extensive set of experiments show that root-split coding reduces the index size of any interval coding which stores individual node numbers by a factor of 50% to 80%, depending on the sizes of subtrees indexed. Moreover, We show that our index using root-split coding, outperforms previous approaches by at least an order of magnitude in terms of the response time of queries.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-08-01T03:57:16Z</published>
+    <arxiv:comment>VLDB2012</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <arxiv:journal_ref>Proceedings of the VLDB Endowment (PVLDB), Vol. 5, No. 11, pp. 1316-1327 (2012)</arxiv:journal_ref>
+    <author>
+      <name>Pirooz Chubak</name>
+    </author>
+    <author>
+      <name>Davood Rafiei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1709.02529v2</id>
+    <title>FAST: Frequency-Aware Spatio-Textual Indexing for In-Memory Continuous Filter Query Processing</title>
+    <updated>2017-10-04T20:05:07Z</updated>
+    <link href="https://arxiv.org/abs/1709.02529v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1709.02529v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many applications need to process massive streams of spatio-textual data in real-time against continuous spatio-textual queries. For example, in location-aware ad targeting publish/subscribe systems, it is required to disseminate millions of ads and promotions to millions of users based on the locations and textual profiles of users. In this paper, we study indexing of continuous spatio-textual queries. There exist several related spatio-textual indexes that typically integrate a spatial index with a textual index. However, these indexes usually have a high demand for main-memory and assume that the entire vocabulary of keywords is known in advance. Also, these indexes do not successfully capture the variations in the frequencies of keywords across different spatial regions and treat frequent and infrequent keywords in the same way. Moreover, existing indexes do not adapt to the changes in workload over space and time. For example, some keywords may be trending at certain times in certain locations and this may change as time passes. This affects the indexing and searching performance of existing indexes significantly. In this paper, we introduce FAST, a Frequency-Aware Spatio-Textual index for continuous spatio-textual queries. FAST is a main-memory index that requires up to one third of the memory needed by the state-of-the-art index. FAST does not assume prior knowledge of the entire vocabulary of indexed objects. FAST adaptively accounts for the difference in the frequencies of keywords within their corresponding spatial regions to automatically choose the best indexing approach that optimizes the insertion and search times. Extensive experimental evaluation using real and synthetic datasets demonstrates that FAST is up to 3x faster in search time and 5x faster in insertion time than the state-of-the-art indexes.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-09-08T04:22:41Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Ahmed R. Mahmood</name>
+    </author>
+    <author>
+      <name>Ahmed M. Aly</name>
+    </author>
+    <author>
+      <name>Walid G. Aref</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.02057v1</id>
+    <title>QVCache: A Query-Aware Vector Cache</title>
+    <updated>2026-02-02T12:58:43Z</updated>
+    <link href="https://arxiv.org/abs/2602.02057v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.02057v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vector databases have become a cornerstone of modern information retrieval, powering applications in recommendation, search, and retrieval-augmented generation (RAG) pipelines. However, scaling approximate nearest neighbor (ANN) search to high recall under strict latency SLOs remains fundamentally constrained by memory capacity and I/O bandwidth. Disk-based vector search systems suffer severe latency degradation at high accuracy, while fully in-memory solutions incur prohibitive memory costs at billion-scale. Despite the central role of caching in traditional databases, vector search lacks a general query-level caching layer capable of amortizing repeated query work.
+  We present QVCache, the first backend-agnostic, query-level caching system for ANN search with bounded memory footprint. QVCache exploits semantic query repetition by performing similarity-aware caching rather than exact-match lookup. It dynamically learns region-specific distance thresholds using an online learning algorithm, enabling recall-preserving cache hits while bounding lookup latency and memory usage independently of dataset size. QVCache operates as a drop-in layer for existing vector databases. It maintains a megabyte-scale memory footprint and achieves sub-millisecond cache-hit latency, reducing end-to-end query latency by up to 40-1000x when integrated with existing ANN systems. For workloads exhibiting temporal-semantic locality, QVCache substantially reduces latency while preserving recall comparable to the underlying ANN backend, establishing it as a missing but essential caching layer for scalable vector search.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-02T12:58:43Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Anıl Eren Göçer</name>
+    </author>
+    <author>
+      <name>Ioanna Tsakalidou</name>
+    </author>
+    <author>
+      <name>Hamish Nicholson</name>
+    </author>
+    <author>
+      <name>Kyoungmin Kim</name>
+    </author>
+    <author>
+      <name>Anastasia Ailamaki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.16043v1</id>
+    <title>Coverage Is Not Redundancy: Maintenance Cost and Exposure of Query-Aware Admission Indexes in Vector Databases Under Workload Drift</title>
+    <updated>2026-08-17T03:11:52Z</updated>
+    <link href="https://arxiv.org/abs/2608.16043v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.16043v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a vector database serving production-scale retrieval, a single inserted document can be retrieved for an anomalously large share of the query workload -- a retrieval hub -- and dominate the evidence returned for an entire topic. An emerging defense guards against this at ingest with an admission check: it maintains a set of sentinel queries and admits a document only if its reverse-kNN count against them stays below a threshold tau. Under workload drift this sentinel set is a query-aware auxiliary index that must be maintained online, and we study the cost that maintenance imposes on the ingest path. We identify a structural limit -- coverage is not redundancy: a monitor stops promoting sentinels once a region is covered, but the predicate rejects a hub only once tau sentinels witness it, so exposure has an observation-limited floor that no reduction in update or enforcement latency can close. On real HNSW, IVF-Flat, and IVF-PQ indexes over an 8.8M-vector MS MARCO corpus this floor is only a best case: as index recall falls, exposure and churn rise above it, and below recall ~0.5 the gate stops containing altogether -- worst on the memory-compressed IVF-PQ used at billion scale -- while a recall-aware witness probe restores containment at a fixed O(|S|d) admission cost, under 0.1% of the ANN insert. We validate the law under real (COVID-19) workload drift, implement the gate in PostgreSQL/pgvector at a 0.33% ingest tax, and turn the bound into a provisioning rule that sizes the sentinel budget per emerging region. A count test contains the hub where retrieval-time score normalizers (NNN, QB-Norm) do not, and a pre-registered causal suite isolates the missing-coverage mechanism from retrieval fragmentation across two embedding families (BGE-1024, E5-768).</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-17T03:11:52Z</published>
+    <arxiv:comment>8 figures. Preprint; under submission</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Prashant Kumar Pathak</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2108.13735v1</id>
+    <title>Hierarchical Bitmap Indexing for Range and Membership Queries on Multidimensional Arrays</title>
+    <updated>2021-08-31T10:36:04Z</updated>
+    <link href="https://arxiv.org/abs/2108.13735v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.13735v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traditional indexing techniques commonly employed in da\-ta\-ba\-se systems perform poorly on multidimensional array scientific data. Bitmap indices are widely used in commercial databases for processing complex queries, due to their effective use of bit-wise operations and space-efficiency. However, bitmap indices apply natively to relational or linearized datasets, which is especially notable in binned or compressed indices.
+  We propose a new method for multidimensional array indexing that overcomes the dimensionality-induced inefficiencies. The hierarchical indexing method is based on $n$-di\-men\-sional sparse trees for dimension partitioning, with bound number of individual, adaptively binned indices for attribute partitioning. This indexing performs well on range involving both dimensions and attributes, as it prunes the search space early, avoids reading entire index data, and does at most a single index traversal. Moreover, the indexing is easily extensible to membership queries.
+  The indexing method was implemented on top of a state of the art bitmap indexing library Fastbit. We show that the hierarchical bitmap index outperforms conventional bitmap indexing built on auxiliary attribute for each dimension. Furthermore, the adaptive binning significantly reduces the amount of bins and therefore memory requirements.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-08-31T10:36:04Z</published>
+    <arxiv:comment>10 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Luboš Krčál</name>
+      <arxiv:affiliation>Czech Technical University in Prague, Czech Republic</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Shen-Shyang Ho</name>
+      <arxiv:affiliation>Rowan University, Glassboro, NJ, USA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jan Holub</name>
+      <arxiv:affiliation>Czech Technical University in Prague, Czech Republic</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.15576v1</id>
+    <title>Efficient and Effective In-place Graph-based Vector Index Updates</title>
+    <updated>2026-07-17T02:40:08Z</updated>
+    <link href="https://arxiv.org/abs/2607.15576v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.15576v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the era of Large Language Models (LLMs), efficient vector updates are critical for capturing real-time information from rapidly evolving data. However, it is not trivial to process frequent vector insert and delete updates and maintain a high recall of the search results simultaneously. Specifically, the cluster-based vector indexing methods have high update throughput but low search result quality. Existing out-of-place graph-based vector indexing update approaches suffer from poor update throughput due to the need to periodically merge update batches into the underlying graph index.
+  Building a vector data system that supports efficient and effective in-place updates is inherently challenging. In this work, we propose Yi to achieve it. In particular, Yi supports in-place graph-based vector indexing updates with consistently high update throughput and good search result quality. The key idea of Yi is decomposition facilitates consolidation. In particular, we introduce a vector-level update mechanism and architect Yi with three core components: (i) a tasklet-based execution engine, (ii) an asynchronous buffer manager, and (iii) a vector file system. Experimental results demonstrate that Yi achieves 1.75x higher update throughput and 1.8x higher concurrent search throughput than the state-of-the-art systems on the 800M dataset, while using only 73% of the peak memory and fewer CPU cores.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-17T02:40:08Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Haotian Liu</name>
+    </author>
+    <author>
+      <name>Yujun He</name>
+    </author>
+    <author>
+      <name>Bo Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1812.07695v2</id>
+    <title>Index-based, High-dimensional, Cosine Threshold Querying with Optimality Guarantees</title>
+    <updated>2019-01-10T19:47:13Z</updated>
+    <link href="https://arxiv.org/abs/1812.07695v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1812.07695v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given a database of vectors, a cosine threshold query returns all vectors in the database having cosine similarity to a query vector above a given threshold θ. These queries arise naturally in many applications, such as document retrieval, image search, and mass spectrometry. The present paper considers the efficient evaluation of such queries, providing novel optimality guarantees and exhibiting good performance on real datasets. We take as a starting point Fagin's well-known Threshold Algorithm (TA), which can be used to answer cosine threshold queries as follows: an inverted index is first built from the database vectors during pre-processing; at query time, the algorithm traverses the index partially to gather a set of candidate vectors to be later verified for θ-similarity. However, directly applying TA in its raw form misses significant optimization opportunities. Indeed, we first show that one can take advantage of the fact that the vectors can be assumed to be normalized, to obtain an improved, tight stopping condition for index traversal and to efficiently compute it incrementally. Then we show that one can take advantage of data skewness to obtain better traversal strategies. In particular, we show a novel traversal strategy that exploits a common data skewness condition which holds in multiple domains including mass spectrometry, documents, and image databases. We show that under the skewness assumption, the new traversal strategy has a strong, near-optimal performance guarantee. The techniques developed in the paper are quite general since they can be applied to a large class of similarity functions beyond cosine.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-12-18T23:30:39Z</published>
+    <arxiv:comment>full version of an ICDT 2019 paper</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Yuliang Li</name>
+    </author>
+    <author>
+      <name>Jianguo Wang</name>
+    </author>
+    <author>
+      <name>Benjamin Pullman</name>
+    </author>
+    <author>
+      <name>Nuno Bandeira</name>
+    </author>
+    <author>
+      <name>Yannis Papakonstantinou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1507.00819v1</id>
+    <title>Improving package recommendations through query relaxation</title>
+    <updated>2015-07-03T05:33:04Z</updated>
+    <link href="https://arxiv.org/abs/1507.00819v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1507.00819v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recommendation systems aim to identify items that are likely to be of interest to users. In many cases, users are interested in package recommendations as collections of items. For example, a dietitian may wish to derive a dietary plan as a collection of recipes that is nutritionally balanced, and a travel agent may want to produce a vacation package as a coordinated collection of travel and hotel reservations. Recent work has explored extending recommendation systems to support packages of items. These systems need to solve complex combinatorial problems, enforcing various properties and constraints defined on sets of items. Introducing constraints on packages makes recommendation queries harder to evaluate, but also harder to express: Queries that are under-specified produce too many answers, whereas queries that are over-specified frequently miss interesting solutions.
+  In this paper, we study query relaxation techniques that target package recommendation systems. Our work offers three key insights: First, even when the original query result is not empty, relaxing constraints can produce preferable solutions. Second, a solution due to relaxation can only be preferred if it improves some property specified by the query. Third, relaxation should not treat all constraints as equals: some constraints are more important to the users than others. Our contributions are threefold: (a) we define the problem of deriving package recommendations through query relaxation, (b) we design and experimentally evaluate heuristics that relax query constraints to derive interesting packages, and (c) we present a crowd study that evaluates the sensitivity of real users to different kinds of constraints and demonstrates that query relaxation is a powerful tool in diversifying package recommendations.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-07-03T05:33:04Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <arxiv:journal_ref>Matteo Brucato, Azza Abouzied, and Alexandra Meliou. Improving Package Recommendations Through Query Relaxation. In Proceedings of the 1st International DATA4U Workshop, in conjunction with VLDB, 2014</arxiv:journal_ref>
+    <author>
+      <name>Matteo Brucato</name>
+    </author>
+    <author>
+      <name>Azza Abouzied</name>
+    </author>
+    <author>
+      <name>Alexandra Meliou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0907.3183v2</id>
+    <title>Why Did My Query Slow Down?</title>
+    <updated>2011-10-22T05:23:52Z</updated>
+    <link href="https://arxiv.org/abs/0907.3183v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0907.3183v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many enterprise environments have databases running on network-attached server-storage infrastructure (referred to as Storage Area Networks or SANs). Both the database and the SAN are complex systems that need their own separate administrative teams. This paper puts forth the vision of an innovative management framework to simplify administrative tasks that require an in-depth understanding of both the database and the SAN. As a concrete instance, we consider the task of diagnosing the slowdown in performance of a database query that is executed multiple times (e.g., in a periodic report-generation setting). This task is very challenging because the space of possible causes includes problems specific to the database, problems specific to the SAN, and problems that arise due to interactions between the two systems. In addition, the monitoring data available from these systems can be noisy.
+  We describe the design of DIADS which is an integrated diagnosis tool for database and SAN administrators. DIADS generates and uses a powerful abstraction called Annotated Plan Graphs (APGs) that ties together the execution path of queries in the database and the SAN. Using an innovative workflow that combines domain-specific knowledge with machine-learning techniques, DIADS was applied successfully to diagnose query slowdowns caused by complex combinations of events across a PostgreSQL database and a production SAN.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-07-18T06:37:37Z</published>
+    <arxiv:comment>A conference version of this work was published as: Why Did My Query Slow Down, By Nedyalko Borisov, Sandeep Uttamchandani, Ramani Routray, and Aameek Singh, In the Proc. of the 4th Biennial Conference on Innovative Data Systems Research, Asilomar, CA, USA, Jan 4-7, 2009</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Nedyalko Borisov</name>
+    </author>
+    <author>
+      <name>Shivnath Babu</name>
+    </author>
+    <author>
+      <name>Sandeep Uttamchandani</name>
+    </author>
+    <author>
+      <name>Ramani Routray</name>
+    </author>
+    <author>
+      <name>Aameek Singh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.16725v2</id>
+    <title>FliX: Flipped-Indexing for Scalable GPU Queries and Updates</title>
+    <updated>2026-11-24T07:15:16Z</updated>
+    <link href="https://arxiv.org/abs/2604.16725v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.16725v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>GPU concurrent data structures (CDSs) achieve very high read-only throughput, but fully dynamic updates on GPU-resident data remain challenging. Ordered CDSs (e.g., B-trees and LSM-trees) route operations through an index layer to a data layer of buckets. Maintaining and traversing that index under updates causes contention, warp divergence, and memory overhead. Hash tables avoid this cost but lose range and successor queries. We present FliX, a comparison-based flipped indexing strategy that eliminates the index layer. Instead of assigning a warp to each operation, FliX assigns a warp to each bucket. Each bucket then binary-searches a sorted batch for its operations, so one search replaces many index traversals and updates become simple. FliX reduces query latency by up to 6.5x versus a leading GPU B-tree and 1.5x versus the leading GPU LSM-tree. It delivers 4x higher throughput per memory footprint than ordered competitors and over 8x higher insertion throughput than the closest fully dynamic ordered baseline. It also matches or beats unordered GPU hash tables on point queries and deletions, so its ordering support comes at virtually no cost. FliX also supports fully concurrent execution of queries and updates. In an update-heavy mixed workload, it achieves 4.42x the throughput of a GPU hash table and 11.39s the throughput of a B-tree. Our results suggest that FliX can support fast queries, efficient updates, and memory reclamation on fully GPU-resident data while maintaining key order and allowing fully concurrent execution.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-17T22:00:09Z</published>
+    <arxiv:comment>12 pages, 13 figures, 4 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Rosina Kharal</name>
+    </author>
+    <author>
+      <name>Trevor Brown</name>
+    </author>
+    <author>
+      <name>Justus Henneberg</name>
+    </author>
+    <author>
+      <name>Felix Schuhknecht</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.16903v1</id>
+    <title>Directory-Aware Query and Maintenance in Vector Databases</title>
+    <updated>2026-06-15T16:11:35Z</updated>
+    <link href="https://arxiv.org/abs/2606.16903v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.16903v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vector databases typically manage metadata as flat scalar attributes, which limits their ability to express hierarchical directory semantics commonly used to organize code repositories, enterprise documents, and agent memories. As a result, directory-scoped retrieval and structural updates are often implemented as application-layer workarounds, making recursive scope resolution expensive and directory maintenance difficult to keep consistent. This paper studies native directory semantics as a first-class capability for vector databases. We formalize two core operators: Directory-Semantic Query (DSQ) for hierarchically scoped retrieval, and Directory-Semantic Maintenance (DSM) for structural updates. We then evaluate three implementation strategies: query-time path expansion (PE-Online), ingestion-time path expansion (PE-Offline), and a Trie-based Hierarchical Index (TrieHI). Our analysis exposes the fundamental limitations of expansion-based designs: flattening the hierarchy incurs high recursive-query latency in PE-Online and unscalable write amplification during structural changes in both expansion strategies. In contrast, TrieHI keeps the directory topology as a native prefix tree, enabling efficient recursive retrieval through tree traversal and reducing maintenance cost through topological node manipulation. We benchmark these design points within ByteDance's Viking vector search engine and release two large-scale datasets, WIKI-Dir and ARXIV-Dir, to support future research on directory-semantic vector search. Finally, TrieHI has been integrated into OpenViking, an open-source context database for AI agents, where it supports filesystem-style context organization and directory-recursive retrieval.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-15T16:11:35Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Mengzhao Wang</name>
+    </author>
+    <author>
+      <name>Zheng Gong</name>
+    </author>
+    <author>
+      <name>Jingpei Hu</name>
+    </author>
+    <author>
+      <name>Jiajie Fu</name>
+    </author>
+    <author>
+      <name>Maojia Sheng</name>
+    </author>
+    <author>
+      <name>Junwen Chen</name>
+    </author>
+    <author>
+      <name>Yifan Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1607.01046v1</id>
+    <title>Walking without a Map: Optimizing Response Times of Traversal-Based Linked Data Queries (Extended Version)</title>
+    <updated>2016-07-04T21:05:01Z</updated>
+    <link href="https://arxiv.org/abs/1607.01046v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1607.01046v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The emergence of Linked Data on the WWW has spawned research interest in an online execution of declarative queries over this data. A particularly interesting approach is traversal-based query execution which fetches data by traversing data links and, thus, is able to make use of up-to-date data from initially unknown data sources. The downside of this approach is the delay before the query engine completes a query execution. In this paper, we address this problem by proposing an approach to return as many elements of the result set as soon as possible. The basis of this approach is a traversal strategy that aims to fetch result-relevant data as early as possible. The challenge for such a strategy is that the query engine does not know a priori which of the data sources that will be discovered during the query execution contain result-relevant data. We introduce 16 different traversal approaches and experimentally study their impact on response times. Our experiments show that some of the approaches can achieve significant improvements over the baseline of looking up URIs on a first-come, first-served basis. Additionally, we verify the importance of these approaches by showing that typical query optimization techniques that focus solely on the process of constructing the query result cannot have any significant impact on the response times of traversal-based query executions.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-07-04T21:05:01Z</published>
+    <arxiv:comment>This document is an extended version of a paper published in ISWC 2016. In addition to a more detailed discussion of the experimental results presented in the conference version, this extended version provides an in-depth description of our approach to implement traversal-based query execution, and we present a number of additional experiments</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Olaf Hartig</name>
+    </author>
+    <author>
+      <name>M. Tamer Özsu</name>
+    </author>
+  </entry>
+</feed>

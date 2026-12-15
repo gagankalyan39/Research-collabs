@@ -1,0 +1,35 @@
+{
+  "title": "Sampling Theory of Jointly Bandlimited Time-vertex Graph Signals",
+  "title_overridden": true,
+  "authors": [
+    "Hang Sheng",
+    "Hui Feng",
+    "Junhao Yu",
+    "Feng Ji",
+    "Bo Hu"
+  ],
+  "abstract": "Time-vertex graph signal (TVGS) models describe time-varying data with irregular structures. The bandlimitedness in the joint time-vertex Fourier spectral domain reflects smoothness in both temporal and graph topology. In this paper, we study the critical sampling of three types of TVGS including continuous-time signals, infinite-length sequences, and finite-length sequences in the time domain for each vertex on the graph. For a jointly bandlimited TVGS, we prove a lower bound on sampling density or sampling ratio, which depends on the measure of the spectral support in the joint time-vertex Fourier spectral domain. We also provide a lower bound on the sampling density or sampling ratio of each vertex on sampling sets for perfect recovery. To demonstrate that critical sampling is achievable, we propose the sampling and reconstruction procedures for the different types of TVGS. Finally, we show how the proposed sampling schemes can be applied to numerical as well as real datasets.",
+  "venue": "Signal Processing, 2024, 222: 109522",
+  "published_year": 2025,
+  "published_date": "2025-08-29",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2508.21412v1__Sampling_Theory_of_Jointly_Bandlimited_Time-vertex_Graph.pdf",
+  "doi": "10.1016/j.sigpro.2024.109522",
+  "arxiv_id": "2508.21412v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2508.21412v1",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks",
+    "biomedical signals",
+    "wireless communications"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "b6b0abc9a3a9e231331bccd7549e55ae8b4d86ed708567f1772df33e20370d61",
+  "page_count": 29
+}

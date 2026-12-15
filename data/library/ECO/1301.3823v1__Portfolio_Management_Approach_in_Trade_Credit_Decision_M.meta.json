@@ -1,0 +1,31 @@
+{
+  "title": "Portfolio Management Approach in Trade Credit Decision Making",
+  "title_overridden": true,
+  "authors": [
+    "Grzegorz Michalski"
+  ],
+  "abstract": "The basic financial purpose of an enterprise is maximization of its value. Trade credit management should also contribute to realization of this fundamental aim. Many of the current asset management models that are found in financial management literature assume book profit maximization as the basic financial purpose. These book profitbased models could be lacking in what relates to another aim (i.e., maximization of enterprise value). The enterprise value maximization strategy is executed with a focus on risk and uncertainty. This article presents the consequences that can result from operating risk that is related to purchasers using payment postponement for goods and/or services. The present article offers a method that uses portfolio management theory to determine the level of accounts receivable in a firm. An increase in the level of accounts receivables in a firm increases both net working capital and the costs of holding and managing accounts receivables. Both of these decrease the value of the firm, but a liberal policy in accounts receivable coupled with the portfolio management approach could increase the value. Efforts to assign ways to manage these risks were also undertaken; among them, special attention was paid to adapting assumptions from portfolio theory as well as gauging the potential effect on the firm value.",
+  "venue": "Romanian Journal of Economic Forecasting, 3, 2007, 42-53",
+  "published_year": 2013,
+  "published_date": "2013-01-16",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1301.3823v1__Portfolio_Management_Approach_in_Trade_Credit_Decision_M.pdf",
+  "doi": null,
+  "arxiv_id": "1301.3823v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1301.3823v1",
+  "department": "ECO",
+  "topics": [
+    "q-fin.PM",
+    "q-fin.GN",
+    "q-fin.RM",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "1878bc735480039c4e38516bc5e291de6f57ff834039c97da44d0b3265b7dbfe",
+  "page_count": 12
+}

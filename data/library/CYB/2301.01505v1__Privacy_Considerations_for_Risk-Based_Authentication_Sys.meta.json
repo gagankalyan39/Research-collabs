@@ -1,0 +1,33 @@
+{
+  "title": "Privacy Considerations for Risk-Based Authentication Systems",
+  "title_overridden": true,
+  "authors": [
+    "Stephan Wiefling",
+    "Jan Tolsdorf",
+    "Luigi Lo Iacono"
+  ],
+  "abstract": "Risk-based authentication (RBA) extends authentication mechanisms to make them more robust against account takeover attacks, such as those using stolen passwords. RBA is recommended by NIST and NCSC to strengthen password-based authentication, and is already used by major online services. Also, users consider RBA to be more usable than two-factor authentication and just as secure. However, users currently obtain RBA's high security and usability benefits at the cost of exposing potentially sensitive personal data (e.g., IP address or browser information). This conflicts with user privacy and requires to consider user rights regarding the processing of personal data. We outline potential privacy challenges regarding different attacker models and propose improvements to balance privacy in RBA systems. To estimate the properties of the privacy-preserving RBA enhancements in practical environments, we evaluated a subset of them with long-term data from 780 users of a real-world online service. Our results show the potential to increase privacy in RBA solutions. However, it is limited to certain parameters that should guide RBA design to protect privacy. We outline research directions that need to be considered to achieve a widespread adoption of privacy preserving RBA with high user acceptance.",
+  "venue": "2021 IEEE European Symposium on Security and Privacy Workshops (EuroS&PW), pp. 320-327",
+  "published_year": 2023,
+  "published_date": "2023-01-04",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2301.01505v1__Privacy_Considerations_for_Risk-Based_Authentication_Sys.pdf",
+  "doi": "10.1109/EuroSPW54576.2021.00040",
+  "arxiv_id": "2301.01505v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2301.01505v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "cs.HC",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "f43dca07e530318ff1d3ea439ff8948df2f01138b759d6234e1c786d80905608",
+  "page_count": 8
+}

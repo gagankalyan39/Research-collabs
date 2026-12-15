@@ -1,0 +1,1645 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/MvbbX7/LYQyD9SwWpCqwUBTcCh8</id>
+  <title>arXiv Query: search_query=cat:cs.DC AND (all:consensus OR all:fault OR all:tolerance OR all:distributed)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:01:03Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.DC+AND+(all:consensus+OR+(all:fault+OR+(all:tolerance+OR+all:distributed)))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>31426</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1802.00951v1</id>
+    <title>Scheduling and Checkpointing optimization algorithm for Byzantine fault tolerance in Cloud Clusters</title>
+    <updated>2018-02-03T10:29:39Z</updated>
+    <link href="https://arxiv.org/abs/1802.00951v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1802.00951v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Among those faults Byzantine faults offers serious challenge to fault tolerance mechanism, because it often go undetected at the initial stage and it can easily propagate to other VMs before a detection is made. Consequently some of the mission critical application such as air traffic control, online baking etc still staying away from the cloud for such reasons. However if a Byzantine faults is not detected and tolerated at initial stage then applications such as big data analytics can go completely wrong in spite of hours of computations performed by the entire cloud. Therefore in the previous work a fool-proof Byzantine fault detection has been proposed, as a continuation this work designs a scheduling algorithm (WSSS) and checkpoint optimization algorithm (TCC) to tolerate and eliminate the Byzantine faults before it makes any impact. The WSSS algorithm keeps track of server performance which is part of Virtual Clusters to help allocate best performing server to mission critical application. WSSS therefore ranks the servers based on a counter which monitors every Virtual Nodes (VN) for time and performance failures. The TCC algorithm works to generalize the possible Byzantine error prone region through monitoring delay variation to start new VNs with previous checkpointing. Moreover it can stretch the state interval for performing and error free VNs in an effect to minimize the space, time and cost overheads caused by checkpointing. The analysis is performed with plotting state transition and CloudSim based simulation. The result shows TCC reduces fault tolerance overhead exponentially and the WSSS allots virtual resources effectively</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-02-03T10:29:39Z</published>
+    <arxiv:comment>Cloud Computing, Byzantine Faults, Checkpointing, Scheduling, Fault Tolerance</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Sathya Chinnathambi</name>
+    </author>
+    <author>
+      <name>Agilan Santhanam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.07509v1</id>
+    <title>Decentralized Validation for Non-malicious Arbitrary Fault Tolerance in Paxos</title>
+    <updated>2020-02-18T11:58:09Z</updated>
+    <link href="https://arxiv.org/abs/2002.07509v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.07509v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fault-tolerant distributed systems offer high reliability because even if faults in their components occur, they do not exhibit erroneous behavior. Depending on the fault model adopted, hardware and software errors that do not result in a process crashing are usually not tolerated. To tolerate these rather common failures the usual solution is to adopt a stronger fault model, such as the arbitrary or Byzantine fault model. Algorithms created for this fault model, however, are considerably more complex and require more system resources than the ones developed for less strict fault models. One approach to reach a middle ground is the non-malicious arbitrary fault model. This model assumes it is possible to detect and filter faults with a given probability, if these faults are not created with malicious intent, allowing the isolation and mapping of these faults to benign faults. In this paper we describe how we incremented an implementation of active replication in the non-malicious fault model with a basic type of distributed validation, where a deviation from the expected algorithm behavior will make a process crash. We experimentally evaluate this implementation using a fault injection framework showing that it is feasible to extend the concept of non-malicious failures beyond hardware failures.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-18T11:58:09Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>WTF '19: Proceedings of the XX Fault Tolerance Workshop, SBC, 2019, 34-47</arxiv:journal_ref>
+    <author>
+      <name>Rodrigo R. Barbieri</name>
+    </author>
+    <author>
+      <name>Enrique S. dos Santos</name>
+    </author>
+    <author>
+      <name>Gustavo M. D. Vieira</name>
+    </author>
+    <arxiv:doi>10.5753/wtf.2019.7713</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5753/wtf.2019.7713" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.19863v3</id>
+    <title>Half a Century of Distributed Byzantine Fault-Tolerant Consensus: Design Principles and Evolutionary Pathways</title>
+    <updated>2025-05-10T15:31:12Z</updated>
+    <link href="https://arxiv.org/abs/2407.19863v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.19863v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The concept of distributed consensus originated in the 1970s and gained widespread attention following Leslie Lamport's influential publication on the Byzantine Generals Problem in the 1980s. Over the past five decades, distributed consensus has become an extensively researched field. Practical Byzantine Fault Tolerance (PBFT) has emerged as a prominent and widely adopted solution due to its conceptual clarity, effectiveness, and resilience to arbitrary failures. However, PBFT does not universally address all scenarios, highlighting the necessity of developing a comprehensive understanding of the history, evolution, and foundational principles of distributed consensus. This article systematically reviews the historical evolution and foundational principles of distributed consensus, examining pivotal advancements including fault-tolerant state machine replication (SMR), consensus protocols in partially synchronous and asynchronous networks, and recent innovations in Directed Acyclic Graph (DAG)-based consensus mechanisms. We further analyse the core design rationales, essential components, and underlying primitives across various distributed fault-tolerant protocols. The relationship between BFT consensus mechanisms and their applications in environments requiring robust resilience against adversarial faults is also explored. Finally, we discuss emerging research areas and challenges, such as consensus for wireless and blockchain scenarios, highlighting potential future developments. This comprehensive overview offers valuable insights to inform the design, optimisation, and implementation of distributed consensus systems across multiple application scenarios.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-29T10:32:38Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Huanyu Wu</name>
+    </author>
+    <author>
+      <name>Chentao Yue</name>
+    </author>
+    <author>
+      <name>Yixuan Fan</name>
+    </author>
+    <author>
+      <name>Yonghui Li</name>
+    </author>
+    <author>
+      <name>Lei Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1303.5891v1</id>
+    <title>Fault Tolerance in Distributed Systems using Fused State Machines</title>
+    <updated>2013-03-23T23:03:34Z</updated>
+    <link href="https://arxiv.org/abs/1303.5891v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1303.5891v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Replication is a standard technique for fault tolerance in distributed systems modeled as deterministic finite state machines (DFSMs or machines). To correct f crash or f/2 Byzantine faults among n different machines, replication requires nf additional backup machines. We present a solution called fusion that requires just f additional backup machines. First, we build a framework for fault tolerance in DFSMs based on the notion of Hamming distances. We introduce the concept of an (f,m)-fusion, which is a set of m backup machines that can correct f crash faults or f/2 Byzantine faults among a given set of machines. Second, we present an algorithm to generate an (f,f)-fusion for a given set of machines. We ensure that our backups are efficient in terms of the size of their state and event sets. Our evaluation of fusion on the widely used MCNC'91 benchmarks for DFSMs show that the average state space savings in fusion (over replication) is 38% (range 0-99%). To demonstrate the practical use of fusion, we describe its potential application to the MapReduce framework. Using a simple case study, we compare replication and fusion as applied to this framework. While a pure replication-based solution requires 1.8 million map tasks, our fusion-based solution requires only 1.4 million map tasks with minimal overhead during normal operation or recovery. Hence, fusion results in considerable savings in state space and other resources such as the power needed to run the backup tasks.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-03-23T23:03:34Z</published>
+    <arxiv:comment>This is under review with the Distributed Computing journal</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Bharath Balasubramanian</name>
+    </author>
+    <author>
+      <name>Vijay K. Garg</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.04699v2</id>
+    <title>Byzantine Fault-Tolerant Distributed Machine Learning Using Stochastic Gradient Descent (SGD) and Norm-Based Comparative Gradient Elimination (CGE)</title>
+    <updated>2021-04-18T00:56:13Z</updated>
+    <link href="https://arxiv.org/abs/2008.04699v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.04699v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper considers the Byzantine fault-tolerance problem in distributed stochastic gradient descent (D-SGD) method - a popular algorithm for distributed multi-agent machine learning. In this problem, each agent samples data points independently from a certain data-generating distribution. In the fault-free case, the D-SGD method allows all the agents to learn a mathematical model best fitting the data collectively sampled by all agents. We consider the case when a fraction of agents may be Byzantine faulty. Such faulty agents may not follow a prescribed algorithm correctly, and may render traditional D-SGD method ineffective by sharing arbitrary incorrect stochastic gradients. We propose a norm-based gradient-filter, named comparative gradient elimination (CGE), that robustifies the D-SGD method against Byzantine agents. We show that the CGE gradient-filter guarantees fault-tolerance against a bounded fraction of Byzantine agents under standard stochastic assumptions, and is computationally simpler compared to many existing gradient-filters such as multi-KRUM, geometric median-of-means, and the spectral filters. We empirically show, by simulating distributed learning on neural networks, that the fault-tolerance of CGE is comparable to that of existing gradient-filters. We also empirically show that exponential averaging of stochastic gradients improves the fault-tolerance of a generic gradient-filter.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-11T13:51:16Z</published>
+    <arxiv:comment>The report includes 52 pages, and 16 figures. Extension of our prior work on Byzantine fault-tolerant distribution optimization (arXiv:1903.08752 and doi:10.1145/3382734.3405748) to Byzantine fault-tolerant distributed machine learning; Updated to the full version of workshop paper in DSN-DSML '21</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Nirupam Gupta</name>
+    </author>
+    <author>
+      <name>Shuo Liu</name>
+    </author>
+    <author>
+      <name>Nitin H. Vaidya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1606.07310v2</id>
+    <title>Fault-Tolerant Adaptive Parallel and Distributed Simulation</title>
+    <updated>2016-12-29T13:08:35Z</updated>
+    <link href="https://arxiv.org/abs/1606.07310v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1606.07310v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Discrete Event Simulation is a widely used technique that is used to model and analyze complex systems in many fields of science and engineering. The increasingly large size of simulation models poses a serious computational challenge, since the time needed to run a simulation can be prohibitively large. For this reason, Parallel and Distributes Simulation techniques have been proposed to take advantage of multiple execution units which are found in multicore processors, cluster of workstations or HPC systems. The current generation of HPC systems includes hundreds of thousands of computing nodes and a vast amount of ancillary components. Despite improvements in manufacturing processes, failures of some components are frequent, and the situation will get worse as larger systems are built. In this paper we describe FT-GAIA, a software-based fault-tolerant extension of the GAIA/ARTÌS parallel simulation middleware. FT-GAIA transparently replicates simulation entities and distributes them on multiple execution nodes. This allows the simulation to tolerate crash-failures of computing nodes; furthermore, FT-GAIA offers some protection against byzantine failures since synchronization messages are replicated as well, so that the receiving entity can identify and discard corrupted messages. We provide an experimental evaluation of FT-GAIA on a running prototype. Results show that a high degree of fault tolerance can be achieved, at the cost of a moderate increase in the computational load of the execution units.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-06-23T13:35:50Z</published>
+    <arxiv:comment>Proceedings of the IEEE/ACM International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2016)</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Gabriele D'Angelo</name>
+    </author>
+    <author>
+      <name>Stefano Ferretti</name>
+    </author>
+    <author>
+      <name>Moreno Marzolla</name>
+    </author>
+    <author>
+      <name>Lorenzo Armaroli</name>
+    </author>
+    <arxiv:doi>10.1109/DS-RT.2016.11</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/DS-RT.2016.11" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.14299v1</id>
+    <title>Theoretical Analysis on Block Time Distributions in Byzantine Fault-Tolerant Consensus Blockchains</title>
+    <updated>2024-07-19T13:30:46Z</updated>
+    <link href="https://arxiv.org/abs/2407.14299v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.14299v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Some blockchain networks employ a distributed consensus algorithm featuring Byzantine fault tolerance. Notably, certain public chains, such as Cosmos and Tezos, which operate on a proof-of-stake mechanism, have adopted this algorithm. While it is commonly assumed that these blockchains maintain a nearly constant block creation time, empirical analysis reveals fluctuations in this interval; this phenomenon has received limited attention. In this paper, we propose a mathematical model to account for the processes of block propagation and validation within Byzantine fault-tolerant consensus blockchains, aiming to theoretically analyze the probability distribution of block time. First, we propose stochastic processes governing the broadcasting communications among validator nodes. Consequently, we theoretically demonstrate that the probability distribution of broadcast time among validator nodes adheres to the Gumbel distribution. This finding indicates that the distribution of block time typically arises from convolving multiple Gumbel distributions. Additionally, we derive an approximate formula for the block time distribution suitable for data analysis purposes. By fitting this approximation to real-world block time data, we demonstrate the consistent estimation of block time distribution parameters.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.data-an" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-19T13:30:46Z</published>
+    <arxiv:comment>9 pages, 4 figures, accepted to be published at the 7th IEEE International Conference on Blockchain (Blockchain 2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Akihiro Fujihara</name>
+    </author>
+    <arxiv:doi>10.1109/Blockchain62396.2024.00056</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/Blockchain62396.2024.00056" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1608.07923v1</id>
+    <title>Recent Results on Fault-Tolerant Consensus in Message-Passing Networks</title>
+    <updated>2016-08-29T06:29:53Z</updated>
+    <link href="https://arxiv.org/abs/1608.07923v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1608.07923v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fault-tolerant consensus has been studied extensively in the literature, because it is one of the most important distributed primitives and has wide applications in practice. This paper surveys important results on fault-tolerant consensus in message-passing networks, and the focus is on results from the past decade. Particularly, we categorize the results into two groups: new problem formulations and practical applications. In the first part, we discuss new ways to define the consensus problem, which includes larger input domains, link fault models, different network models . . . etc, and briefly discuss the important techniques. In the second part, we focus on Crash Fault-Tolerant (CFT) systems that use Paxos or Raft, and Byzantine Fault-Tolerant (BFT) systems. We also discuss Bitcoin, which can be related to solving Byzantine consensus in anonymous systems, and compare Bitcoin with BFT systems and Byzantine consensus.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-08-29T06:29:53Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Lewis Tseng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1401.2965v1</id>
+    <title>A Hypermedia Distributed Application for Monitoring and Fault-Injection in Embedded Fault-tolerant Parallel Programs</title>
+    <updated>2014-01-13T19:51:26Z</updated>
+    <link href="https://arxiv.org/abs/1401.2965v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1401.2965v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe a distributed, multimedia application which is being developed in the framework of the ESPRIT-IV Project 21012 EFTOS (Embedded Fault-Tolerant Supercomputing). The application dynamically sets up a hierarchy of HTML pages reflecting the current status of an EFTOS-compliant dependable application running on a Parsytec CC system. These pages are fed to a World-Wide Web browser playing the role of a hypermedia monitor. The adopted approach allows the user to concentrate on the high-level aspects of his/her application so to quickly assess the quality of its current fault-tolerance design. This view of the system lends itself well for being coupled with a tool to interactively inject software faults in the user application; this tool is currently under development.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-01-13T19:51:26Z</published>
+    <arxiv:comment>Proc. of the 6th Conf. on Parallel and Distributed Processing (PDP98)</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Vincenzo De Florio</name>
+    </author>
+    <author>
+      <name>G. Deconinck</name>
+    </author>
+    <author>
+      <name>M. Truyens</name>
+    </author>
+    <author>
+      <name>W. Rosseel</name>
+    </author>
+    <author>
+      <name>Rudy Lauwereins</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.01107v3</id>
+    <title>ReStore: In-Memory REplicated STORagE for Rapid Recovery in Fault-Tolerant Algorithms</title>
+    <updated>2023-01-25T15:40:48Z</updated>
+    <link href="https://arxiv.org/abs/2203.01107v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.01107v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fault-tolerant distributed applications require mechanisms to recover data lost via a process failure. On modern cluster systems it is typically impractical to request replacement resources after such a failure. Therefore, applications have to continue working with the remaining resources. This requires redistributing the workload and that the non-failed processes reload data. We present an algorithmic framework and its C++ library implementation ReStore for MPI programs that enables recovery of data after process failures. By storing all required data in memory via an appropriate data distribution and replication, recovery is substantially faster than with standard checkpointing schemes that rely on a parallel file system. As the application developer can specify which data to load, we also support shrinking recovery instead of recovery using spare compute nodes. We evaluate ReStore in both controlled, isolated environments and real applications. Our experiments show loading times of lost input data in the range of milliseconds on up to 24 576 processors and a substantial speedup of the recovery time for the fault-tolerant version of a widely used bioinformatics application.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-02T13:51:14Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>2022 IEEE/ACM 12th Workshop on Fault Tolerance for HPC at eXtreme Scale (FTXS), Dallas, TX, USA, 2022, pp. 24-35</arxiv:journal_ref>
+    <author>
+      <name>Lukas Hübner</name>
+    </author>
+    <author>
+      <name>Demian Hespe</name>
+    </author>
+    <author>
+      <name>Peter Sanders</name>
+    </author>
+    <author>
+      <name>Alexandros Stamatakis</name>
+    </author>
+    <arxiv:doi>10.1109/FTXS56515.2022.00008</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/FTXS56515.2022.00008" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.04606v3</id>
+    <title>Probabilistic Byzantine Fault Tolerance (Extended Version)</title>
+    <updated>2024-06-11T17:57:16Z</updated>
+    <link href="https://arxiv.org/abs/2405.04606v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.04606v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consensus is a fundamental building block for constructing reliable and fault-tolerant distributed services. Many Byzantine fault-tolerant consensus protocols designed for partially synchronous systems adopt a pessimistic approach when dealing with adversaries, ensuring safety in a deterministic way even under the worst-case scenarios that adversaries can create. Following this approach typically results in either an increase in the message complexity (e.g., PBFT) or an increase in the number of communication steps (e.g., HotStuff). In practice, however, adversaries are not as powerful as the ones assumed by these protocols. Furthermore, it might suffice to ensure safety and liveness properties with high probability. In order to accommodate more realistic and optimistic adversaries and improve the scalability of the BFT consensus, we propose ProBFT (Probabilistic Byzantine Fault Tolerance). ProBFT is a leader-based probabilistic consensus protocol with a message complexity of $O(n\sqrt{n})$ and an optimal number of communication steps that tolerates Byzantine faults in permissioned partially synchronous systems. It is built on top of well-known primitives, such as probabilistic Byzantine quorums and verifiable random functions. ProBFT guarantees safety and liveness with high probabilities even with faulty leaders, as long as a supermajority of replicas is correct, and using only a fraction of messages employed in PBFT (e.g., $20\%$). We provide a detailed description of ProBFT's protocol and its analysis.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-07T18:37:21Z</published>
+    <arxiv:comment>Preprint of a paper to appear at the 43rd ACM Symposium on Principles of Distributed Computing (PODC 2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Diogo Avelãs</name>
+    </author>
+    <author>
+      <name>Hasan Heydari</name>
+    </author>
+    <author>
+      <name>Eduardo Alchieri</name>
+    </author>
+    <author>
+      <name>Tobias Distler</name>
+    </author>
+    <author>
+      <name>Alysson Bessani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2001.03362v2</id>
+    <title>RMWPaxos: Fault-Tolerant In-Place Consensus Sequences</title>
+    <updated>2020-04-01T13:45:45Z</updated>
+    <link href="https://arxiv.org/abs/2001.03362v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2001.03362v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Building consensus sequences based on distributed, fault-tolerant consensus, as used for replicated state machines, typically requires a separate distributed state for every new consensus instance. Allocating and maintaining this state causes significant overhead. In particular, freeing the distributed, outdated states in a fault-tolerant way is not trivial and adds further complexity and cost to the system.
+  In this paper, we propose an extension to the single-decree Paxos protocol that can learn a sequence of consensus decisions 'in-place', i.e. with a single set of distributed states. Our protocol does not require dynamic log structures and hence has no need for distributed log pruning, snapshotting, compaction, or dynamic resource allocation.
+  The protocol builds a fault-tolerant atomic register that supports arbitrary read-modify-write operations. We use the concept of consistent quorums to detect whether the previous consensus still needs to be consolidated or is already finished so that the next consensus value can be safely proposed. Reading a consolidated consensus is done without state modifications and is thereby free of concurrency control and demand for serialisation. A proposer that is not interrupted reaches agreement on consecutive consensus decisions within a single message round-trip per decision by preparing the acceptors eagerly with the previous request.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-01-10T09:31:50Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Jan Skrzypczak</name>
+    </author>
+    <author>
+      <name>Florian Schintke</name>
+    </author>
+    <author>
+      <name>Thorsten Schütt</name>
+    </author>
+    <arxiv:doi>10.1109/TPDS.2020.2981891</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TPDS.2020.2981891" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.05074v2</id>
+    <title>Paxos vs Raft: Have we reached consensus on distributed consensus?</title>
+    <updated>2020-04-27T21:29:45Z</updated>
+    <link href="https://arxiv.org/abs/2004.05074v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.05074v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed consensus is a fundamental primitive for constructing fault-tolerant, strongly-consistent distributed systems. Though many distributed consensus algorithms have been proposed, just two dominate production systems: Paxos, the traditional, famously subtle, algorithm; and Raft, a more recent algorithm positioned as a more understandable alternative to Paxos.
+  In this paper, we consider the question of which algorithm, Paxos or Raft, is the better solution to distributed consensus? We analyse both to determine exactly how they differ by describing a simplified Paxos algorithm using Raft's terminology and pragmatic abstractions.
+  We find that both Paxos and Raft take a very similar approach to distributed consensus, differing only in their approach to leader election. Most notably, Raft only allows servers with up-to-date logs to become leaders, whereas Paxos allows any server to be leader provided it then updates its log to ensure it is up-to-date. Raft's approach is surprisingly efficient given its simplicity as, unlike Paxos, it does not require log entries to be exchanged during leader election. We surmise that much of the understandability of Raft comes from the paper's clear presentation rather than being fundamental to the underlying algorithm being presented.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-10T15:30:31Z</published>
+    <arxiv:comment>To be published in the 7th Workshop on Principles and Practice of Consistency for Distributed Data (PaPoC)</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Heidi Howard</name>
+    </author>
+    <author>
+      <name>Richard Mortier</name>
+    </author>
+    <arxiv:doi>10.1145/3380787.3393681</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3380787.3393681" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1011.0268v1</id>
+    <title>A Game-theoretic Approach for Synthesizing Fault-Tolerant Embedded Systems</title>
+    <updated>2010-11-01T08:47:22Z</updated>
+    <link href="https://arxiv.org/abs/1011.0268v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1011.0268v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we present an approach for fault-tolerant synthesis by combining predefined patterns for fault-tolerance with algorithmic game solving. A non-fault-tolerant system, together with the relevant fault hypothesis and fault-tolerant mechanism templates in a pool are translated into a distributed game, and we perform an incomplete search of strategies to cope with undecidability. The result of the game is translated back to executable code concretizing fault-tolerant mechanisms using constraint solving. The overall approach is implemented to a prototype tool chain and is illustrated using examples.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-11-01T08:47:22Z</published>
+    <arxiv:comment>The extended version of the paper "Synthesis of Fault-Tolerant Embedded Systems using Games: from Theory to Practice" in VMCAI'11</arxiv:comment>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Chih-Hong Cheng</name>
+    </author>
+    <author>
+      <name>Harald Ruess</name>
+    </author>
+    <author>
+      <name>Alois Knoll</name>
+    </author>
+    <author>
+      <name>Christian Buckl</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1212.3295v2</id>
+    <title>Measures of Fault Tolerance in Distributed Simulated Annealing</title>
+    <updated>2012-12-30T06:07:50Z</updated>
+    <link href="https://arxiv.org/abs/1212.3295v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1212.3295v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we examine the different measures of Fault Tolerance in a Distributed Simulated Annealing process. Optimization by Simulated Annealing on a distributed system is prone to various sources of failure. We analyse simulated annealing algorithm, its architecture in distributed platform and potential sources of failures. We examine the behaviour of tolerant distributed system for optimization task. We present possible methods to overcome the failures and achieve fault tolerance for the distributed simulated annealing process. We also examine the implementation of Simulated Annealing in MapReduce system and possible ways to prevent failures in reaching the global optima. This paper will be beneficial to those who are interested in implementing a large scale distributed simulated annealing optimization problem of industrial or academic interest. We recommend hybrid tolerance technique to optimize the trade-off between efficiency and availability.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-12-13T20:00:40Z</published>
+    <arxiv:comment>4 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>International Conference on Perspective of Computer Confluence with Sciences, pp 111-114, 2012, Excel Publisher</arxiv:journal_ref>
+    <author>
+      <name>Aaditya Prakash</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.06055v2</id>
+    <title>Knowledge Connectivity Requirements for Solving BFT Consensus with Unknown Participants and Fault Threshold (Extended Version)</title>
+    <updated>2024-07-02T15:59:31Z</updated>
+    <link href="https://arxiv.org/abs/2405.06055v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.06055v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consensus stands as a fundamental building block for constructing reliable and fault-tolerant distributed services. The increasing demand for high-performance and scalable blockchain protocols has brought attention to solving consensus in scenarios where each participant joins the system knowing only a subset of participants. In such scenarios, the participants' initial knowledge about the existence of other participants can collectively be represented by a directed graph known as knowledge connectivity graph. The Byzantine Fault Tolerant Consensus with Unknown Participants (BFT-CUP) problem aims to solve consensus in those scenarios by identifying the necessary and sufficient conditions that the knowledge connectivity graphs must satisfy when a fault threshold is provided to all participants. This work extends BFT-CUP by eliminating the requirement to provide the fault threshold to the participants. We indeed address the problem of solving BFT consensus in settings where each participant initially knows a subset of participants, and although a fault threshold exists, no participant is provided with this information -- referred to as BFT Consensus with Unknown Participants and Fault Threshold (BFT-CUPFT). With this aim, we first demonstrate that the conditions for knowledge connectivity graphs identified by BFT-CUP are insufficient to solve BFT-CUPFT. Accordingly, we introduce a new type of knowledge connectivity graphs by determining the necessary and sufficient conditions they must satisfy to solve BFT-CUPFT. Furthermore, we design a protocol for solving BFT-CUPFT.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-09T18:58:15Z</published>
+    <arxiv:comment>Preprint of a paper to appear at the 44th IEEE International Conference on Distributed Computing Systems (ICDCS 2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Hasan Heydari</name>
+    </author>
+    <author>
+      <name>Robin Vassantlal</name>
+    </author>
+    <author>
+      <name>Alysson Bessani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1811.04570v4</id>
+    <title>On the Performance and Convergence of Distributed Stream Processing via Approximate Fault Tolerance</title>
+    <updated>2019-08-12T09:39:45Z</updated>
+    <link href="https://arxiv.org/abs/1811.04570v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1811.04570v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fault tolerance is critical for distributed stream processing systems, yet achieving error-free fault tolerance often incurs substantial performance overhead. We present AF-Stream, a distributed stream processing system that addresses the trade-off between performance and accuracy in fault tolerance. AF-Stream builds on a notion called approximate fault tolerance, whose idea is to mitigate backup overhead by adaptively issuing backups, while ensuring that the errors upon failures are bounded with theoretical guarantees. Specifically, AF-Stream allows users to specify bounds on both the state divergence and the loss of non-backup streaming items. It issues state and item backups only when the bounds are reached. Our AF-Stream design provides an extensible programming model for incorporating general streaming algorithms as well as exports only few threshold parameters for configuring approximation fault tolerance. Furthermore, we formally prove that AF-Stream preserves high algorithm-specific accuracy of streaming algorithms, and in particular the convergence guarantees of online learning. Experiments show that AF-Stream maintains high performance (compared to no fault tolerance) and high accuracy after multiple failures (compared to no failures) under various streaming algorithms.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-11-12T06:04:43Z</published>
+    <arxiv:comment>25 pages. Accepted by The VLDB Journal</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Zhinan Cheng</name>
+    </author>
+    <author>
+      <name>Qun Huang</name>
+    </author>
+    <author>
+      <name>Patrick P. C. Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.16927v1</id>
+    <title>P-CFT: A Privacy-preserving and Crash Fault Tolerant Consensus Algorithm for Permissioned Blockchains</title>
+    <updated>2023-05-26T13:38:37Z</updated>
+    <link href="https://arxiv.org/abs/2305.16927v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.16927v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consensus algorithms play a critical role in blockchains and directly impact their performance. During consensus processing, nodes need to validate and order the pending transactions into a new block, which requires verifying the application-specific data encapsulated within a transaction. This exposes the underlying data to the consensus nodes, presenting privacy concerns. Existing consensus algorithms focus on realizing application security and performance goals, but lack privacy-by-design properties or are resource-heavy and intended for securing permissionless blockchain networks. In this paper, we propose P-CFT, a zero-knowledge and crash fault tolerant consensus algorithm for permissioned blockchains. The proposed consensus algorithm provides inherent data privacy directly to the consensus layer, while still providing guarantees of crash fault tolerance. We conduct experiments using the Hyperledger Ursa cryptographic library, and the results show promise for integrating P-CFT into existing permissioned blockchain systems requiring privacy-preserving and crash fault tolerant features.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-26T13:38:37Z</published>
+    <arxiv:comment>Published in 2021 4th International Conference on Hot Information-Centric Networking (HotICN)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Wanxin Li</name>
+    </author>
+    <author>
+      <name>Collin Meese</name>
+    </author>
+    <author>
+      <name>Mark Nejad</name>
+    </author>
+    <author>
+      <name>Hao Guo</name>
+    </author>
+    <arxiv:doi>10.1109/HotICN53262.2021.9680829</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/HotICN53262.2021.9680829" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.03648v1</id>
+    <title>On the Byzantine-Fault-Tolerant Consensus for Blockchain among Connected Vehicles</title>
+    <updated>2021-12-25T00:21:46Z</updated>
+    <link href="https://arxiv.org/abs/2201.03648v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.03648v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is a critical matter for a blockchain system whether a Byzantine fault tolerance (BFT) can be guaranteed during a consensus process. Can connected vehicles (CVs) achieve the BFT consensus when the vehicles keep mobile? This paper seeks an answer to this fundamental question. It focuses on characterizing the impact of mobility on the performance of a BFT consensus among CVs.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-25T00:21:46Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Seungmo Kim</name>
+    </author>
+    <author>
+      <name>Byung-Jun Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.02848v1</id>
+    <title>Fault-Tolerant Consensus with an Abstract MAC Layer</title>
+    <updated>2018-10-05T18:51:19Z</updated>
+    <link href="https://arxiv.org/abs/1810.02848v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.02848v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study fault-tolerant distributed consensus in wireless systems. In more detail, we produce two new randomized algorithms that solve this problem in the abstract MAC layer model, which captures the basic interface and communication guarantees provided by most wireless MAC layers. Our algorithms work for any number of failures, require no advance knowledge of the network participants or network size, and guarantee termination with high probability after a number of broadcasts that are polynomial in the network size. Our first algorithm satisfies the standard agreement property, while our second trades a faster termination guarantee in exchange for a looser agreement property in which most nodes agree on the same value. These are the first known fault-tolerant consensus algorithms for this model. In addition to our main upper bound results, we explore the gap between the abstract MAC layer and the standard asynchronous message passing model by proving fault-tolerant consensus is impossible in the latter in the absence of information regarding the network participants, even if we assume no faults, allow randomized solutions, and provide the algorithm a constant-factor approximation of the network size.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-05T18:51:19Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Calvin Newport</name>
+    </author>
+    <author>
+      <name>Peter Robinson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.05261v3</id>
+    <title>Self-healing Dilemmas in Distributed Systems: Fault Correction vs. Fault Tolerance</title>
+    <updated>2021-06-24T16:34:40Z</updated>
+    <link href="https://arxiv.org/abs/2007.05261v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.05261v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large-scale decentralized systems of autonomous agents interacting via asynchronous communication often experience the following self-healing dilemma: fault detection inherits network uncertainties making a remote faulty process indistinguishable from a slow process. In the case of a slow process without fault, fault correction is undesirable as it can trigger new faults that could be prevented with fault tolerance that is a more proactive system maintenance. But in the case of an actual faulty process, fault tolerance alone without eventually correcting persistent faults can make systems underperforming. Measuring, understanding and resolving such self-healing dilemmas is a timely challenge and critical requirement given the rise of distributed ledgers, edge computing, the Internet of Things in several energy, transport and health applications. This paper contributes a novel and general-purpose modeling of fault scenarios during system runtime. They are used to accurately measure and predict inconsistencies generated by the undesirable outcomes of fault correction and fault tolerance as the means to improve self-healing of large-scale decentralized systems at the design phase. A rigorous experimental methodology is designed that evaluates 696 experimental settings of different fault scales, fault profiles and fault detection thresholds in a prototyped decentralized network of 3000 nodes. Almost 9 million measurements of inconsistencies were collected in a network, where each node monitors the health status of another node, while both can defect. The prediction performance of the modeled fault scenarios is validated in a challenging application scenario of decentralized and dynamic in-network data aggregation using real-world data from a Smart Grid pilot project. Findings confirm the origin of inconsistencies at design phase.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-10T09:10:00Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Jovan Nikolic</name>
+    </author>
+    <author>
+      <name>Nursultan Jubatyrov</name>
+    </author>
+    <author>
+      <name>Evangelos Pournaras</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.03317v1</id>
+    <title>Fault Tolerant Consensus Agreement Algorithm</title>
+    <updated>2017-06-11T07:28:48Z</updated>
+    <link href="https://arxiv.org/abs/1706.03317v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.03317v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently a new fault tolerant and simple mechanism was designed for solving commit consensus problem. It is based on replicated validation of messages sent between transaction participants and a special dispatcher validator manager node. This paper presents a correctness, safety proofs and performance analysis of this algorithm.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-11T07:28:48Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Marius Rafailescu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.15731v1</id>
+    <title>BlockRaFT: A Distributed Framework for Fault-Tolerant and Scalable Blockchain Nodes</title>
+    <updated>2026-04-17T06:11:52Z</updated>
+    <link href="https://arxiv.org/abs/2604.15731v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.15731v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Blockchain technology enhances transparency by maintaining a distributed ledger among mutually untrusting parties. Despite its advantages, scalability and availability remain critical bottlenecks that hinder widespread adoption. The increasing complexity of blockchain nodes further necessitates robust fault tolerance and high throughput to ensure seamless operations.
+  We present BlockRaFT, a crash-tolerant distributed framework designed to improve both the scalability and reliability of blockchain node operations. BlockRaFT framework utilizes RAFT consensus protocol to elect a leader within a cluster of systems. The elected leader coordinates and distributes workloads across follower nodes, thereby optimizing resource utilization and work load balancing. We analyzed the tasks performed by blockchain nodes and partition them according to their stateful and stateless characteristics. Stateless operations are centralized at the leader, while stateful operations are replicated and coordinated across the cluster to ensure consistency and fault tolerance. We evaluate whether this distributed intra-node architecture provides measurable benefits over traditional single-node execution models in terms of scalability, availability, and performance.
+  Additionally, we introduce a concurrent Merkle tree optimization that decouples smart contract execution from tree updates, significantly reducing one of the significant performance overheads in blockchain systems. Our design philosophy is rooted in utilizing the well-established principles of distributed computing and customizing them for the blockchain domain rather than reinventing them.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-17T06:11:52Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Manaswini Piduguralla</name>
+    </author>
+    <author>
+      <name>Souvik Sarkar</name>
+    </author>
+    <author>
+      <name>Arunmoezhi Ramachandran</name>
+    </author>
+    <author>
+      <name>Sathya Peri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.05256v2</id>
+    <title>Aleph: A Leaderless, Asynchronous, Byzantine Fault Tolerant Consensus Protocol</title>
+    <updated>2019-08-29T16:51:01Z</updated>
+    <link href="https://arxiv.org/abs/1810.05256v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.05256v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we propose Aleph, a leaderless, fully asynchronous, Byzantine fault tolerant consensus protocol for ordering messages exchanged among processes. It is based on a distributed construction of a partially ordered set and the algorithm for reaching a consensus on its extension to a total order. To achieve the consensus, the processes perform computations based only on a local copy of the data structure, however, they are bound to end with the same results. Our algorithm uses a dual-threshold coin-tossing scheme as a randomization strategy and establishes the agreement in an expected constant number of rounds. In addition, we introduce a fast way of validating messages that can occur prior to determining the total ordering.
+  This version of the protocol is deprecated. For current version see arXiv:1908.05156.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-11T21:27:45Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Adam Gągol</name>
+    </author>
+    <author>
+      <name>Michał Świętek</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.16575v2</id>
+    <title>Arma: Byzantine Fault Tolerant Consensus with Horizontal Scalability</title>
+    <updated>2024-05-28T09:04:16Z</updated>
+    <link href="https://arxiv.org/abs/2405.16575v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.16575v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Arma is a Byzantine Fault Tolerant (BFT) consensus system designed to achieve horizontal scalability across all hardware resources: network bandwidth, CPU, and disk I/O. As opposed to preceding BFT protocols, Arma separates the dissemination and validation of client transactions from the consensus process, restricting the latter to totally ordering only metadata of batches of transactions. This separation enables each party to distribute compute and storage resources for transaction validation, dissemination and disk I/O among multiple machines, resulting in horizontal scalability. Additionally, Arma ensures censorship resistance by imposing a maximum time limit on the inclusion of client transactions. We built and evaluated two Arma prototypes. The first is an independent system handling over 200,000 transactions per second, the second integrated into Hyperledger Fabric, speeding its consensus by an order of magnitude.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-26T13:58:00Z</published>
+    <arxiv:comment>arXiv admin note: substantial text overlap with arXiv:2312.13777</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Yacov Manevich</name>
+    </author>
+    <author>
+      <name>Hagar Meir</name>
+    </author>
+    <author>
+      <name>Kaoutar Elkhiyaoui</name>
+    </author>
+    <author>
+      <name>Yoav Tock</name>
+    </author>
+    <author>
+      <name>May Buzaglo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.18595v1</id>
+    <title>DEFT: Distributed, Elastic, and Fault-tolerant State Management of Network Functions</title>
+    <updated>2023-11-30T14:40:07Z</updated>
+    <link href="https://arxiv.org/abs/2311.18595v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.18595v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Network function virtualization is the key to developing elastically scalable and fault-tolerant network functions (e.g. load balancer, firewall etc.). By integrating NFV and SDN technologies, it is feasible to dynamically reroute traffic to new network function (NF) instances in the event of an NF failure or overload scenario. The fact that the majority of network functions are stateful makes the task more challenging. State migration and state replication are common approaches in achieving elasticity and fault tolerance. The majority of the studies in the literature either emphasize fault tolerance or elastic scalability while designing a state management system for network functions. In this paper, we have designed a complete state management system, called DEFT, that meets both elasticity and fault-tolerance goals. Our system also supports strong consistency on global state updates. While existing designs rely on a central controller or remote central storage to achieve strong consistency on state updates, DEFT utilizes distributed consensus mechanism to achieve the same. We have done a proof of concept implementation of DEFT and extensively tested DEFT under several model conditions to evaluate its scalability and performance. Our experimental results show that DEFT is scalable and maintains a considerably high throughput throughout. It incurs minimal performance overhead while achieving strong consistency on state updates.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-30T14:40:07Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Md Mahir Shahriyar</name>
+    </author>
+    <author>
+      <name>Gourab Saha</name>
+    </author>
+    <author>
+      <name>Bishwajit Bhattacharjee</name>
+    </author>
+    <author>
+      <name>Rezwana Reaz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.08933v2</id>
+    <title>A CAD-Based tool for fault tolerant distributed embedded systems</title>
+    <updated>2021-01-13T15:42:41Z</updated>
+    <link href="https://arxiv.org/abs/2010.08933v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.08933v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reliability and availability analysis are essential in dependable critical embedded systems. The classical implementation of dependability for an embedded system relies on merging both fundamental structures with the required dependability techniques to form one composite structure. The separation of the basic system components from the dependability components, reduces complexity and improves the design. The goal of this work is to assist implementing reconfiguration-based fault tolerance in safety-critical embedded systems applications. The primary intention is to reduce the repair time in order to enhance fault tolerance and produce dependable embedded systems. The proposed solution is a dedicated CAD-tool designed to generate a reference strategy for the system manager of a distributed embedded system to control and automatically reconfigure the processing elements of the system. The proposed tool auto-generates program codes to be executed by a system manager to govern the DES. It also computes different reliability solutions with necessary supporting calculated parameters and graphs sorted to support the fault tolerance design of the system. The proposed tool can be used to simulate possible configurations based on the desired degrees of faults and system reliability. The graphical interface of the tool is unique and hides the complexity of the systems underneath. A comparison with a similar tool is presented.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-18T07:45:50Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Mahmoud I. Banat</name>
+    </author>
+    <author>
+      <name>Belal H. Sababha</name>
+    </author>
+    <author>
+      <name>Sami Al-Hamdan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1703.02247v1</id>
+    <title>Fault Tolerant Leader Election in Distributed Systems</title>
+    <updated>2017-03-07T07:28:05Z</updated>
+    <link href="https://arxiv.org/abs/1703.02247v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1703.02247v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>There are many distributed systems which use a leader in their logic. When such systems need to be fault tolerant and the current leader suffers a technical problem, it is necesary to apply a special algorithm in order to choose a new leader. In this paper I present a new fault tolerant algorithm which elects a new leader based on a random roulette wheel selection.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-03-07T07:28:05Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Marius Rafailescu</name>
+    </author>
+    <arxiv:doi>10.5121/ijcsit.2017.9102</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5121/ijcsit.2017.9102" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.13777v1</id>
+    <title>Arma: Byzantine Fault Tolerant consensus with Linear Scalability</title>
+    <updated>2023-12-21T12:08:19Z</updated>
+    <link href="https://arxiv.org/abs/2312.13777v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.13777v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Arma is a Byzantine Fault Tolerant (BFT) consensus system designed to achieve linear scalability across all hardware resources: network bandwidth, CPU, and disk I/O. As opposed to preceding BFT protocols, Arma separates the dissemination and validation of client transactions from the consensus process, restricting the latter to totally ordering only metadata of batches of transactions. This separation enables each party to distribute compute and storage resources for transaction validation, dissemination and disk I/O among multiple machines, resulting in linear scalability. Additionally, Arma ensures censorship resistance by imposing a maximum time limit for the inclusion of client transactions. We build a prototype implementation of Arma and evaluate its performance experimentally. Our results show that Arma totally orders over 100,000 transactions per second when deployed in a WAN setting and integrated into Hyperledger Fabric.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-21T12:08:19Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Yacov Manevich</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.01455v1</id>
+    <title>The fault-tolerant cluster-sending problem</title>
+    <updated>2019-08-05T03:36:22Z</updated>
+    <link href="https://arxiv.org/abs/1908.01455v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.01455v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The development of fault-tolerant distributed systems that can tolerate Byzantine behavior has traditionally been focused on consensus protocols, which support fully-replicated designs. For the development of more sophisticated high-performance Byzantine distributed systems, more specialized fault-tolerant communication primitives are necessary, however.
+  In this paper, we identify an essential communication primitive and study it in depth. In specifics, we formalize the cluster-sending problem, the problem of sending a message from one Byzantine cluster to another Byzantine cluster in a reliable manner. We not only formalize this fundamental problem, but also establish lower bounds on the complexity of this problem under crash failures and Byzantine failures. Furthermore, we develop practical cluster-sending protocols that meet these lower bounds and, hence, have optimal complexity. As such, our work provides a strong foundation for the further exploration of novel designs that address challenges encountered in fault-tolerant distributed systems.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-05T03:36:22Z</published>
+    <arxiv:comment>A brief announcement of this work will be presented at the 33rd International Symposium on Distributed Computing (DISC 2019)</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Jelle Hellings</name>
+    </author>
+    <author>
+      <name>Mohammad Sadoghi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.13995v1</id>
+    <title>Architecting Peer-to-Peer Serverless Distributed Machine Learning Training for Improved Fault Tolerance</title>
+    <updated>2023-02-27T17:38:47Z</updated>
+    <link href="https://arxiv.org/abs/2302.13995v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.13995v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed Machine Learning refers to the practice of training a model on multiple computers or devices that can be called nodes. Additionally, serverless computing is a new paradigm for cloud computing that uses functions as a computational unit. Serverless computing can be effective for distributed learning systems by enabling automated resource scaling, less manual intervention, and cost reduction. By distributing the workload, distributed machine learning can speed up the training process and allow more complex models to be trained. Several topologies of distributed machine learning have been established (centralized, parameter server, peer-to-peer). However, the parameter server architecture may have limitations in terms of fault tolerance, including a single point of failure and complex recovery processes. Moreover, training machine learning in a peer-to-peer (P2P) architecture can offer benefits in terms of fault tolerance by eliminating the single point of failure. In a P2P architecture, each node or worker can act as both a server and a client, which allows for more decentralized decision making and eliminates the need for a central coordinator. In this position paper, we propose exploring the use of serverless computing in distributed machine learning training and comparing the performance of P2P architecture with the parameter server architecture, focusing on cost reduction and fault tolerance.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-27T17:38:47Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Amine Barrak</name>
+    </author>
+    <author>
+      <name>Fabio Petrillo</name>
+    </author>
+    <author>
+      <name>Fehmi Jaafar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.14668v1</id>
+    <title>A Byzantine Fault Tolerance Approach towards AI Safety</title>
+    <updated>2025-04-20T16:18:06Z</updated>
+    <link href="https://arxiv.org/abs/2504.14668v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.14668v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ensuring that an AI system behaves reliably and as intended, especially in the presence of unexpected faults or adversarial conditions, is a complex challenge. Inspired by the field of Byzantine Fault Tolerance (BFT) from distributed computing, we explore a fault tolerance architecture for AI safety. By drawing an analogy between unreliable, corrupt, misbehaving or malicious AI artifacts and Byzantine nodes in a distributed system, we propose an architecture that leverages consensus mechanisms to enhance AI safety and reliability.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-20T16:18:06Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>John deVadoss</name>
+    </author>
+    <author>
+      <name>Matthias Artzt</name>
+    </author>
+    <arxiv:doi>10.1109/ICDLT66400.2025.11466516</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ICDLT66400.2025.11466516" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1401.3683v1</id>
+    <title>$\mathcal R\!\raise2pt\hbox{$\varepsilon$}\!\hbox{$\mathcal L$}$: A Fault Tolerance Linguistic Structure for Distributed Applications</title>
+    <updated>2014-01-15T17:31:52Z</updated>
+    <link href="https://arxiv.org/abs/1401.3683v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1401.3683v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The embedding of fault tolerance provisions into the application layer of a programming language is a non-trivial task that has not found a satisfactory solution yet. Such a solution is very important, and the lack of a simple, coherent and effective structuring technique for fault tolerance has been termed by researchers in this field as the "software bottleneck of system development". The aim of this paper is to report on the current status of a novel fault tolerance linguistic structure for distributed applications characterized by soft real-time requirements. A compliant prototype architecture is also described. The key aspect of this structure is that it allows to decompose the target fault-tolerant application into three distinct components, respectively responsible for (1) the functional service, (2) the management of the fault tolerance provisions, and (3) the adaptation to the current environmental conditions. The paper also briefly mentions a few case studies and preliminary results obtained exercising the prototype.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-01-15T17:31:52Z</published>
+    <arxiv:comment>Proc. of the 9th IEEE Conf. and Workshop on Engineering of Computer-Based Systems (ECBS-2002), Lund, Sweden, 8-11 April, 2002; pp. 51-58</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Vincenzo De Florio</name>
+    </author>
+    <author>
+      <name>G. Deconinck</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1509.09199v1</id>
+    <title>Fault Tolerance in Distributed Neural Computing</title>
+    <updated>2015-09-30T14:46:44Z</updated>
+    <link href="https://arxiv.org/abs/1509.09199v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1509.09199v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the increasing complexity of computing systems, complete hardware reliability can no longer be guaranteed. We need, however, to ensure overall system reliability. One of the most important features of artificial neural networks is their intrinsic fault-tolerance. The aim of this work is to investigate whether such networks have features that can be applied to wider computational systems. This paper presents an analysis, in both the learning and operational phases, of a distributed feed-forward neural network with decentralised event-driven time management, which is insensitive to intermittent faults caused by unreliable communication or faulty hardware components. The learning rules used in the model are local in space and time, which allows efficient scalable distributed implementation. We investigate the overhead caused by injected faults and analyse the sensitivity to limited failures in the computational hardware in different areas of the network.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-09-30T14:46:44Z</published>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Anton Kulakov</name>
+    </author>
+    <author>
+      <name>Mark Zwolinski</name>
+    </author>
+    <author>
+      <name>Jeff Reeve</name>
+    </author>
+    <arxiv:doi>10.13140/RG.2.1.1387.0800</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.13140/RG.2.1.1387.0800" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2107.06922v1</id>
+    <title>A Byzantine Fault-Tolerant Consensus Library for Hyperledger Fabric</title>
+    <updated>2021-07-14T18:14:01Z</updated>
+    <link href="https://arxiv.org/abs/2107.06922v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.06922v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hyperledger Fabric is an enterprise grade permissioned distributed ledger platform that offers modularity for a broad set of industry use cases. One modular component is a pluggable ordering service that establishes consensus on the order of transactions and batches them into blocks. However, as of the time of this writing, there is no production grade Byzantine Fault-Tolerant (BFT) ordering service for Fabric, with the latest version (v2.1) supporting only Crash Fault-Tolerance (CFT). In our work, we address crucial aspects of BFT integration into Fabric that were left unsolved in all prior works, making them unfit for production use. In this work we describe the design and implementation of a BFT ordering service for Fabric, employing a new BFT consensus library. The new library, based on the BFT-Smart protocol and written in Go, is tailored to the blockchain use-case, yet is general enough to cater to a wide variety of other uses. We evaluate the new BFT ordering service by comparing it with the currently supported Raft-based CFT ordering service in Hyperledger Fabric.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-14T18:14:01Z</published>
+    <arxiv:comment>IEEE International Conference on Blockchain and Cryptocurrency, https://icbc2021.ieee-icbc.org/</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Artem Barger</name>
+    </author>
+    <author>
+      <name>Yacov Manevich</name>
+    </author>
+    <author>
+      <name>Hagar Meir</name>
+    </author>
+    <author>
+      <name>Yoav Tock</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/cs/0612083v3</id>
+    <title>A Byzantine Fault Tolerant Distributed Commit Protocol</title>
+    <updated>2007-08-01T04:54:38Z</updated>
+    <link href="https://arxiv.org/abs/cs/0612083v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/cs/0612083v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this paper, we present a Byzantine fault tolerant distributed commit protocol for transactions running over untrusted networks. The traditional two-phase commit protocol is enhanced by replicating the coordinator and by running a Byzantine agreement algorithm among the coordinator replicas. Our protocol can tolerate Byzantine faults at the coordinator replicas and a subset of malicious faults at the participants. A decision certificate, which includes a set of registration records and a set of votes from participants, is used to facilitate the coordinator replicas to reach a Byzantine agreement on the outcome of each transaction. The certificate also limits the ways a faulty replica can use towards non-atomic termination of transactions, or semantically incorrect transaction outcomes.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-12-18T09:31:43Z</published>
+    <arxiv:comment>To appear in the proceedings of the 3rd IEEE International Symposium on Dependable, Autonomic and Secure Computing, 2007</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Wenbing Zhao</name>
+    </author>
+    <arxiv:doi>10.1109/DASC.2007.10</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/DASC.2007.10" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.01503v1</id>
+    <title>Distributed Constructions of Dual-Failure Fault-Tolerant Distance Preservers</title>
+    <updated>2020-10-04T08:04:07Z</updated>
+    <link href="https://arxiv.org/abs/2010.01503v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.01503v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fault tolerant distance preservers (spanners) are sparse subgraphs that preserve (approximate) distances between given pairs of vertices under edge or vertex failures. So-far, these structures have been studied mainly from a centralized viewpoint. Despite the fact fault tolerant preservers are mainly motivated by the error-prone nature of distributed networks, not much is known on the distributed computational aspects of these structures.
+  In this paper, we present distributed algorithms for constructing fault tolerant distance preservers and $+2$ additive spanners that are resilient to at most \emph{two edge} faults. Prior to our work, the only non-trivial constructions known were for the \emph{single} fault and \emph{single source} setting by [Ghaffari and Parter SPAA'16].
+  Our key technical contribution is a distributed algorithm for computing distance preservers w.r.t. a subset $S$ of source vertices, resilient to two edge faults. The output structure contains a BFS tree $BFS(s,G \setminus \{e_1,e_2\})$ for every $s \in S$ and every $e_1,e_2 \in G$. The distributed construction of this structure is based on a delicate balance between the edge congestion (formed by running multiple BFS trees simultaneously) and the sparsity of the output subgraph. No sublinear-round algorithms for constructing these structures have been known before.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-04T08:04:07Z</published>
+    <arxiv:comment>To appear in DISC'20</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Merav Parter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2101.12316v1</id>
+    <title>Byzantine Fault-Tolerance in Peer-to-Peer Distributed Gradient-Descent</title>
+    <updated>2021-01-28T23:04:30Z</updated>
+    <link href="https://arxiv.org/abs/2101.12316v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.12316v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of Byzantine fault-tolerance in the peer-to-peer (P2P) distributed gradient-descent method -- a prominent algorithm for distributed optimization in a P2P system. In this problem, the system comprises of multiple agents, and each agent has a local cost function. In the fault-free case, when all the agents are honest, the P2P distributed gradient-descent method allows all the agents to reach a consensus on a solution that minimizes their aggregate cost. However, we consider a scenario where a certain number of agents may be Byzantine faulty. Such faulty agents may not follow an algorithm correctly, and may share arbitrary incorrect information to prevent other non-faulty agents from solving the optimization problem. In the presence of Byzantine faulty agents, a more reasonable goal is to allow all the non-faulty agents to reach a consensus on a solution that minimizes the aggregate cost of all the non-faulty agents. We refer to this fault-tolerance goal as $f$-resilience where $f$ is the maximum number of Byzantine faulty agents in a system of $n$ agents, with $f &lt; n$. Most prior work on fault-tolerance in P2P distributed optimization only consider approximate fault-tolerance wherein, unlike $f$-resilience, all the non-faulty agents' compute a minimum point of a non-uniformly weighted aggregate of their cost functions. We propose a fault-tolerance mechanism that confers provable $f$-resilience to the P2P distributed gradient-descent method, provided the non-faulty agents satisfy the necessary condition of $2f$-redundancy, defined later in the paper. Moreover, compared to prior work, our algorithm is applicable to a larger class of high-dimensional convex distributed optimization problems.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-28T23:04:30Z</published>
+    <arxiv:comment>34 pages, 1 figure. Closely related prior work: arXiv:2009.14763</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Nirupam Gupta</name>
+    </author>
+    <author>
+      <name>Nitin H. Vaidya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.09663v5</id>
+    <title>VBFT: Veloce Byzantine Fault Tolerant Consensus for Blockchains</title>
+    <updated>2024-01-29T01:51:45Z</updated>
+    <link href="https://arxiv.org/abs/2310.09663v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.09663v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Low latency is one of the most desirable features of partially synchronous Byzantine consensus protocols. Existing low-latency protocols have achieved consensus with just two communication steps by reducing the maximum number of faults the protocol can tolerate (from $f = \frac{n-1}{3}$ to $f = \frac{n+1}{5}$), \textcolor{black}{by relaxing protocol safety guarantees}, or by using trusted hardware like Trusted Execution Environment. Furthermore, these two-step protocols don't support rotating leaders and low-cost view change (leader replacement), which are important features of many blockchain use cases. In this paper, we propose a protocol called VBFT which achieves consensus in just two communication steps without sacrificing desirable features. In particular, VBFT tolerates $f = \frac{n-1}{3}$ faults (which is the best possible), guarantees strong safety for honest leaders, and requires no trusted hardware. Moreover, VBFT supports leader rotation and low-cost view change, thereby improving prior art on multiple axes.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-14T20:34:11Z</published>
+    <arxiv:comment>arXiv admin note: substantial text overlap with arXiv:2109.14604</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Mohammad M. Jalalzai</name>
+    </author>
+    <author>
+      <name>Chen Feng</name>
+    </author>
+    <author>
+      <name>Victoria Lemieux</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0812.0736v1</id>
+    <title>Fully distributed and fault tolerant task management based on diffusions</title>
+    <updated>2008-12-03T14:58:19Z</updated>
+    <link href="https://arxiv.org/abs/0812.0736v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0812.0736v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The task management is a critical component for the computational grids. The aim is to assign tasks on nodes according to a global scheduling policy and a view of local resources of nodes. A peer-to-peer approach for the task management involves a better scalability for the grid and a higher fault tolerance. But some mechanisms have to be proposed to avoid the computation of replicated tasks that can reduce the efficiency and increase the load of nodes. In the same way, these mechanisms have to limit the number of exchanged messages to avoid the overload of the network.
+  In a previous paper, we have proposed two methods for the task management called active and passive. These methods are based on a random walk: they are fully distributed and fault tolerant. Each node owns a local tasks states set updated thanks to a random walk and each node is in charge of the local assignment. Here, we propose three methods to improve the efficiency of the active method. These new methods are based on a circulating word. The nodes local tasks states sets are updated thanks to periodical diffusions along trees built from the circulating word. Particularly, we show that these methods increase the efficiency of the active method: they produce less replicated tasks. These three methods are also fully distributed and fault tolerant. On the other way, the circulating word can be exploited for other applications like the resources management or the nodes synchronization.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-12-03T14:58:19Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Alain Bui</name>
+    </author>
+    <author>
+      <name>Olivier Flauzac</name>
+    </author>
+    <author>
+      <name>Cyril Rabat</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.08348v1</id>
+    <title>Self-Stabilization and Byzantine Tolerance for Maximal Independent Set</title>
+    <updated>2021-11-16T10:46:06Z</updated>
+    <link href="https://arxiv.org/abs/2111.08348v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.08348v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analyze the impact of transient and Byzantine faults on the construction of a maximal independent set in a general network. We adapt the self-stabilizing algorithm presented by Turau \cite{turau2007linear} for computing such a vertex set. Our algorithm is self-stabilizing and also works under the more difficult context of arbitrary Byzantine faults.
+  Byzantine nodes can prevent nodes close to them from taking part in the independent set for an arbitrarily long time. We give boundaries to their impact by focusing on the set of all nodes excluding nodes at distance 1 or less of Byzantine nodes, and excluding some of the nodes at distance 2. As far as we know, we present the first algorithm tolerating both transient and Byzantine faults under the fair distributed daemon. We prove that this algorithm converges in $ \mathcal O(Δn)$ rounds w.h.p., where $n$ and $Δ$ are the size and the maximum degree of the network, resp. Additionally, we present a modified version of this algorithm for anonymous systems under the adversarial distributed daemon that converges in
+  $ \mathcal O(n^{2})$ expected number of steps.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-16T10:46:06Z</published>
+    <arxiv:comment>This article is long version of Self-Stabilization and Byzantine Tolerance for Maximal Independant Set in 23rd International Symposium on Stabilization, Safety, and Security of Distributed Systems</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Johanne Cohen</name>
+    </author>
+    <author>
+      <name>Laurence Pilard</name>
+    </author>
+    <author>
+      <name>Jonas Sénizergues</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.03017v1</id>
+    <title>Fault-tolerant Consensus in Anonymous Dynamic Network</title>
+    <updated>2024-05-05T17:58:18Z</updated>
+    <link href="https://arxiv.org/abs/2405.03017v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.03017v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies the feasibility of reaching consensus in an anonymous dynamic network. In our model, $n$ anonymous nodes proceed in synchronous rounds. We adopt a hybrid fault model in which up to $f$ nodes may suffer crash or Byzantine faults, and the dynamic message adversary chooses a communication graph for each round.
+  We introduce a stability property of the dynamic network -- $(T,D)$-dynaDegree for $T \geq 1$ and $n-1 \geq D \geq 1$ -- which requires that for every $T$ consecutive rounds, any fault-free node must have incoming directed links from at least $D$ distinct neighbors. These links might occur in different rounds during a $T$-round interval. $(1,n-1)$-dynaDegree means that the graph is a complete graph in every round. $(1,1)$-dynaDegree means that each node has at least one incoming neighbor in every round, but the set of incoming neighbor(s) at each node may change arbitrarily between rounds.
+  We show that exact consensus is impossible even with $(1,n-2)$-dynaDegree. For an arbitrary $T$, we show that for crash-tolerant approximate consensus, $(T,\lfloor n/2 \rfloor)$-dynaDegree and $n &gt; 2f$ are together necessary and sufficient, whereas for Byzantine approximate consensus, $(T,\lfloor (n+3f)/2 \rfloor)$-dynaDegree and $n &gt; 5f$ are together necessary and sufficient.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-05T17:58:18Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Qinzi Zhang</name>
+    </author>
+    <author>
+      <name>Lewis Tseng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.02572v2</id>
+    <title>Byzantine Fault Tolerance in Distributed Machine Learning : a Survey</title>
+    <updated>2022-12-04T21:12:31Z</updated>
+    <link href="https://arxiv.org/abs/2205.02572v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.02572v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Byzantine Fault Tolerance (BFT) is one of the most challenging problems in Distributed Machine Learning (DML), defined as the resilience of a fault-tolerant system in the presence of malicious components. Byzantine failures are still difficult to deal with due to their unrestricted nature, which results in the possibility of generating arbitrary data. Significant research efforts are constantly being made to implement BFT in DML. Some recent studies have considered various BFT approaches in DML. However, some aspects are limited, such as the few approaches analyzed, and there is no classification of the techniques used in the studied approaches. In this paper, we present a survey of recent work surrounding BFT in DML, mainly in first-order optimization methods, especially Stochastic Gradient Descent(SGD). We highlight key techniques as well as fundamental approaches. We provide an illustrative description of the techniques used in BFT in DML, with a proposed classification of BFT approaches in the context of their fundamental techniques. This classification is established on specific criteria such as communication process, optimization method, and topology setting, which characterize future work methods addressing open challenge</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-05T11:12:45Z</published>
+    <arxiv:comment>59 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Djamila Bouhata</name>
+    </author>
+    <author>
+      <name>Hamouma Moumen</name>
+    </author>
+    <author>
+      <name>Jocelyn Ahmed Mazari</name>
+    </author>
+    <author>
+      <name>Ahcène Bounceur</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.01981v2</id>
+    <title>Evaluating Fault Tolerance and Scalability in Distributed File Systems: A Case Study of GFS, HDFS, and MinIO</title>
+    <updated>2025-02-28T20:52:39Z</updated>
+    <link href="https://arxiv.org/abs/2502.01981v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.01981v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed File Systems (DFS) are essential for managing vast datasets across multiple servers, offering benefits in scalability, fault tolerance, and data accessibility. This paper presents a comprehensive evaluation of three prominent DFSs - Google File System (GFS), Hadoop Distributed File System (HDFS), and MinIO - focusing on their fault tolerance mechanisms and scalability under varying data loads and client demands. Through detailed analysis, how these systems handle data redundancy, server failures, and client access protocols, ensuring reliability in dynamic, large-scale environments is assessed. In addition, the impact of system design on performance, particularly in distributed cloud and computing architectures is assessed. By comparing the strengths and limitations of each DFS, the paper provides practical insights for selecting the most appropriate system for different enterprise needs, from high availability storage to big data analytics.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-04T03:52:45Z</published>
+    <arxiv:comment>9 pages, 3 figures, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Shubham Malhotra</name>
+    </author>
+    <author>
+      <name>Fnu Yashu</name>
+    </author>
+    <author>
+      <name>Muhammad Saqib</name>
+    </author>
+    <author>
+      <name>Dipkumar Mehta</name>
+    </author>
+    <author>
+      <name>Jagdish Jangid</name>
+    </author>
+    <author>
+      <name>Sachin Dixit</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.00596v2</id>
+    <title>Fault Tolerant Adaptive Parallel and Distributed Simulation through Functional Replication</title>
+    <updated>2019-03-26T08:56:49Z</updated>
+    <link href="https://arxiv.org/abs/1810.00596v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.00596v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents FT-GAIA, a software-based fault-tolerant parallel and distributed simulation middleware. FT-GAIA has being designed to reliably handle Parallel And Distributed Simulation (PADS) models, which are needed to properly simulate and analyze complex systems arising in any kind of scientific or engineering field. PADS takes advantage of multiple execution units run in multicore processors, cluster of workstations or HPC systems. However, large computing systems, such as HPC systems that include hundreds of thousands of computing nodes, have to handle frequent failures of some components. To cope with this issue, FT-GAIA transparently replicates simulation entities and distributes them on multiple execution nodes. This allows the simulation to tolerate crash-failures of computing nodes. Moreover, FT-GAIA offers some protection against Byzantine failures, since interaction messages among the simulated entities are replicated as well, so that the receiving entity can identify and discard corrupted messages. Results from an analytical model and from an experimental evaluation show that FT-GAIA provides a high degree of fault tolerance, at the cost of a moderate increase in the computational load of the execution units.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-01T09:51:46Z</published>
+    <arxiv:comment>arXiv admin note: substantial text overlap with arXiv:1606.07310</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>Simulation Modelling Practice and Theory, Elsevier, vol. 93 (May 2019)</arxiv:journal_ref>
+    <author>
+      <name>Gabriele D'Angelo</name>
+    </author>
+    <author>
+      <name>Stefano Ferretti</name>
+    </author>
+    <author>
+      <name>Moreno Marzolla</name>
+    </author>
+    <arxiv:doi>10.1016/j.simpat.2018.09.012</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.simpat.2018.09.012" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.07688v1</id>
+    <title>FailBench: Evaluating Fault Tolerance Across Distributed Training Architectures</title>
+    <updated>2026-10-06T03:24:48Z</updated>
+    <link href="https://arxiv.org/abs/2610.07688v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.07688v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed deep learning relies on data, pipeline, tensor, and hybrid parallelism, yet fault-tolerance mechanisms are typically evaluated only on the architecture for which they were designed. This leaves practitioners with little guidance when choosing mechanisms across architectures. FailBench provides a unified evaluation harness covering seven distributed training architectures, eight crash-fault-tolerance mechanisms and a no-FT baseline, and single, concurrent, and cascading fail-stop failures. We evaluate 142 (architecture, mechanism, trace) combinations on an 8xV100 cluster, with per-rank checkpoint states ranging from 205 MB to 2.7 GB. Three findings emerge. First, no mechanism is universally best: on A2, disk checkpointing has the lowest steady-state overhead (0.5%), in-memory replication restores fastest (~17 ms), and just-in-time checkpointing avoids periodic steady-state checkpoint cost but incurs ~0.9 s upon failure. When process-group re-formation takes seconds, mechanisms differ more in runtime overhead than restore speed. Second, gossip training increases sample throughput by 17.9% after losing a worker, yet shows no detectable improvement in loss progress over a matched no-fault baseline. Third, mechanism cost depends strongly on architecture: in-memory replication overhead ranges from 3.7% to 176%. We translate these findings into a decision framework for selecting fault-tolerance mechanisms and release FailBench as an open artifact.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-06T03:24:48Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Khaled Aljbab</name>
+    </author>
+    <author>
+      <name>Amine Barrak</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1608.05327v2</id>
+    <title>A Short Counterexample Property for Safety and Liveness Verification of Fault-tolerant Distributed Algorithms</title>
+    <updated>2016-11-09T10:37:16Z</updated>
+    <link href="https://arxiv.org/abs/1608.05327v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1608.05327v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed algorithms have many mission-critical applications ranging from embedded systems and replicated databases to cloud computing. Due to asynchronous communication, process faults, or network failures, these algorithms are difficult to design and verify. Many algorithms achieve fault tolerance by using threshold guards that, for instance, ensure that a process waits until it has received an acknowledgment from a majority of its peers. Consequently, domain-specific languages for fault-tolerant distributed systems offer language support for threshold guards.
+  We introduce an automated method for model checking of safety and liveness of threshold-guarded distributed algorithms in systems where the number of processes and the fraction of faulty processes are parameters. Our method is based on a short counterexample property: if a distributed algorithm violates a temporal specification (in a fragment of LTL), then there is a counterexample whose length is bounded and independent of the parameters. We prove this property by (i) characterizing executions depending on the structure of the temporal formula, and (ii) using commutativity of transitions to accelerate and shorten executions. We extended the ByMC toolset (Byzantine Model Checker) with our technique, and verified liveness and safety of 10 prominent fault-tolerant distributed algorithms, most of which were out of reach for existing techniques.</summary>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-08-18T16:43:03Z</published>
+    <arxiv:comment>16 pages, 11 pages appendix</arxiv:comment>
+    <arxiv:primary_category term="cs.LO"/>
+    <author>
+      <name>Igor Konnov</name>
+    </author>
+    <author>
+      <name>Marijana Lazic</name>
+    </author>
+    <author>
+      <name>Helmut Veith</name>
+    </author>
+    <author>
+      <name>Josef Widder</name>
+    </author>
+    <arxiv:doi>10.1145/3009837.3009860</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3009837.3009860" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.08663v1</id>
+    <title>D-CAST: Distributed Consensus Switch in Wireless Trustworthy Autonomous System</title>
+    <updated>2024-05-14T14:44:05Z</updated>
+    <link href="https://arxiv.org/abs/2405.08663v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.08663v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The protocols of distributed consensus normally aim to tolerate different types of faults including crash faults and byzantine faults that occur in the distributed systems. However, the dynamic network topology and stochastic wireless channels may cause the same trustworthy system to suffer both crash fault and byzantine fault. This article proposes the concept of a distributed consensus autonomous switch mechanism in trustworthy autonomous systems (D-CAST) to reach the different fault tolerance requirements of the dynamic nodes and discusses the challenges of D-CAST while it is implemented in the wireless trustworthy system.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-14T14:44:05Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Dachao Yu</name>
+    </author>
+    <author>
+      <name>Jiayuan Ma</name>
+    </author>
+    <author>
+      <name>Hao Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.08670v1</id>
+    <title>Basilic: Resilient Optimal Consensus Protocols With Benign and Deceitful Faults</title>
+    <updated>2022-04-19T05:08:56Z</updated>
+    <link href="https://arxiv.org/abs/2204.08670v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.08670v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The problem of Byzantine consensus has been key to designing secure distributed systems. However, it is particularly difficult, mainly due to the presence of Byzantine processes that act arbitrarily and the unknown message delays in general networks.
+  Although it is well known that both safety and liveness are at risk as soon as $n/3$ Byzantine processes fail, very few works attempted to characterize precisely the faults that produce safety violations from the faults that produce termination violations.
+  In this paper, we present a new lower bound on the solvability of the consensus problem by distinguishing deceitful faults violating safety and benign faults violating termination from the more general Byzantine faults, in what we call the Byzantine-deceitful-benign fault model. We show that one cannot solve consensus if $n\leq 3t+d+2q$ with $t$ Byzantine processes, $d$ deceitful processes, and $q$ benign processes.
+  In addition, we show that this bound is tight by presenting the Basilic class of consensus protocols that solve consensus when $n &gt; 3t+d+2q$. These protocols differ in the number of processes from which they wait to receive messages before progressing. Each of these protocols is thus better suited for some applications depending on the predominance of benign or deceitful faults.
+  Finally, we study the fault tolerance of the Basilic class of consensus protocols in the context of blockchains that need to solve the weaker problem of eventual consensus. We demonstrate that Basilic solves this problem with only $n &gt; 2t+d+q$, hence demonstrating how it can strengthen blockchain security.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-19T05:08:56Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Alejandro Ranchal-Pedrosa</name>
+    </author>
+    <author>
+      <name>Vincent Gramoli</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0802.3267v1</id>
+    <title>The Forgiving Tree: A Self-Healing Distributed Data Structure</title>
+    <updated>2008-02-22T08:22:33Z</updated>
+    <link href="https://arxiv.org/abs/0802.3267v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0802.3267v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We consider the problem of self-healing in peer-to-peer networks that are under repeated attack by an omniscient adversary. We assume that the following process continues for up to n rounds where n is the total number of nodes initially in the network: the adversary deletes an arbitrary node from the network, then the network responds by quickly adding a small number of new edges.
+  We present a distributed data structure that ensures two key properties. First, the diameter of the network is never more than $O(\log Δ)$ times its original diameter, where $Δ$ is the maximum degree of the network initially. We note that for many peer-to-peer systems, $Δ$ is polylogarithmic, so the diameter increase would be a O(log log n) multiplicative factor. Second, the degree of any node never increases by more than 3 over its original degree. Our data structure is fully distributed, has O(1) latency per round and requires each node to send and receive O(1) messages per round. The data structure requires an initial setup phase that has latency equal to the diameter of the original network, and requires, with high probability, each node v to send O(log n) messages along every edge incident to v. Our approach is orthogonal and complementary to traditional topology-based approaches to defending against attack.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-02-22T08:22:33Z</published>
+    <arxiv:comment>Submitted to Principles of Distributed Computing (PODC) 2008</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>PODC '08: Proceedings of the twenty-seventh ACM symposium on Principles of distributed computing. 2008, pages 203--212</arxiv:journal_ref>
+    <author>
+      <name>Tom Hayes</name>
+    </author>
+    <author>
+      <name>Navin Rustagi</name>
+    </author>
+    <author>
+      <name>Jared Saia</name>
+    </author>
+    <author>
+      <name>Amitabh Trehan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.00191v3</id>
+    <title>Asynchronous Fault-Tolerant Language Decidability for Runtime Verification of Distributed Systems</title>
+    <updated>2025-05-31T00:07:11Z</updated>
+    <link href="https://arxiv.org/abs/2502.00191v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.00191v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Implementing correct distributed systems is an error-prone task. Runtime Verification (RV) offers a lightweight formal method to improve reliability by monitoring system executions against correctness properties. However, applying RV in distributed settings - where no process has global knowledge - poses fundamental challenges, particularly under full asynchrony and fault tolerance. This paper addresses the Distributed Runtime Verification (DRV) problem under such conditions. In our model, each process in a distributed monitor receives a fragment of the input word describing system behavior and must decide whether this word belongs to the language representing the correctness property being verified. Hence, the goal is to decide languages in a distributed fault-tolerant manner. We propose several decidability definitions, study the relations among them, and prove possibility and impossibility results. One of our main results is a characterization of the correctness properties that can be decided asynchronously. Remarkably, it applies to any language decidability definition. Intuitively, the characterization is that only properties with no real-time order constraints can be decided in asynchronous fault-tolerant settings. These results expose the expressive limits of DRV in realistic systems, as several properties of practical interest rely on reasoning about real-time order of events in executions. To overcome these limitations, we introduce a weaker model where the system under inspection is verified indirectly. Under this weaker model we define predictive decidability, a decidability definition that turn some real-time sensitive correctness properties verifiable. Our framework unifies and extends existing DRV theory and sharpens the boundary of runtime monitorability under different assumptions.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T22:17:12Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Armando Castañeda</name>
+    </author>
+    <author>
+      <name>Gilde Valeria Rodríguez</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0806.3121v1</id>
+    <title>Algorithmic Based Fault Tolerance Applied to High Performance Computing</title>
+    <updated>2008-06-19T02:06:57Z</updated>
+    <link href="https://arxiv.org/abs/0806.3121v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0806.3121v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We present a new approach to fault tolerance for High Performance Computing system. Our approach is based on a careful adaptation of the Algorithmic Based Fault Tolerance technique (Huang and Abraham, 1984) to the need of parallel distributed computation. We obtain a strongly scalable mechanism for fault tolerance. We can also detect and correct errors (bit-flip) on the fly of a computation. To assess the viability of our approach, we have developed a fault tolerant matrix-matrix multiplication subroutine and we propose some models to predict its running time. Our parallel fault-tolerant matrix-matrix multiplication scores 1.4 TFLOPS on 484 processors (cluster jacquard.nersc.gov) and returns a correct result while one process failure has happened. This represents 65% of the machine peak efficiency and less than 12% overhead with respect to the fastest failure-free implementation. We predict (and have observed) that, as we increase the processor count, the overhead of the fault tolerance drops significantly.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-06-19T02:06:57Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>George Bosilca</name>
+    </author>
+    <author>
+      <name>Remi Delmas</name>
+    </author>
+    <author>
+      <name>Jack Dongarra</name>
+    </author>
+    <author>
+      <name>Julien Langou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1611.01690v1</id>
+    <title>A Fault-tolerance Linguistic Structure for Distributed Applications</title>
+    <updated>2016-11-05T19:29:00Z</updated>
+    <link href="https://arxiv.org/abs/1611.01690v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.01690v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The structures for the expression of fault-tolerance provisions into the application software are the central topic of this dissertation. Structuring techniques provide means to control complexity, the latter being a relevant factor for the introduction of design faults. This fact and the ever increasing complexity of today's distributed software justify the need for simple, coherent, and effective structures for the expression of fault-tolerance in the application software. A first contribution of this dissertation is the definition of a base of structural attributes with which application-level fault-tolerance structures can be qualitatively assessed and compared with each other and with respect to the above mentioned need. This result is then used to provide an elaborated survey of the state-of-the-art of software fault-tolerance structures. The key contribution of this work is a novel structuring technique for the expression of the fault-tolerance design concerns in the application layer of those distributed software systems that are characterized by soft real-time requirements and with a number of processing nodes known at compile-time. The main thesis of this dissertation is that this new structuring technique is capable of exhibiting satisfactory values of the structural attributes in the domain of soft real-time, distributed and parallel applications. Following this novel approach, beside the conventional programming language addressing the functional design concerns, a special-purpose linguistic structure (the so-called "recovery language") is available to address error recovery and reconfiguration. This recovery language comes into play as soon as an error is detected by an underlying error detection layer, or when some erroneous condition is signaled by the application processes.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-05T19:29:00Z</published>
+    <arxiv:comment>Doctoral thesis, successfully defended on October 13, 2000</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Vincenzo De Florio</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.13142v1</id>
+    <title>Stabl: Blockchain Fault Tolerance</title>
+    <updated>2024-09-20T01:13:40Z</updated>
+    <link href="https://arxiv.org/abs/2409.13142v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.13142v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Blockchain promises to make online services more fault tolerant due to their inherent distributed nature. Their ability to execute arbitrary programs in different geo-distributed regions and on diverse operating systems make them an alternative of choice to our dependence on unique software whose recent failure affected 8.5 millions of machines. As of today, it remains, however, unclear whether blockchains can truly tolerate failures.
+  In this paper, we assess the fault tolerance of blockchain. To this end, we inject failures in controlled deployments of five modern blockchain systems, namely Algorand, Aptos, Avalanche, Redbelly and Solana. We introduce a novel sensitivity metric, interesting in its own right, as the difference between the integrals of two cumulative distribution functions, one obtained in a baseline environment and one obtained in an adversarial environment. Our results indicate that (i) all blockchains except Redbelly are highly impacted by the failure of a small part of their network, (ii) Avalanche and Redbelly benefit from the redundant information needed for Byzantine fault tolerance while others are hampered by it, and more dramatically (iii) Avalanche and Solana cannot recover from localised transient failures.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-20T01:13:40Z</published>
+    <arxiv:comment>16 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Vincent Gramoli</name>
+    </author>
+    <author>
+      <name>Rachid Guerraoui</name>
+    </author>
+    <author>
+      <name>Andrei Lebedev</name>
+    </author>
+    <author>
+      <name>Gauthier Voron</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.08545v2</id>
+    <title>A Survey on Fault-tolerance in Distributed Optimization and Machine Learning</title>
+    <updated>2021-06-27T03:40:09Z</updated>
+    <link href="https://arxiv.org/abs/2106.08545v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.08545v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The robustness of distributed optimization is an emerging field of study, motivated by various applications of distributed optimization including distributed machine learning, distributed sensing, and swarm robotics. With the rapid expansion of the scale of distributed systems, resilient distributed algorithms for optimization are needed, in order to mitigate system failures, communication issues, or even malicious attacks. This survey investigates the current state of fault-tolerance research in distributed optimization, and aims to provide an overview of the existing studies on both fault-tolerant distributed optimization theories and applicable algorithms.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-16T04:12:01Z</published>
+    <arxiv:comment>35 pages, 1 figure, and 2 tables; Fixed a missing citation</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Shuo Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.06894v1</id>
+    <title>MATCH: An MPI Fault Tolerance Benchmark Suite</title>
+    <updated>2021-02-13T10:26:18Z</updated>
+    <link href="https://arxiv.org/abs/2102.06894v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.06894v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>MPI has been ubiquitously deployed in flagship HPC systems aiming to accelerate distributed scientific applications running on tens of hundreds of processes and compute nodes. Maintaining the correctness and integrity of MPI application execution is critical, especially for safety-critical scientific applications. Therefore, a collection of effective MPI fault tolerance techniques have been proposed to enable MPI application execution to efficiently resume from system failures. However, there is no structured way to study and compare different MPI fault tolerance designs, so to guide the selection and development of efficient MPI fault tolerance techniques for distinct scenarios. To solve this problem, we design, develop, and evaluate a benchmark suite called MATCH to characterize, research, and comprehensively compare different combinations and configurations of MPI fault tolerance designs. Our investigation derives useful findings: (1) Reinit recovery in general performs better than ULFM recovery; (2) Reinit recovery is independent of the scaling size and the input problem size, whereas ULFM recovery is not; (3) Using Reinit recovery with FTI checkpointing is a highly efficient fault tolerance design. MATCH code is available at https://github.com/kakulo/MPI- FT- Bench.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-13T10:26:18Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>IEEE International Symposium on Workload Characterization (IISWC 2020)</arxiv:journal_ref>
+    <author>
+      <name>Luanzheng Guo</name>
+    </author>
+    <author>
+      <name>Giorgis Georgakoudis</name>
+    </author>
+    <author>
+      <name>Konstantinos Parasyris</name>
+    </author>
+    <author>
+      <name>Ignacio Laguna</name>
+    </author>
+    <author>
+      <name>Dong Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2101.03715v1</id>
+    <title>Strengthened Fault Tolerance in Byzantine Fault Tolerant Replication</title>
+    <updated>2021-01-11T05:55:44Z</updated>
+    <link href="https://arxiv.org/abs/2101.03715v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.03715v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Byzantine fault tolerant (BFT) state machine replication (SMR) is an important building block for constructing permissioned blockchain systems. In contrast to Nakamoto Consensus where any block obtains higher assurance as buried deeper in the blockchain, in BFT SMR, any committed block is secure has a fixed resilience threshold. In this paper, we investigate strengthened fault tolerance (SFT) in BFT SMR under partial synchrony, which provides gradually increased resilience guarantees (like Nakamoto Consensus) during an optimistic period when the network is synchronous and the number of Byzantine faults is small. Moreover, the committed blocks can tolerate more than one-third (up to two-thirds) corruptions even after the optimistic period. Compared to the prior best solution Flexible BFT which requires quadratic message complexity, our solution maintains the linear message complexity of state-of-the-art BFT SMR protocols and requires only marginal bookkeeping overhead. We implement our solution over the open-source Diem project, and give experimental results that demonstrate its efficiency under real-world scenarios.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-11T05:55:44Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Zhuolun Xiang</name>
+    </author>
+    <author>
+      <name>Dahlia Malkhi</name>
+    </author>
+    <author>
+      <name>Kartik Nayak</name>
+    </author>
+    <author>
+      <name>Ling Ren</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.16109v1</id>
+    <title>The Honest Quorum Problem: Epistemic Byzantine Fault Tolerance for Agentic Infrastructure</title>
+    <updated>2026-07-17T16:43:00Z</updated>
+    <link href="https://arxiv.org/abs/2607.16109v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.16109v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>State machine replication (SMR) and Byzantine fault-tolerant (BFT) consensus guarantee agreement despite a bounded number of arbitrary, colluding faulty participants. However, these guarantees rely on participants outside this set correctly executing the protocol's transition semantics. Agentic validators expose a weaker boundary: an authenticated, responsive, non-equivocating, and protocol-compliant reasoning participant may still endorse a semantically invalid transition due to reasoning errors.
+  We call this failure mode an epistemic fault, and the collective phenomenon the Honest Quorum Problem (where "honest" means protocol-compliant, not semantically correct). Such a quorum can satisfy ordinary checks while forming a certificate for an invalid transition. Thus, agreement alone does not guarantee semantic validity or execution safety. Furthermore, because agentic validators often share model weights, training distributions, prompts, or toolchains, they are highly susceptible to correlated epistemic faults.
+  We define Epistemic Byzantine Fault Tolerance (EBFT), a fault-tolerance model for agentic infrastructure and post-deterministic distributed systems. EBFT augments the conventional Byzantine fault bound with two separate, confidence-indexed quantities: $e_δ$ bounds coherent invalid endorsements outside the Byzantine set, and $u_ε$ bounds unusable validator support that degrades liveness. These quantities characterize semantic safety risk and liveness degradation independently. We derive quorum-threshold conditions for semantic validity, consensus agreement, liveness, and feasible threshold selection, and outline a calibration methodology for estimating these budgets. We show that adding nominally distinct agents improves fault tolerance only when it measurably reduces the upper-tail concentration of invalid endorsements or unusable support.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-17T16:43:00Z</published>
+    <arxiv:comment>26 pages, 2 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jun He</name>
+    </author>
+    <author>
+      <name>Deying Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1605.00928v4</id>
+    <title>Fault Tolerance for Stream Processing Engines</title>
+    <updated>2026-10-19T19:09:32Z</updated>
+    <link href="https://arxiv.org/abs/1605.00928v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1605.00928v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed Stream Processing Engines (DSPEs) target applications related to continuous computation, online machine learning and real-time query processing. DSPEs operate on high volume of data by applying lightweight operations on real-time and continuous streams. Such systems require clusters of hundreds of machines for their deployment. Streaming applications come with various requirements, i.e., low-latency, high throughput, scalability and high availability. In this survey, we study the fault tolerance problem for DSPEs. We discuss fault tolerance techniques that are used in stream processing engines that were state of the art at the time of writing (2016), namely S4, Storm, Flink, Spark Streaming, Samza and MillWheel. Further, we give insight on fault tolerance approaches that we categorize as active replication, passive replication and upstream backup. Finally, we discuss implications of the fault tolerance techniques for different streaming application requirements. This revised version corrects errors in the original 2016 manuscript, summarizes later developments in Flink and Spark, discusses durable logs and archival storage for replay, and points to more recent surveys.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-05-03T14:30:05Z</published>
+    <arxiv:comment>Revised version: corrects errors in the background, system descriptions and analysis; summarizes later developments in Flink and Spark; adds a discussion of durable logs and archival storage; redrawn</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Muhammad Anis Uddin Nasir</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.16267v1</id>
+    <title>Two-Fold Byzantine Fault Tolerance Algorithm: Byzantine Consensus in Blockchain</title>
+    <updated>2025-04-22T21:02:08Z</updated>
+    <link href="https://arxiv.org/abs/2504.16267v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.16267v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Blockchain technology offers a decentralized and secure method for storing and authenticating data, rendering it well-suited for various applications such as digital currencies, supply chain management, and voting systems. However, the decentralized nature of blockchain also exposes it to vulnerabilities, particularly Byzantine faults, which arise when nodes in the network behave maliciously or encounter unexpected failures. Such incidents can result in inconsistencies within the blockchain and, in extreme scenarios, lead to a breakdown in consensus. Byzantine fault-tolerant consensus algorithms are crafted to tackle this challenge by ensuring that network nodes can agree on the blockchain's state even in the presence of faulty or malicious nodes. To bolster the system's resilience against these faults, it is imperative to detect them within the system. However, our examination of existing literature reveals a prevalent assumption: solutions typically operate under constraints regarding the number of faulty nodes. Such constraints confine the proposed solutions to ideal environments, limiting their practical applicability. In response, we propose a novel approach inspired by social paradigms, employing a trusted and fully monitored communication sub-process to detect Byzantine nodes. Upon detection, these nodes can be either disregarded in the consensus-building process, subjected to penalties, or undergo modifications as per the system's policy. Finally, we statistically demonstrate that our approach achieves a detection probability that exceeds 95\% for Byzantine nodes. In essence, our methodology ensures that if Byzantine nodes exhibit malicious behavior, healthy nodes can identify them with a confidence level of 95\%.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-22T21:02:08Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Mohammad R. Shakournia</name>
+    </author>
+    <author>
+      <name>Pooya Jamshidi</name>
+    </author>
+    <author>
+      <name>Hamid Reza Faragardi</name>
+    </author>
+    <author>
+      <name>Nasser Yazdani</name>
+    </author>
+    <arxiv:doi>10.2139/ssrn.4687771</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.2139/ssrn.4687771" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.14763v1</id>
+    <title>Byzantine Fault-Tolerance in Decentralized Optimization under Minimal Redundancy</title>
+    <updated>2020-09-30T16:02:15Z</updated>
+    <link href="https://arxiv.org/abs/2009.14763v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.14763v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper considers the problem of Byzantine fault-tolerance in multi-agent decentralized optimization. In this problem, each agent has a local cost function. The goal of a decentralized optimization algorithm is to allow the agents to cooperatively compute a common minimum point of their aggregate cost function. We consider the case when a certain number of agents may be Byzantine faulty. Such faulty agents may not follow a prescribed algorithm, and they may share arbitrary or incorrect information with other non-faulty agents. Presence of such Byzantine agents renders a typical decentralized optimization algorithm ineffective. We propose a decentralized optimization algorithm with provable exact fault-tolerance against a bounded number of Byzantine agents, provided the non-faulty agents have a minimal redundancy.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-30T16:02:15Z</published>
+    <arxiv:comment>An extension of our prior work on fault-tolerant distributed optimization, for the server-based system architecture (https://dl.acm.org/doi/10.1145/3382734.3405748), to the more general peer-to-peer system architecture</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Nirupam Gupta</name>
+    </author>
+    <author>
+      <name>Thinh T. Doan</name>
+    </author>
+    <author>
+      <name>Nitin H. Vaidya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.11337v1</id>
+    <title>Byzantine Fault Tolerant Causal Ordering</title>
+    <updated>2021-12-21T16:27:28Z</updated>
+    <link href="https://arxiv.org/abs/2112.11337v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.11337v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Causal ordering in an asynchronous system has many applications in distributed computing, including in replicated databases and real-time collaborative software. Previous work in the area focused on ordering point-to-point messages in a fault-free setting, and on ordering broadcasts under various fault models. To the best of our knowledge, Byzantine fault-tolerant causal ordering has not been attempted for point-to-point communication in an asynchronous setting. In this paper, we first show that existing algorithms for causal ordering of point-to-point communication fail under Byzantine faults. We then prove that it is impossible to causally order messages under point-to-point communication in an asynchronous system with one or more Byzantine failures. We then present two algorithms that can causally order messages under Byzantine failures, where the network provides an upper bound on the message transmission time. The proofs of correctness for these algorithms show that it is possible to achieve causal ordering for point-to-point communication under a stronger asynchrony model where the network provides an upper bound on message transmission time. We also give extensions of our two algorithms for Byzantine fault-tolerant causal ordering of multicasts.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-21T16:27:28Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>IEEE Transactions on Parallel and Distributed Systems, vol. 35, no. 5, pp. 814-828, May 2024</arxiv:journal_ref>
+    <author>
+      <name>Anshuman Misra</name>
+    </author>
+    <author>
+      <name>Ajay Kshemkalyani</name>
+    </author>
+    <arxiv:doi>10.1109/TPDS.2024.3368280</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TPDS.2024.3368280" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.12308v1</id>
+    <title>Jup2Kub: algorithms and a system to translate a Jupyter Notebook pipeline to a fault tolerant distributed Kubernetes deployment</title>
+    <updated>2023-11-21T02:54:06Z</updated>
+    <link href="https://arxiv.org/abs/2311.12308v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.12308v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scientific workflows facilitate computational, data manipulation, and sometimes visualization steps for scientific data analysis. They are vital for reproducing and validating experiments, usually involving computational steps in scientific simulations and data analysis. These workflows are often developed by domain scientists using Jupyter notebooks, which are convenient yet face limitations: they struggle to scale with larger data sets, lack failure tolerance, and depend heavily on the stability of underlying tools and packages. To address these issues, Jup2Kup has been developed. This software system translates workflows from Jupyter notebooks into a distributed, high-performance Kubernetes environment, enhancing fault tolerance. It also manages software dependencies to maintain operational stability amidst changes in tools and packages.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-21T02:54:06Z</published>
+    <arxiv:comment>for associated software, see https://github.com/shirou10086/Scientificworkflow</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Jinli Duan</name>
+    </author>
+    <author>
+      <name>Shasha Dennis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1903.08752v2</id>
+    <title>Byzantine Fault Tolerant Distributed Linear Regression</title>
+    <updated>2019-04-04T15:05:46Z</updated>
+    <link href="https://arxiv.org/abs/1903.08752v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1903.08752v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper considers the problem of Byzantine fault tolerance in distributed linear regression in a multi-agent system. However, the proposed algorithms are given for a more general class of distributed optimization problems, of which distributed linear regression is a special case. The system comprises of a server and multiple agents, where each agent is holding a certain number of data points and responses that satisfy a linear relationship (could be noisy). The objective of the server is to determine this relationship, given that some of the agents in the system (up to a known number) are Byzantine faulty (aka. actively adversarial). We show that the server can achieve this objective, in a deterministic manner, by robustifying the original distributed gradient descent method using norm based filters, namely 'norm filtering' and 'norm-cap filtering', incurring an additional log-linear computation cost in each iteration. The proposed algorithms improve upon the existing methods on three levels: i) no assumptions are required on the probability distribution of data points, ii) system can be partially asynchronous, and iii) the computational overhead (in order to handle Byzantine faulty agents) is log-linear in number of agents and linear in dimension of data points. The proposed algorithms differ from each other in the assumptions made for their correctness, and the gradient filter they use.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-03-20T21:37:42Z</published>
+    <arxiv:comment>Manuscript revised by adding; a new improved filtering technique, and convergence analysis with noise</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Nirupam Gupta</name>
+    </author>
+    <author>
+      <name>Nitin H. Vaidya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1403.3455v2</id>
+    <title>Asynchronous Convex Consensus in the Presence of Crash Faults</title>
+    <updated>2015-08-31T17:27:44Z</updated>
+    <link href="https://arxiv.org/abs/1403.3455v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1403.3455v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper defines a new consensus problem, convex consensus. Similar to vector consensus [13, 20, 19], the input at each process is a d-dimensional vector of reals (or, equivalently, a point in the d-dimensional Euclidean space). However, for convex consensus, the output at each process is a convex polytope contained within the convex hull of the inputs at the fault-free processes. We explore the convex consensus problem under crash faults with incorrect inputs, and present an asynchronous approximate convex consensus algorithm with optimal fault tolerance that reaches consensus on an optimal output polytope. Convex consensus can be used to solve other related problems. For instance, a solution for convex consensus trivially yields a solution for vector consensus. More importantly, convex consensus can potentially be used to solve other more interesting problems, such as convex function optimization [5, 4].</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-03-13T23:01:39Z</published>
+    <arxiv:comment>A version of this work is published in PODC 2014</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Lewis Tseng</name>
+    </author>
+    <author>
+      <name>Nitin Vaidya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0902.2501v1</id>
+    <title>The Forgiving Graph: A distributed data structure for low stretch under adversarial attack</title>
+    <updated>2009-02-14T22:35:35Z</updated>
+    <link href="https://arxiv.org/abs/0902.2501v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0902.2501v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We consider the problem of self-healing in peer-to-peer networks that are under repeated attack by an omniscient adversary. We assume that, over a sequence of rounds, an adversary either inserts a node with arbitrary connections or deletes an arbitrary node from the network. The network responds to each such change by quick "repairs," which consist of adding or deleting a small number of edges.
+  These repairs essentially preserve closeness of nodes after adversarial deletions, without increasing node degrees by too much, in the following sense. At any point in the algorithm, nodes $v$ and $w$ whose distance would have been $\ell$ in the graph formed by considering only the adversarial insertions (not the adversarial deletions), will be at distance at most $\ell \log n$ in the actual graph, where $n$ is the total number of vertices seen so far. Similarly, at any point, a node $v$ whose degree would have been $d$ in the graph with adversarial insertions only, will have degree at most 3d in the actual graph. Our algorithm is completely distributed and has low latency and bandwidth requirements.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-02-14T22:35:35Z</published>
+    <arxiv:comment>Submitted to Principles of Distributed Computing (PODC) 2009</arxiv:comment>
+    <arxiv:primary_category term="cs.DS"/>
+    <arxiv:journal_ref>Distributed Computing, 2012, Volume 25, Number 4, Pages 261-278</arxiv:journal_ref>
+    <author>
+      <name>Tom Hayes</name>
+    </author>
+    <author>
+      <name>Jared Saia</name>
+    </author>
+    <author>
+      <name>Amitabh Trehan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.06170v1</id>
+    <title>Chiron: Optimizing Fault Tolerance in QoS-aware Distributed Stream Processing Jobs</title>
+    <updated>2021-02-11T18:20:44Z</updated>
+    <link href="https://arxiv.org/abs/2102.06170v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.06170v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fault tolerance is a property which needs deeper consideration when dealing with streaming jobs requiring high levels of availability and low-latency processing even in case of failures where Quality-of-Service constraints must be adhered to. Typically, systems achieve fault tolerance and the ability to recover automatically from partial failures by implementing Checkpoint and Rollback Recovery. However, this is an expensive operation which impacts negatively on the overall performance of the system and manually optimizing fault tolerance for specific jobs is a difficult and time consuming task.
+  In this paper we introduce Chiron, an approach for automatically optimizing the frequency with which checkpoints are performed in streaming jobs. For any chosen job, parallel profiling runs are performed, each containing a variant of the configurations, with the resulting metrics used to model the impact of checkpoint-based fault tolerance on performance and availability. Understanding these relationships is key to minimizing performance objectives and meeting strict Quality-of-Service constraints. We implemented Chiron prototypically together with Apache Flink and demonstrate its usefulness experimentally.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-11T18:20:44Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Morgan Geldenhuys</name>
+    </author>
+    <author>
+      <name>Lauritz Thamsen</name>
+    </author>
+    <author>
+      <name>Odej Kao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2101.09337v5</id>
+    <title>Approximate Byzantine Fault-Tolerance in Distributed Optimization</title>
+    <updated>2024-05-21T04:29:16Z</updated>
+    <link href="https://arxiv.org/abs/2101.09337v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.09337v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper considers the problem of Byzantine fault-tolerance in distributed multi-agent optimization. In this problem, each agent has a local cost function, and in the fault-free case, the goal is to design a distributed algorithm that allows all the agents to find a minimum point of all the agents' aggregate cost function. We consider a scenario where some agents might be Byzantine faulty that renders the original goal of computing a minimum point of all the agents' aggregate cost vacuous. A more reasonable objective for an algorithm in this scenario is to allow all the non-faulty agents to compute the minimum point of only the non-faulty agents' aggregate cost. Prior work shows that if there are up to $f$ (out of $n$) Byzantine agents then a minimum point of the non-faulty agents' aggregate cost can be computed exactly if and only if the non-faulty agents' costs satisfy a certain redundancy property called $2f$-redundancy. However, $2f$-redundancy is an ideal property that can be satisfied only in systems free from noise or uncertainties, which can make the goal of exact fault-tolerance unachievable in some applications. Thus, we introduce the notion of $(f,ε)$-resilience, a generalization of exact fault-tolerance wherein the objective is to find an approximate minimum point of the non-faulty aggregate cost, with $ε$ accuracy. This approximate fault-tolerance can be achieved under a weaker condition that is easier to satisfy in practice, compared to $2f$-redundancy. We obtain necessary and sufficient conditions for achieving $(f,ε)$-resilience characterizing the correlation between relaxation in redundancy and approximation in resilience. In case when the agents' cost functions are differentiable, we obtain conditions for $(f,ε)$-resilience of the distributed gradient-descent method when equipped with robust gradient aggregation.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-22T21:14:25Z</published>
+    <arxiv:comment>43 pages, 5 figures, and 1 table. The report is an important extension to prior work https://dl.acm.org/doi/abs/10.1145/3382734.3405748, and arXiv:2003.09675; Added an alternative result with a better analysis</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Shuo Liu</name>
+    </author>
+    <author>
+      <name>Nirupam Gupta</name>
+    </author>
+    <author>
+      <name>Nitin H. Vaidya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1004.1324v1</id>
+    <title>Distributed Fault-Tolerant Avionic Systems - A Real-Time Perspective</title>
+    <updated>2010-04-08T13:03:11Z</updated>
+    <link href="https://arxiv.org/abs/1004.1324v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1004.1324v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper examines the problem of introducing advanced forms of fault-tolerance via reconfiguration into safety-critical avionic systems. This is required to enable increased availability after fault occurrence in distributed integrated avionic systems(compared to static federated systems). The approach taken is to identify a migration path from current architectures to those that incorporate re-configuration to a lesser or greater degree. Other challenges identified include change of the development process; incremental and flexible timing and safety analyses; configurable kernels applicable for safety-critical systems.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-04-08T13:03:11Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>Proceedings of IEEE Aerospace, IEEE Computer Society Press, Aspen, U.S.A. (pp. 8.104.1 - 8.104.18)(1998)</arxiv:journal_ref>
+    <author>
+      <name>Michael Burke</name>
+    </author>
+    <author>
+      <name>Neil Audsley</name>
+    </author>
+    <arxiv:doi>10.1109/AERO.1998.682155</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/AERO.1998.682155" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1709.03316v1</id>
+    <title>What does fault tolerant Deep Learning need from MPI?</title>
+    <updated>2017-09-11T10:08:24Z</updated>
+    <link href="https://arxiv.org/abs/1709.03316v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1709.03316v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep Learning (DL) algorithms have become the de facto Machine Learning (ML) algorithm for large scale data analysis. DL algorithms are computationally expensive - even distributed DL implementations which use MPI require days of training (model learning) time on commonly studied datasets. Long running DL applications become susceptible to faults - requiring development of a fault tolerant system infrastructure, in addition to fault tolerant DL algorithms. This raises an important question: What is needed from MPI for de- signing fault tolerant DL implementations? In this paper, we address this problem for permanent faults. We motivate the need for a fault tolerant MPI specification by an in-depth consideration of recent innovations in DL algorithms and their properties, which drive the need for specific fault tolerance features. We present an in-depth discussion on the suitability of different parallelism types (model, data and hybrid); a need (or lack thereof) for check-pointing of any critical data structures; and most importantly, consideration for several fault tolerance proposals (user-level fault mitigation (ULFM), Reinit) in MPI and their applicability to fault tolerant DL implementations. We leverage a distributed memory implementation of Caffe, currently available under the Machine Learning Toolkit for Extreme Scale (MaTEx). We implement our approaches by ex- tending MaTEx-Caffe for using ULFM-based implementation. Our evaluation using the ImageNet dataset and AlexNet, and GoogLeNet neural network topologies demonstrates the effectiveness of the proposed fault tolerant DL implementation using OpenMPI based ULFM.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-09-11T10:08:24Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Vinay Amatya</name>
+    </author>
+    <author>
+      <name>Abhinav Vishnu</name>
+    </author>
+    <author>
+      <name>Charles Siegel</name>
+    </author>
+    <author>
+      <name>Jeff Daily</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.05814v2</id>
+    <title>Hoplite: Efficient and Fault-Tolerant Collective Communication for Task-Based Distributed Systems</title>
+    <updated>2021-09-28T04:49:58Z</updated>
+    <link href="https://arxiv.org/abs/2002.05814v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.05814v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Task-based distributed frameworks (e.g., Ray, Dask, Hydro) have become increasingly popular for distributed applications that contain asynchronous and dynamic workloads, including asynchronous gradient descent, reinforcement learning, and model serving. As more data-intensive applications move to run on top of task-based systems, collective communication efficiency has become an important problem. Unfortunately, traditional collective communication libraries (e.g., MPI, Horovod, NCCL) are an ill fit, because they require the communication schedule to be known before runtime and they do not provide fault tolerance.
+  We design and implement Hoplite, an efficient and fault-tolerant collective communication layer for task-based distributed systems. Our key technique is to compute data transfer schedules on the fly and execute the schedules efficiently through fine-grained pipelining. At the same time, when a task fails, the data transfer schedule adapts quickly to allow other tasks to keep making progress. We apply Hoplite to a popular task-based distributed framework, Ray. We show that Hoplite speeds up asynchronous stochastic gradient descent, reinforcement learning, and serving an ensemble of machine learning models that are difficult to execute efficiently with traditional collective communication by up to 7.8x, 3.9x, and 3.3x, respectively.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-13T23:48:54Z</published>
+    <arxiv:comment>SIGCOMM 2021</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Siyuan Zhuang</name>
+    </author>
+    <author>
+      <name>Zhuohan Li</name>
+    </author>
+    <author>
+      <name>Danyang Zhuo</name>
+    </author>
+    <author>
+      <name>Stephanie Wang</name>
+    </author>
+    <author>
+      <name>Eric Liang</name>
+    </author>
+    <author>
+      <name>Robert Nishihara</name>
+    </author>
+    <author>
+      <name>Philipp Moritz</name>
+    </author>
+    <author>
+      <name>Ion Stoica</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.08281v1</id>
+    <title>Fast and Interactive Byzantine Fault-tolerant Web Services via Session-Based Consensus Decoupling</title>
+    <updated>2025-07-11T03:11:37Z</updated>
+    <link href="https://arxiv.org/abs/2507.08281v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.08281v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Byzantine fault-tolerant (BFT) web services provide critical integrity guarantees for distributed applications but face significant latency challenges that hinder interactive user experiences. We propose a novel two-layer architecture that addresses this fundamental tension between security and responsiveness in BFT systems. Our approach introduces a session-aware transaction buffer layer (Layer 2) that delivers immediate feedback to users through consensus simulation, while periodically committing batched operations to a fully Byzantine fault-tolerant consensus layer (Layer 1). By separating interactive operations from consensus finalization, our system achieves responsive user experiences of under 200ms, while maintaining strong BFT security guarantees. We demonstrate the efficacy of our architecture through a supply chain management implementation, where operators require both immediate feedback during multi-step workflows and tamper-proof record keeping. Our evaluation shows that our Layer 2 operations perform four times faster than the Layer 1 counterpart, while substantially preserving the end-to-end transaction integrity. Our approach enables BFT applications in domains previously considered impractical due to latency constraints, such as metaverse environments, where users require both responsive interaction and guaranteed state consistency.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-11T03:11:37Z</published>
+    <arxiv:comment>6 pages, 5 figures. Accepted to IEEE MetaCom 2025 as a short paper</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Ahmad Zaki Akmal</name>
+    </author>
+    <author>
+      <name>Azkario Rizky Pratama</name>
+    </author>
+    <author>
+      <name>Guntur Dharma Putra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.08592v2</id>
+    <title>Self-stabilizing Byzantine- and Intrusion-tolerant Consensus</title>
+    <updated>2022-09-10T13:00:13Z</updated>
+    <link href="https://arxiv.org/abs/2110.08592v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.08592v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One of the most celebrated problems of fault-tolerant distributed computing is the consensus problem. It was shown to abstract a myriad of problems in which processes have to agree on a single value. Consensus applications include fundamental services for the environments of the Cloud or Blockchain. In such challenging environments, malicious behavior is often modeled as adversarial Byzantine faults. At OPODIS 2010, Moste}faoui and Raynal, in short, MR, presented a Byzantine- and intrusion-tolerant solution to consensus in which the decided value cannot be a value proposed only by Byzantine processes. In addition to this validity property, MR has optimal resilience since it can deal with up to t &lt; n/3 Byzantine processes, where n is the number of processes. We note that MR provides this multivalued consensus object (which accepts proposals taken from a set with a finite number of values) assuming the availability of a single Binary consensus object (which accepts proposals taken from the set {0,1}).
+  This work, which focuses on multivalued consensus, aims at the design of an even more robust solution than MR. Our proposal expands MR's fault-model with self-stabilization, a vigorous notion of fault-tolerance. In addition to tolerating Byzantine and communication failures, self-stabilizing systems can automatically recover after the occurrence of arbitrary transient-faults. These faults represent any violation of the assumptions according to which the system was designed to operate (provided that the algorithm code remains intact).
+  To the best of our knowledge, we propose the first self-stabilizing solution for intrusion-tolerant multivalued consensus for asynchronous message-passing systems prone to Byzantine failures.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-16T15:32:36Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Romaric Duvignau</name>
+    </author>
+    <author>
+      <name>Michel Raynal</name>
+    </author>
+    <author>
+      <name>Elad Michael Schiller</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.06116v4</id>
+    <title>Self-stabilization and Byzantine Tolerance for Maximal Independent Set</title>
+    <updated>2026-11-09T22:24:59Z</updated>
+    <link href="https://arxiv.org/abs/2210.06116v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.06116v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analyze the impact of transient and Byzantine faults on the construction of a maximal independent set in a general network. We adapt the self-stabilizing algorithm presented by Turau for computing such a vertex set. Our algorithm is self-stabilizing and also works under the more difficult context of arbitrary Byzantine faults.
+  Byzantine nodes can prevent nodes close to them from taking part in the independent set for an arbitrarily long time. We give boundaries to their impact by focusing on the set of all nodes excluding nodes at distance 1 or less from Byzantine nodes, and excluding some of the nodes at distance 2. As far as we know, we present the first algorithm tolerating both transient and Byzantine faults under the fair distributed daemon.
+  We prove that this algorithm converges in $ \mathcal O(Δn)$ rounds w.h.p., where $n$ is the number of nodes and $Δ$ is the maximum degree of the network. Additionally, we present a modified version of this algorithm for anonymous systems under the adversarial distributed daemon that converges in $\mathcal O(n^{2})$ moves both in expected value and with high probability.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-12T12:22:22Z</published>
+    <arxiv:comment>it is an extented version of Self-stabilization and Byzantine Tolerance for Maximal Independent Set, Cohen, Johanne and Pilard, Laurence and S{é}nizergues, Jonas, in International Symposium on Stabilizing, Safety, and Security of Distributed Systems, 2021. arXiv admin note: substantial text overlap with arXiv:2111.08348</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Johanne Cohen</name>
+    </author>
+    <author>
+      <name>Laurence Pilard</name>
+    </author>
+    <author>
+      <name>François Pirot</name>
+    </author>
+    <author>
+      <name>Jonas Sénizergues</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.10664v1</id>
+    <title>A Formally Verified Protocol for Log Replication with Byzantine Fault Tolerance</title>
+    <updated>2020-09-22T16:35:31Z</updated>
+    <link href="https://arxiv.org/abs/2009.10664v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.10664v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Byzantine fault tolerant protocols enable state replication in the presence of crashed, malfunctioning, or actively malicious processes. Designing such protocols without the assistance of verification tools, however, is remarkably error-prone. In an adversarial environment, performance and flexibility come at the cost of complexity, making the verification of existing protocols extremely difficult. We take a different approach and propose a formally verified consensus protocol designed for a specific use case: secure logging. Our protocol allows each node to propose entries in a parallel subroutine, and guarantees that correct nodes agree on the set of all proposed entries, without leader election. It is simple yet practical, as it can accommodate the workload of a logging system such as Certificate Transparency. We show that it is optimal in terms of both required rounds and tolerable faults. Using Isabelle/HOL, we provide a fully machine-checked security proof based upon the Heard-Of model, which we extend to support signatures. We also present and evaluate a prototype implementation.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-22T16:35:31Z</published>
+    <arxiv:comment>International Symposium on Reliable Distributed Systems (SRDS) 2020</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Joel Wanner</name>
+    </author>
+    <author>
+      <name>Laurent Chuat</name>
+    </author>
+    <author>
+      <name>Adrian Perrig</name>
+    </author>
+  </entry>
+</feed>

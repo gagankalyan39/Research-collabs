@@ -1,0 +1,32 @@
+{
+  "title": "On the optimal allocation of assets in investment portfolio with application of modern portfolio and nonlinear dynamic chaos theories in investment, commercial and central banks",
+  "title_overridden": true,
+  "authors": [
+    "Dimitri O. Ledenyov",
+    "Viktor O. Ledenyov"
+  ],
+  "abstract": "The investment economy is a main characteristic of prosperous society. The investment portfolio management is a main financial problem, which has to be solved by the investment, commercial and central banks with the application of modern portfolio theory in the investment economy. We use the learning analytics together with the integrative creative imperative intelligent conceptual co-lateral adaptive thinking with the purpose to advance our scientific knowledge on the diversified investment portfolio management in the nonlinear dynamic financial system. We apply the econophysics principles and the econometrics methods with the aim to find the solution to the problem of the optimal allocation of assets in the investment portfolio, using the advanced risk management techniques with the efficient frontier modeling in agreement with the modern portfolio theory and using the stability management techniques with the dynamic regimes modeling on the bifurcation diagram in agreement with the dynamic chaos theory. We show that the bifurcation diagram, created with the use of the logistic function in Matlab, can provide some valuable information on the stability of combining risky investments in the investment portfolio, solving the problem of optimization of assets allocation in the investment portfolio. We propose the Ledenyov investment portfolio theorem, based on the Lyapunov stability criteria, with the aim to create the optimized investment portfolio with the uncorrelated diversified assets, which can deliver the increased expected returns to the institutional and private investors in the nonlinear dynamic financial system in the frames of investment economy.",
+  "venue": "arXiv",
+  "published_year": 2013,
+  "published_date": "2013-01-21",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1301.4881v2__On_the_optimal_allocation_of_assets_in_investment_portfo.pdf",
+  "doi": null,
+  "arxiv_id": "1301.4881v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1301.4881v2",
+  "department": "ECO",
+  "topics": [
+    "q-fin.GN",
+    "q-fin.PM",
+    "q-fin.ST",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "7ac6dc6dff4feaf05166091026d1f5339f6714e0c4c7cf5141dd40a82b4254c3",
+  "page_count": 34
+}

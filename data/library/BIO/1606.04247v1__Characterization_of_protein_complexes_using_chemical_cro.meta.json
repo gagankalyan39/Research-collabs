@@ -1,0 +1,32 @@
+{
+  "title": "Characterization of protein complexes using chemical cross-linking coupled electrospray mass spectrometry",
+  "title_overridden": true,
+  "authors": [
+    "Timothy D. Cummins",
+    "Gopal P. Sapkota"
+  ],
+  "abstract": "Identification and characterization of large protein complexes is a mainstay of biochemical toolboxes. Utilization of cross-linking chemicals can facilitate the capture and identification of transient or weak interactions of a transient nature. Here we describe a detailed methodology for cell culture based proteomic approach. We describe the generation of cells stably expressing green fluorescent protein (GFP)- tagged proteins under the tetracycline-inducible promoter and subsequent proteomic analysis of GFP-interacting proteins. We include a list of proteins that were identified as interactors of GFP.",
+  "venue": "arXiv",
+  "published_year": 2016,
+  "published_date": "2016-06-14",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1606.04247v1__Characterization_of_protein_complexes_using_chemical_cro.pdf",
+  "doi": null,
+  "arxiv_id": "1606.04247v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1606.04247v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.MN",
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "dec50c8ee8ec1988e864b96e47d63bc3ea9265dc7c7bdc07132e8315316baa07",
+  "page_count": 18
+}

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/g/vB+3Dy2DljX/0pqlunclyam+g</id>
+  <title>arXiv Query: search_query=cat:cs.SY AND (all:autonomous OR all:control OR all:state OR all:estimation)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:01:08Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.SY+AND+(all:autonomous+OR+(all:control+OR+(all:state+OR+all:estimation)))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

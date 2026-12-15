@@ -1,0 +1,34 @@
+{
+  "title": "Towards protein-protein docking with significant structural changes using CABS-dock",
+  "title_overridden": true,
+  "authors": [
+    "Maciej Pawel Ciemny",
+    "Mateusz Kurcinski",
+    "Andrzej Kolinski",
+    "Sebastian Kmiecik"
+  ],
+  "abstract": "The protein-protein interactions (PPIs) are crucial for understanding the majority of cellular processes. PPIs play important role in gene transcription regulation, cellular signaling, molecular basis of immune response and more. Moreover, a disruption of hese mechanisms is frequently postulated as a possible cause of diseases such as Alzheimer's or cancer. For many of biologically relevant cases the structure of protein-protein complexes remain unknown. Therefore computational techniques, including molecular docking, have become a valuable part of drug discovery pipelines. Unfortunately, none of the widely used protein-protein docking tools is free from serious limitations. Typically, in docking simulations the protein flexibility is either completely neglected or very limited. Additionally, some knowledge of the approximate location and/or the shape of the active site is also required. Such limitations arise mostly from the enormous number of degrees of freedom of protein-protein systems. In this paper, an efficient computational method for protein-protein docking is proposed and initially tested on a single docking case. The proposed method is based on a two-step procedure. In the first step, CABS-dock web server for protein-peptide docking is used to dock a peptide, which is the appropriate protein fragment responsible for the protein-protein interaction, to the other protein partner. During peptide docking, no knowledge about the binding site, nor the peptide structure, is used and the peptide is allowed to be fully flexible. In the second step, the docked peptide is used in the structural adjustment of protein complex partners. The proposed method allowed us to obtain a high accuracy model, therefore it provides a promising framework for further advances.",
+  "venue": "arXiv",
+  "published_year": 2016,
+  "published_date": "2016-05-30",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1605.09266v1__Towards_protein-protein_docking_with_significant_structu.pdf",
+  "doi": null,
+  "arxiv_id": "1605.09266v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1605.09266v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "dbe9070dbf44d5d4ab293c3695e175f9d5fd3da6bbe65cff1024036f95bba36c",
+  "page_count": 7
+}

@@ -1,0 +1,33 @@
+{
+  "title": "On the Relevance and Appropriateness of Name Concentration Risk Adjustments for Portfolios of Multilateral Development Banks",
+  "title_overridden": true,
+  "authors": [
+    "Eva Lütkebohmert",
+    "Julian Sester",
+    "Hongyi Shen"
+  ],
+  "abstract": "Sovereign loan portfolios of Multilateral Development Banks (MDBs) typically consist of only a small number of borrowers and hence are heavily exposed to single name concentration risk. Based on realistic MDB portfolios constructed from publicly available data, this paper quantifies the magnitude of the exposure to name concentration risk using exact Monte Carlo simulations. In comparing the exact adjustment for name concentration risk to its analytic approximation as currently applied by the major rating agency Standard & Poor's, we further investigate whether current capital adequacy frameworks for MDBs are overly conservative. Finally, we discuss the choice of appropriate model parameters and their impact on measures of name concentration risk.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-11-23",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2311.13802v2__On_the_Relevance_and_Appropriateness_of_Name_Concentrati.pdf",
+  "doi": null,
+  "arxiv_id": "2311.13802v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2311.13802v2",
+  "department": "ECO",
+  "topics": [
+    "q-fin.RM",
+    "q-fin.GN",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting",
+    "credit risk modeling"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "8cc448afeb9980d102c883ddd406376e71dbd165cb362d088cdc25c9f4140541",
+  "page_count": 32
+}

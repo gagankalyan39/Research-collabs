@@ -1,0 +1,35 @@
+{
+  "title": "SyNDock: N Rigid Protein Docking via Learnable Group Synchronization",
+  "title_overridden": true,
+  "authors": [
+    "Yuanfeng Ji",
+    "Yatao Bian",
+    "Guoji Fu",
+    "Peilin Zhao",
+    "Ping Luo"
+  ],
+  "abstract": "The regulation of various cellular processes heavily relies on the protein complexes within a living cell, necessitating a comprehensive understanding of their three-dimensional structures to elucidate the underlying mechanisms. While neural docking techniques have exhibited promising outcomes in binary protein docking, the application of advanced neural architectures to multimeric protein docking remains uncertain. This study introduces SyNDock, an automated framework that swiftly assembles precise multimeric complexes within seconds, showcasing performance that can potentially surpass or be on par with recent advanced approaches. SyNDock possesses several appealing advantages not present in previous approaches. Firstly, SyNDock formulates multimeric protein docking as a problem of learning global transformations to holistically depict the placement of chain units of a complex, enabling a learning-centric solution. Secondly, SyNDock proposes a trainable two-step SE(3) algorithm, involving initial pairwise transformation and confidence estimation, followed by global transformation synchronization. This enables effective learning for assembling the complex in a globally consistent manner. Lastly, extensive experiments conducted on our proposed benchmark dataset demonstrate that SyNDock outperforms existing docking software in crucial performance metrics, including accuracy and runtime. For instance, it achieves a 4.5% improvement in performance and a remarkable millionfold acceleration in speed.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-05-23",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2305.15156v2__SyNDock_N_Rigid_Protein_Docking_via_Learnable_Group_Sync.pdf",
+  "doi": null,
+  "arxiv_id": "2305.15156v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2305.15156v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.CE",
+    "cs.LG",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "fe2e32fa51629542d7110f96825997f1313879f4cda93a66cb6d52a108ed9d66",
+  "page_count": 16
+}

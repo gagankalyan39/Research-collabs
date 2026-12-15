@@ -1,0 +1,32 @@
+{
+  "title": "Cryptanalysis of a privacy-preserving behavior-oriented authentication scheme",
+  "title_overridden": true,
+  "authors": [
+    "Sigurd Eskeland",
+    "Ahmed Fraz Baig"
+  ],
+  "abstract": "Continuous authentication has been proposed as a complementary security mechanism to password-based authentication for computer devices that are handled directly by humans, such as smart phones. Continuous authentication has some privacy issues as certain user features and actions are revealed to the authentication server, which is not assumed to be trusted. Wei et al. proposed in 2021 a privacy-preserving protocol for behavioral authentication that utilizes homomorphic encryption. The encryption prevents the server from obtaining sampled user features. In this paper, we show that the Wei et al. scheme is insecure regarding both an honest-but-curious server and an active eavesdropper. We present two attacks: The first attack enables the authentication server to obtain the secret user key, plaintext behavior template and plaintext authentication behavior data from encrypted data. The second attack enables an active eavesdropper to restore the plaintext authentication behavior data from the transmitted encrypted data.",
+  "venue": "In Proceedings of the 19th International Conference on Security and Cryptography - SECRYPT 2022, ISBN 978-989- 758-590-6; ISSN 2184-7711, pages 299-304",
+  "published_year": 2022,
+  "published_date": "2022-09-14",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2209.06556v1__Cryptanalysis_of_a_privacy-preserving_behavior-oriented.pdf",
+  "doi": "10.5220/001114030000328",
+  "arxiv_id": "2209.06556v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2209.06556v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus",
+    "zero-trust security"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "dc173cc481363accce8df9e6730a975990869ad4f2559ebcc19a923b956bc2ae",
+  "page_count": 7
+}

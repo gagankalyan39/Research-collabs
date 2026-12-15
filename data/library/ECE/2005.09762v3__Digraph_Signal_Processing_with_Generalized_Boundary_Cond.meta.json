@@ -1,0 +1,32 @@
+{
+  "title": "Digraph Signal Processing with Generalized Boundary Conditions",
+  "title_overridden": true,
+  "authors": [
+    "Bastian Seifert",
+    "Markus Püschel"
+  ],
+  "abstract": "Signal processing on directed graphs (digraphs) is problematic, since the graph shift, and thus associated filters, are in general not diagonalizable. Furthermore, the Fourier transform in this case is now obtained from the Jordan decomposition, which may not be computable at all for large graphs. We propose a novel and general solution for this problem based on matrix perturbation theory: We design an algorithm that adds a small number of edges to a given digraph to destroy nontrivial Jordan blocks. The obtained digraph is then diagonalizable and yields, as we show, an approximate eigenbasis and Fourier transform for the original digraph. We explain why and how this construction can be viewed as generalized form of boundary conditions, a common practice in signal processing. Our experiments with random and real world graphs show that we can scale to graphs with a few thousands nodes, and obtain Fourier transforms that are close to orthogonal while still diagonalizing an intuitive notion of convolution. Our method works with adjacency and Laplacian shift and can be used as preprocessing step to enable further processing as we show with a prototypical Wiener filter application.",
+  "venue": "IEEE Transactions on Signal Processing, Vol. 69, pp. 1422-1437, 2021",
+  "published_year": 2020,
+  "published_date": "2020-05-19",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2005.09762v3__Digraph_Signal_Processing_with_Generalized_Boundary_Cond.pdf",
+  "doi": "10.1109/TSP.2021.3051267",
+  "arxiv_id": "2005.09762v3",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2005.09762v3",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "cs.DM",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks",
+    "biomedical signals"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "1f00fa35c9a40be665ce741def1e90ef58dedabaacd373d9a575f754dd50c6cc",
+  "page_count": 16
+}

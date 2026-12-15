@@ -1,0 +1,39 @@
+{
+  "title": "Introduction to Protein Structure",
+  "title_overridden": true,
+  "authors": [
+    "Annika Jacobsen",
+    "Erik van Dijk",
+    "Halima Mouhib",
+    "Bas Stringer",
+    "Olga Ivanova",
+    "Jose Gavaldá-Garciá",
+    "Laura Hoekstra",
+    "K. Anton Feenstra",
+    "Sanne Abeln"
+  ],
+  "abstract": "While many good textbooks are available on Protein Structure, Molecular Simulations, Thermodynamics and Bioinformatics methods in general, there is no good introductory level book for the field of Structural Bioinformatics. This book aims to give an introduction into Structural Bioinformatics, which is where the previous topics meet to explore three dimensional protein structures through computational analysis. We provide an overview of existing computational techniques, to validate, simulate, predict and analyse protein structures. More importantly, it will aim to provide practical knowledge about how and when to use such techniques. We will consider proteins from three major vantage points: Protein structure quantification, Protein structure prediction, and Protein simulation & dynamics. Within the living cell, protein molecules perform specific functions, typically by interacting with other proteins, DNA, RNA or small molecules. They take on a specific three dimensional structure, encoded by its amino acid sequence, which allows them to function within the cell. Hence, the understanding of a protein's function is tightly coupled to its sequence and its three dimensional structure. Before going into protein structure analysis and prediction, and protein folding and dynamics, here, we give a short and concise introduction into the basics of protein structures.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-07-05",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2307.02169v2__Introduction_to_Protein_Structure.pdf",
+  "doi": null,
+  "arxiv_id": "2307.02169v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2307.02169v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "7768e298b53cc87977f8eb07cb8e08926dc7b61db4ee202e96e53d3887e7f56a",
+  "page_count": 24
+}

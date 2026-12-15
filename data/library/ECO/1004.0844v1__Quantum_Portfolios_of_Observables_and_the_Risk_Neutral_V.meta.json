@@ -1,0 +1,31 @@
+{
+  "title": "Quantum Portfolios of Observables and the Risk Neutral Valuation Model",
+  "title_overridden": true,
+  "authors": [
+    "Fredrick Michael"
+  ],
+  "abstract": "Quantum Portfolios of quantum algorithms encoded on qbits have recently been reported. In this paper a discussion of the continuous variables version of quantum portfolios is presented. A risk neutral valuation model for options dependent on the measured values of the observables, analogous to the traditional Black-Scholes valuation model, is obtained from the underlying stochastic equations. The quantum algorithms are here encoded on simple harmonic oscillator (SHO) states, and a Fokker-Planck equation for the Glauber P-representation is obtained as a starting point for the analysis. A discussion of the observation of the polarization of a portfolio of qbits is also obtained and the resultant Fokker-Planck equation is used to obtain the risk neutral valuation of the qbit polarization portfolio.",
+  "venue": "arXiv",
+  "published_year": 2010,
+  "published_date": "2010-04-02",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1004.0844v1__Quantum_Portfolios_of_Observables_and_the_Risk_Neutral_V.pdf",
+  "doi": null,
+  "arxiv_id": "1004.0844v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1004.0844v1",
+  "department": "ECO",
+  "topics": [
+    "q-fin.GN",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting",
+    "credit risk modeling",
+    "market microstructure"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "4a8fbf0ed1b56c3b798112bc179bd1dce2d9d1e06a8526908daf8203cd2fde5e",
+  "page_count": 8
+}

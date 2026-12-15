@@ -1,0 +1,32 @@
+{
+  "title": "The Privacy Policy Permission Model: A Unified View of Privacy Policies",
+  "title_overridden": true,
+  "authors": [
+    "Maryam Majedi",
+    "Ken Barker"
+  ],
+  "abstract": "Organizations use privacy policies to communicate their data collection practices to their clients. A privacy policy is a set of statements that specifies how an organization gathers, uses, discloses, and maintains a client's data. However, most privacy policies lack a clear, complete explanation of how data providers' information is used. We propose a modeling methodology, called the Privacy Policy Permission Model (PPPM), that provides a uniform, easy-to-understand representation of privacy policies, which can accurately and clearly show how data is used within an organization's practice. Using this methodology, a privacy policy is captured as a diagram. The diagram is capable of highlighting inconsistencies and inaccuracies in the privacy policy. The methodology supports privacy officers in properly and clearly articulating an organization's privacy policy.",
+  "venue": "Transactions on Data Privacy, volume 14, number 1, pages 1-36, year 2021",
+  "published_year": 2024,
+  "published_date": "2024-03-26",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2403.17414v1__The_Privacy_Policy_Permission_Model_A_Unified_View_of_Pr.pdf",
+  "doi": null,
+  "arxiv_id": "2403.17414v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2403.17414v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "cs.CY",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "6ddf8f4c89aa7dbfb28e694ab8d73c74f5d8fbc80ed16f99ce166c87c38014af",
+  "page_count": 36
+}

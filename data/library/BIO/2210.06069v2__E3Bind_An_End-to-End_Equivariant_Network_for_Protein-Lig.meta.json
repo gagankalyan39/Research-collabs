@@ -1,0 +1,35 @@
+{
+  "title": "E3Bind: An End-to-End Equivariant Network for Protein-Ligand Docking",
+  "title_overridden": true,
+  "authors": [
+    "Yangtian Zhang",
+    "Huiyu Cai",
+    "Chence Shi",
+    "Bozitao Zhong",
+    "Jian Tang"
+  ],
+  "abstract": "In silico prediction of the ligand binding pose to a given protein target is a crucial but challenging task in drug discovery. This work focuses on blind flexible selfdocking, where we aim to predict the positions, orientations and conformations of docked molecules. Traditional physics-based methods usually suffer from inaccurate scoring functions and high inference cost. Recently, data-driven methods based on deep learning techniques are attracting growing interest thanks to their efficiency during inference and promising performance. These methods usually either adopt a two-stage approach by first predicting the distances between proteins and ligands and then generating the final coordinates based on the predicted distances, or directly predicting the global roto-translation of ligands. In this paper, we take a different route. Inspired by the resounding success of AlphaFold2 for protein structure prediction, we propose E3Bind, an end-to-end equivariant network that iteratively updates the ligand pose. E3Bind models the protein-ligand interaction through careful consideration of the geometric constraints in docking and the local context of the binding site. Experiments on standard benchmark datasets demonstrate the superior performance of our end-to-end trainable model compared to traditional and recently-proposed deep learning methods.",
+  "venue": "arXiv",
+  "published_year": 2022,
+  "published_date": "2022-10-12",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2210.06069v2__E3Bind_An_End-to-End_Equivariant_Network_for_Protein-Lig.pdf",
+  "doi": null,
+  "arxiv_id": "2210.06069v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2210.06069v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.LG",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "eb7729b5f8790afa073509da4527245faf20efe671b28c30cb275542e732769e",
+  "page_count": 20
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Empowering On-Device Model Adaptation with an Edge AI Inference Accelerator",
+  "title_overridden": true,
+  "authors": [
+    "Mateusz Piechocki",
+    "Alessandro Capotondi",
+    "Marek Kraft"
+  ],
+  "abstract": "On-device model adaptation is essential to enable lifelong personalization on resource-constrained hardware, but compute, power, and memory limitations of such devices make end-to-end backpropagation impractical for modern deep neural networks. This work proposes a heterogeneous adaptation pipeline that repurposes a commercial edge AI inference accelerator, Hailo-8L, for frozen-backbone feature extraction during on-device training. The computational graph is partitioned so that the pre-trained backbone is quantized to INT8 and run on the accelerator, while only a lightweight FP32 classification head is fine-tuned on the host CPU, enabling frequent, energy-efficient in-field updates with most weights remaining fixed. Across multiple architectures and datasets, this pipeline achieves up to 15.4x faster wall-clock training time compared to a Raspberry Pi 5 CPU baseline, offers competitive throughput in favorable settings, and consistently reduces energy per sample. Post-training quantization restoration is shown to be crucial for preserving the quality of accelerator-generated features and mitigating accuracy loss in quantization-sensitive architectures. Overall, the results demonstrate a practical approach to efficient on-device adaptation using inference-oriented edge accelerators. The implementation is available at https://github.com/MatPiech/accelerator-training.",
+  "venue": "arXiv",
+  "published_year": 2026,
+  "published_date": "2026-07-20",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W7169883560__Empowering_On-Device_Model_Adaptation_with_an_Edge_AI_In.pdf",
+  "doi": "10.48550/arxiv.2607.18101",
+  "arxiv_id": "2607.18101",
+  "openalex_id": "W7169883560",
+  "source_url": "https://arxiv.org/pdf/2607.18101.pdf",
+  "department": "ECE",
+  "topics": [
+    "Advanced Neural Network Applications",
+    "IoT and Edge/Fog Computing",
+    "Domain Adaptation and Few-Shot Learning",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 4,
+  "referenced_works": [
+    "W1977295328",
+    "W2108598243",
+    "W2194775991",
+    "W2911595986",
+    "W2944779197",
+    "W2948695999",
+    "W3216221236",
+    "W4229055905",
+    "W4320036906",
+    "W4386065403",
+    "W4386076061",
+    "W4390874053",
+    "W4392173735",
+    "W4402543980",
+    "W4413755590",
+    "W6931259419",
+    "W7117996984",
+    "W7125798888",
+    "W7160692571"
+  ],
+  "sha256": "94b7342c8776f0f990b12521e21922682edbfadaf1541884508d4abcea11764f",
+  "page_count": 12
+}

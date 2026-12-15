@@ -1,0 +1,34 @@
+{
+  "title": "PIPER: An FFT-based Protein Docking Program with Pairwise Potentials",
+  "title_overridden": true,
+  "authors": [
+    "D. Kozakov",
+    "R. Brenke",
+    "S. Comeau",
+    "S. Vajda"
+  ],
+  "abstract": "The Fast Fourier Transform (FFT) correlation approach to protein-protein docking can evaluate the energies of billions of docked conformations on a grid if the energy is described in the form of a correlation function. Here, this restriction is removed, and the approach is efficiently used with pairwise interactions potentials that substantially improve the docking results. The basic idea is approximating the interaction matrix by its eigenvectors corresponding to the few dominant eigenvalues, resulting in an energy expression written as the sum of a few correlation functions, and solving the problem by repeated FFT calculations. In addition to describing how the method is implemented, we present a novel class of structure based pairwise intermolecular potentials. The DARS (Decoys As the Reference State) potentials are extracted from structures of protein-protein complexes and use large sets of docked conformations as decoys to derive atom pair distributions in the reference state. The current version of the DARS potential works well for enzyme-inhibitor complexes. With the new FFT-based program, DARS provides much better docking results than the earlier approaches, in many cases generating 50\\% more near-native docked conformations. Although the potential is far from optimal for antibody-antigen pairs, the results are still slightly better than those given by an earlier FFT method. The docking program PIPER is freely available for non-commercial applications.",
+  "venue": "arXiv",
+  "published_year": 2006,
+  "published_date": "2006-05-11",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "q-bio_0605018v1__PIPER_An_FFT-based_Protein_Docking_Program_with_Pairwise.pdf",
+  "doi": null,
+  "arxiv_id": "q-bio/0605018v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/q-bio/0605018v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "2d401b48023b6bf9aaedd7f0a59b1241b5a2c554ea60a95f0be3d11b3f7dd8c7",
+  "page_count": 45
+}

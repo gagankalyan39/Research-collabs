@@ -1,0 +1,33 @@
+{
+  "title": "Robust Graph Filter Identification and Graph Denoising from Signal Observations",
+  "title_overridden": true,
+  "authors": [
+    "Samuel Rey",
+    "Victor M. Tenorio",
+    "Antonio G. Marques"
+  ],
+  "abstract": "When facing graph signal processing tasks, the workhorse assumption is that the graph describing the support of the signals is known. However, in many relevant applications the available graph suffers from observation errors and perturbations. As a result, any method relying on the graph topology may yield suboptimal results if those imperfections are ignored. Motivated by this, we propose a novel approach for handling perturbations on the links of the graph and apply it to the problem of robust graph filter (GF) identification from input-output observations. Different from existing works, we formulate a non-convex optimization problem that operates in the vertex domain and jointly performs GF identification and graph denoising. As a result, on top of learning the desired GF, an estimate of the graph is obtained as a byproduct. To handle the resulting bi-convex problem, we design an algorithm that blends techniques from alternating optimization and majorization minimization, showing its convergence to a stationary point. The second part of the paper i) generalizes the design to a robust setup where several GFs are jointly estimated, and ii) introduces an alternative algorithmic implementation that reduces the computational complexity. Finally, the detrimental influence of the perturbations and the benefits resulting from the robust approach are numerically analyzed over synthetic and real-world datasets, comparing them with other state-of-the-art alternatives.",
+  "venue": "IEEE Transactions on Signal Processing, vol. 71, pp. 3651-3666, 2023",
+  "published_year": 2022,
+  "published_date": "2022-10-16",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2210.08488v1__Robust_Graph_Filter_Identification_and_Graph_Denoising_f.pdf",
+  "doi": "10.1109/TSP.2023.3300632",
+  "arxiv_id": "2210.08488v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2210.08488v1",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks",
+    "biomedical signals",
+    "wireless communications"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "87eb09ec8f39ef150bdef835773998945db228e35bf799ec78f4e7360363877a",
+  "page_count": 13
+}

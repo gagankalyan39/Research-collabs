@@ -1,0 +1,33 @@
+{
+  "title": "Graph Signal Denoising Using Regularization by Denoising and Its Parameter Estimation",
+  "title_overridden": true,
+  "authors": [
+    "Hayate Kojima",
+    "Hiroshi Higashi",
+    "Yuichi Tanaka"
+  ],
+  "abstract": "In this paper, we propose an interpretable denoising method for graph signals using regularization by denoising (RED). RED is a technique developed for image restoration that uses an efficient (and sometimes black-box) denoiser in the regularization term of the optimization problem. By using RED, optimization problems can be designed with the explicit use of the denoiser, and the gradient of the regularization term can be easily computed under mild conditions. We adapt RED for denoising of graph signals beyond image processing. We show that many graph signal denoisers, including graph neural networks, theoretically or practically satisfy the conditions for RED. We also study the effectiveness of RED from a graph filter perspective. Furthermore, we propose supervised and unsupervised parameter estimation methods based on deep algorithm unrolling. These methods aim to enhance the algorithm applicability, particularly in the unsupervised setting. Denoising experiments for synthetic and real-world datasets show that our proposed method improves signal denoising accuracy in mean squared error compared to existing graph signal denoising methods.",
+  "venue": "APSIPA Transactions on Signal and Information Processing, 2026",
+  "published_year": 2025,
+  "published_date": "2025-12-16",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2512.14213v2__Graph_Signal_Denoising_Using_Regularization_by_Denoising.pdf",
+  "doi": "10.1108/ATSIP-12-2025-0110",
+  "arxiv_id": "2512.14213v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2512.14213v2",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks",
+    "biomedical signals",
+    "wireless communications"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "ca186e495b8f9e6af7b1d0a74da6873cb484dba7ca2d11ec2e31387f455aa98f",
+  "page_count": 27
+}

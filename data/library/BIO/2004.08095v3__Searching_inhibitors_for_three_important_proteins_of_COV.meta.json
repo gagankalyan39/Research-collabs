@@ -1,0 +1,32 @@
+{
+  "title": "Searching inhibitors for three important proteins of COVID-19 through molecular docking studies",
+  "title_overridden": true,
+  "authors": [
+    "Seshu Vardhan",
+    "Suban K Sahoo"
+  ],
+  "abstract": "The lack of recommended drugs or vaccines to deal with the COVID-19 is the main concern of this pandemic. The approved drugs for similar health problems, drugs under clinical trials, and molecules from medicinal plants extracts are investigated randomly to deal with the COVID-19 infection. Molecular docking, one of the best approach to search therapeutically potent drugs/molecules in real time with possible hope to apply on COVID-19. In this communication, molecular docking studies of 18 ligands were carried out with the three therapeutic target proteins of SARS-CoV-2, i.e., RNA-dependent RNA polymerase (RdRp), angiotensin-converting enzyme 2 (ACE2) and spike glycoprotein (SGp). The obtained results revealed that the phytochemicals showed better dock score in compared to the drugs paracetmol and hydroxychloroquine. Combining the dock score and medicinal properties, we believe the terpenoids based phytochemicals limonin and scopadulcic acid B can be further explored for potential use against COVID-19.",
+  "venue": "arXiv",
+  "published_year": 2020,
+  "published_date": "2020-04-17",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2004.08095v3__Searching_inhibitors_for_three_important_proteins_of_COV.pdf",
+  "doi": null,
+  "arxiv_id": "2004.08095v3",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2004.08095v3",
+  "department": "BIO",
+  "topics": [
+    "q-bio.QM",
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "0062967c1dc102eeb81cf3349ef5a6354c616146797a4f00e66e24d0e453e3d9",
+  "page_count": 13
+}

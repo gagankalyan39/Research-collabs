@@ -1,0 +1,53 @@
+{
+  "title": "A Secure Federated Learning Framework for 5G Networks",
+  "title_overridden": true,
+  "authors": [
+    "Yi Liu",
+    "Jialiang Peng",
+    "Jiawen Kang",
+    "Abdullah M. Iliyasu",
+    "Dusit Tao Niyato",
+    "Ahmed A. Abd El‐Latif"
+  ],
+  "abstract": "Federated learning (FL) has recently been proposed as an emerging paradigm to build machine learning models using distributed training datasets that are locally stored and maintained on different devices in 5G networks while providing privacy preservation for participants. In FL, the central aggregator accumulates local updates uploaded by participants to update a global model. However, there are two critical security threats: poisoning and membership inference attacks. These attacks may be carried out by malicious or unreliable participants, resulting in the construction failure of global models or privacy leakage of FL models. Therefore, it is crucial for FL to develop security means of defense. In this article, we propose a blockchain-based secure FL framework to create smart contracts and prevent malicious or unreliable participants from being involved in FL. In doing so, the central aggregator recognizes malicious and unreliable participants by automatically executing smart contracts to defend against poisoning attacks. Further, we use local differential privacy techniques to prevent membership inference attacks. Numerical results suggest that the proposed framework can effectively deter poisoning and membership inference attacks, thereby improving the security of FL in 5G networks.",
+  "venue": "IEEE Wireless Communications",
+  "published_year": 2020,
+  "published_date": "2020-08-01",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W3025412407__A_Secure_Federated_Learning_Framework_for_5G_Networks.pdf",
+  "doi": "10.1109/mwc.01.1900525",
+  "arxiv_id": "2005.05752",
+  "openalex_id": "W3025412407",
+  "source_url": "https://arxiv.org/pdf/2005.05752.pdf",
+  "department": "CYB",
+  "topics": [
+    "Privacy-Preserving Technologies in Data",
+    "Blockchain Technology Applications and Security",
+    "Adversarial Robustness in Machine Learning",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning"
+  ],
+  "cited_by_count": 336,
+  "referenced_works": [
+    "W2535690855",
+    "W2541884796",
+    "W2765226969",
+    "W2777914285",
+    "W2788246026",
+    "W2885919737",
+    "W2889157463",
+    "W2899441610",
+    "W2911220346",
+    "W2911915417",
+    "W2915633935",
+    "W2947158920",
+    "W2979558831",
+    "W3006403513",
+    "W3021654819",
+    "W4240243222"
+  ],
+  "sha256": "dd99c1320897887f17bb0f10612d670e7356f6a9ec7da6698750744b178083a6",
+  "page_count": 8
+}

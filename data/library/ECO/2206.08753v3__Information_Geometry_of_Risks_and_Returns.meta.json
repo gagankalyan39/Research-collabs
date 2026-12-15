@@ -1,0 +1,31 @@
+{
+  "title": "Information Geometry of Risks and Returns",
+  "title_overridden": true,
+  "authors": [
+    "Andrei N. Soklakov"
+  ],
+  "abstract": "We reveal a geometric structure underlying both hedging and investment products. The structure follows from a simple formula expressing investment risks in terms of returns. This informs optimal product designs. Optimal pure hedging (including cost-optimal products) and hybrid hedging (where a partial hedge is built into an optimal investment product) are considered. Duality between hedging and investment is demonstrated with applications to optimal risk recycling. A geometric interpretation of rationality is presented.",
+  "venue": "Risk, June (2023)",
+  "published_year": 2022,
+  "published_date": "2022-06-09",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2206.08753v3__Information_Geometry_of_Risks_and_Returns.pdf",
+  "doi": null,
+  "arxiv_id": "2206.08753v3",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2206.08753v3",
+  "department": "ECO",
+  "topics": [
+    "econ.GN",
+    "cs.IT",
+    "q-fin.GN",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "dcbf009549ec631851a6b0545e443a6ba92530895c363139b6591d7ecba3652e",
+  "page_count": 25
+}

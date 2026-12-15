@@ -1,0 +1,35 @@
+{
+  "title": "Multibody molecular docking on a quantum annealer",
+  "title_overridden": true,
+  "authors": [
+    "Mohit Pandey",
+    "Tristan Zaborniak",
+    "Hans Melo",
+    "Alexey Galda",
+    "Vikram K. Mulligan"
+  ],
+  "abstract": "Molecular docking, which aims to find the most stable interacting configuration of a set of molecules, is of critical importance to drug discovery. Although a considerable number of classical algorithms have been developed to carry out molecular docking, most focus on the limiting case of docking two molecules. Since the number of possible configurations of N molecules is exponential in N, those exceptions which permit docking of more than two molecules scale poorly, requiring exponential resources to find high-quality solutions. Here, we introduce a one-hot encoded quadratic unconstrained binary optimization formulation (QUBO) of the multibody molecular docking problem, which is suitable for solution by quantum annealer. Our approach involves a classical pre-computation of pairwise interactions, which scales only quadratically in the number of bodies while permitting well-vetted scoring functions like the Rosetta REF2015 energy function to be used. In a second step, we use the quantum annealer to sample low-energy docked configurations efficiently, considering all possible docked configurations simultaneously through quantum superposition. We show that we are able to minimize the time needed to find diverse low-energy docked configurations by tuning the strength of the penalty used to enforce the one-hot encoding, demonstrating a 3-4 fold improvement in solution quality and diversity over performance achieved with conventional penalty strengths. By mapping the configurational search to a form compatible with current- and future-generation quantum annealers, this work provides an alternative means of solving multibody docking problems that may prove to have performance advantages for large problems, potentially circumventing the exponential scaling of classical approaches and permitting a much more efficient solution to a problem central to drug discovery and validation pipelines.",
+  "venue": "arXiv",
+  "published_year": 2022,
+  "published_date": "2022-10-20",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2210.11401v1__Multibody_molecular_docking_on_a_quantum_annealer.pdf",
+  "doi": null,
+  "arxiv_id": "2210.11401v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2210.11401v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "0ad060523699de4ad7a03f7826fcfd77cf48a908df290a809132a35ade17baac",
+  "page_count": 20
+}

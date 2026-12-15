@@ -1,0 +1,37 @@
+{
+  "title": "Machine Learning Harnesses Molecular Dynamics to Discover New $μ$ Opioid Chemotypes",
+  "title_overridden": true,
+  "authors": [
+    "Evan N. Feinberg",
+    "Amir Barati Farimani",
+    "Rajendra Uprety",
+    "Amanda Hunkele",
+    "Gavril W. Pasternak",
+    "Susruta Majumdar",
+    "Vijay S. Pande"
+  ],
+  "abstract": "Computational chemists typically assay drug candidates by virtually screening compounds against crystal structures of a protein despite the fact that some targets, like the $μ$ Opioid Receptor and other members of the GPCR family, traverse many non-crystallographic states. We discover new conformational states of $μOR$ with molecular dynamics simulation and then machine learn ligand-structure relationships to predict opioid ligand function. These artificial intelligence models identified a novel $μ$ opioid chemotype.",
+  "venue": "arXiv",
+  "published_year": 2018,
+  "published_date": "2018-03-12",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1803.04479v1__Machine_Learning_Harnesses_Molecular_Dynamics_to_Discove.pdf",
+  "doi": null,
+  "arxiv_id": "1803.04479v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1803.04479v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "stat.ML",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "f75631b8f78c14537e5ed7eb650afb5609040257b60558bbeee23bf038f6edf4",
+  "page_count": 28
+}

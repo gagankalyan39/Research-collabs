@@ -1,0 +1,32 @@
+{
+  "title": "Machine Learning Portfolio Allocation",
+  "title_overridden": true,
+  "authors": [
+    "Michael Pinelis",
+    "David Ruppert"
+  ],
+  "abstract": "We find economically and statistically significant gains when using machine learning for portfolio allocation between the market index and risk-free asset. Optimal portfolio rules for time-varying expected returns and volatility are implemented with two Random Forest models. One model is employed in forecasting the sign probabilities of the excess return with payout yields. The second is used to construct an optimized volatility estimate. Reward-risk timing with machine learning provides substantial improvements over the buy-and-hold in utility, risk-adjusted returns, and maximum drawdowns. This paper presents a new theoretical basis and unifying framework for machine learning applied to both return- and volatility-timing.",
+  "venue": "arXiv",
+  "published_year": 2020,
+  "published_date": "2020-03-02",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2003.00656v5__Machine_Learning_Portfolio_Allocation.pdf",
+  "doi": null,
+  "arxiv_id": "2003.00656v5",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2003.00656v5",
+  "department": "ECO",
+  "topics": [
+    "q-fin.PM",
+    "q-fin.GN",
+    "q-fin.PR",
+    "q-fin.RM",
+    "q-fin.ST",
+    "causal inference"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "9b0bb245ee5eb26cfee0a153c915bf5131298f604740d28645b21725476e90c5",
+  "page_count": 42
+}

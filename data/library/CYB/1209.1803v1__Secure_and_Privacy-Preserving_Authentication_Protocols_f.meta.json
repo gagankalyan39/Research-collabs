@@ -1,0 +1,31 @@
+{
+  "title": "Secure and Privacy-Preserving Authentication Protocols for Wireless Mesh Networks",
+  "title_overridden": true,
+  "authors": [
+    "Jaydip Sen"
+  ],
+  "abstract": "Wireless mesh networks (WMNs) have emerged as a promising concept to meet the challenges in next-generation wireless networks such as providing flexible, adaptive, and reconfigurable architecture while offering cost-effective solutions to service providers. As WMNs become an increasingly popular replacement technology for last-mile connectivity to the home networking, community and neighborhood networking, it is imperative to design efficient and secure communication protocols for these networks. However, several vulnerabilities exist in currently existing protocols for WMNs. These security loopholes can be exploited by potential attackers to launch attack on WMNs. The absence of a central point of administration makes securing WMNs even more challenging. The broadcast nature of transmission and the dependency on the intermediate nodes for multi-hop communications lead to several security vulnerabilities in WMNs. The attacks can be external as well as internal in nature. External attacks are launched by intruders who are not authorized users of the network. For example, an intruding node may eavesdrop on the packets and replay those packets at a later point of time to gain access to the network resources. On the other hand, the internal attacks are launched by the nodes that are part of the WMN. On example of such attack is an intermediate node dropping packets which it was supposed to forward. This chapter presents a comprehensive discussion on the current authentication and privacy protection schemes for WMN. In addition, it proposes a novel security protocol for node authentication and message confidentiality and an anonymization scheme for privacy protection of users in WMNs.",
+  "venue": "Secure and Privacy-Preserving Authentication Protocols for Wireless Mesh Networks - Book Chapter in Applied Cryptography and Network Security, Editor: Jaydip Sen, pp. 3 - 34, April 2012, published by INTECH, Croatia",
+  "published_year": 2012,
+  "published_date": "2012-09-09",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1209.1803v1__Secure_and_Privacy-Preserving_Authentication_Protocols_f.pdf",
+  "doi": null,
+  "arxiv_id": "1209.1803v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1209.1803v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "cs.NI",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "61ca8cd2fcaf143a0e641e6ebde6f83fa19230791a9d0f44f3561e81b469b56f",
+  "page_count": 32
+}

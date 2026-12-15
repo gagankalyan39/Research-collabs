@@ -1,0 +1,34 @@
+{
+  "title": "Scenario of Use Scheme: Threat Model Specification for Speaker Privacy Protection in the Medical Domain",
+  "title_overridden": true,
+  "authors": [
+    "Mehtab Ur Rahman",
+    "Martha Larson",
+    "Louis ten Bosch",
+    "Cristian Tejedor-García"
+  ],
+  "abstract": "Speech recordings are being more frequently used to detect and monitor disease, leading to privacy concerns. Beyond cryptography, protection of speech can be addressed by approaches, such as perturbation, disentanglement, and re-synthesis, that eliminate sensitive information of the speaker, leaving the information necessary for medical analysis purposes. In order for such privacy protective approaches to be developed, clear and systematic specifications of assumptions concerning medical settings and the needs of medical professionals are necessary. In this paper, we propose a Scenario of Use Scheme that incorporates an Attacker Model, which characterizes the adversary against whom the speaker's privacy must be defended, and a Protector Model, which specifies the defense. We discuss the connection of the scheme with previous work on speech privacy. Finally, we present a concrete example of a specified Scenario of Use and a set of experiments about protecting speaker data against gender inference attacks while maintaining utility for Parkinson's detection.",
+  "venue": "Pages: 21-25, Proc. 4th Symposium on Security and Privacy in Speech Communication (SPSC) at Interspeech 2024",
+  "published_year": 2024,
+  "published_date": "2024-09-24",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2409.16106v2__Scenario_of_Use_Scheme_Threat_Model_Specification_for_Sp.pdf",
+  "doi": "10.21437/SPSC.2024-4",
+  "arxiv_id": "2409.16106v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2409.16106v2",
+  "department": "CYB",
+  "topics": [
+    "eess.AS",
+    "cs.AI",
+    "cs.CR",
+    "cs.SD",
+    "differential privacy",
+    "anomaly detection"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "a04da9846f65f3e366c3a16ace38824faa27c1d3eb5c80aa03537eece2fea249",
+  "page_count": 5
+}

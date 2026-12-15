@@ -1,0 +1,31 @@
+{
+  "title": "The Birthmark Standard: Privacy-Preserving Photo Authentication via Hardware Roots of Trust and Consortium Blockchain",
+  "title_overridden": true,
+  "authors": [
+    "Sam Ryan"
+  ],
+  "abstract": "The rapid advancement of generative AI systems has collapsed the credibility landscape for photographic evidence. Modern image generation models produce photorealistic images undermining the evidentiary foundation upon which journalism and public discourse depend. Existing authentication approaches, such as the Coalition for Content Provenance and Authenticity (C2PA), embed cryptographically signed metadata directly into image files but suffer from two critical failures: technical vulnerability to metadata stripping during social media reprocessing, and structural dependency on corporate-controlled verification infrastructure where commercial incentives may conflict with public interest. We present the Birthmark Standard, an authentication architecture leveraging manufacturing-unique sensor entropy from non-uniformity correction (NUC) maps and PRNU patterns to generate hardware-rooted authentication keys. During capture, cameras create anonymized authentication certificates proving sensor authenticity without exposing device identity via a key table architecture maintaining anonymity sets exceeding 1,000 devices. Authentication records are stored on a consortium blockchain operated by journalism organizations rather than commercial platforms, enabling verification that survives all metadata loss. We formally verify privacy properties using ProVerif, proving observational equivalence for Manufacturer Non-Correlation and Blockchain Observer Non-Identification under Dolev-Yao adversary assumptions. The architecture is validated through prototype implementation using Raspberry Pi 4 hardware, demonstrating the complete cryptographic pipeline. Performance analysis projects camera overhead below 100ms and verification latency below 500ms at scale of one million daily authentications.",
+  "venue": "arXiv",
+  "published_year": 2026,
+  "published_date": "2026-02-04",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2602.04933v1__The_Birthmark_Standard_Privacy-Preserving_Photo_Authenti.pdf",
+  "doi": null,
+  "arxiv_id": "2602.04933v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2602.04933v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "cs.CY",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "05394a00b24304c4a41ec8d9bc181a0ac30ce43da0d2019e47e17cea3839285b",
+  "page_count": 32
+}

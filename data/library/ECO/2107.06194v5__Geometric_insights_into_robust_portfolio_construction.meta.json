@@ -1,0 +1,32 @@
+{
+  "title": "Geometric insights into robust portfolio construction",
+  "title_overridden": true,
+  "authors": [
+    "Lara Dalmeyer",
+    "Tim Gebbie"
+  ],
+  "abstract": "We investigate and extend the result that an alpha-weight angle from unconstrained quadratic portfolio optimisations has an upper bound dependent on the condition number of the covariance matrix. This is known to imply that better conditioned covariance matrices produce weights from unconstrained mean-variance optimisations that are better aligned with each assets expected return. Here we relate the inequality between the alpha-weight angle and the condition number to extend the result to include portfolio optimisations with gearing constraints to provide an extended family of robust optimisations. We use this to argue that in general the equally weighted portfolio is not preferable to the mean-variance portfolio even with poor forecast ability and a badly conditioned covariance matrix. We confirm the distribution free theoretical arguments with a simple Gaussian simulation.",
+  "venue": "International Journal of Theoretical and Applied Finance, 2024",
+  "published_year": 2021,
+  "published_date": "2021-07-13",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2107.06194v5__Geometric_insights_into_robust_portfolio_construction.pdf",
+  "doi": "10.1142/S0219024924500249",
+  "arxiv_id": "2107.06194v5",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2107.06194v5",
+  "department": "ECO",
+  "topics": [
+    "q-fin.PM",
+    "math.OC",
+    "q-fin.GN",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "aa0b3e13be2347c7a153ef73a8ee5714c6844e4112c2e64cbf86bcbd0a88ff2a",
+  "page_count": 24
+}

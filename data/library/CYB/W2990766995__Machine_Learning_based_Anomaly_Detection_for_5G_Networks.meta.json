@@ -1,0 +1,43 @@
+{
+  "title": "Machine Learning based Anomaly Detection for 5G Networks",
+  "title_overridden": true,
+  "authors": [
+    "Lam, Jordan",
+    "Hassan Abbas"
+  ],
+  "abstract": "Protecting the networks of tomorrow is set to be a challenging domain due to increasing cyber security threats and widening attack surfaces created by the Internet of Things (IoT), increased network heterogeneity, increased use of virtualisation technologies and distributed architectures. This paper proposes SDS (Software Defined Security) as a means to provide an automated, flexible and scalable network defence system. SDS will harness current advances in machine learning to design a CNN (Convolutional Neural Network) using NAS (Neural Architecture Search) to detect anomalous network traffic. SDS can be applied to an intrusion detection system to create a more proactive and end-to-end defence for a 5G network. To test this assumption, normal and anomalous network flows from a simulated environment have been collected and analyzed with a CNN. The results from this method are promising as the model has identified benign traffic with a 100% accuracy rate and anomalous traffic with a 96.4% detection rate. This demonstrates the effectiveness of network flow analysis for a variety of common malicious attacks and also provides a viable option for detection of encrypted malicious network traffic.",
+  "venue": "arXiv",
+  "published_year": 2020,
+  "published_date": "2020-01-01",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W2990766995__Machine_Learning_based_Anomaly_Detection_for_5G_Networks.pdf",
+  "doi": "10.13140/rg.2.2.17317.86247",
+  "arxiv_id": "2003.03474",
+  "openalex_id": "W2990766995",
+  "source_url": "https://arxiv.org/pdf/2003.03474.pdf",
+  "department": "CYB",
+  "topics": [
+    "Network Security and Intrusion Detection",
+    "Internet Traffic Analysis and Secure E-voting",
+    "Network Packet Processing and Optimization",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning"
+  ],
+  "cited_by_count": 116,
+  "referenced_works": [
+    "W1980838915",
+    "W2147384283",
+    "W2553303224",
+    "W2736941579",
+    "W2883778034",
+    "W2886020981",
+    "W2886953980",
+    "W2899653275",
+    "W2910977229",
+    "W2922140331"
+  ],
+  "sha256": "aa5d572ec3eb2e8a58e6df80c8668d34a4d7c8cb525597a5511986c48f2b1d1d",
+  "page_count": 12
+}

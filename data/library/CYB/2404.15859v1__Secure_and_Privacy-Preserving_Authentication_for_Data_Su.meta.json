@@ -1,0 +1,32 @@
+{
+  "title": "Secure and Privacy-Preserving Authentication for Data Subject Rights Enforcement",
+  "title_overridden": true,
+  "authors": [
+    "Malte Hansen",
+    "Andre Büttner"
+  ],
+  "abstract": "In light of the GDPR, data controllers (DC) need to allow data subjects (DS) to exercise certain data subject rights. A key requirement here is that DCs can reliably authenticate a DS. Due to a lack of clear technical specifications, this has been realized in different ways, such as by requesting copies of ID documents or by email address verification. However, previous research has shown that this is associated with various security and privacy risks and that identifying DSs can be a non-trivial task. In this paper, we review different authentication schemes and propose an architecture that enables DCs to authenticate DSs with the help of independent Identity Providers in a secure and privacy-preserving manner by utilizing attribute-based credentials and eIDs. Our work contributes to a more standardized and privacy-preserving way of authenticating DSs, which will benefit both DCs and DSs.",
+  "venue": "Privacy and Identity Management. Sharing in a Digital World. Privacy and Identity 2023. IFIP Advances in Information and Communication Technology, vol 695. Springer, Cham",
+  "published_year": 2024,
+  "published_date": "2024-04-24",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2404.15859v1__Secure_and_Privacy-Preserving_Authentication_for_Data_Su.pdf",
+  "doi": "10.1007/978-3-031-57978-3_12",
+  "arxiv_id": "2404.15859v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2404.15859v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus",
+    "zero-trust security"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "c6034d88229f352cd7fc3809834cfa53168714edeba79626297c01f0ca135798",
+  "page_count": 17
+}

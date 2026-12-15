@@ -1,0 +1,53 @@
+{
+  "title": "DeepEdgeBench: Benchmarking Deep Neural Networks on Edge Devices",
+  "title_overridden": true,
+  "authors": [
+    "Stephan Patrick Baller",
+    "Anshul Jindal",
+    "Mohak Chadha",
+    "Michael Gerndt"
+  ],
+  "abstract": "EdgeAI (Edge computing based Artificial Intelligence) has been most actively researched for the last few years to handle variety of massively distributed AI applications to meet up the strict latency requirements. Meanwhile, many companies have released edge devices with smaller form factors (low power consumption and limited resources) like the popular Raspberry Pi and Nvidia's Jetson Nano for acting as compute nodes at the edge computing environments. Although the edge devices are limited in terms of computing power and hardware resources, they are powered by accelerators to enhance their performance behavior. Therefore, it is interesting to see how AI-based Deep Neural Networks perform on such devices with limited resources. In this work, we present and compare the performance in terms of inference time and power consumption of the four SoCs: Asus Tinker Edge R, Raspberry Pi 4, Google Coral Dev Board, Nvidia Jetson Nano, and one microcontroller: Arduino Nano 33 BLE, on different deep learning models and frameworks. We also provide a method for measuring power consumption, inference time and accuracy for the devices, which can be easily extended to other devices. Our results showcase that, for Tensorflow based quantized model, the Google Coral Dev Board delivers the best performance, both for inference time and power consumption. For a low fraction of inference computation time, i.e. less than 29.3% of the time for MobileNetV2, the Jetson Nano performs faster than the other devices.",
+  "venue": "IEEE International Conference on Cloud Engineering",
+  "published_year": 2021,
+  "published_date": "2021-10-01",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W3193291399__DeepEdgeBench_Benchmarking_Deep_Neural_Networks_on_Edge.pdf",
+  "doi": "10.1109/ic2e52221.2021.00016",
+  "arxiv_id": "2108.09457",
+  "openalex_id": "W3193291399",
+  "source_url": "https://arxiv.org/pdf/2108.09457.pdf",
+  "department": "ECE",
+  "topics": [
+    "IoT and Edge/Fog Computing",
+    "Advanced Neural Network Applications",
+    "Parallel Computing and Optimization Techniques",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 207,
+  "referenced_works": [
+    "W1861492603",
+    "W2016053056",
+    "W2043794511",
+    "W2114079787",
+    "W2117539524",
+    "W2160815625",
+    "W2416799949",
+    "W2508388616",
+    "W2606722458",
+    "W2893813411",
+    "W2952122856",
+    "W2988271927",
+    "W2996262564",
+    "W3011347095",
+    "W3018835489",
+    "W3018955265",
+    "W3110974438",
+    "W3128494373"
+  ],
+  "sha256": "91a15bcd356b7cd8a2d85c19be99f3f2d4aa4b9018bff8145c865b170b311ff9",
+  "page_count": 12
+}

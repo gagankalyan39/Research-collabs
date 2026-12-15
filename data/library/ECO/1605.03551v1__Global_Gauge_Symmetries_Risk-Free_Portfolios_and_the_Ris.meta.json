@@ -1,0 +1,31 @@
+{
+  "title": "Global Gauge Symmetries, Risk-Free Portfolios, and the Risk-Free Rate",
+  "title_overridden": true,
+  "authors": [
+    "Martin Gremm"
+  ],
+  "abstract": "We define risk-free portfolios using three gauge invariant differential operators that require such portfolios to be insensitive to price changes, to be self-financing, and to produce a zero real return so there are no risk-free profits. This definition identifies the risk-free rate as the return of an infinitely diversified portfolio rather than as an arbitrary external parameter. The risk-free rate measures the rate of global price rescaling, which is a gauge symmetry of economies. We explore the properties of risk-free rates, rederive the Black Scholes equation with a new interpretation of the risk-free rate parameter as a that background gauge field, and discuss gauge invariant discounting of cash flows.",
+  "venue": "arXiv",
+  "published_year": 2016,
+  "published_date": "2016-05-11",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1605.03551v1__Global_Gauge_Symmetries_Risk-Free_Portfolios_and_the_Ris.pdf",
+  "doi": null,
+  "arxiv_id": "1605.03551v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1605.03551v1",
+  "department": "ECO",
+  "topics": [
+    "q-fin.GN",
+    "q-fin.PR",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting",
+    "credit risk modeling"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "acf91c7a550496ecf7de254efd723124fdfe323c22fc0e36c2bb41921b6d835c",
+  "page_count": 17
+}

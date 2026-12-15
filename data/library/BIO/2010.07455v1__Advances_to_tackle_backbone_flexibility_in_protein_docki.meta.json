@@ -1,0 +1,32 @@
+{
+  "title": "Advances to tackle backbone flexibility in protein docking",
+  "title_overridden": true,
+  "authors": [
+    "Ameya Harmalkar",
+    "Jeffrey J. Gray"
+  ],
+  "abstract": "Computational docking methods can provide structural models of protein-protein complexes, but protein backbone flexibility upon association often thwarts accurate predictions. In recent blind challenges, medium or high accuracy models were submitted in less than 20% of the \"difficult\" targets (with significant backbone change or uncertainty). Here, we describe recent developments in protein-protein docking and highlight advances that tackle backbone flexibility. In molecular dynamics and Monte Carlo approaches, enhanced sampling techniques have reduced time-scale limitations. Internal coordinate formulations can now capture realistic motions of monomers and complexes using harmonic dynamics. And machine learning approaches adaptively guide docking trajectories or generate novel binding site predictions from deep neural networks trained on protein interfaces. These tools poise the field to break through the longstanding challenge of correctly predicting complex structures with significant conformational change.",
+  "venue": "arXiv",
+  "published_year": 2020,
+  "published_date": "2020-10-15",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2010.07455v1__Advances_to_tackle_backbone_flexibility_in_protein_docki.pdf",
+  "doi": "10.1016/j.sbi.2020.11.011",
+  "arxiv_id": "2010.07455v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2010.07455v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "e176fc3c695e715753d95d85f1fa8a3b096ed485606974deea1ebee34b573e31",
+  "page_count": 19
+}

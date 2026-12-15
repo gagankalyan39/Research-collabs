@@ -1,0 +1,34 @@
+{
+  "title": "DiffBindFR: An SE(3) Equivariant Network for Flexible Protein-Ligand Docking",
+  "title_overridden": true,
+  "authors": [
+    "Jintao Zhu",
+    "Zhonghui Gu",
+    "Jianfeng Pei",
+    "Luhua Lai"
+  ],
+  "abstract": "Molecular docking, a key technique in structure-based drug design, plays pivotal roles in protein-ligand interaction modeling, hit identification and optimization, in which accurate prediction of protein-ligand binding mode is essential. Conventional docking approaches perform well in redocking tasks with known protein binding pocket conformation in the complex state. However, in real-world docking scenario without knowing the protein binding conformation for a new ligand, accurately modeling the binding complex structure remains challenging as flexible docking is computationally expensive and inaccurate. Typical deep learning-based docking methods do not explicitly consider protein side chain conformations and fail to ensure the physical plausibility and detailed atomic interactions. In this study, we present DiffBindFR, a full-atom diffusion-based flexible docking model that operates over the product space of ligand overall movements and flexibility and pocket side chain torsion changes. We show that DiffBindFR has higher accuracy in producing native-like binding structures with physically plausible and detailed interactions than available docking methods. Furthermore, in the Apo and AlphaFold2 modeled structures, DiffBindFR demonstrates superior advantages in accurate ligand binding pose and protein binding conformation prediction, making it suitable for Apo and AlphaFold2 structure-based drug design. DiffBindFR provides a powerful flexible docking tool for modeling accurate protein-ligand binding structures.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-11-26",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2311.15201v3__DiffBindFR_An_SE_3_Equivariant_Network_for_Flexible_Prot.pdf",
+  "doi": null,
+  "arxiv_id": "2311.15201v3",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2311.15201v3",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "4642e3b146d88815ec9478a35a8721357ed9924b72cbb998a0b86555829039fb",
+  "page_count": 15
+}

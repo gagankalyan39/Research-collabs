@@ -1,0 +1,53 @@
+{
+  "title": "GRAU: A Generic Runtime-Reconfigurable Activation-Requantization Unit for Quantized Neural Network Accelerators",
+  "title_overridden": true,
+  "authors": [
+    "Yuhao Liu",
+    "Salim Ullah",
+    "Akash Kumar"
+  ],
+  "abstract": "As neural networks continue to scale, low-precision quantization is widely adopted in edge accelerators, but conventional multi-threshold activation hardware requires 2^n-1 thresholds for n-bit integer outputs, leading to rapidly increasing hardware costs. We propose GRAU, a Generic Runtime-Reconfigurable Activation-Requantization Unit that fuses batch normalization, nonlinear activation, and requantization through piecewise-linear fitting with Power-of-Two slopes. GRAU requires only basic comparators and 1-bit right shifters, while supporting mixed-precision quantization and runtime switching among post-accumulation functions, including modern nonlinear activations such as SiLU and GELU. Compared with multi-threshold activation-requantization units, GRAU reduces LUT consumption by approximately 90% or more while improving hardware efficiency, flexibility, and scalability. We further explore the trade-off between accuracy and hardware cost across different approximation settings and provide an open-source toolchain for GRAU-aware network training.",
+  "venue": "arXiv",
+  "published_year": 2026,
+  "published_date": "2026-02-25",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W7131844234__GRAU_A_Generic_Runtime-Reconfigurable_Activation-Requant.pdf",
+  "doi": "10.48550/arxiv.2602.22352",
+  "arxiv_id": "2602.22352",
+  "openalex_id": "W7131844234",
+  "source_url": "https://arxiv.org/pdf/2602.22352.pdf",
+  "department": "ECE",
+  "topics": [
+    "Advanced Neural Network Applications",
+    "Low-power high-performance VLSI design",
+    "Advanced Memory and Neural Computing",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [
+    "W1686810756",
+    "W1998379075",
+    "W2007339694",
+    "W2108598243",
+    "W2127287189",
+    "W2169621283",
+    "W2565125333",
+    "W2891946740",
+    "W2949650786",
+    "W2962834855",
+    "W2965942869",
+    "W3004759583",
+    "W3164250128",
+    "W4206087890",
+    "W4224440775",
+    "W4318969842",
+    "W4376116080",
+    "W4410887436",
+    "W6960153649"
+  ],
+  "sha256": "12397105717b43251f0189c18f46525fd23878ffdeb5b908b0672cedb4eb07a6",
+  "page_count": 9
+}

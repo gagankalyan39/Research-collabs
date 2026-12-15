@@ -1,0 +1,35 @@
+{
+  "title": "Model-Free Market Risk Hedging Using Crowding Networks",
+  "title_overridden": true,
+  "authors": [
+    "Vadim Zlotnikov",
+    "Jiayu Liu",
+    "Igor Halperin",
+    "Fei He",
+    "Lisa Huang"
+  ],
+  "abstract": "Crowding is widely regarded as one of the most important risk factors in designing portfolio strategies. In this paper, we analyze stock crowding using network analysis of fund holdings, which is used to compute crowding scores for stocks. These scores are used to construct costless long-short portfolios, computed in a distribution-free (model-free) way and without using any numerical optimization, with desirable properties of hedge portfolios. More specifically, these long-short portfolios provide protection for both small and large market price fluctuations, due to their negative correlation with the market and positive convexity as a function of market returns. By adding our long-short portfolio to a baseline portfolio such as a traditional 60/40 portfolio, our method provides an alternative way to hedge portfolio risk including tail risk, which does not require costly option-based strategies or complex numerical optimization. The total cost of such hedging amounts to the total cost of rebalancing the hedge portfolio.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-06-13",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2306.08105v1__Model-Free_Market_Risk_Hedging_Using_Crowding_Networks.pdf",
+  "doi": null,
+  "arxiv_id": "2306.08105v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2306.08105v1",
+  "department": "ECO",
+  "topics": [
+    "q-fin.PM",
+    "cs.LG",
+    "q-fin.GN",
+    "q-fin.RM",
+    "causal inference",
+    "financial fraud detection"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "d5303f38419a600154f015bf47b124aac2f2892bf23f580c90354114c242925f",
+  "page_count": 8
+}

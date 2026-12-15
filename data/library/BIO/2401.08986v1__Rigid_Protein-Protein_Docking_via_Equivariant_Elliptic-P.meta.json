@@ -1,0 +1,33 @@
+{
+  "title": "Rigid Protein-Protein Docking via Equivariant Elliptic-Paraboloid Interface Prediction",
+  "title_overridden": true,
+  "authors": [
+    "Ziyang Yu",
+    "Wenbing Huang",
+    "Yang Liu"
+  ],
+  "abstract": "The study of rigid protein-protein docking plays an essential role in a variety of tasks such as drug design and protein engineering. Recently, several learning-based methods have been proposed for the task, exhibiting much faster docking speed than those computational methods. In this paper, we propose a novel learning-based method called ElliDock, which predicts an elliptic paraboloid to represent the protein-protein docking interface. To be specific, our model estimates elliptic paraboloid interfaces for the two input proteins respectively, and obtains the roto-translation transformation for docking by making two interfaces coincide. By its design, ElliDock is independently equivariant with respect to arbitrary rotations/translations of the proteins, which is an indispensable property to ensure the generalization of the docking process. Experimental evaluations show that ElliDock achieves the fastest inference time among all compared methods and is strongly competitive with current state-of-the-art learning-based models such as DiffDock-PP and Multimer particularly for antibody-antigen docking.",
+  "venue": "arXiv",
+  "published_year": 2024,
+  "published_date": "2024-01-17",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2401.08986v1__Rigid_Protein-Protein_Docking_via_Equivariant_Elliptic-P.pdf",
+  "doi": null,
+  "arxiv_id": "2401.08986v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2401.08986v1",
+  "department": "BIO",
+  "topics": [
+    "cs.LG",
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "c5abd6c70ef31a2f336a80c3f8569deefad1c9f7eaa2b941128cbe1bd96ba445",
+  "page_count": 16
+}

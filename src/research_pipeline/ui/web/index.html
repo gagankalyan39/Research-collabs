@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Commons for XYZ University · Research Chat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/static/styles.css?v=20261127c" />
+</head>
+<body>
+  <!-- Editorial Landing & Research Project Overview (OpenAI-inspired minimal black canvas) -->
+  <div id="landingScreen" class="landing-screen">
+    <header class="oa-nav">
+      <div class="oa-nav-inner">
+        <div class="oa-nav-left">
+          <a href="#top" class="oa-logo">
+            <span class="oa-logo-mark">✦</span>
+            <span>Research Commons · XYZ University</span>
+          </a>
+          <nav class="oa-links" aria-label="Primary sections">
+            <a href="#corpus">Corpus</a>
+            <a href="#architecture">Pipeline</a>
+            <a href="#departments">Departments</a>
+            <a href="#evaluations">Evaluations</a>
+          </nav>
+        </div>
+        <div class="oa-nav-right">
+          <button id="navAuthStatusBtn" class="oa-pill-dark hidden" type="button"></button>
+          <button id="navLoginBtn" class="oa-pill-dark" type="button">Log in ⌄</button>
+          <button id="navTryChatBtn" class="oa-pill-light" type="button">Try Research Chat ↗</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="oa-main">
+      <!-- Centered Editorial Hero -->
+      <section class="oa-hero">
+        <div class="oa-meta-line">
+          <span>November 27, 2026</span>
+          <span class="oa-meta-muted">XYZ University · Data Mining &amp; Warehousing</span>
+        </div>
+
+        <h1 class="oa-hero-title">Research Commons for XYZ University</h1>
+        <p class="oa-hero-sub">
+          Unified university knowledge commons and grounded LLM assistant built over 573 peer-reviewed library PDFs,
+          hybrid semantic search, citation graphs, and Gemini 3 Flash.
+        </p>
+
+        <div class="oa-hero-ctas">
+          <button id="heroTryChatBtn" class="oa-pill-light oa-cta-lg" type="button">Try Research Chat ↗</button>
+          <button id="heroSignInBtn" class="oa-cta-link" type="button">Sign in with @xyzuniversity.edu.in &rsaquo;</button>
+        </div>
+
+        <!-- Editorial Callout Card (matching minimal dark release box) -->
+        <div class="oa-callout">
+          <div class="oa-callout-top">
+            <span class="oa-callout-icon" aria-hidden="true">↻</span>
+            <span id="heroCalloutText">
+              Research Commons for XYZ University now indexes <strong>573 library papers</strong> across 8 academic departments with
+              <strong>33,685</strong> 384-d embeddings, live Gemini 3 Flash synthesis, and local PostgreSQL institutional auth.
+            </span>
+          </div>
+          <div class="oa-callout-divider"></div>
+          <div class="oa-callout-bottom">
+            <div class="oa-callout-label">Explore Research Commons for XYZ University modules:</div>
+            <div class="oa-callout-links">
+              <a href="#corpus">↳ Corpus &amp; citation graph metrics</a>
+              <a href="#architecture">↳ Pipeline A &amp; B architecture</a>
+              <a href="#evaluations">↳ Planted evaluation benchmarks</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Live Knowledge Corpus Telemetry -->
+      <section id="corpus" class="oa-section">
+        <div class="oa-section-head">
+          <span class="oa-kicker">Seed Corpus &amp; Commons Data</span>
+          <h2>One unified research lakehouse in PostgreSQL, Parquet &amp; JSONL</h2>
+          <p>
+            Open-access PDFs from OpenAlex and arXiv are stored locally inside <code>data/library/</code> as canonical
+            university library data alongside raw feeds, RSS research articles, citation edges, and 7 months of synthetic campus activity.
+          </p>
+        </div>
+
+        <div class="oa-stats-grid">
+          <div class="oa-stat-card">
+            <div class="oa-stat-num" id="statPapers">573</div>
+            <div class="oa-stat-label">Local Library PDFs</div>
+            <div class="oa-stat-note">Validated full text in <code>data/library/</code></div>
+          </div>
+          <div class="oa-stat-card">
+            <div class="oa-stat-num" id="statPassages">33,685</div>
+            <div class="oa-stat-label">pgvector Embeddings</div>
+            <div class="oa-stat-note"><code>BAAI/bge-small-en-v1.5</code> (384-d)</div>
+          </div>
+          <div class="oa-stat-card">
+            <div class="oa-stat-num" id="statCitations">30,535</div>
+            <div class="oa-stat-label">Citation Graph Edges</div>
+            <div class="oa-stat-note"><span id="statInternalCitations">719</span> internal paper links</div>
+          </div>
+          <div class="oa-stat-card">
+            <div class="oa-stat-num" id="statRss">508</div>
+            <div class="oa-stat-label">Curated RSS Articles</div>
+            <div class="oa-stat-note">MIT News, BAIR, Google AI, Nature, arXiv</div>
+          </div>
+          <div class="oa-stat-card">
+            <div class="oa-stat-num" id="statMembers">92</div>
+            <div class="oa-stat-label">Campus Profiles</div>
+            <div class="oa-stat-note">Students, researchers &amp; faculty across 8 depts</div>
+          </div>
+          <div class="oa-stat-card">
+            <div class="oa-stat-num" id="statPosts">3,152</div>
+            <div class="oa-stat-label">Posts &amp; Discussions</div>
+            <div class="oa-stat-note">996 threads + 2,156 nested replies</div>
+          </div>
+          <div class="oa-stat-card">
+            <div class="oa-stat-num" id="statEvents">14,565</div>
+            <div class="oa-stat-label">Activity Events</div>
+            <div class="oa-stat-note">Save, view &amp; search logs over 210 days</div>
+          </div>
+          <div class="oa-stat-card">
+            <div class="oa-stat-num oa-stat-model" id="statModel">Gemini 3 Flash</div>
+            <div class="oa-stat-label">Synthesis &amp; Citations</div>
+            <div class="oa-stat-note">120k token whole-paper reader + verifier</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Dual-Pipeline Architecture -->
+      <section id="architecture" class="oa-section">
+        <div class="oa-section-head">
+          <span class="oa-kicker">System Architecture</span>
+          <h2>From open scholarly sources to verified answers</h2>
+        </div>
+
+        <div class="oa-two-col">
+          <article class="oa-card">
+            <div class="oa-card-tag">Pipeline A · Knowledge Preparation</div>
+            <h3>Ingestion, Extraction &amp; pgvector Indexing</h3>
+            <p>
+              Fetches open-access PDFs and metadata via OpenAlex, arXiv Atom feeds, and local university uploads while
+              preserving unmodified raw responses in Bronze storage.
+            </p>
+            <ul class="oa-list">
+              <li><strong>PyMuPDF Layout Parser:</strong> Two-column reading order, section detection, and exact page spans.</li>
+              <li><strong>Overlapping Chunker:</strong> 380-token passages with 64-token overlap anchored to title &amp; heading.</li>
+              <li><strong>Dual Storage:</strong> PostgreSQL HNSW vector index + Parquet &amp; JSONL analytical lakehouse tables.</li>
+            </ul>
+          </article>
+
+          <article class="oa-card">
+            <div class="oa-card-tag">Pipeline B · Grounded Research Assistant (F8)</div>
+            <h3>Hybrid Search, Whole-Paper Mode &amp; Citation Proof</h3>
+            <p>
+              Every question retrieves evidence across your library and verifies generated <code>[S#]</code> citations
+              against returned sources before persisting turns per user.
+            </p>
+            <ul class="oa-list">
+              <li><strong>Hybrid Ranking:</strong> Combines 384-d cosine similarity with PostgreSQL <code>tsvector</code> FTS boosts.</li>
+              <li><strong>Read Whole Paper:</strong> Streams all pages of a paper cleanly inside Gemini 3 Flash's context window.</li>
+              <li><strong>Click-to-Verify:</strong> Every citation pill highlights and scrolls directly to the exact PDF page &amp; passage.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: 8 Academic Departments -->
+      <section id="departments" class="oa-section">
+        <div class="oa-section-head">
+          <span class="oa-kicker">XYZ University Departments</span>
+          <h2>573 library papers across 8 research schools</h2>
+        </div>
+
+        <div class="oa-dept-grid">
+          <div class="oa-dept-card"><div class="oa-dept-top"><span class="oa-dept-code">CSE</span><span class="oa-dept-count">77 papers</span></div><h4>Computer Science &amp; AI</h4><p>LLMs, retrieval-augmented generation, multimodal transformers, agentic reasoning.</p></div>
+          <div class="oa-dept-card"><div class="oa-dept-top"><span class="oa-dept-code">CYB</span><span class="oa-dept-count">76 papers</span></div><h4>Cybersecurity &amp; Systems</h4><p>Differential privacy, federated learning, anomaly detection, consensus protocols.</p></div>
+          <div class="oa-dept-card"><div class="oa-dept-top"><span class="oa-dept-code">ECE</span><span class="oa-dept-count">76 papers</span></div><h4>Electronics, Edge &amp; IoT</h4><p>Neural hardware quantization, FPGA inference, wireless sensors, biomedical signals.</p></div>
+          <div class="oa-dept-card"><div class="oa-dept-top"><span class="oa-dept-code">BIO</span><span class="oa-dept-count">74 papers</span></div><h4>Bioinformatics &amp; Biotech</h4><p>Protein structure prediction, single-cell genomics, molecular graph discovery.</p></div>
+          <div class="oa-dept-card"><div class="oa-dept-top"><span class="oa-dept-code">ROB</span><span class="oa-dept-count">74 papers</span></div><h4>Robotics &amp; Autonomous</h4><p>Visual-LiDAR SLAM, robotic manipulation, reinforcement learning control.</p></div>
+          <div class="oa-dept-card"><div class="oa-dept-top"><span class="oa-dept-code">DMW</span><span class="oa-dept-count">72 papers</span></div><h4>Data Mining &amp; Warehousing</h4><p>HNSW vector indexing, record linkage, MinHash LSH, graph mining, recommendations.</p></div>
+          <div class="oa-dept-card"><div class="oa-dept-top"><span class="oa-dept-code">PHY</span><span class="oa-dept-count">67 papers</span></div><h4>Physics &amp; Applied Math</h4><p>Physics-informed neural networks, quantum algorithms, convex optimization.</p></div>
+          <div class="oa-dept-card"><div class="oa-dept-top"><span class="oa-dept-code">ECO</span><span class="oa-dept-count">57 papers</span></div><h4>FinTech &amp; Economics</h4><p>Financial fraud graphs, causal econometrics, risk modeling, forecasting.</p></div>
+        </div>
+      </section>
+
+      <!-- Section 4: Evaluations & Course Features -->
+      <section id="evaluations" class="oa-section">
+        <div class="oa-section-head">
+          <span class="oa-kicker">Course Concepts &amp; Ground Truth</span>
+          <h2>Built for measurable data mining evaluation</h2>
+        </div>
+
+        <div class="oa-feature-grid">
+          <div class="oa-card">
+            <h3>F1–F3 · Local PostgreSQL &amp; Domain Auth</h3>
+            <p>Institutional <code>@xyzuniversity.edu.in</code> registration automatically extracts student/faculty name, ID, department, and cohort year from email, backed by local PostgreSQL sessions and live profile editing.</p>
+          </div>
+          <div class="oa-card">
+            <h3>F5 · Record Linkage &amp; Deduplication</h3>
+            <p>Evaluated against <strong>30 planted duplicate pairs</strong> and <strong>35 author name variant groups</strong> (initial vs full vs inverted comma variants) stored in <code>ground_truth.json</code>.</p>
+          </div>
+          <div class="oa-card">
+            <h3>F6 · Co-Save &amp; Citation Mining</h3>
+            <p>Supports collaborative filtering and FP-Growth over <strong>2,805 library saves</strong> plus PageRank centrality across <strong>30,535</strong> directed citation graph edges.</p>
+          </div>
+          <div class="oa-card">
+            <h3>F7 · Trend Spikes &amp; Spam Flags</h3>
+            <p>Time-series stream anomaly evaluation over 210 days with <strong>4 multi-day topic surge windows</strong> (7x–12x baseline) and <strong>4 planted spam flood accounts</strong>.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="oa-footer">
+      <div class="oa-footer-inner">
+        <span>XYZ University · Research Commons (DMW 2026–27)</span>
+        <div class="oa-footer-links">
+          <button id="footerOpenChatBtn" class="oa-footer-btn" type="button">Research Chat</button>
+          <button id="footerLoginBtn" class="oa-footer-btn" type="button">Sign In / Register</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Local Auth Modal (Sign In · @xyzuniversity.edu.in Registration) -->
+  <div id="authModal" class="auth-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="authModalHeading">
+    <div class="auth-card">
+      <div class="auth-card-top">
+        <div class="auth-brand">
+          <span class="brand-icon">✦</span>
+          <div>
+            <h2 id="authModalHeading">Research Chat</h2>
+            <p class="auth-subtitle">XYZ University · Official Member Access</p>
+          </div>
+        </div>
+        <button id="closeAuthModalBtn" class="icon-btn" type="button" title="Back to overview">✕</button>
+      </div>
+
+      <div class="auth-tabs" role="tablist">
+        <button id="authTabSignIn" class="auth-tab active" type="button">Sign In</button>
+        <button id="authTabRegister" class="auth-tab" type="button">Register</button>
+      </div>
+
+      <!-- Sign In Pane -->
+      <div id="signInPane" class="auth-pane">
+        <form id="signInPwdForm" class="auth-form">
+          <label class="field-label" for="loginEmail">University Email</label>
+          <input
+            id="loginEmail"
+            type="email"
+            class="text-input"
+            placeholder="name@xyzuniversity.edu.in"
+            autocomplete="email"
+            required
+          />
+          <label class="field-label" for="loginPassword">Password</label>
+          <input
+            id="loginPassword"
+            type="password"
+            class="text-input"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+            required
+          />
+          <button id="loginPwdBtn" class="primary-btn auth-submit" type="submit">Sign In</button>
+        </form>
+      </div>
+
+      <!-- Register Pane -->
+      <div id="registerPane" class="auth-pane hidden">
+        <form id="registerForm" class="auth-form">
+          <div class="field-head">
+            <label class="field-label" for="regEmail">University Email</label>
+            <span id="regDomainBadge" class="domain-badge">@xyzuniversity.edu.in required</span>
+          </div>
+          <input
+            id="regEmail"
+            type="email"
+            class="text-input"
+            placeholder="hello.eai24@xyzuniversity.edu.in"
+            autocomplete="email"
+            required
+          />
+
+          <div class="parsed-card">
+            <div class="parsed-title">Profile details (auto-detected from email)</div>
+            <div class="form-grid">
+              <div>
+                <label class="field-label" for="regFullName">Full Name</label>
+                <input id="regFullName" type="text" class="text-input" placeholder="Full Name" required />
+              </div>
+              <div>
+                <label class="field-label" for="regUnivId">University ID</label>
+                <input id="regUnivId" type="text" class="text-input" placeholder="ID / Handle" />
+              </div>
+              <div>
+                <label class="field-label" for="regDept">Department</label>
+                <select id="regDept" class="text-input">
+                  <option value="CSE">CSE — Computer Science &amp; AI</option>
+                  <option value="DMW">DMW — Data Mining &amp; Warehousing</option>
+                  <option value="CYB">CYB — Cybersecurity &amp; Systems</option>
+                  <option value="ROB">ROB — Robotics &amp; Autonomous</option>
+                  <option value="ECE">ECE — Electronics &amp; IoT</option>
+                  <option value="BIO">BIO — Bioinformatics &amp; Biotech</option>
+                  <option value="PHY">PHY — Physics &amp; Math</option>
+                  <option value="ECO">ECO — FinTech &amp; Economics</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="regRole">Role</label>
+                <select id="regRole" class="text-input">
+                  <option value="student">Student</option>
+                  <option value="researcher">Researcher</option>
+                  <option value="faculty">Faculty</option>
+                  <option value="admin">Admin</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-grid-single">
+              <div>
+                <label class="field-label" for="regBatchYear">Batch / Cohort Year</label>
+                <input id="regBatchYear" type="number" min="1990" max="2040" class="text-input" placeholder="e.g. 2026" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div>
+              <label class="field-label" for="regPassword">Password</label>
+              <input id="regPassword" type="password" minlength="6" class="text-input" placeholder="Min 6 chars" required />
+            </div>
+            <div>
+              <label class="field-label" for="regPasswordConfirm">Confirm Password</label>
+              <input id="regPasswordConfirm" type="password" minlength="6" class="text-input" placeholder="Repeat password" required />
+            </div>
+          </div>
+
+          <button id="registerSubmitBtn" class="primary-btn auth-submit" type="submit">Create Account &amp; Sign In</button>
+        </form>
+      </div>
+
+      <div id="authMessage" class="auth-msg hidden"></div>
+    </div>
+  </div>
+
+  <!-- Authenticated LLM Chat Workspace -->
+  <div id="appShell" class="app-shell hidden">
+    <!-- Left Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-top">
+        <div class="brand-row">
+          <div class="brand">
+            <span class="brand-icon">✦</span>
+            <span class="brand-name">Research Chat</span>
+          </div>
+          <button id="backToOverviewBtn" class="ghost-mini-btn" type="button" title="Project overview">Overview</button>
+        </div>
+        <button id="newChatBtn" class="new-chat-btn" type="button">
+          <span>＋</span> New chat
+        </button>
+      </div>
+
+      <div class="sidebar-section-label">Recent</div>
+      <nav id="chatList" class="chat-list" aria-label="Chat history"></nav>
+
+      <div class="sidebar-bottom">
+        <button id="openLibraryBtn" class="library-btn" type="button">
+          <span>📚</span>
+          <span>Papers &amp; Upload</span>
+          <span id="paperBadge" class="badge">0</span>
+        </button>
+        <div id="statusLine" class="status-line">
+          <span id="statusDot" class="dot offline"></span>
+          <span id="statusText">Connecting...</span>
+        </div>
+        <div id="userCard" class="user-card hidden">
+          <div id="userAvatar" class="user-avatar">CU</div>
+          <div class="user-meta">
+            <div id="userDisplayName" class="user-name">XYZ Member</div>
+            <div id="userDisplayMeta" class="user-role">CSE · Student</div>
+          </div>
+          <button id="editProfileBtn" class="icon-btn" type="button" title="Edit Profile">✎</button>
+          <button id="signOutBtn" class="icon-btn" type="button" title="Sign Out">⎋</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="main-pane">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="toggleSidebarBtn" class="icon-btn" type="button" title="Toggle sidebar">☰</button>
+          <select id="paperSelect" class="paper-select" aria-label="Select paper scope">
+            <option value="">All papers</option>
+          </select>
+        </div>
+
+        <div class="topbar-right">
+          <button
+            id="fullDocToggleBtn"
+            class="mode-toggle-btn"
+            type="button"
+            aria-pressed="false"
+            title="Read the entire paper instead of only top passages"
+          >
+            📖 Read whole paper
+          </button>
+          <div class="options-wrap">
+            <button id="optionsToggleBtn" class="icon-btn" type="button" title="Settings">⚙</button>
+            <div id="optionsMenu" class="options-popover hidden">
+              <div class="option-row">
+                <label for="topKRange">Passages (quick mode): <strong id="topKVal">5</strong></label>
+                <input id="topKRange" type="range" min="2" max="10" value="5" />
+              </div>
+              <div class="option-row">
+                <label for="sourceSelect">Source filter</label>
+                <select id="sourceSelect" class="small-select">
+                  <option value="">All sources</option>
+                  <option value="university_library">Uploaded / Library PDF</option>
+                  <option value="arxiv">arXiv</option>
+                  <option value="openalex">OpenAlex</option>
+                </select>
+              </div>
+              <label class="checkbox-row">
+                <input id="fullDocCheck" type="checkbox" />
+                <span>Read whole paper</span>
+              </label>
+              <label class="checkbox-row">
+                <input id="retrieveOnlyCheck" type="checkbox" />
+                <span>Passages only (no AI)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Scrollable conversation / welcome screen -->
+      <section id="chatScroll" class="chat-scroll">
+        <div id="welcomeView" class="welcome-view">
+          <div class="welcome-sparkle">✦</div>
+          <h1>Ask your research papers</h1>
+          <p id="welcomeSubtitle" class="welcome-sub">Loading library...</p>
+          <div id="starterRow" class="starter-grid">
+            <button class="starter-card" type="button" data-q="Summarize the main findings simply">
+              <span class="starter-title">Summarize the paper</span>
+              <span class="starter-desc">Get a clear plain-English overview</span>
+            </button>
+            <button class="starter-card" type="button" data-q="Compare the methods and key metrics">
+              <span class="starter-title">Methods &amp; metrics</span>
+              <span class="starter-desc">See results side by side</span>
+            </button>
+            <button class="starter-card" type="button" data-q="What are the main limitations and conclusions?">
+              <span class="starter-title">Limitations &amp; takeaways</span>
+              <span class="starter-desc">Understand caveats and next steps</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="messagesContainer" class="messages-container hidden"></div>
+      </section>
+
+      <!-- Bottom Pill Composer -->
+      <footer class="composer-wrap">
+        <form id="composerForm" class="composer-box">
+          <input id="quickPdfInput" type="file" accept=".pdf,application/pdf" class="hidden" />
+          <button id="attachPdfBtn" class="attach-btn" type="button" title="Upload a PDF">📎</button>
+          <textarea
+            id="questionInput"
+            rows="1"
+            placeholder="Ask a question about your papers..."
+          ></textarea>
+          <button id="sendBtn" class="send-btn" type="submit" title="Send">↑</button>
+        </form>
+        <div id="composerToast" class="composer-toast hidden"></div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Library & Upload Modal -->
+  <div id="libraryModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modalTitle">Papers &amp; Upload</h2>
+        <button id="closeModalBtn" class="icon-btn" type="button">✕</button>
+      </div>
+
+      <div class="modal-tabs">
+        <button class="tab-btn active" data-tab="tabPdf" type="button">Upload PDF</button>
+        <button class="tab-btn" data-tab="tabArxiv" type="button">arXiv</button>
+        <button class="tab-btn" data-tab="tabOpenAlex" type="button">OpenAlex</button>
+        <button class="tab-btn" data-tab="tabPapers" type="button">Stored Papers</button>
+      </div>
+
+      <div id="tabPdf" class="tab-pane active">
+        <p class="tab-help">Upload any local PDF. It is saved locally and indexed automatically.</p>
+        <input id="modalPdfFile" type="file" accept=".pdf,application/pdf" class="file-input" />
+        <button id="uploadPdfSubmit" class="primary-btn" type="button">Upload &amp; Index PDF</button>
+      </div>
+
+      <div id="tabArxiv" class="tab-pane">
+        <p class="tab-help">Enter an arXiv ID (e.g. <code>1706.03762</code>) or search topic.</p>
+        <input id="arxivInput" type="text" class="text-input" placeholder="e.g. 1706.03762 or retrieval augmented generation" />
+        <div class="inline-field">
+          <label for="arxivCount">Max papers</label>
+          <input id="arxivCount" type="number" min="1" max="10" value="2" class="num-input" />
+          <button id="arxivSubmit" class="primary-btn" type="button">Download &amp; Index</button>
+        </div>
+      </div>
+
+      <div id="tabOpenAlex" class="tab-pane">
+        <p class="tab-help">Enter a topic or OpenAlex ID (e.g. <code>W2741809807</code>).</p>
+        <input id="oaInput" type="text" class="text-input" placeholder="e.g. vector database indexing" />
+        <div class="inline-field">
+          <label for="oaCount">Max papers</label>
+          <input id="oaCount" type="number" min="1" max="10" value="2" class="num-input" />
+          <button id="oaSubmit" class="primary-btn" type="button">Download &amp; Index</button>
+        </div>
+      </div>
+
+      <div id="tabPapers" class="tab-pane">
+        <input id="modalPaperSearch" type="text" class="text-input" placeholder="Filter stored papers by title, source, or ID..." />
+        <div id="modalPaperList" class="modal-paper-list"></div>
+      </div>
+
+      <div id="modalStatus" class="modal-status hidden"></div>
+    </div>
+  </div>
+
+  <!-- Profile Editing Modal -->
+  <div id="profileModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="profileModalTitle">Edit Profile</h2>
+        <button id="closeProfileBtn" class="icon-btn" type="button">✕</button>
+      </div>
+      <form id="profileForm" class="auth-form">
+        <div class="profile-email-pill">
+          <span>Email:</span>
+          <strong id="profEmailLabel">—</strong>
+        </div>
+        <div class="form-grid">
+          <div>
+            <label class="field-label" for="profFullName">Full Name</label>
+            <input id="profFullName" type="text" class="text-input" required />
+          </div>
+          <div>
+            <label class="field-label" for="profUnivId">University ID</label>
+            <input id="profUnivId" type="text" class="text-input" />
+          </div>
+          <div>
+            <label class="field-label" for="profDept">Department</label>
+            <select id="profDept" class="text-input">
+              <option value="CSE">CSE — Computer Science &amp; AI</option>
+              <option value="DMW">DMW — Data Mining &amp; Warehousing</option>
+              <option value="CYB">CYB — Cybersecurity &amp; Systems</option>
+              <option value="ROB">ROB — Robotics &amp; Autonomous</option>
+              <option value="ECE">ECE — Electronics &amp; IoT</option>
+              <option value="BIO">BIO — Bioinformatics &amp; Biotech</option>
+              <option value="PHY">PHY — Physics &amp; Math</option>
+              <option value="ECO">ECO — FinTech &amp; Economics</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="profRole">Role</label>
+            <select id="profRole" class="text-input">
+              <option value="student">Student</option>
+              <option value="researcher">Researcher</option>
+              <option value="faculty">Faculty</option>
+              <option value="admin">Admin</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-grid">
+          <div>
+            <label class="field-label" for="profBatchYear">Batch / Cohort Year</label>
+            <input id="profBatchYear" type="number" min="1990" max="2040" class="text-input" />
+          </div>
+          <div>
+            <label class="field-label" for="profNewPassword">New Password (optional)</label>
+            <input id="profNewPassword" type="password" minlength="6" class="text-input" placeholder="Leave blank to keep" />
+          </div>
+        </div>
+        <label class="field-label" for="profInterests">Research Interests (comma-separated)</label>
+        <input id="profInterests" type="text" class="text-input" placeholder="vector databases, rag, machine learning" />
+        <label class="field-label" for="profBio">Bio</label>
+        <textarea id="profBio" rows="2" class="text-input" placeholder="Short research focus..."></textarea>
+        <button id="saveProfileBtn" class="primary-btn auth-submit" type="submit">Save Changes</button>
+      </form>
+      <div id="profileStatus" class="modal-status hidden"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=20261127c"></script>
+</body>
+</html>

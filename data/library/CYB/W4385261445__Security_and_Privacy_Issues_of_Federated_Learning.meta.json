@@ -1,0 +1,53 @@
+{
+  "title": "Security and Privacy Issues of Federated Learning",
+  "title_overridden": true,
+  "authors": [
+    "Jahid Hasan"
+  ],
+  "abstract": "Federated Learning (FL) has emerged as a promising approach to address data privacy and confidentiality concerns by allowing multiple participants to construct a shared model without centralizing sensitive data. However, this decentralized paradigm introduces new security challenges, necessitating a comprehensive identification and classification of potential risks to ensure FL's security guarantees. This paper presents a comprehensive taxonomy of security and privacy challenges in Federated Learning (FL) across various machine learning models, including large language models. We specifically categorize attacks performed by the aggregator and participants, focusing on poisoning attacks, backdoor attacks, membership inference attacks, generative adversarial network (GAN) based attacks, and differential privacy attacks. Additionally, we propose new directions for future research, seeking innovative solutions to fortify FL systems against emerging security risks and uphold sensitive data confidentiality in distributed learning environments.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-07-22",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W4385261445__Security_and_Privacy_Issues_of_Federated_Learning.pdf",
+  "doi": "10.48550/arxiv.2307.12181",
+  "arxiv_id": "2307.12181",
+  "openalex_id": "W4385261445",
+  "source_url": "https://arxiv.org/pdf/2307.12181.pdf",
+  "department": "CYB",
+  "topics": [
+    "Privacy-Preserving Technologies in Data",
+    "Adversarial Robustness in Machine Learning",
+    "Cryptography and Data Security",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning"
+  ],
+  "cited_by_count": 40,
+  "referenced_works": [
+    "W2053637704",
+    "W2112507308",
+    "W2591882872",
+    "W2789226849",
+    "W2807363941",
+    "W2810065831",
+    "W2898291644",
+    "W2912023992",
+    "W2934843808",
+    "W2951475234",
+    "W2970606380",
+    "W2982302101",
+    "W2986692543",
+    "W2990595670",
+    "W2990614164",
+    "W2995164118",
+    "W3047327820",
+    "W3091870957",
+    "W3188215776",
+    "W4213044365",
+    "W4281975769"
+  ],
+  "sha256": "d7aae49ad830753a5175215b10d67d8a254e839e6903f28a8320e563049b9a46",
+  "page_count": 6
+}

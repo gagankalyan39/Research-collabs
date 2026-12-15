@@ -1,0 +1,193 @@
+{
+  "library_dir": "data/library",
+  "raw_dir": "data/raw",
+  "commons_dir": "data/commons",
+  "ground_truth_file": "data/commons/ground_truth.json",
+  "scholarly_fetch": {
+    "library_pdf_count": 576,
+    "citation_edges_count": 30535,
+    "internal_citation_edges": 719,
+    "openalex_candidates": 1428,
+    "arxiv_candidates": 1125,
+    "semantic_scholar": {
+      "sampled_count": 0,
+      "statuses": [
+        "vector database retrieval:429"
+      ]
+    }
+  },
+  "ground_truth_counts": {
+    "seed_papers": 576,
+    "departments": 8,
+    "members": 92,
+    "regular_members": 88,
+    "spam_accounts": 4,
+    "follows": 956,
+    "library_saves": 2805,
+    "posts": 996,
+    "comments": 2156,
+    "posts_and_comments_total": 3152,
+    "activity_events": 14565,
+    "rss_articles": 508,
+    "planted_duplicate_pairs": 30,
+    "planted_author_variant_groups": 35,
+    "planted_topic_spikes": 4
+  },
+  "exported_tables": {
+    "papers_catalog": {
+      "jsonl": "data/commons/papers_catalog.jsonl",
+      "parquet": "data/commons/papers_catalog.parquet",
+      "rows": 576
+    },
+    "paper_citations": {
+      "jsonl": "data/commons/paper_citations.jsonl",
+      "parquet": "data/commons/paper_citations.parquet",
+      "rows": 30535
+    },
+    "rss_articles": {
+      "jsonl": "data/commons/rss_articles.jsonl",
+      "parquet": "data/commons/rss_articles.parquet",
+      "rows": 508
+    },
+    "university_members": {
+      "jsonl": "data/commons/university_members.jsonl",
+      "parquet": "data/commons/university_members.parquet",
+      "rows": 92
+    },
+    "member_follows": {
+      "jsonl": "data/commons/member_follows.jsonl",
+      "parquet": "data/commons/member_follows.parquet",
+      "rows": 956
+    },
+    "library_saves": {
+      "jsonl": "data/commons/library_saves.jsonl",
+      "parquet": "data/commons/library_saves.parquet",
+      "rows": 2805
+    },
+    "university_posts": {
+      "jsonl": "data/commons/university_posts.jsonl",
+      "parquet": "data/commons/university_posts.parquet",
+      "rows": 996
+    },
+    "university_comments": {
+      "jsonl": "data/commons/university_comments.jsonl",
+      "parquet": "data/commons/university_comments.parquet",
+      "rows": 2156
+    },
+    "activity_events": {
+      "jsonl": "data/commons/activity_events.jsonl",
+      "parquet": "data/commons/activity_events.parquet",
+      "rows": 14565
+    },
+    "external_catalog_with_duplicates": {
+      "jsonl": "data/commons/external_catalog_with_duplicates.jsonl",
+      "parquet": "data/commons/external_catalog_with_duplicates.parquet",
+      "rows": 606
+    },
+    "author_mentions": {
+      "jsonl": "data/commons/author_mentions.jsonl",
+      "parquet": "data/commons/author_mentions.parquet",
+      "rows": 140
+    }
+  },
+  "ingest_summary": {
+    "total_library": 573,
+    "processed": 155,
+    "skipped": 418,
+    "failed": 0
+  },
+  "postgres_counts": {
+    "papers": 573,
+    "passages": 33685,
+    "paper_citations": 30535,
+    "external_catalog_records": 606,
+    "rss_articles": 508,
+    "university_members": 92,
+    "member_follows": 956,
+    "library_saves": 2805,
+    "university_posts": 996,
+    "university_comments": 2156,
+    "activity_events": 14565,
+    "author_mentions": 140,
+    "internal_paper_citations": 719,
+    "events_by_type": {
+      "save": 2805,
+      "search": 4495,
+      "view": 7265
+    }
+  },
+  "incremental_refreshes": [
+    {
+      "started_at": "2026-11-27T10:56:21.381703+00:00",
+      "completed_at": "2026-11-27T10:56:23.663991+00:00",
+      "new_rss_articles": 0,
+      "skipped_rss_duplicates": 0,
+      "new_papers_ingested": 0,
+      "skipped_existing_papers": 0,
+      "errors": [],
+      "embeddings_backfilled": {
+        "external_catalog_records": 0,
+        "rss_articles": 0,
+        "university_posts": 0
+      },
+      "dedup_and_entities": {
+        "total_input_records": 1179,
+        "clusters": 575,
+        "multi_source_merged_clusters": 574,
+        "predicted_duplicate_pairs": 634,
+        "author_entities_resolved": 36
+      },
+      "citation_graph": {
+        "nodes_scored": 4680,
+        "citation_edges": 30535,
+        "library_papers_scored": 573,
+        "top_paper": {
+          "paper_key": "W2777914285",
+          "paper_id": 201,
+          "openalex_id": "W2777914285",
+          "pagerank": 1.0,
+          "in_degree": 19,
+          "out_degree": 8
+        }
+      },
+      "cosave_pairs": 5337,
+      "spike_episodes": 7
+    }
+  ],
+  "last_incremental_refresh": {
+    "started_at": "2026-11-27T10:56:21.381703+00:00",
+    "completed_at": "2026-11-27T10:56:23.663991+00:00",
+    "new_rss_articles": 0,
+    "skipped_rss_duplicates": 0,
+    "new_papers_ingested": 0,
+    "skipped_existing_papers": 0,
+    "errors": [],
+    "embeddings_backfilled": {
+      "external_catalog_records": 0,
+      "rss_articles": 0,
+      "university_posts": 0
+    },
+    "dedup_and_entities": {
+      "total_input_records": 1179,
+      "clusters": 575,
+      "multi_source_merged_clusters": 574,
+      "predicted_duplicate_pairs": 634,
+      "author_entities_resolved": 36
+    },
+    "citation_graph": {
+      "nodes_scored": 4680,
+      "citation_edges": 30535,
+      "library_papers_scored": 573,
+      "top_paper": {
+        "paper_key": "W2777914285",
+        "paper_id": 201,
+        "openalex_id": "W2777914285",
+        "pagerank": 1.0,
+        "in_degree": 19,
+        "out_degree": 8
+      }
+    },
+    "cosave_pairs": 5337,
+    "spike_episodes": 7
+  }
+}

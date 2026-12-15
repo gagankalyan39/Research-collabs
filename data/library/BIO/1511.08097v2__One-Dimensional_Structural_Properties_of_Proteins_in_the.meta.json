@@ -1,0 +1,32 @@
+{
+  "title": "One-Dimensional Structural Properties of Proteins in the Coarse-Grained CABS Model",
+  "title_overridden": true,
+  "authors": [
+    "Sebastian Kmiecik",
+    "Andrzej Kolinski"
+  ],
+  "abstract": "Despite the significant increase in computational power, molecular modeling of protein structure using classical all-atom approaches remains inefficient, at least for most of the protein targets in the focus of biomedical research. Perhaps the most successful strategy to overcome the inefficiency problem is multiscale modeling to merge all-atom and coarse-grained models. This chapter describes a well-established CABS coarse-grained protein model. The CABS (C-Alpha, C-Beta and Side chains) model assumes a 2-4 united-atom representation of amino acids, knowledge-based force field (derived from the statistical regularities seen in known protein sequences and structures) and efficient Monte Carlo sampling schemes (MC dynamics, MC replica-exchange, and combinations). A particular emphasis is given to the unique design of the CABS force-field, which is largely defined using one-dimensional structural properties of proteins, including protein secondary structure. This chapter also presents CABS-based modeling methods, including multiscale tools for de novo structure prediction, modeling of protein dynamics and prediction of protein-peptide complexes. CABS-based tools are freely available at http://biocomp.chem.uw.edu.pl/tools",
+  "venue": "Prediction of Protein Secondary Structure, Methods in Molecular Biology, vol 1484, pp 83-113, 2017",
+  "published_year": 2015,
+  "published_date": "2015-11-25",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1511.08097v2__One-Dimensional_Structural_Properties_of_Proteins_in_the.pdf",
+  "doi": "10.1007/978-1-4939-6406-2_8",
+  "arxiv_id": "1511.08097v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1511.08097v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "891beb603f6f000e4bf026ad8974ddd5fa5553e9bfc84cb575c661993dbadab7",
+  "page_count": 36
+}

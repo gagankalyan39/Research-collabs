@@ -1,0 +1,1853 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/hB5+NQfFmBKqXF5Ih+RZTX4hPbI</id>
+  <title>arXiv Query: search_query=cat:cs.CR AND (all:privacy OR all:anomaly OR all:detection OR all:authentication)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:00:59Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.CR+AND+(all:privacy+OR+(all:anomaly+OR+(all:detection+OR+all:authentication)))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>28081</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2301.01505v1</id>
+    <title>Privacy Considerations for Risk-Based Authentication Systems</title>
+    <updated>2023-01-04T09:26:45Z</updated>
+    <link href="https://arxiv.org/abs/2301.01505v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.01505v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Risk-based authentication (RBA) extends authentication mechanisms to make them more robust against account takeover attacks, such as those using stolen passwords. RBA is recommended by NIST and NCSC to strengthen password-based authentication, and is already used by major online services. Also, users consider RBA to be more usable than two-factor authentication and just as secure. However, users currently obtain RBA's high security and usability benefits at the cost of exposing potentially sensitive personal data (e.g., IP address or browser information). This conflicts with user privacy and requires to consider user rights regarding the processing of personal data.
+  We outline potential privacy challenges regarding different attacker models and propose improvements to balance privacy in RBA systems. To estimate the properties of the privacy-preserving RBA enhancements in practical environments, we evaluated a subset of them with long-term data from 780 users of a real-world online service. Our results show the potential to increase privacy in RBA solutions. However, it is limited to certain parameters that should guide RBA design to protect privacy. We outline research directions that need to be considered to achieve a widespread adoption of privacy preserving RBA with high user acceptance.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-04T09:26:45Z</published>
+    <arxiv:comment>8 pages, 2 figures. Open Access version of a paper published at 2021 International Workshop on Privacy Engineering (IWPE '21)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>2021 IEEE European Symposium on Security and Privacy Workshops (EuroS&amp;PW), pp. 320-327</arxiv:journal_ref>
+    <author>
+      <name>Stephan Wiefling</name>
+    </author>
+    <author>
+      <name>Jan Tolsdorf</name>
+    </author>
+    <author>
+      <name>Luigi Lo Iacono</name>
+    </author>
+    <arxiv:doi>10.1109/EuroSPW54576.2021.00040</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/EuroSPW54576.2021.00040" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.15859v1</id>
+    <title>Secure and Privacy-Preserving Authentication for Data Subject Rights Enforcement</title>
+    <updated>2024-04-24T13:17:52Z</updated>
+    <link href="https://arxiv.org/abs/2404.15859v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.15859v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In light of the GDPR, data controllers (DC) need to allow data subjects (DS) to exercise certain data subject rights. A key requirement here is that DCs can reliably authenticate a DS. Due to a lack of clear technical specifications, this has been realized in different ways, such as by requesting copies of ID documents or by email address verification. However, previous research has shown that this is associated with various security and privacy risks and that identifying DSs can be a non-trivial task. In this paper, we review different authentication schemes and propose an architecture that enables DCs to authenticate DSs with the help of independent Identity Providers in a secure and privacy-preserving manner by utilizing attribute-based credentials and eIDs. Our work contributes to a more standardized and privacy-preserving way of authenticating DSs, which will benefit both DCs and DSs.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-24T13:17:52Z</published>
+    <arxiv:comment>17 pages, 6 figures, presented and published at IFIP Summer School on Privacy and Identity Management 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>Privacy and Identity Management. Sharing in a Digital World. Privacy and Identity 2023. IFIP Advances in Information and Communication Technology, vol 695. Springer, Cham</arxiv:journal_ref>
+    <author>
+      <name>Malte Hansen</name>
+    </author>
+    <author>
+      <name>Andre Büttner</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-031-57978-3_12</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-031-57978-3_12" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.06556v1</id>
+    <title>Cryptanalysis of a privacy-preserving behavior-oriented authentication scheme</title>
+    <updated>2022-09-14T11:25:15Z</updated>
+    <link href="https://arxiv.org/abs/2209.06556v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.06556v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Continuous authentication has been proposed as a complementary security mechanism to password-based authentication for computer devices that are handled directly by humans, such as smart phones. Continuous authentication has some privacy issues as certain user features and actions are revealed to the authentication server, which is not assumed to be trusted. Wei et al. proposed in 2021 a privacy-preserving protocol for behavioral authentication that utilizes homomorphic encryption. The encryption prevents the server from obtaining sampled user features. In this paper, we show that the Wei et al. scheme is insecure regarding both an honest-but-curious server and an active eavesdropper. We present two attacks: The first attack enables the authentication server to obtain the secret user key, plaintext behavior template and plaintext authentication behavior data from encrypted data. The second attack enables an active eavesdropper to restore the plaintext authentication behavior data from the transmitted encrypted data.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-14T11:25:15Z</published>
+    <arxiv:comment>Eskeland, S. and Baig, A. (2022). Cryptanalysis of a Privacy-preserving Behavior-oriented Authentication Scheme. In Proceedings of the 19th International Conference on Security and Cryptography - SECRYPT, ISBN 978-989- 758-590-6; ISSN 2184-7711, pages 299-304</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>In Proceedings of the 19th International Conference on Security and Cryptography - SECRYPT 2022, ISBN 978-989- 758-590-6; ISSN 2184-7711, pages 299-304</arxiv:journal_ref>
+    <author>
+      <name>Sigurd Eskeland</name>
+    </author>
+    <author>
+      <name>Ahmed Fraz Baig</name>
+    </author>
+    <arxiv:doi>10.5220/001114030000328</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5220/001114030000328" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1404.4679v2</id>
+    <title>Graph-based Anomaly Detection and Description: A Survey</title>
+    <updated>2014-04-28T19:07:03Z</updated>
+    <link href="https://arxiv.org/abs/1404.4679v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1404.4679v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Detecting anomalies in data is a vital task, with numerous high-impact applications in areas such as security, finance, health care, and law enforcement. While numerous techniques have been developed in past years for spotting outliers and anomalies in unstructured collections of multi-dimensional points, with graph data becoming ubiquitous, techniques for structured {\em graph} data have been of focus recently. As objects in graphs have long-range correlations, a suite of novel technology has been developed for anomaly detection in graph data.
+  This survey aims to provide a general, comprehensive, and structured overview of the state-of-the-art methods for anomaly detection in data represented as graphs. As a key contribution, we provide a comprehensive exploration of both data mining and machine learning algorithms for these {\em detection} tasks. we give a general framework for the algorithms categorized under various settings: unsupervised vs. (semi-)supervised approaches, for static vs. dynamic graphs, for attributed vs. plain graphs. We highlight the effectiveness, scalability, generality, and robustness aspects of the methods. What is more, we stress the importance of anomaly {\em attribution} and highlight the major techniques that facilitate digging out the root cause, or the `why', of the detected anomalies for further analysis and sense-making. Finally, we present several real-world applications of graph-based anomaly detection in diverse domains, including financial, auction, computer traffic, and social networks. We conclude our survey with a discussion on open theoretical and practical challenges in the field.</summary>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-04-18T02:43:20Z</published>
+    <arxiv:comment>Survey on Graph-Based Anomaly Detection. Algorithms and Applications. Static Graphs. Dynamic Graphs. Graph Anomaly Description. 49 pages (without citations)</arxiv:comment>
+    <arxiv:primary_category term="cs.SI"/>
+    <author>
+      <name>Leman Akoglu</name>
+    </author>
+    <author>
+      <name>Hanghang Tong</name>
+    </author>
+    <author>
+      <name>Danai Koutra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1904.08800v2</id>
+    <title>Privacy-Enhancing Context Authentication from Location-Sensitive Data</title>
+    <updated>2019-07-10T11:04:40Z</updated>
+    <link href="https://arxiv.org/abs/1904.08800v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1904.08800v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes a new privacy-enhancing, context-aware user authentication system, ConSec, which uses a transformation of general location-sensitive data, such as GPS location, barometric altitude and noise levels, collected from the user's device, into a representation based on locality-sensitive hashing (LSH). The resulting hashes provide a dimensionality reduction of the underlying data, which we leverage to model users' behaviour for authentication using machine learning. We present how ConSec supports learning from categorical and numerical data, while addressing a number of on-device and network-based threats. ConSec is implemented subsequently for the Android platform and evaluated using data collected from 35 users, which is followed by a security and privacy analysis. We demonstrate that LSH presents a useful approach for context authentication from location-sensitive data without directly utilising plain measurements.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-04-18T14:21:05Z</published>
+    <arxiv:comment>Accepted at the 2nd ACM International Workshop on Behavioral Authentication for System Security (BASS 2019)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Pradip Mainali</name>
+    </author>
+    <author>
+      <name>Carlton Shepherd</name>
+    </author>
+    <author>
+      <name>Fabien A. P. Petitcolas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.00966v1</id>
+    <title>A Hybrid Deep Learning Anomaly Detection Framework for Intrusion Detection</title>
+    <updated>2022-12-02T04:40:54Z</updated>
+    <link href="https://arxiv.org/abs/2212.00966v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.00966v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cyber intrusion attacks that compromise the users' critical and sensitive data are escalating in volume and intensity, especially with the growing connections between our daily life and the Internet. The large volume and high complexity of such intrusion attacks have impeded the effectiveness of most traditional defence techniques. While at the same time, the remarkable performance of the machine learning methods, especially deep learning, in computer vision, had garnered research interests from the cyber security community to further enhance and automate intrusion detections. However, the expensive data labeling and limitation of anomalous data make it challenging to train an intrusion detector in a fully supervised manner. Therefore, intrusion detection based on unsupervised anomaly detection is an important feature too. In this paper, we propose a three-stage deep learning anomaly detection based network intrusion attack detection framework. The framework comprises an integration of unsupervised (K-means clustering), semi-supervised (GANomaly) and supervised learning (CNN) algorithms. We then evaluated and showed the performance of our implemented framework on three benchmark datasets: NSL-KDD, CIC-IDS2018, and TON_IoT.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-02T04:40:54Z</published>
+    <arxiv:comment>Keywords: Cybersecurity, Anomaly Detection, Intrusion Detection, Deep Learning, Unsupervised Learning, Neural Networks; https://ieeexplore.ieee.org/document/9799486</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>IEEE 8th Intl Conference on Big Data Security on Cloud (BigDataSecurity), IEEE Intl Conference on High Performance and Smart Computing,(HPSC) and IEEE Intl Conference on Intelligent Data and Security (IDS), pp. 137-142. IEEE, 2022</arxiv:journal_ref>
+    <author>
+      <name>Rahul Kale</name>
+    </author>
+    <author>
+      <name>Zhi Lu</name>
+    </author>
+    <author>
+      <name>Kar Wai Fok</name>
+    </author>
+    <author>
+      <name>Vrizlynn L. L. Thing</name>
+    </author>
+    <arxiv:doi>10.1109/BigDataSecurityHPSCIDS54978.2022.00034</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/BigDataSecurityHPSCIDS54978.2022.00034" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0803.3946v4</id>
+    <title>On the `Semantics' of Differential Privacy: A Bayesian Formulation</title>
+    <updated>2023-01-23T03:31:32Z</updated>
+    <link href="https://arxiv.org/abs/0803.3946v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0803.3946v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Differential privacy is a definition of "privacy'" for algorithms that analyze and publish information about statistical databases. It is often claimed that differential privacy provides guarantees against adversaries with arbitrary side information. In this paper, we provide a precise formulation of these guarantees in terms of the inferences drawn by a Bayesian adversary. We show that this formulation is satisfied by both "vanilla" differential privacy as well as a relaxation known as (epsilon,delta)-differential privacy. Our formulation follows the ideas originally due to Dwork and McSherry [Dwork 2006]. This paper is, to our knowledge, the first place such a formulation appears explicitly. The analysis of the relaxed definition is new to this paper, and provides some concrete guidance for setting parameters when using (epsilon,delta)-differential privacy.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-03-27T15:00:45Z</published>
+    <arxiv:comment>Older version of this paper was titled: "A Note on Differential Privacy: Defining Resistance to Arbitrary Side Information"</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>Journal of Privacy and Confidentiality, 6 (1), 2014</arxiv:journal_ref>
+    <author>
+      <name>Shiva Prasad Kasiviswanathan</name>
+    </author>
+    <author>
+      <name>Adam Smith</name>
+    </author>
+    <arxiv:doi>10.29012/jpc.v6i1.634</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.29012/jpc.v6i1.634" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1002.1160v1</id>
+    <title>Towards Public Key Infrastructure less authentication in Session Initiation Protocol</title>
+    <updated>2010-02-05T09:12:26Z</updated>
+    <link href="https://arxiv.org/abs/1002.1160v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1002.1160v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The Session Initiation Protocol (SIP) has become the most predominant protocol for Voice over Internet Protocol (VoIP) signaling. Security of SIP is an important consideration for VoIP communication as the traffic is transmitted over the insecure IP network. And the authentication process in SIP ranges from pre-shared secret based solutions to Public Key Infrastructure (PKI) based solution. However, due to the limitations in PKI based solutions, some PKI less authentications mechanisms are proposed. This paper aims to present an overview of different authentication methods used in or together with SIP. We start by highlighting the security issues in SIP in the context of VoIP communication. Then we illustrate the current activities regarding the SIP authentication mechanisms including the recent developments in the research community and standardization efforts within the Internet Engineering Task Force (IETF). Finally we analyze the security aspects of these approaches.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-02-05T09:12:26Z</published>
+    <arxiv:comment>International Journal of Computer Science Issues, IJCSI, Vol. 7, Issue 1, No. 2, January 2010, http://ijcsi.org/articles/Towards-Public-Key-Infrastructure-less-authentication-in-Session-Initiation-Protocol.php</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>International Journal of Computer Science Issues, IJCSI, Vol. 7, Issue 1, No. 2, January 2010, http://ijcsi.org/articles/Towards-Public-Key-Infrastructure-less-authentication-in-Session-Initiation-Protocol.php</arxiv:journal_ref>
+    <author>
+      <name>Abdullah Al Hasib</name>
+    </author>
+    <author>
+      <name>Abdullah Azfar</name>
+    </author>
+    <author>
+      <name>Md. Sarwar Morshed</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.00248v1</id>
+    <title>Privacy Protection in Distributed Fingerprint-based Authentication</title>
+    <updated>2019-11-01T08:22:34Z</updated>
+    <link href="https://arxiv.org/abs/1911.00248v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.00248v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Biometric authentication is getting increasingly popular due to the convenience of using unique individual traits, such as fingerprints, palm veins, irises. Especially fingerprints are widely used nowadays due to the availability and low cost of fingerprint scanners. To avoid identity theft or impersonation, fingerprint data is typically stored locally, e.g., in a trusted hardware module, in a single device that is used for user enrollment and authentication. Local storage, however, limits the ability to implement distributed applications, in which users can enroll their fingerprint once and use it to access multiple physical locations and mobile applications afterwards.
+  In this paper, we present a distributed authentication system that stores fingerprint data in a server or cloud infrastructure in a privacy-preserving way. Multiple devices can be connected and perform user enrollment or verification. To secure the privacy and integrity of sensitive data, we employ a cryptographic construct called fuzzy vault. We highlight challenges in implementing fuzzy vault-based authentication, for which we propose and compare alternative solutions. We conduct a security analysis of our biometric cryptosystem, and as a proof of concept, we build an authentication system for access control using resource-constrained devices (Raspberry Pis) connected to fingerprint scanners and the Microsoft Azure cloud environment. Furthermore, we evaluate the fingerprint matching algorithm against the well-known FVC2006 database and show that it can achieve comparable accuracy to widely-used matching techniques that are not designed for privacy, while remaining efficient with an authentication time of few seconds.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-01T08:22:34Z</published>
+    <arxiv:comment>This is an extended version of the paper with the same title which has been accepted for publication at the Workshop on Privacy in the Electronic Society (WPES 2019)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Swe Geng</name>
+    </author>
+    <author>
+      <name>Georgia Giannopoulou</name>
+    </author>
+    <author>
+      <name>Maëlle Kabir-Querrec</name>
+    </author>
+    <arxiv:doi>10.1145/3338498.3358648</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3338498.3358648" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1503.00454v1</id>
+    <title>Flexible and Robust Privacy-Preserving Implicit Authentication</title>
+    <updated>2015-03-02T09:43:14Z</updated>
+    <link href="https://arxiv.org/abs/1503.00454v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1503.00454v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Implicit authentication consists of a server authenticating a user based on the user's usage profile, instead of/in addition to relying on something the user explicitly knows (passwords, private keys, etc.). While implicit authentication makes identity theft by third parties more difficult, it requires the server to learn and store the user's usage profile. Recently, the first privacy-preserving implicit authentication system was presented, in which the server does not learn the user's profile. It uses an ad hoc two-party computation protocol to compare the user's fresh sampled features against an encrypted stored user's profile. The protocol requires storing the usage profile and comparing against it using two different cryptosystems, one of them order-preserving; furthermore, features must be numerical. We present here a simpler protocol based on set intersection that has the advantages of: i) requiring only one cryptosystem; ii) not leaking the relative order of fresh feature samples; iii) being able to deal with any type of features (numerical or non-numerical).
+  Keywords: Privacy-preserving implicit authentication, privacy-preserving set intersection, implicit authentication, active authentication, transparent authentication, risk mitigation, data brokers.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-03-02T09:43:14Z</published>
+    <arxiv:comment>IFIP SEC 2015-Intl. Information Security and Privacy Conference, May 26-28, 2015, IFIP AICT, Springer, to appear</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Josep Domingo-Ferrer</name>
+    </author>
+    <author>
+      <name>Qianhong Wu</name>
+    </author>
+    <author>
+      <name>Alberto Blanco-Justicia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.03732v1</id>
+    <title>Collection, usage and privacy of mobility data in the enterprise and public administrations</title>
+    <updated>2024-07-04T08:29:27Z</updated>
+    <link href="https://arxiv.org/abs/2407.03732v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.03732v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Human mobility data is a crucial resource for urban mobility management, but it does not come without personal reference. The implementation of security measures such as anonymization is thus needed to protect individuals' privacy. Often, a trade-off arises as such techniques potentially decrease the utility of the data and limit its use. While much research on anonymization techniques exists, there is little information on the actual implementations by practitioners, especially outside the big tech context. Within our study, we conducted expert interviews to gain insights into practices in the field. We categorize purposes, data sources, analysis, and modeling tasks to provide a profound understanding of the context such data is used in. We survey privacy-enhancing methods in use, which generally do not comply with state-of-the-art standards of differential privacy. We provide groundwork for further research on practice-oriented research by identifying privacy needs of practitioners and extracting relevant mobility characteristics for future standardized evaluations of privacy-enhancing methods.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-04T08:29:27Z</published>
+    <arxiv:comment>17 pages, 1 figure, Privacy Enhancing Technologies Symposium</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>Proceedings on Privacy Enhancing Technologies Symposium 2022</arxiv:journal_ref>
+    <author>
+      <name>Alexandra Kapp</name>
+    </author>
+    <arxiv:doi>10.56553/popets-2022-0117</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.56553/popets-2022-0117" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.19465v1</id>
+    <title>Addressing Weak Authentication like RFID, NFC in EVs and EVCs using AI-powered Adaptive Authentication</title>
+    <updated>2025-08-26T22:54:24Z</updated>
+    <link href="https://arxiv.org/abs/2508.19465v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.19465v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid expansion of the Electric Vehicles (EVs) and Electric Vehicle Charging Systems (EVCs) has introduced new cybersecurity challenges, specifically in authentication protocols that protect vehicles, users, and energy infrastructure. Although widely adopted for convenience, traditional authentication mechanisms like Radio Frequency Identification (RFID) and Near Field Communication (NFC) rely on static identifiers and weak encryption, making them highly vulnerable to attack vectors such as cloning, relay attacks, and signal interception. This study explores an AI-powered adaptive authentication framework designed to overcome these shortcomings by integrating machine learning, anomaly detection, behavioral analytics, and contextual risk assessment. Grounded in the principles of Zero Trust Architecture, the proposed framework emphasizes continuous verification, least privilege access, and secure communication. Through a comprehensive literature review, this research evaluates current vulnerabilities and highlights AI-driven solutions to provide a scalable, resilient, and proactive defense. Ultimately, the research findings conclude that adopting AI-powered adaptive authentication is a strategic imperative for securing the future of electric mobility and strengthening digital trust across the ecosystem. Keywords: weak authentication, RFID, NFC, ML, AI-powered adaptive authentication, relay attacks, cloning, eavesdropping, MITM attacks, Zero Trust Architecture</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-26T22:54:24Z</published>
+    <arxiv:comment>Research paper exploring AI-driven adaptive authentication in the Electric Vehicle industry</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Onyinye Okoye</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.01337v6</id>
+    <title>SoK: Differential Privacies</title>
+    <updated>2022-11-13T21:39:01Z</updated>
+    <link href="https://arxiv.org/abs/1906.01337v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.01337v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Shortly after it was first introduced in 2006, differential privacy became the flagship data privacy definition. Since then, numerous variants and extensions were proposed to adapt it to different scenarios and attacker models. In this work, we propose a systematic taxonomy of these variants and extensions. We list all data privacy definitions based on differential privacy, and partition them into seven categories, depending on which aspect of the original definition is modified.
+  These categories act like dimensions: variants from the same category cannot be combined, but variants from different categories can be combined to form new definitions. We also establish a partial ordering of relative strength between these notions by summarizing existing results. Furthermore, we list which of these definitions satisfy some desirable properties, like composition, post-processing, and convexity by either providing a novel proof or collecting existing ones.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-04T10:55:01Z</published>
+    <arxiv:comment>This is the full version of the SoK paper with the same title, accepted at PETS (Privacy Enhancing Technologies Symposium) 2020</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>PoPETS (Proceedings on Privacy Enhancing Technologies Symposium) 2020, issue #2</arxiv:journal_ref>
+    <author>
+      <name>Damien Desfontaines</name>
+    </author>
+    <author>
+      <name>Balázs Pejó</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.08071v1</id>
+    <title>How Not to Handle Keys: Timing Attacks on FIDO Authenticator Privacy</title>
+    <updated>2022-05-17T03:11:12Z</updated>
+    <link href="https://arxiv.org/abs/2205.08071v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.08071v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a timing attack on the FIDO2 (Fast IDentity Online) authentication protocol that allows attackers to link user accounts stored in vulnerable authenticators, a serious privacy concern. FIDO2 is a new standard specified by the FIDO industry alliance for secure token online authentication. It complements the W3C WebAuthn specification by providing means to use a USB token or other authenticator as a second factor during the authentication process. From a cryptographic perspective, the protocol is a simple challenge-response where the elliptic curve digital signature algorithm is used to sign challenges. To protect the privacy of the user the token uses unique key pairs per service. To accommodate for small memory, tokens use various techniques that make use of a special parameter called a key handle sent by the service to the token. We identify and analyse a vulnerability in the way the processing of key handles is implemented that allows attackers to remotely link user accounts on multiple services. We show that for vulnerable authenticators there is a difference between the time it takes to process a key handle for a different service but correct authenticator, and for a different authenticator but correct service. This difference can be used to perform a timing attack allowing an adversary to link user's accounts across services. We present several real world examples of adversaries that are in a position to execute our attack and can benefit from linking accounts. We found that two of the eight hardware authenticators we tested were vulnerable despite FIDO level 1 certification. This vulnerability cannot be easily mitigated on authenticators because, for security reasons, they usually do not allow firmware updates. In addition, we show that due to the way existing browsers implement the WebAuthn standard, the attack can be executed remotely.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-17T03:11:12Z</published>
+    <arxiv:comment>to be published in the 22nd Privacy Enhancing Technologies Symposium (PETS 2022)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Michal Kepkowski</name>
+    </author>
+    <author>
+      <name>Lucjan Hanzlik</name>
+    </author>
+    <author>
+      <name>Ian Wood</name>
+    </author>
+    <author>
+      <name>Mohamed Ali Kaafar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.19304v1</id>
+    <title>Privacy-Preserving Federated Learning over Vertically and Horizontally Partitioned Data for Financial Anomaly Detection</title>
+    <updated>2023-10-30T06:51:33Z</updated>
+    <link href="https://arxiv.org/abs/2310.19304v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.19304v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The effective detection of evidence of financial anomalies requires collaboration among multiple entities who own a diverse set of data, such as a payment network system (PNS) and its partner banks. Trust among these financial institutions is limited by regulation and competition. Federated learning (FL) enables entities to collaboratively train a model when data is either vertically or horizontally partitioned across the entities. However, in real-world financial anomaly detection scenarios, the data is partitioned both vertically and horizontally and hence it is not possible to use existing FL approaches in a plug-and-play manner.
+  Our novel solution, PV4FAD, combines fully homomorphic encryption (HE), secure multi-party computation (SMPC), differential privacy (DP), and randomization techniques to balance privacy and accuracy during training and to prevent inference threats at model deployment time. Our solution provides input privacy through HE and SMPC, and output privacy against inference time attacks through DP. Specifically, we show that, in the honest-but-curious threat model, banks do not learn any sensitive features about PNS transactions, and the PNS does not learn any information about the banks' dataset but only learns prediction labels. We also develop and analyze a DP mechanism to protect output privacy during inference. Our solution generates high-utility models by significantly reducing the per-bank noise level while satisfying distributed DP. To ensure high accuracy, our approach produces an ensemble model, in particular, a random forest. This enables us to take advantage of the well-known properties of ensembles to reduce variance and increase accuracy. Our solution won second prize in the first phase of the U.S. Privacy Enhancing Technologies (PETs) Prize Challenge.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-30T06:51:33Z</published>
+    <arxiv:comment>Prize Winner in the U.S. Privacy Enhancing Technologies (PETs) Prize Challenge</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Swanand Ravindra Kadhe</name>
+    </author>
+    <author>
+      <name>Heiko Ludwig</name>
+    </author>
+    <author>
+      <name>Nathalie Baracaldo</name>
+    </author>
+    <author>
+      <name>Alan King</name>
+    </author>
+    <author>
+      <name>Yi Zhou</name>
+    </author>
+    <author>
+      <name>Keith Houck</name>
+    </author>
+    <author>
+      <name>Ambrish Rawat</name>
+    </author>
+    <author>
+      <name>Mark Purcell</name>
+    </author>
+    <author>
+      <name>Naoise Holohan</name>
+    </author>
+    <author>
+      <name>Mikio Takeuchi</name>
+    </author>
+    <author>
+      <name>Ryo Kawahara</name>
+    </author>
+    <author>
+      <name>Nir Drucker</name>
+    </author>
+    <author>
+      <name>Hayim Shaul</name>
+    </author>
+    <author>
+      <name>Eyal Kushnir</name>
+    </author>
+    <author>
+      <name>Omri Soceanu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1209.1803v1</id>
+    <title>Secure and Privacy-Preserving Authentication Protocols for Wireless Mesh Networks</title>
+    <updated>2012-09-09T14:33:37Z</updated>
+    <link href="https://arxiv.org/abs/1209.1803v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1209.1803v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wireless mesh networks (WMNs) have emerged as a promising concept to meet the challenges in next-generation wireless networks such as providing flexible, adaptive, and reconfigurable architecture while offering cost-effective solutions to service providers. As WMNs become an increasingly popular replacement technology for last-mile connectivity to the home networking, community and neighborhood networking, it is imperative to design efficient and secure communication protocols for these networks. However, several vulnerabilities exist in currently existing protocols for WMNs. These security loopholes can be exploited by potential attackers to launch attack on WMNs. The absence of a central point of administration makes securing WMNs even more challenging. The broadcast nature of transmission and the dependency on the intermediate nodes for multi-hop communications lead to several security vulnerabilities in WMNs. The attacks can be external as well as internal in nature. External attacks are launched by intruders who are not authorized users of the network. For example, an intruding node may eavesdrop on the packets and replay those packets at a later point of time to gain access to the network resources. On the other hand, the internal attacks are launched by the nodes that are part of the WMN. On example of such attack is an intermediate node dropping packets which it was supposed to forward. This chapter presents a comprehensive discussion on the current authentication and privacy protection schemes for WMN. In addition, it proposes a novel security protocol for node authentication and message confidentiality and an anonymization scheme for privacy protection of users in WMNs.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-09-09T14:33:37Z</published>
+    <arxiv:comment>32 pages, 10 figures. The work is an extended version of the author's previous works submitted in CoRR: arXiv:1107.5538v1 and arXiv:1102.1226v1</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>Secure and Privacy-Preserving Authentication Protocols for Wireless Mesh Networks - Book Chapter in Applied Cryptography and Network Security, Editor: Jaydip Sen, pp. 3 - 34, April 2012, published by INTECH, Croatia</arxiv:journal_ref>
+    <author>
+      <name>Jaydip Sen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.07209v2</id>
+    <title>Privacy-Preserving Authentication: Theory vs. Practice</title>
+    <updated>2025-03-04T13:14:20Z</updated>
+    <link href="https://arxiv.org/abs/2501.07209v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.07209v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the increasing use of online services, the protection of the privacy of users becomes more and more important. This is particularly critical as authentication and authorization as realized on the Internet nowadays, typically relies on centralized identity management solutions. Although those are very convenient from a user's perspective, they are quite intrusive from a privacy perspective and are currently far from implementing the concept of data minimization. Fortunately, cryptography offers exciting primitives such as zero-knowledge proofs and advanced signature schemes to realize various forms of so-called anonymous credentials. Such primitives allow to realize online authentication and authorization with a high level of built-in privacy protection (what we call privacy-preserving authentication). Though these primitives have already been researched for various decades and are well understood in the research community, unfortunately, they lack widespread adoption. In this paper, we look at the problems, what cryptography can do, some deployment examples, and barriers to widespread adoption. Latter using the example of the EU Digital Identity Wallet (EUDIW) and the recent discussion and feedback from cryptography experts around this topic. We also briefly comment on the transition to post-quantum cryptography.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-13T11:04:05Z</published>
+    <arxiv:comment>This paper is based on a keynote with the same title given at the 19th IFIP Summer School on Privacy and Identity Management held between 10th and 13th September 2024 in Madrid, Spain and appears in the Proceedings of the Summer School</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Daniel Slamanig</name>
+      <arxiv:affiliation>Research Institute CODE, Universität der Bundeswehr München</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.04933v1</id>
+    <title>The Birthmark Standard: Privacy-Preserving Photo Authentication via Hardware Roots of Trust and Consortium Blockchain</title>
+    <updated>2026-02-04T13:16:03Z</updated>
+    <link href="https://arxiv.org/abs/2602.04933v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.04933v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid advancement of generative AI systems has collapsed the credibility landscape for photographic evidence. Modern image generation models produce photorealistic images undermining the evidentiary foundation upon which journalism and public discourse depend. Existing authentication approaches, such as the Coalition for Content Provenance and Authenticity (C2PA), embed cryptographically signed metadata directly into image files but suffer from two critical failures: technical vulnerability to metadata stripping during social media reprocessing, and structural dependency on corporate-controlled verification infrastructure where commercial incentives may conflict with public interest. We present the Birthmark Standard, an authentication architecture leveraging manufacturing-unique sensor entropy from non-uniformity correction (NUC) maps and PRNU patterns to generate hardware-rooted authentication keys. During capture, cameras create anonymized authentication certificates proving sensor authenticity without exposing device identity via a key table architecture maintaining anonymity sets exceeding 1,000 devices. Authentication records are stored on a consortium blockchain operated by journalism organizations rather than commercial platforms, enabling verification that survives all metadata loss. We formally verify privacy properties using ProVerif, proving observational equivalence for Manufacturer Non-Correlation and Blockchain Observer Non-Identification under Dolev-Yao adversary assumptions. The architecture is validated through prototype implementation using Raspberry Pi 4 hardware, demonstrating the complete cryptographic pipeline. Performance analysis projects camera overhead below 100ms and verification latency below 500ms at scale of one million daily authentications.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-04T13:16:03Z</published>
+    <arxiv:comment>32 pages, 2 figures. Technical specification and security analysis for metadata-independent photo authentication. Prototype implementation with Raspberry Pi 4 hardware</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Sam Ryan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.17414v1</id>
+    <title>The Privacy Policy Permission Model: A Unified View of Privacy Policies</title>
+    <updated>2024-03-26T06:12:38Z</updated>
+    <link href="https://arxiv.org/abs/2403.17414v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.17414v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Organizations use privacy policies to communicate their data collection practices to their clients. A privacy policy is a set of statements that specifies how an organization gathers, uses, discloses, and maintains a client's data. However, most privacy policies lack a clear, complete explanation of how data providers' information is used. We propose a modeling methodology, called the Privacy Policy Permission Model (PPPM), that provides a uniform, easy-to-understand representation of privacy policies, which can accurately and clearly show how data is used within an organization's practice. Using this methodology, a privacy policy is captured as a diagram. The diagram is capable of highlighting inconsistencies and inaccuracies in the privacy policy. The methodology supports privacy officers in properly and clearly articulating an organization's privacy policy.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-26T06:12:38Z</published>
+    <arxiv:comment>23 pages + 2 pages references + 11 Pages Appendix, 19 figures,Published in teh Trasactions on Data Privacy in April 2021</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>Transactions on Data Privacy, volume 14, number 1, pages 1-36, year 2021</arxiv:journal_ref>
+    <author>
+      <name>Maryam Majedi</name>
+    </author>
+    <author>
+      <name>Ken Barker</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.09338v1</id>
+    <title>Building a Privacy-Preserving Smart Camera System</title>
+    <updated>2022-01-23T18:26:35Z</updated>
+    <link href="https://arxiv.org/abs/2201.09338v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.09338v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Millions of consumers depend on smart camera systems to remotely monitor their homes and businesses. However, the architecture and design of popular commercial systems require users to relinquish control of their data to untrusted third parties, such as service providers (e.g., the cloud). Third parties therefore can (and in some instances have) access the video footage without the users' knowledge or consent -- violating the core tenet of user privacy. In this paper, we present CaCTUs, a privacy-preserving smart Camera system Controlled Totally by Users. CaCTUs returns control to the user; the root of trust begins with the user and is maintained through a series of cryptographic protocols, designed to support popular features, such as sharing, deleting, and viewing videos live. We show that the system can support live streaming with a latency of 2s at a frame rate of 10fps and a resolution of 480p. In so doing, we demonstrate that it is feasible to implement a performant smart-camera system that leverages the convenience of a cloud-based model while retaining the ability to control access to (private) data.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-23T18:26:35Z</published>
+    <arxiv:comment>Accepted to PETS (Privacy Enhancing Technologies Symposium) 2022</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>PoPETS (Proceedings on Privacy Enhancing Technologies Symposium) 2022</arxiv:journal_ref>
+    <author>
+      <name>Yohan Beugin</name>
+    </author>
+    <author>
+      <name>Quinn Burke</name>
+    </author>
+    <author>
+      <name>Blaine Hoak</name>
+    </author>
+    <author>
+      <name>Ryan Sheatsley</name>
+    </author>
+    <author>
+      <name>Eric Pauley</name>
+    </author>
+    <author>
+      <name>Gang Tan</name>
+    </author>
+    <author>
+      <name>Syed Rafiul Hussain</name>
+    </author>
+    <author>
+      <name>Patrick McDaniel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1602.01937v1</id>
+    <title>YOURPRIVACYPROTECTOR, A recommender system for privacy settings in social networks</title>
+    <updated>2016-02-05T07:29:55Z</updated>
+    <link href="https://arxiv.org/abs/1602.01937v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1602.01937v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ensuring privacy of users of social networks is probably an unsolvable conundrum. At the same time, an informed use of the existing privacy options by the social network participants may alleviate - or even prevent - some of the more drastic privacy-averse incidents. Unfortunately, recent surveys show that an average user is either not aware of these options or does not use them, probably due to their perceived complexity. It is therefore reasonable to believe that tools assisting users with two tasks: 1) understanding their social net behavior in terms of their privacy settings and broad privacy categories, and 2)recommending reasonable privacy options, will be a valuable tool for everyday privacy practice in a social network context. This paper presents YourPrivacyProtector, a recommender system that shows how simple machine learning techniques may provide useful assistance in these two tasks to Facebook users. We support our claim with empirical results of application of YourPrivacyProtector to two groups of Facebook users.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-02-05T07:29:55Z</published>
+    <arxiv:comment>15 pages, International journal of security, privacy and trust management. (IJSPTM) Volume 2, No 4, Aug. 2013</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>International journal of security, privacy and trust management. (IJSPTM) Volume 2, No 4, Aug. 2013</arxiv:journal_ref>
+    <author>
+      <name>Kambiz Ghazinour</name>
+    </author>
+    <author>
+      <name>Stan Matwin</name>
+    </author>
+    <author>
+      <name>Marina Sokolova</name>
+    </author>
+    <arxiv:doi>10.5121/ijsptm.2013.2402</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5121/ijsptm.2013.2402" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.07795v1</id>
+    <title>Evaluation of Risk-based Re-Authentication Methods</title>
+    <updated>2020-08-18T08:08:12Z</updated>
+    <link href="https://arxiv.org/abs/2008.07795v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.07795v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Risk-based Authentication (RBA) is an adaptive security measure that improves the security of password-based authentication by protecting against credential stuffing, password guessing, or phishing attacks. RBA monitors extra features during login and requests for an additional authentication step if the observed feature values deviate from the usual ones in the login history. In state-of-the-art RBA re-authentication deployments, users receive an email with a numerical code in its body, which must be entered on the online service. Although this procedure has a major impact on RBA's time exposure and usability, these aspects were not studied so far.
+  We introduce two RBA re-authentication variants supplementing the de facto standard with a link-based and another code-based approach. Then, we present the results of a between-group study (N=592) to evaluate these three approaches. Our observations show with significant results that there is potential to speed up the RBA re-authentication process without reducing neither its security properties nor its security perception. The link-based re-authentication via "magic links", however, makes users significantly more anxious than the code-based approaches when perceived for the first time. Our evaluations underline the fact that RBA re-authentication is not a uniform procedure. We summarize our findings and provide recommendations.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-18T08:08:12Z</published>
+    <arxiv:comment>14 pages, 5 figures. Paper accepted for IFIP SEC 2020. Keywords: Risk-based Authentication (RBA), Re-authentication, Usable Security</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>35th IFIP TC-11 International Conference on Information Security and Privacy Protection (IFIP SEC 2020). IFIP Advances in Information and Communication Technology, vol. 580, pp. 280-294. Springer, Cham</arxiv:journal_ref>
+    <author>
+      <name>Stephan Wiefling</name>
+    </author>
+    <author>
+      <name>Tanvi Patil</name>
+    </author>
+    <author>
+      <name>Markus Dürmuth</name>
+    </author>
+    <author>
+      <name>Luigi Lo Iacono</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-030-58201-2_19</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-030-58201-2_19" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.06557v1</id>
+    <title>A Generic Privacy-Preserving Protocol For Keystroke Dynamics-Based Continuous Authentication</title>
+    <updated>2022-09-14T11:27:53Z</updated>
+    <link href="https://arxiv.org/abs/2209.06557v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.06557v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Continuous authentication utilizes automatic recognition of certain user features for seamless and passive authentication without requiring user attention. Such features can be divided into categories of physiological biometrics and behavioral biometrics. Keystroke dynamics is proposed for behavioral biometrics-oriented authentication by recognizing users by means of their typing patterns. However, it has been pointed out that continuous authentication using physiological biometrics and behavior biometrics incur privacy risks, revealing personal characteristics and activities. In this paper, we consider a previously proposed keystroke dynamics-based authentication scheme that has no privacy-preserving properties. In this regard, we propose a generic privacy-preserving version of this authentication scheme in which all user features are encrypted -- preventing disclosure of those to the authentication server. Our scheme is generic in the sense that it assumes homomorphic cryptographic primitives. Authentication is conducted on the basis of encrypted data due to the homomorphic cryptographic properties of our protocol.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-14T11:27:53Z</published>
+    <arxiv:comment>Baig, A. and Eskeland, S. A Generic Privacy-preserving Protocol for Keystroke Dynamics-based Continuous Authentication.In Proceedings of the 19th International Conference on Security and Cryptography (SECRYPT 2022), pages 491-498 ISBN: 978-989-758-590-6; ISSN: 2184-7711</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>In Proceedings of the 19th International Conference on Security and Cryptography (SECRYPT 2022), pages 491-498 ISBN: 978-989-758-590-6; ISSN: 2184-7711</arxiv:journal_ref>
+    <author>
+      <name>Ahmed Fraz Baig</name>
+    </author>
+    <author>
+      <name>Sigurd Eskeland</name>
+    </author>
+    <arxiv:doi>10.5220/0011141400003283</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5220/0011141400003283" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.03114v1</id>
+    <title>Augmenting Security and Privacy in the Virtual Realm: An Analysis of Extended Reality Devices</title>
+    <updated>2024-02-05T15:45:11Z</updated>
+    <link href="https://arxiv.org/abs/2402.03114v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.03114v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we present a device-centric analysis of security and privacy attacks and defenses on Extended Reality (XR) devices, highlighting the need for robust and privacy-aware security mechanisms. Based on our analysis, we present future research directions and propose design considerations to help ensure the security and privacy of XR devices.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-05T15:45:11Z</published>
+    <arxiv:comment>This is the author's version of the work. It is posted here for personal/educational use only. The definitive version was published in IEEE Security &amp; Privacy Magazine Jan/Feb 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>in IEEE Security &amp; Privacy, vol. 22, no. 01, pp. 10-23, 2024</arxiv:journal_ref>
+    <author>
+      <name>Derin Cayir</name>
+    </author>
+    <author>
+      <name>Abbas Acar</name>
+    </author>
+    <author>
+      <name>Riccardo Lazzeretti</name>
+    </author>
+    <author>
+      <name>Marco Angelini</name>
+    </author>
+    <author>
+      <name>Mauro Conti</name>
+    </author>
+    <author>
+      <name>Selcuk Uluagac</name>
+    </author>
+    <arxiv:doi>10.1109/MSEC.2023.3332004</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSEC.2023.3332004" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.16106v2</id>
+    <title>Scenario of Use Scheme: Threat Model Specification for Speaker Privacy Protection in the Medical Domain</title>
+    <updated>2024-09-26T13:05:36Z</updated>
+    <link href="https://arxiv.org/abs/2409.16106v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.16106v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speech recordings are being more frequently used to detect and monitor disease, leading to privacy concerns. Beyond cryptography, protection of speech can be addressed by approaches, such as perturbation, disentanglement, and re-synthesis, that eliminate sensitive information of the speaker, leaving the information necessary for medical analysis purposes. In order for such privacy protective approaches to be developed, clear and systematic specifications of assumptions concerning medical settings and the needs of medical professionals are necessary. In this paper, we propose a Scenario of Use Scheme that incorporates an Attacker Model, which characterizes the adversary against whom the speaker's privacy must be defended, and a Protector Model, which specifies the defense. We discuss the connection of the scheme with previous work on speech privacy. Finally, we present a concrete example of a specified Scenario of Use and a set of experiments about protecting speaker data against gender inference attacks while maintaining utility for Parkinson's detection.</summary>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-24T14:07:47Z</published>
+    <arxiv:comment>Accepted and published at SPSC Symposium 2024 4th Symposium on Security and Privacy in Speech Communication. Interspeech 2024</arxiv:comment>
+    <arxiv:primary_category term="eess.AS"/>
+    <arxiv:journal_ref>Pages: 21-25, Proc. 4th Symposium on Security and Privacy in Speech Communication (SPSC) at Interspeech 2024</arxiv:journal_ref>
+    <author>
+      <name>Mehtab Ur Rahman</name>
+    </author>
+    <author>
+      <name>Martha Larson</name>
+    </author>
+    <author>
+      <name>Louis ten Bosch</name>
+    </author>
+    <author>
+      <name>Cristian Tejedor-García</name>
+    </author>
+    <arxiv:doi>10.21437/SPSC.2024-4</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.21437/SPSC.2024-4" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.11541v1</id>
+    <title>Privacy Interpretation of Behavioural-based Anomaly Detection Approaches</title>
+    <updated>2020-12-21T18:21:09Z</updated>
+    <link href="https://arxiv.org/abs/2012.11541v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.11541v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes the notion of 'Privacy-Anomaly Detection' and considers the question of whether behavioural-based anomaly detection approaches can have a privacy semantic interpretation and whether the detected anomalies can be related to the conventional (formal) definitions of privacy semantics such as k-anonymity. The idea is to learn the user's past querying behaviour in terms of privacy and then identifying deviations from past behaviour in order to detect privacy violations. Privacy attacks, violations of formal privacy definition, based on a sequence of SQL queries (query correlations) are also considered in the paper and it is shown that interactive querying settings are vulnerable to privacy attacks based on query sequences. Investigation on whether these types of privacy attacks can potentially manifest themselves as anomalies, specifically as privacy-anomalies was carried out. It is shown that in this paper that behavioural-based anomaly detection approaches have the potential to detect privacy attacks based on query sequences (violation of formal privacy definition) as privacy-anomalies.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-21T18:21:09Z</published>
+    <arxiv:comment>19 Pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Muhammad Imran Khan</name>
+    </author>
+    <author>
+      <name>Simon Foley</name>
+    </author>
+    <author>
+      <name>Barry O'Sullivan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.14987v2</id>
+    <title>Simultaneous quantum identity authentication scheme utilizing entanglement swapping with secret key preservation</title>
+    <updated>2025-02-12T13:16:19Z</updated>
+    <link href="https://arxiv.org/abs/2405.14987v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.14987v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unconditional security in quantum key distribution (QKD) relies on authenticating the identities of users involved in key distribution. While classical identity authentication schemes were initially utilized in QKD implementations, concerns regarding their vulnerability have prompted the exploration of quantum identity authentication (QIA) protocols. In this study, we introduce a new protocol for QIA, derived from the concept of controlled secure direct quantum communication. Our proposed scheme facilitates simultaneous authentication between two users, Alice and Bob, leveraging Bell states with the assistance of a third party, Charlie. Through rigorous security analysis, we demonstrate that the proposed protocol withstands various known attacks, including impersonation, intercept and resend and impersonated fraudulent attacks. Additionally, we establish the relevance of the proposed protocol by comparing it with the existing protocols of similar type.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-23T18:40:15Z</published>
+    <arxiv:comment>A new scheme for quantum identity authentication is proposed</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Modern Physics Letters A (2024) 2450196</arxiv:journal_ref>
+    <author>
+      <name>Arindam Dutta</name>
+    </author>
+    <author>
+      <name>Anirban Pathak</name>
+    </author>
+    <arxiv:doi>10.1142/S0217732324501967</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S0217732324501967" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.06833v2</id>
+    <title>MISO: Legacy-compatible Privacy-preserving Single Sign-on using Trusted Execution Environments</title>
+    <updated>2023-05-23T16:43:33Z</updated>
+    <link href="https://arxiv.org/abs/2305.06833v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.06833v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Single sign-on (SSO) allows users to authenticate to third-party applications through a central identity provider. Despite their wide adoption, deployed SSO systems suffer from privacy problems such as user tracking by the identity provider. While numerous solutions have been proposed by academic papers, none were adopted because they require modifying identity providers, a significant adoption barrier in practice. Solutions do get deployed, however, fail to eliminate major privacy issues. Leveraging Trusted Execution Environments (TEEs), we propose MISO, the first privacy-preserving SSO system that is completely compatible with existing identity providers (such as Google and Facebook). This means MISO can be easily integrated into existing SSO ecosystem today and benefit end users. MISO also enables new functionality that standard SSO cannot offer: MISO allows users to leverage multiple identity providers in a single SSO workflow, potentially in a threshold fashion, to better protect user accounts. We fully implemented MISO based on Intel SGX. Our evaluation shows that MISO can handle high user concurrency with practical performance.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-11T14:26:28Z</published>
+    <arxiv:comment>Accepted to IEEE European Symposium on Security and Privacy (Euro S&amp;P 2023)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>IEEE 8th European Symposium on Security and Privacy (EuroS&amp;P), Delft, Netherlands, 2023 pp. 352-372</arxiv:journal_ref>
+    <author>
+      <name>Rongwu Xu</name>
+    </author>
+    <author>
+      <name>Sen Yang</name>
+    </author>
+    <author>
+      <name>Fan Zhang</name>
+    </author>
+    <author>
+      <name>Zhixuan Fang</name>
+    </author>
+    <arxiv:doi>10.1109/EuroSP57164.2023.00029</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/EuroSP57164.2023.00029" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1708.08189v1</id>
+    <title>An IoT Real-Time Biometric Authentication System Based on ECG Fiducial Extracted Features Using Discrete Cosine Transform</title>
+    <updated>2017-08-28T04:59:08Z</updated>
+    <link href="https://arxiv.org/abs/1708.08189v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1708.08189v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The conventional authentication technologies, like RFID tags and authentication cards/badges, suffer from different weaknesses, therefore a prompt replacement to use biometric method of authentication should be applied instead. Biometrics, such as fingerprints, voices, and ECG signals, are unique human characters that can be used for authentication processing. In this work, we present an IoT real-time authentication system based on using extracted ECG features to identify the unknown persons. The Discrete Cosine Transform (DCT) is used as an ECG feature extraction, where it has better characteristics for real-time system implementations. There are a substantial number of researches with a high accuracy of authentication, but most of them ignore the real-time capability of authenticating individuals. With the accuracy rate of 97.78% at around 1.21 seconds of processing time, the proposed system is more suitable for use in many applications that require fast and reliable authentication processing demands.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-08-28T04:59:08Z</published>
+    <arxiv:comment>6 pages, 8 figures, IoT, Authentication, ECG, DCT</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Ahmed F. Hussein</name>
+    </author>
+    <author>
+      <name>Abbas K. AlZubaidi</name>
+    </author>
+    <author>
+      <name>Ali Al-Bayaty</name>
+    </author>
+    <author>
+      <name>Qais A. Habash</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.03586v2</id>
+    <title>No Need to Know Physics: Resilience of Process-based Model-free Anomaly Detection for Industrial Control Systems</title>
+    <updated>2023-06-26T13:46:52Z</updated>
+    <link href="https://arxiv.org/abs/2012.03586v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.03586v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, a number of process-based anomaly detection schemes for Industrial Control Systems were proposed. In this work, we provide the first systematic analysis of such schemes, and introduce a taxonomy of properties that are verified by those detection systems. We then present a novel general framework to generate adversarial spoofing signals that violate physical properties of the system, and use the framework to analyze four anomaly detectors published at top security conferences. We find that three of those detectors are susceptible to a number of adversarial manipulations (e.g., spoofing with precomputed patterns), which we call Synthetic Sensor Spoofing and one is resilient against our attacks. We investigate the root of its resilience and demonstrate that it comes from the properties that we introduced. Our attacks reduce the Recall (True Positive Rate) of the attacked schemes making them not able to correctly detect anomalies. Thus, the vulnerabilities we discovered in the anomaly detectors show that (despite an original good detection performance), those detectors are not able to reliably learn physical properties of the system. Even attacks that prior work was expected to be resilient against (based on verified properties) were found to be successful. We argue that our findings demonstrate the need for both more complete attacks in datasets, and more critical analysis of process-based anomaly detectors. We plan to release our implementation as open-source, together with an extension of two public datasets with a set of Synthetic Sensor Spoofing attacks as generated by our framework.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-07T11:02:44Z</published>
+    <arxiv:comment>An updated version of the paper has been published at ACSAC'2022: Assessing Model-free Anomaly Detection in Industrial Control Systems Against Generic Concealment Attacks https://dl.acm.org/doi/10.1145/3564625.3564633</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Alessandro Erba</name>
+    </author>
+    <author>
+      <name>Nils Ole Tippenhauer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.06446v2</id>
+    <title>Privacy-Preserving Maximum Matching on General Graphs and its Application to Enable Privacy-Preserving Kidney Exchange</title>
+    <updated>2022-06-02T12:08:46Z</updated>
+    <link href="https://arxiv.org/abs/2201.06446v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.06446v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To this day, there are still some countries where the exchange of kidneys between multiple incompatible patient-donor pairs is restricted by law. Typically, legal regulations in this context are put in place to prohibit coercion and manipulation in order to prevent a market for organ trade. Yet, in countries where kidney exchange is practiced, existing platforms to facilitate such exchanges generally lack sufficient privacy mechanisms. In this paper, we propose a privacy-preserving protocol for kidney exchange that not only addresses the privacy problem of existing platforms but also is geared to lead the way in overcoming legal issues in those countries where kidney exchange is still not practiced. In our approach, we use the concept of secret sharing to distribute the medical data of patients and donors among a set of computing peers in a privacy-preserving fashion. These computing peers then execute our new Secure Multi-Party Computation (SMPC) protocol among each other to determine an optimal set of kidney exchanges. As part of our new protocol, we devise a privacy-preserving solution to the maximum matching problem on general graphs. We have implemented the protocol in the SMPC benchmarking framework MP-SPDZ and provide a comprehensive performance evaluation. Furthermore, we analyze the practicality of our protocol when used in a dynamic setting (where patients and donors arrive and depart over time) based on a data set from the United Network for Organ Sharing.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-17T14:57:26Z</published>
+    <arxiv:comment>This is the extended version of the paper that appeared in the 12th ACM Conference on Data and Application Security and Privacy (CODASPY'22), April 24-26, 2022, Baltimore-Washington DC Area, United States, https://doi.org/10.1145/3508398.3511509</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>12th ACM Conference on Data and Application Security and Privacy 2022 (CODASPY'22)</arxiv:journal_ref>
+    <author>
+      <name>Malte Breuer</name>
+    </author>
+    <author>
+      <name>Ulrike Meyer</name>
+    </author>
+    <author>
+      <name>Susanne Wetzel</name>
+    </author>
+    <arxiv:doi>10.1145/3508398.3511509</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3508398.3511509" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1802.01719v1</id>
+    <title>Cross-Layer Authentication Protocol Design for Ultra-Dense 5G HetNets</title>
+    <updated>2018-02-05T22:45:42Z</updated>
+    <link href="https://arxiv.org/abs/1802.01719v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1802.01719v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Creating a secure environment for communications is becoming a significantly challenging task in 5G Heterogeneous Networks (HetNets) given the stringent latency and high capacity requirements of 5G networks. This is particularly factual knowing that the infrastructure tends to be highly diversified especially with the continuous deployment of small cells. In fact, frequent handovers in these cells introduce unnecessarily recurring authentications leading to increased latency. In this paper, we propose a software-defined wireless network (SDWN)-enabled fast cross-authentication scheme which combines non-cryptographic and cryptographic algorithms to address the challenges of latency and weak security. Initially, the received radio signal strength vectors at the mobile terminal (MT) is used as a fingerprinting source to generate an unpredictable secret key. Subsequently, a cryptographic mechanism based upon the authentication and key agreement protocol by employing the generated secret key is performed in order to improve the confidentiality and integrity of the authentication handover. Further, we propose a radio trusted zone database aiming to enhance the frequent authentication of radio devices which are present in the network. In order to reduce recurring authentications, a given covered area is divided into trusted zones where each zone contains more than one small cell, thus permitting the MT to initiate a single authentication request per zone, even if it keeps roaming between different cells. The proposed scheme is analyzed under different attack scenarios and its complexity is compared with cryptographic and non-cryptographic approaches to demonstrate its security resilience and computational efficiency.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-02-05T22:45:42Z</published>
+    <arxiv:comment>Strong Cross-Layer Authentication Protocol Design for Ultra-Dense 5G HetNets</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Christian Miranda</name>
+    </author>
+    <author>
+      <name>Georges Kaddoum</name>
+    </author>
+    <author>
+      <name>Elias Bou-Harb</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.23547v1</id>
+    <title>Robustness of Anomaly Detection Models for Industrial Control Systems under Training-Time Data Contamination</title>
+    <updated>2026-08-24T17:49:36Z</updated>
+    <link href="https://arxiv.org/abs/2608.23547v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.23547v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Machine-learning-based anomaly detection is increasingly used in industrial control systems (ICS), yet most studies assume that detector training data is trustworthy. In practice, training data may be corrupted through compromised logs, labeling errors, manipulated historian records, or unsafe retraining processes. This paper evaluates the robustness of offline ICS anomaly-detection pipelines on the Secure Water Treatment (SWaT) benchmark under training-time contamination. We assess 11 heterogeneous anomaly detectors under three contamination strategies: random injection, similarity-targeted injection, and feature-noise injection. The first two insert attack samples into the nominal training pool, while the third adds bounded Gaussian noise to selected normal training samples. These attacks are contamination-based rather than gradient-driven poisoning methods. Contamination budgets from 1% to 10% are evaluated using clean validation and test sets under a unified offline protocol. The results show that robustness is strongly model-dependent and cannot be predicted from clean-data performance alone. Injection-based contamination causes the greatest degradation, particularly for local-density and distance-based detectors, whereas feature-noise contamination has a comparatively limited effect. PCA, SVM, HBOS, and IForest remain relatively stable, while the tuned neural detectors demonstrate intermediate robustness. Overall, the findings highlight the importance of training-data integrity in ML-enabled ICS monitoring, subject to the evaluated dataset, models, and threat assumptions.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-24T17:49:36Z</published>
+    <arxiv:comment>Accepted and to appear in IEEE CASCON 2026. Code is available at: https://github.com/ANTS-OntarioTechU/Robustness-Anomaly-Detection-ICS-Data-Contamination</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Mustafa Umut Ozbek</name>
+    </author>
+    <author>
+      <name>Taiwo Ojo</name>
+    </author>
+    <author>
+      <name>Pooria Madani</name>
+    </author>
+    <author>
+      <name>Khalil El-Khatib</name>
+    </author>
+    <author>
+      <name>Li Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2211.11577v1</id>
+    <title>Data Privacy in Multi-Cloud: An Enhanced Data Fragmentation Framework</title>
+    <updated>2022-11-18T10:39:31Z</updated>
+    <link href="https://arxiv.org/abs/2211.11577v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2211.11577v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data splitting preserves privacy by partitioning data into various fragments to be stored remotely and shared. It supports most data operations because data can be stored in clear as opposed to methods that rely on cryptography. However, majority of existing data splitting techniques do not consider data already in the multi-cloud. This leads to unnecessary use of resources to re-split data into fragments. This work proposes a data splitting framework that leverages on existing data in the multi-cloud. It improves data splitting mechanisms by reducing the number of splitting operations and resulting fragments. Therefore, decreasing the number of storage locations a data owner manages. Broadcasts queries locate third-party data fragments to avoid costly operations when splitting data. This work examines considerations for the use of third-party fragments and application to existing data splitting techniques. The proposed framework was also applied to an existing data splitting mechanism to complement its capabilities.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-11-18T10:39:31Z</published>
+    <arxiv:comment>Keywords: Data Storage, Multi-Cloud, Cloud Security, Privacy Preservation, Privacy Enhancing, Data Splitting; https://ieeexplore.ieee.org/document/9647746</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>In 2021 18th International Conference on Privacy, Security and Trust (PST), pp. 1-5. IEEE, 2021</arxiv:journal_ref>
+    <author>
+      <name>Randolph Loh</name>
+    </author>
+    <author>
+      <name>Vrizlynn L. L. Thing</name>
+    </author>
+    <arxiv:doi>10.1109/PST52912.2021.9647746</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/PST52912.2021.9647746" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.19435v1</id>
+    <title>Security Authentication as Protective Friction: Understanding the Dual Effects of Authentication Measures in e-Government Platform</title>
+    <updated>2026-11-14T14:39:45Z</updated>
+    <link href="https://arxiv.org/abs/2611.19435v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.19435v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>E-Government platforms, such as government credit platforms, handle highly sensitive personal data, requiring stringent security authentication (e.g., facial recognition, multi-factor verification) that protects users but impedes their experience. Drawing on Tomalin's (2023) e-friction typology and the emerging literature on beneficial design friction, we reconceptualize these authentication measures as protective friction, a theoretically distinct form of non-elective, overt, impeding e-friction that serves a security-enhancing function. We propose a dual-pathway model in which protective friction simultaneously reduces privacy-security risk perception (protection pathway) and increases effort cost (cost pathway), with self-efficacy moderating only the risk pathway. This differential pattern suggests that what matters is not users' ability to overcome friction, but their comprehension of its protective purpose, a construct we term protective mechanism comprehension. We outline a mixed-methods research design combining a survey of platform users and semi-structured interviews with platform staff at a Chinese municipal credit center to test this model. This research-in-progress contributes to IS theory by extending e-friction research from conceptual typology to empirical investigation, identifying when security friction becomes beneficial rather than burdensome.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-14T14:39:45Z</published>
+    <arxiv:comment>Pan, Jianshan; Chen, Zongyi; Lin, Qiyou; and Cai, Xiaofang, "Security Authentication as Protective Friction:Understanding the Dual Effects of Authentication Measures in E-Government Platform" (2026).ICEB 2026Proceedings (Beijing, China). 80</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jianshan Pan</name>
+    </author>
+    <author>
+      <name>Zongyi Chen</name>
+    </author>
+    <author>
+      <name>Qiyou Lin</name>
+    </author>
+    <author>
+      <name>Xiaofang Cai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1708.04027v1</id>
+    <title>Security for 4G and 5G Cellular Networks: A Survey of Existing Authentication and Privacy-preserving Schemes</title>
+    <updated>2017-08-14T07:58:36Z</updated>
+    <link href="https://arxiv.org/abs/1708.04027v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1708.04027v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a comprehensive survey of existing authentication and privacy-preserving schemes for 4G and 5G cellular networks. We start by providing an overview of existing surveys that deal with 4G and 5G communications, applications, standardization, and security. Then, we give a classification of threat models in 4G and 5G cellular networks in four categories, including, attacks against privacy, attacks against integrity, attacks against availability, and attacks against authentication. We also provide a classification of countermeasures into three types of categories, including, cryptography methods, humans factors, and intrusion detection methods. The countermeasures and informal and formal security analysis techniques used by the authentication and privacy preserving schemes are summarized in form of tables. Based on the categorization of the authentication and privacy models, we classify these schemes in seven types, including, handover authentication with privacy, mutual authentication with privacy, RFID authentication with privacy, deniable authentication with privacy, authentication with mutual anonymity, authentication and key agreement with privacy, and three-factor authentication with privacy. In addition, we provide a taxonomy and comparison of authentication and privacy-preserving schemes for 4G and 5G cellular networks in form of tables. Based on the current survey, several recommendations for further research are discussed at the end of this paper.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-08-14T07:58:36Z</published>
+    <arxiv:comment>24 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Mohamed Amine Ferrag</name>
+    </author>
+    <author>
+      <name>Leandros Maglaras</name>
+    </author>
+    <author>
+      <name>Antonios Argyriou</name>
+    </author>
+    <author>
+      <name>Dimitrios Kosmanos</name>
+    </author>
+    <author>
+      <name>Helge Janicke</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.04234v1</id>
+    <title>A short review on quantum identity authentication protocols: How would Bob know that he is talking with Alice?</title>
+    <updated>2021-12-08T11:22:29Z</updated>
+    <link href="https://arxiv.org/abs/2112.04234v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.04234v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Secure communication has achieved a new dimension with the advent of the schemes of quantum key distribution (QKD) as in contrast to classical cryptography, quantum cryptography can provide unconditional security. However, a successful implementation of a scheme of QKD requires identity authentication as a prerequisite. A security loophole in the identity authentication scheme may lead to the vulnerability of the entire secure communication scheme. Consequently, identity authentication is extremely important and in the last three decades several schemes for identity authentication, using quantum resources have been proposed. The chronological development of these protocols, which are now referred to as quantum identity authentication (QIA) protocols, are briefly reviewed here with specific attention to the causal connection involved in their development. The existing protocols are classified on the basis of the required quantum resources and their relative merits and demerits are analyzed. Further, in the process of the classification of the protocols for QIA, it's observed that the existing protocols can also be classified in a few groups based on the inherent computational tasks used to design the protocols. Realization of these symmetries has led to the possibility of designing a set of new protocols for quantum identity authentication, which are based on the existing schemes of the secure computational and communication tasks. The security of such protocols is also critically analyzed.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-08T11:22:29Z</published>
+    <arxiv:comment>3 New protocols of quantum identity authentication are proposed and the existing protocols are reviewed and classified</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Arindam Dutta</name>
+    </author>
+    <author>
+      <name>Anirban Pathak</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.09181v1</id>
+    <title>A Key to Your Heart: Biometric Authentication Based on ECG Signals</title>
+    <updated>2019-06-21T15:04:23Z</updated>
+    <link href="https://arxiv.org/abs/1906.09181v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.09181v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, there has been a shift of interest towards the field of biometric authentication, which proves the identity of the user using their biological characteristics. We explore a novel biometric based on the electrical activity of the human heart in the form of electrocardiogram (ECG) signals. In order to explore the stability of ECG as a biometric, we collect data from 55 participants over two sessions with a period of 4 months in between. We also use a consumer-grade ECG monitor that is more affordable and usable than a medical-grade counterpart. Using a standard approach to evaluate our classifier, we obtain error rates of 2.4% for data collected within one session and 9.7% for data collected across two sessions. The experimental results suggest that ECG signals collected using a consumer-grade monitor can be successfully used for user authentication.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-21T15:04:23Z</published>
+    <arxiv:comment>Appears in the "Who Are You?! Adventures in Authentication" workshop (WAY 2019) co-located with the Symposium on Usable Privacy and Security (SOUPS)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Nikita Samarin</name>
+    </author>
+    <author>
+      <name>Donald Sannella</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.00230v3</id>
+    <title>PPFL-RDSN: Privacy-Preserving Federated Learning-based Residual Dense Spatial Networks for Encrypted Lossy Image Reconstruction</title>
+    <updated>2025-10-27T19:09:31Z</updated>
+    <link href="https://arxiv.org/abs/2507.00230v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.00230v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reconstructing high-quality images from low-resolution inputs using Residual Dense Spatial Networks (RDSNs) is crucial yet challenging. It is even more challenging in centralized training where multiple collaborating parties are involved, as it poses significant privacy risks, including data leakage and inference attacks, as well as high computational and communication costs. We propose a novel Privacy-Preserving Federated Learning-based RDSN (PPFL-RDSN) framework specifically tailored for encrypted lossy image reconstruction. PPFL-RDSN integrates Federated Learning (FL), local differential privacy, and robust model watermarking techniques to ensure that data remains secure on local clients/devices, safeguards privacy-sensitive information, and maintains model authenticity without revealing underlying data. Empirical evaluations show that PPFL-RDSN achieves comparable performance to the state-of-the-art centralized methods while reducing computational burdens, and effectively mitigates security and privacy vulnerabilities, making it a practical solution for secure and privacy-preserving collaborative computer vision applications.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-30T19:54:34Z</published>
+    <arxiv:comment>Accepted to be published on the 7th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications, Nov. 11-14, 2025, Pittsburgh, PA, USA. https://www.sis.pitt.edu/lersais/conference/tps/2025/</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>2025 IEEE 7th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA), pp. 21-31, 2025</arxiv:journal_ref>
+    <author>
+      <name>Peilin He</name>
+    </author>
+    <author>
+      <name>James Joshi</name>
+    </author>
+    <arxiv:doi>10.1109/TPS-ISA67132.2025.00013</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TPS-ISA67132.2025.00013" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1607.07759v2</id>
+    <title>New security notions and feasibility results for authentication of quantum data</title>
+    <updated>2016-09-14T01:19:37Z</updated>
+    <link href="https://arxiv.org/abs/1607.07759v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1607.07759v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a new class of security definitions for authentication in the quantum setting. These definitions capture and strengthen existing definitions of security against quantum adversaries for both classical message authentication codes (MACs) and well as full quantum state authentication schemes. The main feature of our definitions is that they precisely characterize the effective behavior of any adversary when the authentication protocol accepts, including correlations with the key. Our definitions readily yield a host of desirable properties and interesting consequences; for example, our security definition for full quantum state authentication implies that the entire secret key can be re-used if the authentication protocol succeeds.
+  Next, we present several protocols satisfying our security definitions. We show that the classical Wegman-Carter authentication scheme with 3-universal hashing is secure against superposition attacks, as well as adversaries with quantum side information. We then present conceptually simple constructions of full quantum state authentication.
+  Finally, we prove a lifting theorem which shows that, as long as a protocol can securely authenticate the maximally entangled state, it can securely authenticate any state, even those that are entangled with the adversary. Thus, this shows that protocols satisfying a fairly weak form of authentication security automatically satisfy a stronger notion of security (in particular, the definition of Dupuis, et al (2012)).</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-07-26T15:43:06Z</published>
+    <arxiv:comment>50 pages, QCrypt 2016 - 6th International Conference on Quantum Cryptography, added a new lifting theorem that shows equivalence between a weak form of authentication security and a stronger notion that considers side information</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Sumegha Garg</name>
+    </author>
+    <author>
+      <name>Henry Yuen</name>
+    </author>
+    <author>
+      <name>Mark Zhandry</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1709.07439v1</id>
+    <title>Promises and Challenges in Continuous Tracking Utilizing Amino Acids in Skin Secretions for Active Multi-Factor Biometric Authentication for Cybersecurity</title>
+    <updated>2017-09-20T04:45:34Z</updated>
+    <link href="https://arxiv.org/abs/1709.07439v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1709.07439v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider a new concept of biometric-based cybersecurity systems for active authentication by continuous tracking, which utilizes biochemical processing of metabolites present in skin secretions. Skin secretions contain a large number of metabolites and small molecules that can be targeted for analysis. Here we argue that amino acids found in sweat can be exploited for the establishment of an amino acid profile capable of identifying an individual user of a mobile or wearable device. Individual and combinations of amino acids processed by biocatalytic cascades yield physical (optical or electronic) signals, providing a time-series of several outputs that, in their entirety, should suffice to authenticate a specific user based on standard statistical criteria. Initial results, motivated by biometrics, indicate that single amino acid levels can provide analog signals that vary according to the individual donor, albeit with limited resolution versus noise. However, some such assays offer digital separation (into well-defined ranges of values) according to groups such as age, biological sex, race, and physiological state of the individual. Multi-input biocatalytic cascades that handle several amino acid signals to yield a single digital-type output, as well as continuous-tracking time-series data rather than a single-instance sample, should enable active authentication at the level of an individual.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-09-20T04:45:34Z</published>
+    <arxiv:comment>Keywords: authentication; forensics; biosensing;amino acids; enzymes</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>ChemPhysChem 18 (13), 1714-1720 (2017)</arxiv:journal_ref>
+    <author>
+      <name>Juliana Agudelo</name>
+    </author>
+    <author>
+      <name>Vladimir Privman</name>
+    </author>
+    <author>
+      <name>Jan Halamek</name>
+    </author>
+    <arxiv:doi>10.1002/cphc.201700044</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/cphc.201700044" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1405.4951v1</id>
+    <title>Secure Friend Discovery via Privacy-Preserving and Decentralized Community Detection</title>
+    <updated>2014-05-20T04:46:37Z</updated>
+    <link href="https://arxiv.org/abs/1405.4951v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1405.4951v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The problem of secure friend discovery on a social network has long been proposed and studied. The requirement is that a pair of nodes can make befriending decisions with minimum information exposed to the other party. In this paper, we propose to use community detection to tackle the problem of secure friend discovery. We formulate the first privacy-preserving and decentralized community detection problem as a multi-objective optimization. We design the first protocol to solve this problem, which transforms community detection to a series of Private Set Intersection (PSI) instances using Truncated Random Walk (TRW). Preliminary theoretical results show that our protocol can uncover communities with overwhelming probability and preserve privacy. We also discuss future works, potential extensions and variations.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-05-20T04:46:37Z</published>
+    <arxiv:comment>ICML 2014 Workshop on Learning, Security and Privacy</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Pili Hu</name>
+    </author>
+    <author>
+      <name>Sherman S. M. Chow</name>
+    </author>
+    <author>
+      <name>Wing Cheong Lau</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.00885v3</id>
+    <title>Opted Out, Yet Tracked: Are Regulations Enough to Protect Your Privacy?</title>
+    <updated>2023-10-06T17:48:49Z</updated>
+    <link href="https://arxiv.org/abs/2202.00885v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.00885v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data protection regulations, such as GDPR and CCPA, require websites and embedded third-parties, especially advertisers, to seek user consent before they can collect and process user data. Only when the users opt in, can these entities collect, process, and share user data. Websites typically incorporate Consent Management Platforms (CMPs), such as OneTrust and CookieBot, to solicit and convey user consent to the embedded advertisers, with the expectation that the consent will be respected. However, neither the websites nor the regulators currently have any mechanism to audit advertisers' compliance with the user consent, i.e., to determine if advertisers indeed do not collect, process, and share user data when the user opts out.
+  In this paper, we propose an auditing framework that leverages advertisers' bidding behavior to empirically assess the violations of data protection regulations. Using our framework, we conduct a measurement study to evaluate four of the most widely deployed CMPs, i.e., Didomi, Quantcast, OneTrust, and CookieBot, as well as advertiser-offered opt-out controls, i.e., National Advertising Initiative's opt-out, under GDPR and CCPA. Our results indicate that in many cases user data is unfortunately still being collected, processed, and shared even when users opt-out. We also find that some CMPs are better than the others at conveying user consent and that several ad platforms ignore user consent. Our results also indicate that advertiser-offered opt-out are equally ineffective at protecting user privacy.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-02T05:41:59Z</published>
+    <arxiv:comment>This paper has been accepted by The 24th Privacy Enhancing Technologies Symposium (PETs 2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>The 26th Privacy Enhancing Technologies Symposium, Volume 2024, Issue 1</arxiv:journal_ref>
+    <author>
+      <name>Zengrui Liu</name>
+    </author>
+    <author>
+      <name>Umar Iqbal</name>
+    </author>
+    <author>
+      <name>Nitesh Saxena</name>
+    </author>
+    <arxiv:doi>10.56553/popets-2024-0016</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.56553/popets-2024-0016" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1001.2665v1</id>
+    <title>Detecting Botnets Through Log Correlation</title>
+    <updated>2010-01-15T11:35:17Z</updated>
+    <link href="https://arxiv.org/abs/1001.2665v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1001.2665v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Botnets, which consist of thousands of compromised machines, can cause significant threats to other systems by launching Distributed Denial of Service (SSoS) attacks, keylogging, and backdoors. In response to these threats, new effective techniques are needed to detect the presence of botnets. In this paper, we have used an interception technique to monitor Windows Application Programming Interface (API) functions calls made by communication applications and store these calls with their arguments in log files. Our algorithm detects botnets based on monitoring abnormal activity by correlating the changes in log file sizes from different hosts.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-01-15T11:35:17Z</published>
+    <arxiv:comment>4 pages, 7 figures, Workshop on Monitoring, Attack Detection and Mitigation (MonAM2006)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>Proceedings of the Workshop on Monitoring, Attack Detection and Mitigation (MonAM2006)</arxiv:journal_ref>
+    <author>
+      <name>Yousof Al-Hammadi</name>
+    </author>
+    <author>
+      <name>Uwe Aickelin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.07116v1</id>
+    <title>Robust Anomaly Detection and Backdoor Attack Detection Via Differential Privacy</title>
+    <updated>2019-11-16T23:32:20Z</updated>
+    <link href="https://arxiv.org/abs/1911.07116v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.07116v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Outlier detection and novelty detection are two important topics for anomaly detection. Suppose the majority of a dataset are drawn from a certain distribution, outlier detection and novelty detection both aim to detect data samples that do not fit the distribution. Outliers refer to data samples within this dataset, while novelties refer to new samples. In the meantime, backdoor poisoning attacks for machine learning models are achieved through injecting poisoning samples into the training dataset, which could be regarded as "outliers" that are intentionally added by attackers. Differential privacy has been proposed to avoid leaking any individual's information, when aggregated analysis is performed on a given dataset. It is typically achieved by adding random noise, either directly to the input dataset, or to intermediate results of the aggregation mechanism. In this paper, we demonstrate that applying differential privacy can improve the utility of outlier detection and novelty detection, with an extension to detect poisoning samples in backdoor attacks. We first present a theoretical analysis on how differential privacy helps with the detection, and then conduct extensive experiments to validate the effectiveness of differential privacy in improving outlier detection, novelty detection, and backdoor attack detection.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-16T23:32:20Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Min Du</name>
+    </author>
+    <author>
+      <name>Ruoxi Jia</name>
+    </author>
+    <author>
+      <name>Dawn Song</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.20555v2</id>
+    <title>Privacy-Enhanced Adaptive Authentication: User Profiling with Privacy Guarantees</title>
+    <updated>2025-08-02T21:02:58Z</updated>
+    <link href="https://arxiv.org/abs/2410.20555v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.20555v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>User profiling is a critical component of adaptive risk-based authentication, yet it raises significant privacy concerns, particularly when handling sensitive data. Profiling involves collecting and aggregating various user features, potentially creating quasi-identifiers that can reveal identities and compromise privacy. Even anonymized profiling methods remain vulnerable to re-identification attacks through these quasi-identifiers. This paper introduces a novel privacy-enhanced adaptive authentication protocol that leverages Oblivious Pseudorandom Functions (OPRF), anonymous tokens, and Differential Privacy (DP) to provide robust privacy guarantees. Our proposed approach dynamically adjusts authentication requirements based on real-time risk assessments, enhancing security while safeguarding user privacy. By integrating privacy considerations into the core of adaptive risk-based adaptive authentication, this approach addresses a gap often overlooked in traditional models. Advanced cryptographic techniques ensure confidentiality, integrity, and unlinkability of user data, while differential privacy mechanisms minimize the impact of individual data points on overall analysis. Formal security and privacy proofs demonstrate the protocol's resilience against various threats and its ability to provide strong privacy guarantees. Additionally, a comprehensive performance evaluation reveals that the computational and communication overheads are manageable, making the protocol practical for real-world deployment. By adhering to data protection regulations such as GDPR and CCPA, our protocol not only enhances security but also fosters user trust and compliance with legal standards.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-27T19:11:33Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yaser Baseri</name>
+    </author>
+    <author>
+      <name>Abdelhakim Senhaji Hafid</name>
+    </author>
+    <author>
+      <name>Dimitrios Makrakis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.08679v1</id>
+    <title>Improving Privacy in Graphs Through Node Addition</title>
+    <updated>2019-10-19T02:10:45Z</updated>
+    <link href="https://arxiv.org/abs/1910.08679v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.08679v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid growth of computer systems which generate graph data necessitates employing privacy-preserving mechanisms to protect users' identity. Since structure-based de-anonymization attacks can reveal users' identity's even when the graph is simply anonymized by employing naive ID removal, recently, $k-$anonymity is proposed to secure users' privacy against the structure-based attack. Most of the work ensured graph privacy using fake edges, however, in some applications, edge addition or deletion might cause a significant change to the key property of the graph. Motivated by this fact, in this paper, we introduce a novel method which ensures privacy by adding fake nodes to the graph.
+  First, we present a novel model which provides $k-$anonymity against one of the strongest attacks: seed-based attack. In this attack, the adversary knows the partial mapping between the main graph and the graph which is generated using the privacy-preserving mechanisms. We show that even if the adversary knows the mapping of all of the nodes except one, the last node can still have $k-$anonymity privacy.
+  Then, we turn our attention to the privacy of the graphs generated by inter-domain routing against degree attacks in which the degree sequence of the graph is known to the adversary. To ensure the privacy of networks against this attack, we propose a novel method which tries to add fake nodes in a way that the degree of all nodes have the same expected value.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-19T02:10:45Z</published>
+    <arxiv:comment>Graph Privacy</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>57th Annual Allerton Conference on Communication, Control, and Computing 2019</arxiv:journal_ref>
+    <author>
+      <name>Nazanin Takbiri</name>
+    </author>
+    <author>
+      <name>Xiaozhe Shao</name>
+    </author>
+    <author>
+      <name>Lixin Gao</name>
+    </author>
+    <author>
+      <name>Hossein Pishro-Nik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0306161v3</id>
+    <title>How to reuse a one-time pad and other notes on authentication, encryption and protection of quantum information</title>
+    <updated>2005-05-16T17:53:22Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0306161v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0306161v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Quantum information is a valuable resource which can be encrypted in order to protect it. We consider the size of the one-time pad that is needed to protect quantum information in a number of cases. The situation is dramatically different from the classical case: we prove that one can recycle the one-time pad without compromising security. The protocol for recycling relies on detecting whether eavesdropping has occurred, and further relies on the fact that information contained in the encrypted quantum state cannot be fully accessed. We prove the security of recycling rates when authentication of quantum states is accepted, and when it is rejected. We note that recycling schemes respect a general law of cryptography which we prove relating the size of private keys, sent qubits, and encrypted messages. We discuss applications for encryption of quantum information in light of the resources needed for teleportation. Potential uses include the protection of resources such as entanglement and the memory of quantum computers. We also introduce another application: encrypted secret sharing and find that one can even reuse the private key that is used to encrypt a classical message. In a number of cases, one finds that the amount of private key needed for authentication or protection is smaller than in the general case.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-06-23T23:32:54Z</published>
+    <arxiv:comment>13 pages, improved rate of recycling proved in the case of rejection of authentication</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. A 72, 042309 (2005)</arxiv:journal_ref>
+    <author>
+      <name>Jonathan Oppenheim</name>
+    </author>
+    <author>
+      <name>Michal Horodecki</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.72.042309</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.72.042309" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.00973v2</id>
+    <title>Differential Privacy at Risk: Bridging Randomness and Privacy Budget</title>
+    <updated>2020-04-13T23:14:27Z</updated>
+    <link href="https://arxiv.org/abs/2003.00973v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.00973v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The calibration of noise for a privacy-preserving mechanism depends on the sensitivity of the query and the prescribed privacy level. A data steward must make the non-trivial choice of a privacy level that balances the requirements of users and the monetary constraints of the business entity. We analyse roles of the sources of randomness, namely the explicit randomness induced by the noise distribution and the implicit randomness induced by the data-generation distribution, that are involved in the design of a privacy-preserving mechanism. The finer analysis enables us to provide stronger privacy guarantees with quantifiable risks. Thus, we propose privacy at risk that is a probabilistic calibration of privacy-preserving mechanisms. We provide a composition theorem that leverages privacy at risk. We instantiate the probabilistic calibration for the Laplace mechanism by providing analytical results. We also propose a cost model that bridges the gap between the privacy level and the compensation budget estimated by a GDPR compliant business entity. The convexity of the proposed cost model leads to a unique fine-tuning of privacy level that minimises the compensation budget. We show its effectiveness by illustrating a realistic scenario that avoids overestimation of the compensation budget by using privacy at risk for the Laplace mechanism. We quantitatively show that composition using the cost optimal privacy at risk provides stronger privacy guarantee than the classical advanced composition.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-02T15:44:14Z</published>
+    <arxiv:comment>Presented in Workshop on Privacy Preserving AI (PPAI) at AAAI, 2020</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Ashish Dandekar</name>
+    </author>
+    <author>
+      <name>Debabrota Basu</name>
+    </author>
+    <author>
+      <name>Stephane Bressan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1604.06959v3</id>
+    <title>Privacy, Discovery, and Authentication for the Internet of Things</title>
+    <updated>2017-02-28T20:08:56Z</updated>
+    <link href="https://arxiv.org/abs/1604.06959v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1604.06959v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Automatic service discovery is essential to realizing the full potential of the Internet of Things (IoT). While discovery protocols like Multicast DNS, Apple AirDrop, and Bluetooth Low Energy have gained widespread adoption across both IoT and mobile devices, most of these protocols do not offer any form of privacy control for the service, and often leak sensitive information such as service type, device hostname, device owner's identity, and more in the clear.
+  To address the need for better privacy in both the IoT and the mobile landscape, we develop two protocols for private service discovery and private mutual authentication. Our protocols provide private and authentic service advertisements, zero round-trip (0-RTT) mutual authentication, and are provably secure in the Canetti-Krawczyk key-exchange model. In contrast to alternatives, our protocols are lightweight and require minimal modification to existing key-exchange protocols. We integrate our protocols into an existing open-source distributed applications framework, and provide benchmarks on multiple hardware platforms: Intel Edisons, Raspberry Pis, smartphones, laptops, and desktops. Finally, we discuss some privacy limitations of the Apple AirDrop protocol (a peer-to-peer file sharing mechanism) and show how to improve the privacy of Apple AirDrop using our private mutual authentication protocol.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-04-23T21:57:09Z</published>
+    <arxiv:comment>Extended version of ESORICS 2016 paper</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>David J. Wu</name>
+    </author>
+    <author>
+      <name>Ankur Taly</name>
+    </author>
+    <author>
+      <name>Asim Shankar</name>
+    </author>
+    <author>
+      <name>Dan Boneh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.19241v8</id>
+    <title>Accountable authentication with privacy protection: The Larch system for universal login</title>
+    <updated>2024-09-23T16:11:02Z</updated>
+    <link href="https://arxiv.org/abs/2305.19241v8" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.19241v8" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Credential compromise is hard to detect and hard to mitigate. To address this problem, we present larch, an accountable authentication framework with strong security and privacy properties. Larch protects user privacy while ensuring that the larch log server correctly records every authentication. Specifically, an attacker who compromises a user's device cannot authenticate without creating evidence in the log, and the log cannot learn which web service (relying party) the user is authenticating to. To enable fast adoption, larch is backwards-compatible with relying parties that support FIDO2, TOTP, and password-based login. Furthermore, larch does not degrade the security and privacy a user already expects: the log server cannot authenticate on behalf of a user, and larch does not allow relying parties to link a user across accounts. We implement larch for FIDO2, TOTP, and password-based login. Given a client with four cores and a log server with eight cores, an authentication with larch takes 150ms for FIDO2, 91ms for TOTP, and 74ms for passwords (excluding preprocessing, which takes 1.23s for TOTP).</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-30T17:31:11Z</published>
+    <arxiv:comment>This is an extended version of a paper appearing at OSDI 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Emma Dauterman</name>
+    </author>
+    <author>
+      <name>Danny Lin</name>
+    </author>
+    <author>
+      <name>Henry Corrigan-Gibbs</name>
+    </author>
+    <author>
+      <name>David Mazières</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.09088v1</id>
+    <title>Scaling Pseudonymous Authentication for Large Mobile Systems</title>
+    <updated>2019-05-22T11:57:46Z</updated>
+    <link href="https://arxiv.org/abs/1905.09088v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.09088v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The central building block of secure and privacy-preserving Vehicular Communication (VC) systems is a Vehicular Public-Key Infrastructure (VPKI), which provides vehicles with multiple anonymized credentials, termed pseudonyms. These pseudonyms are used to ensure message authenticity and integrity while preserving vehicle (thus passenger) privacy. In the light of emerging large-scale multi-domain VC environments, the efficiency of the VPKI and, more broadly, its scalability are paramount. By the same token, preventing misuse of the credentials, in particular, Sybil-based misbehavior, and managing "honest-but-curious" insiders are other facets of a challenging problem. In this paper, we leverage a state-of-the-art VPKI system and enhance its functionality towards a highly-available, dynamically-scalable, and resilient design; this ensures that the system remains operational in the presence of benign failures or resource depletion attacks, and that it dynamically scales out, or possibly scales in, according to request arrival rates. Our full-blown implementation on the Google Cloud Platform shows that deploying large-scale and efficient VPKI can be cost-effective.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-22T11:57:46Z</published>
+    <arxiv:comment>12 pages, 7 figures, Proceedings of the 12th Conference on Security and Privacy in Wireless and Mobile Networks</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>ACM Proceedings of the 12th Conference on Security and Privacy in Wireless and Mobile Networks, Miami, Florida, May 2019</arxiv:journal_ref>
+    <author>
+      <name>Mohammad Khodaei</name>
+    </author>
+    <author>
+      <name>Hamid Noroozi</name>
+    </author>
+    <author>
+      <name>Panos Papadimitratos</name>
+    </author>
+    <arxiv:doi>10.1145/3317549.3323410</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3317549.3323410" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.11072v1</id>
+    <title>TeD-SPAD: Temporal Distinctiveness for Self-supervised Privacy-preservation for video Anomaly Detection</title>
+    <updated>2023-08-21T22:42:55Z</updated>
+    <link href="https://arxiv.org/abs/2308.11072v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.11072v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Video anomaly detection (VAD) without human monitoring is a complex computer vision task that can have a positive impact on society if implemented successfully. While recent advances have made significant progress in solving this task, most existing approaches overlook a critical real-world concern: privacy. With the increasing popularity of artificial intelligence technologies, it becomes crucial to implement proper AI ethics into their development. Privacy leakage in VAD allows models to pick up and amplify unnecessary biases related to people's personal information, which may lead to undesirable decision making. In this paper, we propose TeD-SPAD, a privacy-aware video anomaly detection framework that destroys visual private information in a self-supervised manner. In particular, we propose the use of a temporally-distinct triplet loss to promote temporally discriminative features, which complements current weakly-supervised VAD methods. Using TeD-SPAD, we achieve a positive trade-off between privacy protection and utility anomaly detection performance on three popular weakly supervised VAD datasets: UCF-Crime, XD-Violence, and ShanghaiTech. Our proposed anonymization model reduces private attribute prediction by 32.25% while only reducing frame-level ROC AUC on the UCF-Crime anomaly detection dataset by 3.69%. Project Page: https://joefioresi718.github.io/TeD-SPAD_webpage/</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-21T22:42:55Z</published>
+    <arxiv:comment>ICCV 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Joseph Fioresi</name>
+    </author>
+    <author>
+      <name>Ishan Rajendrakumar Dave</name>
+    </author>
+    <author>
+      <name>Mubarak Shah</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1703.00726v1</id>
+    <title>Grayscale Image Authentication using Neural Hashing</title>
+    <updated>2017-03-02T11:26:56Z</updated>
+    <link href="https://arxiv.org/abs/1703.00726v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1703.00726v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many different approaches for neural network based hash functions have been proposed. Statistical analysis must correlate security of them. This paper proposes novel neural hashing approach for gray scale image authentication. The suggested system is rapid, robust, useful and secure. Proposed hash function generates hash values using neural network one-way property and non-linear techniques. As a result security and performance analysis are performed and satisfying results are achieved. These features are dominant reasons for preferring against traditional ones.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-03-02T11:26:56Z</published>
+    <arxiv:comment>international journal of Natural and Engineering Sciences (NESciences.com) : Image Authentication, Cryptology, Hash Function, Statistical and Security Analysis</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yakup Kutlu</name>
+    </author>
+    <author>
+      <name>Apdullah Yayık</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.14565v2</id>
+    <title>Privacy-Preserving Video Anomaly Detection: A Survey</title>
+    <updated>2025-06-28T09:36:36Z</updated>
+    <link href="https://arxiv.org/abs/2411.14565v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.14565v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Video Anomaly Detection (VAD) aims to automatically analyze spatiotemporal patterns in surveillance videos collected from open spaces to detect anomalous events that may cause harm, such as fighting, stealing, and car accidents. However, vision-based surveillance systems such as closed-circuit television often capture personally identifiable information. The lack of transparency and interpretability in video transmission and usage raises public concerns about privacy and ethics, limiting the real-world application of VAD. Recently, researchers have focused on privacy concerns in VAD by conducting systematic studies from various perspectives including data, features, and systems, making Privacy-Preserving Video Anomaly Detection (P2VAD) a hotspot in the AI community. However, current research in P2VAD is fragmented, and prior reviews have mostly focused on methods using RGB sequences, overlooking privacy leakage and appearance bias considerations. To address this gap, this article is the first to systematically reviews the progress of P2VAD, defining its scope and providing an intuitive taxonomy. We outline the basic assumptions, learning frameworks, and optimization objectives of various approaches, analyzing their strengths, weaknesses, and potential correlations. Additionally, we provide open access to research resources such as benchmark datasets and available code. Finally, we discuss key challenges and future opportunities from the perspectives of AI development and P2VAD deployment, aiming to guide future work in the field.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-21T20:29:59Z</published>
+    <arxiv:comment>22 pages, 9 figures, 7 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+    <author>
+      <name>Siao Liu</name>
+    </author>
+    <author>
+      <name>Xiaoguang Zhu</name>
+    </author>
+    <author>
+      <name>Jielin Li</name>
+    </author>
+    <author>
+      <name>Hao Yang</name>
+    </author>
+    <author>
+      <name>Liangyu Teng</name>
+    </author>
+    <author>
+      <name>Juncen Guo</name>
+    </author>
+    <author>
+      <name>Yan Wang</name>
+    </author>
+    <author>
+      <name>Dingkang Yang</name>
+    </author>
+    <author>
+      <name>Jing Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1802.07231v1</id>
+    <title>Frictionless Authentication System: Security &amp; Privacy Analysis and Potential Solutions</title>
+    <updated>2018-02-20T18:14:17Z</updated>
+    <link href="https://arxiv.org/abs/1802.07231v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1802.07231v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes a frictionless authentication system, provides a comprehensive security analysis of and proposes potential solutions for this system. It first presents a system that allows users to authenticate to services in a frictionless manner, i.e., without the need to perform any particular authentication-related actions. Based on this system model, the paper analyses security problems and potential privacy threats imposed on users, leading to the specification of a set of security and privacy requirements. These requirements can be used as a guidance on designing secure and privacy-friendly frictionless authentication systems. The paper also sketches three potential solutions for such systems and highlights their advantages and disadvantages.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-02-20T18:14:17Z</published>
+    <arxiv:comment>published at the 11th International Conference on Emerging Security Information, Systems and Technologies (SECURWARE 2017)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Mustafa A. Mustafa</name>
+    </author>
+    <author>
+      <name>Aysajan Abidin</name>
+    </author>
+    <author>
+      <name>Enrique Argones Rúa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.16916v3</id>
+    <title>On the Differential Privacy and Interactivity of Privacy Sandbox Reports</title>
+    <updated>2025-03-31T23:09:20Z</updated>
+    <link href="https://arxiv.org/abs/2412.16916v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.16916v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Privacy Sandbox initiative from Google includes APIs for enabling privacy-preserving advertising functionalities as part of the effort around limiting third-party cookies. In particular, the Private Aggregation API (PAA) and the Attribution Reporting API (ARA) can be used for ad measurement while providing different guardrails for safeguarding user privacy, including a framework for satisfying differential privacy (DP). In this work, we provide an abstract model for analyzing the privacy of these APIs and show that they satisfy a formal DP guarantee under certain assumptions. Our analysis handles the case where both the queries and database can change interactively based on previous responses from the API.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-22T08:22:57Z</published>
+    <arxiv:comment>To appear in Proceedings of Privacy Enhancing Technologies 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Badih Ghazi</name>
+    </author>
+    <author>
+      <name>Charlie Harrison</name>
+    </author>
+    <author>
+      <name>Arpana Hosabettu</name>
+    </author>
+    <author>
+      <name>Pritish Kamath</name>
+    </author>
+    <author>
+      <name>Alexander Knop</name>
+    </author>
+    <author>
+      <name>Ravi Kumar</name>
+    </author>
+    <author>
+      <name>Ethan Leeman</name>
+    </author>
+    <author>
+      <name>Pasin Manurangsi</name>
+    </author>
+    <author>
+      <name>Mariana Raykova</name>
+    </author>
+    <author>
+      <name>Vikas Sahu</name>
+    </author>
+    <author>
+      <name>Phillipp Schoppmann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.18940v2</id>
+    <title>Efficient Verifiable Differential Privacy with Input Authenticity in the Local and Shuffle Model</title>
+    <updated>2024-11-19T08:04:55Z</updated>
+    <link href="https://arxiv.org/abs/2406.18940v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.18940v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Local differential privacy (LDP) enables the efficient release of aggregate statistics without having to trust the central server (aggregator), as in the central model of differential privacy, and simultaneously protects a client's sensitive data. The shuffle model with LDP provides an additional layer of privacy, by disconnecting the link between clients and the aggregator. However, LDP has been shown to be vulnerable to malicious clients who can perform both input and output manipulation attacks, i.e., before and after applying the LDP mechanism, to skew the aggregator's results. In this work, we show how to prevent malicious clients from compromising LDP schemes. Our only realistic assumption is that the initial raw input is authenticated; the rest of the processing pipeline, e.g., formatting the input and applying the LDP mechanism, may be under adversarial control. We give several real-world examples where this assumption is justified. Our proposed schemes for verifiable LDP (VLDP), prevent both input and output manipulation attacks against generic LDP mechanisms, requiring only one-time interaction between client and server, unlike existing alternatives [37, 43]. Most importantly, we are the first to provide an efficient scheme for VLDP in the shuffle model. We describe, and prove security of, two schemes for VLDP in the local model, and one in the shuffle model. We show that all schemes are highly practical, with client run times of less than 2 seconds, and server run times of 5-7 milliseconds per client.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-27T07:12:28Z</published>
+    <arxiv:comment>21 pages, 13 figures, 2 tables; accepted for publication in the Proceedings on the 25th Privacy Enhancing Technologies Symposium (PoPETs) 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>(Po)PETS 2025.2 543-563</arxiv:journal_ref>
+    <author>
+      <name>Tariq Bontekoe</name>
+    </author>
+    <author>
+      <name>Hassan Jameel Asghar</name>
+    </author>
+    <author>
+      <name>Fatih Turkmen</name>
+    </author>
+    <arxiv:doi>10.56553/popets-2025-0076</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.56553/popets-2025-0076" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1611.03811v1</id>
+    <title>HoneyFaces: Increasing the Security and Privacy of Authentication Using Synthetic Facial Images</title>
+    <updated>2016-11-11T18:40:32Z</updated>
+    <link href="https://arxiv.org/abs/1611.03811v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.03811v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One of the main challenges faced by Biometric-based authentication systems is the need to offer secure authentication while maintaining the privacy of the biometric data. Previous solutions, such as Secure Sketch and Fuzzy Extractors, rely on assumptions that cannot be guaranteed in practice, and often affect the authentication accuracy.
+  In this paper, we introduce HoneyFaces: the concept of adding a large set of synthetic faces (indistinguishable from real) into the biometric "password file". This password inflation protects the privacy of users and increases the security of the system without affecting the accuracy of the authentication. In particular, privacy for the real users is provided by "hiding" them among a large number of fake users (as the distributions of synthetic and real faces are equal). In addition to maintaining the authentication accuracy, and thus not affecting the security of the authentication process, HoneyFaces offer several security improvements: increased exfiltration hardness, improved leakage detection, and the ability to use a Two-server setting like in HoneyWords. Finally, HoneyFaces can be combined with other security and privacy mechanisms for biometric data.
+  We implemented the HoneyFaces system and tested it with a password file composed of 270 real users. The "password file" was then inflated to accommodate up to $2^{36.5}$ users (resulting in a 56.6 TB "password file"). At the same time, the inclusion of additional faces does not affect the true acceptance rate or false acceptance rate which were 93.33\% and 0.01\%, respectively.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-11T18:40:32Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Mor Ohana</name>
+    </author>
+    <author>
+      <name>Orr Dunkelman</name>
+    </author>
+    <author>
+      <name>Stuart Gibson</name>
+    </author>
+    <author>
+      <name>Margarita Osadchy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.07259v1</id>
+    <title>Privacy-Preserving Object Detection &amp; Localization Using Distributed Machine Learning: A Case Study of Infant Eyeblink Conditioning</title>
+    <updated>2020-10-14T17:33:28Z</updated>
+    <link href="https://arxiv.org/abs/2010.07259v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.07259v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed machine learning is becoming a popular model-training method due to privacy, computational scalability, and bandwidth capacities. In this work, we explore scalable distributed-training versions of two algorithms commonly used in object detection. A novel distributed training algorithm using Mean Weight Matrix Aggregation (MWMA) is proposed for Linear Support Vector Machine (L-SVM) object detection based in Histogram of Orientated Gradients (HOG). In addition, a novel Weighted Bin Aggregation (WBA) algorithm is proposed for distributed training of Ensemble of Regression Trees (ERT) landmark localization. Both algorithms do not restrict the location of model aggregation and allow custom architectures for model distribution. For this work, a Pool-Based Local Training and Aggregation (PBLTA) architecture for both algorithms is explored. The application of both algorithms in the medical field is examined using a paradigm from the fields of psychology and neuroscience - eyeblink conditioning with infants - where models need to be trained on facial images while protecting participant privacy. Using distributed learning, models can be trained without sending image data to other nodes. The custom software has been made available for public use on GitHub: https://github.com/SLWZwaard/DMT. Results show that the aggregation of models for the HOG algorithm using MWMA not only preserves the accuracy of the model but also allows for distributed learning with an accuracy increase of 0.9% compared with traditional learning. Furthermore, WBA allows for ERT model aggregation with an accuracy increase of 8% when compared to single-node models.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-14T17:33:28Z</published>
+    <arxiv:comment>This is a preprint version of "Privacy-Preserving Object Detection &amp; Localization Using Distributed Machine Learning: A Case Study of Infant Eyeblink Conditioning". This work consists of 12 pages including refs and, 4 tables and 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Stefan Zwaard</name>
+    </author>
+    <author>
+      <name>Henk-Jan Boele</name>
+    </author>
+    <author>
+      <name>Hani Alers</name>
+    </author>
+    <author>
+      <name>Christos Strydis</name>
+    </author>
+    <author>
+      <name>Casey Lew-Williams</name>
+    </author>
+    <author>
+      <name>Zaid Al-Ars</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.04546v1</id>
+    <title>Privacy-Preserving Financial Anomaly Detection via Federated Learning &amp; Multi-Party Computation</title>
+    <updated>2023-10-06T19:16:41Z</updated>
+    <link href="https://arxiv.org/abs/2310.04546v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.04546v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One of the main goals of financial institutions (FIs) today is combating fraud and financial crime. To this end, FIs use sophisticated machine-learning models trained using data collected from their customers. The output of machine learning models may be manually reviewed for critical use cases, e.g., determining the likelihood of a transaction being anomalous and the subsequent course of action. While advanced machine learning models greatly aid an FI in anomaly detection, model performance could be significantly improved using additional customer data from other FIs. In practice, however, an FI may not have appropriate consent from customers to share their data with other FIs. Additionally, data privacy regulations may prohibit FIs from sharing clients' sensitive data in certain geographies. Combining customer data to jointly train highly accurate anomaly detection models is therefore challenging for FIs in operational settings.
+  In this paper, we describe a privacy-preserving framework that allows FIs to jointly train highly accurate anomaly detection models. The framework combines the concept of federated learning with efficient multi-party computation and noisy aggregates inspired by differential privacy. The presented framework was submitted as a winning entry to the financial crime detection track of the US/UK PETs Challenge. The challenge considered an architecture where banks hold customer data and execute transactions through a central network. We show that our solution enables the network to train a highly accurate anomaly detection model while preserving privacy of customer data. Experimental results demonstrate that use of additional customer data using the proposed approach results in improvement of our anomaly detection model's AUPRC from 0.6 to 0.7. We discuss how our framework, can be generalized to other similar scenarios.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-06T19:16:41Z</published>
+    <arxiv:comment>12 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Sunpreet Arora</name>
+    </author>
+    <author>
+      <name>Andrew Beams</name>
+    </author>
+    <author>
+      <name>Panagiotis Chatzigiannis</name>
+    </author>
+    <author>
+      <name>Sebastian Meiser</name>
+    </author>
+    <author>
+      <name>Karan Patel</name>
+    </author>
+    <author>
+      <name>Srinivasan Raghuraman</name>
+    </author>
+    <author>
+      <name>Peter Rindal</name>
+    </author>
+    <author>
+      <name>Harshal Shah</name>
+    </author>
+    <author>
+      <name>Yizhen Wang</name>
+    </author>
+    <author>
+      <name>Yuhang Wu</name>
+    </author>
+    <author>
+      <name>Hao Yang</name>
+    </author>
+    <author>
+      <name>Mahdi Zamani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.17063v2</id>
+    <title>Honesty is the Best Policy: On the Accuracy of Apple Privacy Labels Compared to Apps' Privacy Policies</title>
+    <updated>2024-06-16T16:24:27Z</updated>
+    <link href="https://arxiv.org/abs/2306.17063v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.17063v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Apple introduced privacy labels in Dec. 2020 as a way for developers to report the privacy behaviors of their apps. While Apple does not validate labels, they also require developers to provide a privacy policy, which offers an important comparison point. In this paper, we fine-tuned BERT-based language models to extract privacy policy features for 474,669 apps on the iOS App Store, comparing the output to the privacy labels. We identify discrepancies between the policies and the labels, particularly as they relate to data collected linked to users. We find that 228K apps' privacy policies may indicate data collection linked to users than what is reported in the privacy labels. More alarming, a large number (97%) of the apps with a Data Not Collected privacy label have a privacy policy indicating otherwise. We provide insights into potential sources for discrepancies, including the use of templates and confusion around Apple's definitions and requirements. These results suggest that significant work is still needed to help developers more accurately label their apps. Our system can be incorporated as a first-order check to inform developers when privacy labels are possibly misapplied.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-29T16:10:18Z</published>
+    <arxiv:comment>Proceedings on Privacy Enhancing Technologies Symposium (PoPETS) 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Mir Masood Ali</name>
+    </author>
+    <author>
+      <name>David G. Balash</name>
+    </author>
+    <author>
+      <name>Monica Kodwani</name>
+    </author>
+    <author>
+      <name>Chris Kanich</name>
+    </author>
+    <author>
+      <name>Adam J. Aviv</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1811.06922v2</id>
+    <title>The 5G-AKA Authentication Protocol Privacy</title>
+    <updated>2019-04-03T11:50:26Z</updated>
+    <link href="https://arxiv.org/abs/1811.06922v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1811.06922v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the 5G-AKA authentication protocol described in the 5G mobile communication standards. This version of AKA tries to achieve a better privacy than the 3G and 4G versions through the use of asymmetric randomized encryption. Nonetheless, we show that except for the IMSI-catcher attack, all known attacks against 5G-AKA privacy still apply.
+  Next, we modify the 5G-AKA protocol to prevent these attacks, while satisfying the cost and efficiency constraints of the 5G-AKA protocol. We then formally prove that our protocol is sigma-unlinkable. This is a new security notion, which allows for a fine-grained quantification of a protocol privacy. Our security proof is carried out in the Bana-Comon indistinguishability logic. We also prove mutual authentication as a secondary result.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-11-16T17:04:57Z</published>
+    <arxiv:comment>Changes: - added details when describing some attacks. - added a constant message in the AKA+ protocol</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Adrien Koutsos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1209.6337v1</id>
+    <title>Cryptanalysis and Improvements on Some Graph-based Authentication Schemes</title>
+    <updated>2012-09-27T19:27:26Z</updated>
+    <link href="https://arxiv.org/abs/1209.6337v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1209.6337v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In 2010, Grigoriev and Shpilrain, introduced some graph-based authentication schemes. We present a cryptanalysis of some of these protocols, and introduce some new schemes to fix the problems.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-09-27T19:27:26Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>cryptanalysis and improvements on some graph-based authentication schemes (2012) 7</arxiv:journal_ref>
+    <author>
+      <name>Mohammad Eftekhari</name>
+      <arxiv:affiliation>LAMFA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Herish Abdullah</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.09272v1</id>
+    <title>SafeEar: Content Privacy-Preserving Audio Deepfake Detection</title>
+    <updated>2024-09-14T02:45:09Z</updated>
+    <link href="https://arxiv.org/abs/2409.09272v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.09272v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Text-to-Speech (TTS) and Voice Conversion (VC) models have exhibited remarkable performance in generating realistic and natural audio. However, their dark side, audio deepfake poses a significant threat to both society and individuals. Existing countermeasures largely focus on determining the genuineness of speech based on complete original audio recordings, which however often contain private content. This oversight may refrain deepfake detection from many applications, particularly in scenarios involving sensitive information like business secrets. In this paper, we propose SafeEar, a novel framework that aims to detect deepfake audios without relying on accessing the speech content within. Our key idea is to devise a neural audio codec into a novel decoupling model that well separates the semantic and acoustic information from audio samples, and only use the acoustic information (e.g., prosody and timbre) for deepfake detection. In this way, no semantic content will be exposed to the detector. To overcome the challenge of identifying diverse deepfake audio without semantic clues, we enhance our deepfake detector with real-world codec augmentation. Extensive experiments conducted on four benchmark datasets demonstrate SafeEar's effectiveness in detecting various deepfake techniques with an equal error rate (EER) down to 2.02%. Simultaneously, it shields five-language speech content from being deciphered by both machine and human auditory analysis, demonstrated by word error rates (WERs) all above 93.93% and our user study. Furthermore, our benchmark constructed for anti-deepfake and anti-content recovery evaluation helps provide a basis for future research in the realms of audio privacy preservation and deepfake detection.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-14T02:45:09Z</published>
+    <arxiv:comment>Accepted by ACM CCS 2024. Please cite this paper as "Xinfeng Li, Kai Li, Yifan Zheng, Chen Yan, Xiaoyu Ji, Wenyuan Xu. SafeEar: Content Privacy-Preserving Audio Deepfake Detection. In Proceedings of ACM Conference on Computer and Communications Security (CCS), 2024."</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Xinfeng Li</name>
+    </author>
+    <author>
+      <name>Kai Li</name>
+    </author>
+    <author>
+      <name>Yifan Zheng</name>
+    </author>
+    <author>
+      <name>Chen Yan</name>
+    </author>
+    <author>
+      <name>Xiaoyu Ji</name>
+    </author>
+    <author>
+      <name>Wenyuan Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1504.01614v1</id>
+    <title>Secret key-based Authentication with a Privacy Constraint</title>
+    <updated>2015-04-07T14:25:47Z</updated>
+    <link href="https://arxiv.org/abs/1504.01614v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1504.01614v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider problems of authentication using secret key generation under a privacy constraint on the enrolled source data. An adversary who has access to the stored description and correlated side information tries to deceive the authentication as well as learn about the source. We characterize the optimal tradeoff between the compression rate of the stored description, the leakage rate of the source data, and the exponent of the adversary's maximum false acceptance probability. The related problem of secret key generation with a privacy constraint is also studied where the optimal tradeoff between the compression rate, leakage rate, and secret key rate is characterized. It reveals a connection between the optimal secret key rate and security of the authentication system.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-04-07T14:25:47Z</published>
+    <arxiv:comment>8 pages, 2 figures, to be presented at ISIT 2015</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Kittipong Kittichokechai</name>
+    </author>
+    <author>
+      <name>Giuseppe Caire</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.02496v1</id>
+    <title>Statistical Privacy Guarantees of Machine Learning Preprocessing Techniques</title>
+    <updated>2021-09-06T14:08:47Z</updated>
+    <link href="https://arxiv.org/abs/2109.02496v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.02496v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Differential privacy provides strong privacy guarantees for machine learning applications. Much recent work has been focused on developing differentially private models, however there has been a gap in other stages of the machine learning pipeline, in particular during the preprocessing phase. Our contributions are twofold: we adapt a privacy violation detection framework based on statistical methods to empirically measure privacy levels of machine learning pipelines, and apply the newly created framework to show that resampling techniques used when dealing with imbalanced datasets cause the resultant model to leak more privacy. These results highlight the need for developing private preprocessing techniques.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-06T14:08:47Z</published>
+    <arxiv:comment>Accepted to the ICML 2021 Theory and Practice of Differential Privacy Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ashly Lau</name>
+    </author>
+    <author>
+      <name>Jonathan Passerat-Palmbach</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.18453v3</id>
+    <title>Privacy-Preserving Federated Learning Framework for Risk-Based Adaptive Authentication</title>
+    <updated>2025-09-19T18:04:52Z</updated>
+    <link href="https://arxiv.org/abs/2508.18453v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.18453v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Balancing robust security with strong privacy guarantees is critical for Risk-Based Adaptive Authentication (RBA), particularly in decentralized settings. Federated Learning (FL) offers a promising solution by enabling collaborative risk assessment without centralizing user data. However, existing FL approaches struggle with Non-Independent and Identically Distributed (Non-IID) user features, resulting in biased, unstable, and poorly generalized global models. This paper introduces FL-RBA2, a novel Federated Learning framework for Risk-Based Adaptive Authentication that addresses Non-IID challenges through a mathematically grounded similarity transformation. By converting heterogeneous user features (including behavioral, biometric, contextual, interaction-based, and knowledge-based modalities) into IID similarity vectors, FL-RBA2 supports unbiased aggregation and personalized risk modeling across distributed clients. The framework mitigates cold-start limitations via clustering-based risk labeling, incorporates Differential Privacy (DP) to safeguard sensitive information, and employs Message Authentication Codes (MACs) to ensure model integrity and authenticity. Federated updates are securely aggregated into a global model, achieving strong balance between user privacy, scalability, and adaptive authentication robustness. Rigorous game-based security proofs in the Random Oracle Model formally establish privacy, correctness, and adaptive security guarantees. Extensive experiments on keystroke, mouse, and contextual datasets validate FL-RBA2's effectiveness in high-risk user detection and its resilience to model inversion and inference attacks, even under strong DP constraints.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-25T20:02:07Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yaser Baseri</name>
+    </author>
+    <author>
+      <name>Abdelhakim Senhaji Hafid</name>
+    </author>
+    <author>
+      <name>Dimitrios Makrakis</name>
+    </author>
+    <author>
+      <name>Hamidreza Fereidouni</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.03735v3</id>
+    <title>Privacy Bias in Language Models: A Contextual Integrity-based Auditing Metric</title>
+    <updated>2025-12-19T15:41:38Z</updated>
+    <link href="https://arxiv.org/abs/2409.03735v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.03735v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As large language models (LLMs) are integrated into sociotechnical systems, it is crucial to examine the privacy biases they exhibit. We define privacy bias as the appropriateness value of information flows in responses from LLMs. A deviation between privacy biases and expected values, referred to as privacy bias delta, may indicate privacy violations. As an auditing metric, privacy bias can help (a) model trainers evaluate the ethical and societal impact of LLMs, (b) service providers select context-appropriate LLMs, and (c) policymakers assess the appropriateness of privacy biases in deployed LLMs. We formulate and answer a novel research question: how can we reliably examine privacy biases in LLMs and the factors that influence them? We present a novel approach for assessing privacy biases using a contextual integrity-based methodology to evaluate the responses from various LLMs. Our approach accounts for the sensitivity of responses across prompt variations, which hinders the evaluation of privacy biases. Finally, we investigate how privacy biases are affected by model capacities and optimizations.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-05T17:50:31Z</published>
+    <arxiv:comment>Privacy Enhancing Technologies Symposium (PETS), 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yan Shvartzshnaider</name>
+    </author>
+    <author>
+      <name>Vasisht Duddu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1903.12211v3</id>
+    <title>Privacy in trajectory micro-data publishing : a survey</title>
+    <updated>2020-05-13T14:37:13Z</updated>
+    <link href="https://arxiv.org/abs/1903.12211v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1903.12211v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We survey the literature on the privacy of trajectory micro-data, i.e., spatiotemporal information about the mobility of individuals, whose collection is becoming increasingly simple and frequent thanks to emerging information and communication technologies. The focus of our review is on privacy-preserving data publishing (PPDP), i.e., the publication of databases of trajectory micro-data that preserve the privacy of the monitored individuals. We classify and present the literature of attacks against trajectory micro-data, as well as solutions proposed to date for protecting databases from such attacks. This paper serves as an introductory reading on a critical subject in an era of growing awareness about privacy risks connected to digital services, and provides insights into open problems and future directions for research.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-03-26T10:51:53Z</published>
+    <arxiv:comment>Accepted for publication at Transactions for Data Privacy</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Marco Fiore</name>
+    </author>
+    <author>
+      <name>Panagiota Katsikouli</name>
+    </author>
+    <author>
+      <name>Elli Zavou</name>
+    </author>
+    <author>
+      <name>Mathieu Cunche</name>
+    </author>
+    <author>
+      <name>Françoise Fessant</name>
+    </author>
+    <author>
+      <name>Dominique Le Hello</name>
+    </author>
+    <author>
+      <name>Ulrich Matchi Aivodji</name>
+    </author>
+    <author>
+      <name>Baptiste Olivier</name>
+    </author>
+    <author>
+      <name>Tony Quertier</name>
+    </author>
+    <author>
+      <name>Razvan Stanica</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1610.03422v2</id>
+    <title>Quantum authentication with key recycling</title>
+    <updated>2017-03-29T09:51:36Z</updated>
+    <link href="https://arxiv.org/abs/1610.03422v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1610.03422v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that a family of quantum authentication protocols introduced in [Barnum et al., FOCS 2002] can be used to construct a secure quantum channel and additionally recycle all of the secret key if the message is successfully authenticated, and recycle part of the key if tampering is detected. We give a full security proof that constructs the secure channel given only insecure noisy channels and a shared secret key. We also prove that the number of recycled key bits is optimal for this family of protocols, i.e., there exists an adversarial strategy to obtain all non-recycled bits. Previous works recycled less key and only gave partial security proofs, since they did not consider all possible distinguishers (environments) that may be used to distinguish the real setting from the ideal secure quantum channel and secret key resource.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-10-11T16:56:55Z</published>
+    <arxiv:comment>38+17 pages, 13 figures. v2: constructed ideal secure channel and secret key resource have been slightly redefined; also added a proof in the appendix for quantum authentication without key recycling that has better parameters and only requires weak purity testing codes</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Advances in Cryptology - EUROCRYPT 2017, Proceedings, Part III, vol. 10212 of LNCS, pages 339-368. Springer, 2017</arxiv:journal_ref>
+    <author>
+      <name>Christopher Portmann</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-319-56617-7_12</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-319-56617-7_12" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.05609v2</id>
+    <title>Learning With Differential Privacy</title>
+    <updated>2020-06-11T14:11:44Z</updated>
+    <link href="https://arxiv.org/abs/2006.05609v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.05609v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The leakage of data might have been an extreme effect on the personal level if it contains sensitive information. Common prevention methods like encryption-decryption, endpoint protection, intrusion detection system are prone to leakage. Differential privacy comes to the rescue with a proper promise of protection against leakage, as it uses a randomized response technique at the time of collection of the data which promises strong privacy with better utility. Differential privacy allows one to access the forest of data by describing their pattern of groups without disclosing any individual trees. The current adaption of differential privacy by leading tech companies and academia encourages authors to explore the topic in detail. The different aspects of differential privacy, it's application in privacy protection and leakage of information, a comparative discussion, on the current research approaches in this field, its utility in the real world as well as the trade-offs - will be discussed.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-10T02:04:13Z</published>
+    <arxiv:comment>25 pages, Accepted to - ""Handbook of Research on Cyber Crime and Information Privacy"" as a book chapter</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Poushali Sengupta</name>
+    </author>
+    <author>
+      <name>Sudipta Paul</name>
+    </author>
+    <author>
+      <name>Subhankar Mishra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2107.06100v1</id>
+    <title>Secure Charging and Payment System for Electric Land Vehicles with Authentication Protocol</title>
+    <updated>2021-07-10T21:49:18Z</updated>
+    <link href="https://arxiv.org/abs/2107.06100v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.06100v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is obvious that fossil fuels are a limited resource and will be replaced by other energy sources in the future considering economic and en-vironmental problems. Electricity comes to the forefront among the sources that are candidates to replace fossil fuels. In the near future, electric land, air and sea vehicles will start to take more place in daily life. For this reason, systems for the charging systems of these devices and post-charge payments have been developed. There is no general standard on this issue yet. In this study, a charge and payment system, which is safe against known cyber-attacks for use in electric land ve-hicles, and which prioritizes privacy, is proposed. A system has been proposed to verify each other wired or wirelessly with an authentication protocol, where the data communication is encrypted, and the payment transactions are performed securely and invoiced to the vehicle owners.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-10T21:49:18Z</published>
+    <arxiv:comment>in Turkish language. 4th INTERNATIONAL CONGRESS ON ECONOMICS FINANCE AND ENERGY (2020). Electric land vehicle, Authentication protocol, Encryption, Security, Payment system, Charging system</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Omer Aydin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.02030v1</id>
+    <title>Adaptive Privacy-Preserving SSD</title>
+    <updated>2025-05-30T13:08:42Z</updated>
+    <link href="https://arxiv.org/abs/2506.02030v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.02030v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data remanence in NAND flash complicates complete deletion on IoT SSDs. We design an adaptive architecture offering four privacy levels (PL0-PL3) that select among address, data, and parity deletion techniques. Quantitative analysis balances efficacy, latency, endurance, and cost. Machine-learning adjusts levels contextually, boosting privacy with negligible performance overhead and complexity.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-30T13:08:42Z</published>
+    <arxiv:comment>Reviewing on IEEE Security &amp; Privacy</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Na Young Ahn</name>
+    </author>
+    <author>
+      <name>Dong Hoon Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.04710v1</id>
+    <title>Differential Privacy Overview and Fundamental Techniques</title>
+    <updated>2024-11-07T13:52:11Z</updated>
+    <link href="https://arxiv.org/abs/2411.04710v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.04710v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This chapter is meant to be part of the book "Differential Privacy in Artificial Intelligence: From Theory to Practice" and provides an introduction to Differential Privacy. It starts by illustrating various attempts to protect data privacy, emphasizing where and why they failed, and providing the key desiderata of a robust privacy definition. It then defines the key actors, tasks, and scopes that make up the domain of privacy-preserving data analysis. Following that, it formalizes the definition of Differential Privacy and its inherent properties, including composition, post-processing immunity, and group privacy. The chapter also reviews the basic techniques and mechanisms commonly used to implement Differential Privacy in its pure and approximate forms.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-07T13:52:11Z</published>
+    <arxiv:comment>Chapter 1 of book: "Differential Privacy in Artificial Intelligence: From Theory to Practice"</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Ferdinando Fioretto</name>
+    </author>
+    <author>
+      <name>Pascal Van Hentenryck</name>
+    </author>
+    <author>
+      <name>Juba Ziani</name>
+    </author>
+  </entry>
+</feed>

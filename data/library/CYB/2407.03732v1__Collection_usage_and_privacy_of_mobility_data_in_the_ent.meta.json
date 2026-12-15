@@ -1,0 +1,31 @@
+{
+  "title": "Collection, usage and privacy of mobility data in the enterprise and public administrations",
+  "title_overridden": true,
+  "authors": [
+    "Alexandra Kapp"
+  ],
+  "abstract": "Human mobility data is a crucial resource for urban mobility management, but it does not come without personal reference. The implementation of security measures such as anonymization is thus needed to protect individuals' privacy. Often, a trade-off arises as such techniques potentially decrease the utility of the data and limit its use. While much research on anonymization techniques exists, there is little information on the actual implementations by practitioners, especially outside the big tech context. Within our study, we conducted expert interviews to gain insights into practices in the field. We categorize purposes, data sources, analysis, and modeling tasks to provide a profound understanding of the context such data is used in. We survey privacy-enhancing methods in use, which generally do not comply with state-of-the-art standards of differential privacy. We provide groundwork for further research on practice-oriented research by identifying privacy needs of practitioners and extracting relevant mobility characteristics for future standardized evaluations of privacy-enhancing methods.",
+  "venue": "Proceedings on Privacy Enhancing Technologies Symposium 2022",
+  "published_year": 2024,
+  "published_date": "2024-07-04",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2407.03732v1__Collection_usage_and_privacy_of_mobility_data_in_the_ent.pdf",
+  "doi": "10.56553/popets-2022-0117",
+  "arxiv_id": "2407.03732v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2407.03732v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus",
+    "zero-trust security"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "0c965c43ee11a7711f404bb2afa10d1176c0d51626baa134652d88076c7ee12e",
+  "page_count": 17
+}

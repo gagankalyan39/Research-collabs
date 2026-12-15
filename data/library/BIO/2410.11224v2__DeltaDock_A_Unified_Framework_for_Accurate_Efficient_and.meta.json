@@ -1,0 +1,36 @@
+{
+  "title": "DeltaDock: A Unified Framework for Accurate, Efficient, and Physically Reliable Molecular Docking",
+  "title_overridden": true,
+  "authors": [
+    "Jiaxian Yan",
+    "Zaixi Zhang",
+    "Jintao Zhu",
+    "Kai Zhang",
+    "Jianfeng Pei",
+    "Qi Liu"
+  ],
+  "abstract": "Molecular docking, a technique for predicting ligand binding poses, is crucial in structure-based drug design for understanding protein-ligand interactions. Recent advancements in docking methods, particularly those leveraging geometric deep learning (GDL), have demonstrated significant efficiency and accuracy advantages over traditional sampling methods. Despite these advancements, current methods are often tailored for specific docking settings, and limitations such as the neglect of protein side-chain structures, difficulties in handling large binding pockets, and challenges in predicting physically valid structures exist. To accommodate various docking settings and achieve accurate, efficient, and physically reliable docking, we propose a novel two-stage docking framework, DeltaDock, consisting of pocket prediction and site-specific docking. We innovatively reframe the pocket prediction task as a pocket-ligand alignment problem rather than direct prediction in the first stage. Then we follow a bi-level coarse-to-fine iterative refinement process to perform site-specific docking. Comprehensive experiments demonstrate the superior performance of DeltaDock. Notably, in the blind docking setting, DeltaDock achieves a 31\\% relative improvement over the docking success rate compared with the previous state-of-the-art GDL model. With the consideration of physical validity, this improvement increases to about 300\\%.",
+  "venue": "arXiv",
+  "published_year": 2024,
+  "published_date": "2024-10-15",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2410.11224v2__DeltaDock_A_Unified_Framework_for_Accurate_Efficient_and.pdf",
+  "doi": null,
+  "arxiv_id": "2410.11224v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2410.11224v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.LG",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "a4521be63f8d03676125102eaa0405b8dc52a770e67da9b0f3e879de8f881324",
+  "page_count": 23
+}

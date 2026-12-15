@@ -1,0 +1,34 @@
+{
+  "title": "Network Pharmacology, Molecular Docking, and MR Analysis: Targets and Mechanisms of Gegen Qinlian Decoction for Helicobacter pylori",
+  "title_overridden": true,
+  "authors": [
+    "Ruotong. Lu",
+    "Xiaozhe. Huang",
+    "Sihuan. Deng",
+    "Haikun. Du"
+  ],
+  "abstract": "Objective: The study explored therapeutic targets and mechanisms of Gegen Qinlian Decoction for Helicobacter pylori infection and related gastric cancer using network pharmacology, molecular docking, and Mendelian randomization. Methods: Medicinal components of Gegen Qinlian Decoction were extracted from TCMSP and HERB databases. Disease treatment targets were sourced from DisGeNET and PubChem. Interaction networks were constructed via the STRING database and visualized using Cytoscape 3.9.1. Enrichment analysis of intersected targets was performed using DAVID and Metascapes. Molecular docking employed Autodock Tools 1.5.6 and PyMOL 2.5.2. Mendelian randomization was based on the ukb-b-531 sample from UK Biobank. Results: 146 active components and 248 targets from Gegen Qinlian Decoction were identified. 66 targets overlapped with Helicobacter pylori infection genes. Molecular docking highlighted interactions between primary drug components like quercetin, wogonin, kaempferol, and target genes PTGS1, PTGS2, MAPK14. Mendelian randomization pinpointed genes like IGF2, PIK3CG, GJA1, and PLAU associated with Helicobacter pylori infection. Conclusion: Gegen Qinlian Decoction's active components target Helicobacter pylori infection through diverse targets and pathways, presenting potential research avenues.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-09-26",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2309.15226v1__Network_Pharmacology_Molecular_Docking_and_MR_Analysis_T.pdf",
+  "doi": null,
+  "arxiv_id": "2309.15226v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2309.15226v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.MN",
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "27e349e53c9545e1123aa8748bfdba0d921b5739e3df812a03c70e3a2dc8694c",
+  "page_count": 16
+}

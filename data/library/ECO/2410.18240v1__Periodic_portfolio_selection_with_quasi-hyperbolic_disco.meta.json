@@ -1,0 +1,32 @@
+{
+  "title": "Periodic portfolio selection with quasi-hyperbolic discounting",
+  "title_overridden": true,
+  "authors": [
+    "Yushi Hamaguchi",
+    "Alex S. L. Tse"
+  ],
+  "abstract": "We introduce an infinite-horizon, continuous-time portfolio selection problem faced by an agent with periodic S-shaped preference and present bias. The inclusion of a quasi-hyperbolic discount function leads to time-inconsistency and we characterize the optimal portfolio for a pre-committing, naive and sophisticated agent respectively. In the more theoretically challenging problem with a sophisticated agent, the time-consistent planning strategy can be formulated as an equilibrium to a static mean field game. Interestingly, present bias and naivety do not necessarily result in less desirable risk taking behaviors, while agent's sophistication may lead to excessive leverage (underinvestement) in the bad (good) states of the world.",
+  "venue": "arXiv",
+  "published_year": 2024,
+  "published_date": "2024-10-23",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2410.18240v1__Periodic_portfolio_selection_with_quasi-hyperbolic_disco.pdf",
+  "doi": null,
+  "arxiv_id": "2410.18240v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2410.18240v1",
+  "department": "ECO",
+  "topics": [
+    "q-fin.PM",
+    "econ.GN",
+    "q-fin.GN",
+    "q-fin.MF",
+    "causal inference",
+    "financial fraud detection"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "dbc6c3671ca97f3667aa71b9d24d2defefe6bf7de87b18ca73dd9e4527d19b47",
+  "page_count": 39
+}

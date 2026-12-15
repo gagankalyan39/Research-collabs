@@ -1,0 +1,1591 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/wJ1z5EzNIN7xNEkzQBfWksnEnyY</id>
+  <title>arXiv Query: search_query=cat:q-fin.GN AND (all:forecasting OR all:risk OR all:portfolio)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:01:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:q-fin.GN+AND+(all:forecasting+OR+(all:risk+OR+all:portfolio))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>1004</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2003.00656v5</id>
+    <title>Machine Learning Portfolio Allocation</title>
+    <updated>2021-11-04T03:50:57Z</updated>
+    <link href="https://arxiv.org/abs/2003.00656v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.00656v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We find economically and statistically significant gains when using machine learning for portfolio allocation between the market index and risk-free asset. Optimal portfolio rules for time-varying expected returns and volatility are implemented with two Random Forest models. One model is employed in forecasting the sign probabilities of the excess return with payout yields. The second is used to construct an optimized volatility estimate. Reward-risk timing with machine learning provides substantial improvements over the buy-and-hold in utility, risk-adjusted returns, and maximum drawdowns. This paper presents a new theoretical basis and unifying framework for machine learning applied to both return- and volatility-timing.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-02T04:45:16Z</published>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <author>
+      <name>Michael Pinelis</name>
+    </author>
+    <author>
+      <name>David Ruppert</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.21824v1</id>
+    <title>Markowitz Variance May Vastly Undervalue or Overestimate Portfolio Variance and Risks</title>
+    <updated>2025-07-29T14:00:26Z</updated>
+    <link href="https://arxiv.org/abs/2507.21824v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.21824v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the investor who doesn't trade shares of his portfolio. The investor only observes the current trades made in the market with his securities to estimate the current return, variance, and risks of his unchanged portfolio. We show how the time series of consecutive trades made in the market with the securities of the portfolio can determine the time series that model the trades with the portfolio as with a single security. That establishes the equal description of the market-based variance of the securities and of the portfolio composed of these securities that account for the fluctuations of the volumes of the consecutive trades. We show that Markowitz's (1952) variance describes only the approximation when all volumes of the consecutive trades with securities are assumed constant. The market-based variance depends on the coefficient of variation of fluctuations of volumes of trades. To emphasize this dependence and to estimate possible deviation from Markowitz variance, we derive the Taylor series of the market-based variance up to the 2nd term by the coefficient of variation, taking Markowitz variance as a zero approximation. We consider three limiting cases with low and high fluctuations of the portfolio returns, and with a zero covariance of trade values and volumes and show that the impact of the coefficient of variation of trade volume fluctuations can cause Markowitz's assessment to highly undervalue or overestimate the market-based variance of the portfolio. Incorrect assessments of the variances of securities and of the portfolio cause wrong risk estimates, disturb optimal portfolio selection, and result in unexpected losses. The major investors, portfolio managers, and developers of macroeconomic models like BlackRock, JP Morgan, and the U.S. Fed should use market-based variance to adjust their predictions to the randomness of market trades.</summary>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-29T14:00:26Z</published>
+    <arxiv:comment>20 pages</arxiv:comment>
+    <arxiv:primary_category term="econ.GN"/>
+    <author>
+      <name>Victor Olkhov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1301.3823v1</id>
+    <title>Portfolio Management Approach in Trade Credit Decision Making</title>
+    <updated>2013-01-16T20:49:44Z</updated>
+    <link href="https://arxiv.org/abs/1301.3823v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1301.3823v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The basic financial purpose of an enterprise is maximization of its value. Trade credit management should also contribute to realization of this fundamental aim. Many of the current asset management models that are found in financial management literature assume book profit maximization as the basic financial purpose. These book profitbased models could be lacking in what relates to another aim (i.e., maximization of enterprise value). The enterprise value maximization strategy is executed with a focus on risk and uncertainty. This article presents the consequences that can result from operating risk that is related to purchasers using payment postponement for goods and/or services. The present article offers a method that uses portfolio management theory to determine the level of accounts receivable in a firm. An increase in the level of accounts receivables in a firm increases both net working capital and the costs of holding and managing accounts receivables. Both of these decrease the value of the firm, but a liberal policy in accounts receivable coupled with the portfolio management approach could increase the value. Efforts to assign ways to manage these risks were also undertaken; among them, special attention was paid to adapting assumptions from portfolio theory as well as gauging the potential effect on the firm value.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-01-16T20:49:44Z</published>
+    <arxiv:comment>no coments</arxiv:comment>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <arxiv:journal_ref>Romanian Journal of Economic Forecasting, 3, 2007, 42-53</arxiv:journal_ref>
+    <author>
+      <name>Grzegorz Michalski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.13802v2</id>
+    <title>On the Relevance and Appropriateness of Name Concentration Risk Adjustments for Portfolios of Multilateral Development Banks</title>
+    <updated>2024-03-17T01:26:46Z</updated>
+    <link href="https://arxiv.org/abs/2311.13802v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.13802v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sovereign loan portfolios of Multilateral Development Banks (MDBs) typically consist of only a small number of borrowers and hence are heavily exposed to single name concentration risk. Based on realistic MDB portfolios constructed from publicly available data, this paper quantifies the magnitude of the exposure to name concentration risk using exact Monte Carlo simulations. In comparing the exact adjustment for name concentration risk to its analytic approximation as currently applied by the major rating agency Standard &amp; Poor's, we further investigate whether current capital adequacy frameworks for MDBs are overly conservative. Finally, we discuss the choice of appropriate model parameters and their impact on measures of name concentration risk.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-23T04:26:05Z</published>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Eva Lütkebohmert</name>
+    </author>
+    <author>
+      <name>Julian Sester</name>
+    </author>
+    <author>
+      <name>Hongyi Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.01063v1</id>
+    <title>Combining Deep Learning and GARCH Models for Financial Volatility and Risk Forecasting</title>
+    <updated>2023-10-02T10:18:13Z</updated>
+    <link href="https://arxiv.org/abs/2310.01063v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.01063v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we develop a hybrid approach to forecasting the volatility and risk of financial instruments by combining common econometric GARCH time series models with deep learning neural networks. For the latter, we employ Gated Recurrent Unit (GRU) networks, whereas four different specifications are used as the GARCH component: standard GARCH, EGARCH, GJR-GARCH and APARCH. Models are tested using daily logarithmic returns on the S&amp;P 500 index as well as gold price Bitcoin prices, with the three assets representing quite distinct volatility dynamics. As the main volatility estimator, also underlying the target function of our hybrid models, we use the price-range-based Garman-Klass estimator, modified to incorporate the opening and closing prices. Volatility forecasts resulting from the hybrid models are employed to evaluate the assets' risk using the Value-at-Risk (VaR) and Expected Shortfall (ES) at two different tolerance levels of 5% and 1%. Gains from combining the GARCH and GRU approaches are discussed in the contexts of both the volatility and risk forecasts. In general, it can be concluded that the hybrid solutions produce more accurate point volatility forecasts, although it does not necessarily translate into superior VaR and ES forecasts.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-02T10:18:13Z</published>
+    <arxiv:comment>25 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Jakub Michańków</name>
+    </author>
+    <author>
+      <name>Łukasz Kwiatkowski</name>
+    </author>
+    <author>
+      <name>Janusz Morajda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.11416v1</id>
+    <title>Enhancing Efficiency of Pension Schemes through Effective Risk Governance: A Kenyan Perspective</title>
+    <updated>2025-11-14T15:46:13Z</updated>
+    <link href="https://arxiv.org/abs/2511.11416v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.11416v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The efficiency of pension schemes in Kenya invites elevated interest owing to the increasing pension contribution amounts and the expectation that benefits paid out of these schemes would protect members from old age poverty. The study investigates the intervening effect of risk management on the relationship between corporate governance and the efficiency of pension schemes in Kenya. The study employs panel data consisting of 896 observations from 128 schemes in a sample period from 2015 to 2021. The study finds that risk management significantly mediates the relationship between employee representatives on the board of trustees, as a component of corporate governance, and the efficiency of pension schemes. Consequently, the mediation effect of risk management indicates that when employee representatives are involved in governance, the presence of strong risk management practices ensures that their contributions lead to improved efficiency. Risk management, therefore, serves as a critical safeguard that enables governance structures to function more effectively and contribute to the overall performance of the scheme.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-14T15:46:13Z</published>
+    <arxiv:comment>21 pages</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <arxiv:journal_ref>Journal of Financial Risk Management, 2025, 14(3), 304-324</arxiv:journal_ref>
+    <author>
+      <name>Sylvester Willys Namagwa</name>
+    </author>
+    <arxiv:doi>10.4236/jfrm.2025.143017</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4236/jfrm.2025.143017" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0904.0870v1</id>
+    <title>Risk Measures in Quantitative Finance</title>
+    <updated>2009-04-06T09:20:23Z</updated>
+    <link href="https://arxiv.org/abs/0904.0870v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0904.0870v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  This paper was presented and written for two seminars: a national UK University Risk Conference and a Risk Management industry workshop. The target audience is therefore a cross section of Academics and industry professionals.
+  The current ongoing global credit crunch has highlighted the importance of risk measurement in Finance to companies and regulators alike. Despite risk measurement's central importance to risk management, few papers exist reviewing them or following their evolution from its foremost beginnings up to the present day risk measures.
+  This paper reviews the most important portfolio risk measures in Financial Mathematics, from Bernoulli (1738) to Markowitz's Portfolio Theory, to the presently preferred risk measures such as CVaR (conditional Value at Risk). We provide a chronological review of the risk measures and survey less commonly known risk measures e.g. Treynor ratio.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-04-06T09:20:23Z</published>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Sovan Mitra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1004.0844v1</id>
+    <title>Quantum Portfolios of Observables and the Risk Neutral Valuation Model</title>
+    <updated>2010-04-02T06:14:37Z</updated>
+    <link href="https://arxiv.org/abs/1004.0844v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1004.0844v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum Portfolios of quantum algorithms encoded on qbits have recently been reported. In this paper a discussion of the continuous variables version of quantum portfolios is presented. A risk neutral valuation model for options dependent on the measured values of the observables, analogous to the traditional Black-Scholes valuation model, is obtained from the underlying stochastic equations. The quantum algorithms are here encoded on simple harmonic oscillator (SHO) states, and a Fokker-Planck equation for the Glauber P-representation is obtained as a starting point for the analysis. A discussion of the observation of the polarization of a portfolio of qbits is also obtained and the resultant Fokker-Planck equation is used to obtain the risk neutral valuation of the qbit polarization portfolio.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-04-02T06:14:37Z</published>
+    <arxiv:comment>8 pages, no figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Fredrick Michael</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.10999v1</id>
+    <title>Governance, Risk, and Regulation: A Framework for Improving Efficiency in Kenyan Pension Funds</title>
+    <updated>2025-11-14T06:41:30Z</updated>
+    <link href="https://arxiv.org/abs/2511.10999v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.10999v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As life expectancy in Kenya increases, so does the need for efficient pension schemes that can secure a dignified retirement and protect members from old age poverty. Limited research, however, has explored the efficiency of these schemes under existing governance structures. This study addresses that gap by examining the combined effects of corporate governance, risk management, and industry regulation on pension scheme efficiency in Kenya. Using a quantitative design, we conducted a panel regression analysis on a seven-year secondary dataset of 128 Kenyan pension schemes, totaling 896 observations. Our results reveal significant insights That the presence of employee representatives on the board and effective risk management have a significant positive effect on efficiency. Conversely, independent board members exhibit a significant negative effect. Other factors, including top management representation, female board members, and industry regulation, showed no significant effect on efficiency in the joint model. These findings suggest that the impact of governance and risk management on efficiency is nuanced, with specific factors like employee representation playing a more prominent role. We propose that the electoral process for employee board members may introduce a Self Cleaning Mechanism that progressively enhances scheme efficiency. This mechanism offers a novel theoretical extension of Agency Theory, explaining the convergence of interests between elected trustees and scheme members.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-14T06:41:30Z</published>
+    <arxiv:comment>28 pages</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <arxiv:journal_ref>Journal of Financial Risk Management, 2025, 14(4), 428-455</arxiv:journal_ref>
+    <author>
+      <name>Sylvester Willys Namagwa</name>
+    </author>
+    <arxiv:doi>10.4236/jfrm.2025.144023</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4236/jfrm.2025.144023" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1004.1670v4</id>
+    <title>Any Regulation of Risk Increases Risk</title>
+    <updated>2012-04-20T19:05:19Z</updated>
+    <link href="https://arxiv.org/abs/1004.1670v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1004.1670v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that any objective risk measurement algorithm mandated by central banks for regulated financial entities will result in more risk being taken on by those financial entities than would otherwise be the case. Furthermore, the risks taken on by the regulated financial entities are far more systemically concentrated than they would have been otherwise, making the entire financial system more fragile. This result leaves three directions for the future of financial regulation: continue regulating by enforcing risk measurement algorithms at the cost of occasional severe crises, regulate more severely and subjectively by fully nationalizing all financial entities, or abolish all central banking regulations including deposit insurance to let risk be determined by the entities themselves and, ultimately, by their depositors through voluntary market transactions rather than by the taxpayers through enforced government participation.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-04-10T02:24:12Z</published>
+    <arxiv:comment>25 pages; forthcoming in Financial Markets and Portfolio Management</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Philip Z. Maymin</name>
+    </author>
+    <author>
+      <name>Zakhar G. Maymin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.07929v3</id>
+    <title>Market-Based Portfolio Variance</title>
+    <updated>2025-07-05T11:43:01Z</updated>
+    <link href="https://arxiv.org/abs/2504.07929v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.07929v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The variance measures the portfolio risks the investors are taking. The investor, who holds his portfolio and doesn't trade his shares, at the current time can use the time series of the market trades that were made during the averaging interval with the securities of his portfolio and assess the current return, variance, and hence the current risks of his portfolio. We show how the time series of trades with the securities of the portfolio determine the time series of trades with the portfolio as a single market security. The time series of trades with the portfolio determine its return and variance in the same form as the time series of trades with securities determine their returns and variances. The description of any portfolio and any single market security is equal. The time series of the portfolio trades define the decomposition of the portfolio variance by its securities, which is a quadratic form in the variables of relative amounts invested into securities. Its coefficients themselves are quadratic forms in the variables of relative numbers of shares of its securities. If one assumes that the volumes of all consecutive deals with each security are constant, the decomposition of the portfolio variance coincides with Markowitz's (1952) variance, which ignores the effects of random trade volumes. The use of the variance that accounts for the randomness of trade volumes could help majors like BlackRock, JP Morgan, and the U.S. Fed to adjust their models, like Aladdin and Azimov, to the reality of random markets.</summary>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-10T17:44:57Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="econ.GN"/>
+    <author>
+      <name>Victor Olkhov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1704.00416v4</id>
+    <title>Skewed target range strategy for multiperiod portfolio optimization using a two-stage least squares Monte Carlo method</title>
+    <updated>2019-06-03T02:25:23Z</updated>
+    <link href="https://arxiv.org/abs/1704.00416v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1704.00416v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we propose a novel investment strategy for portfolio optimization problems. The proposed strategy maximizes the expected portfolio value bounded within a targeted range, composed of a conservative lower target representing a need for capital protection and a desired upper target representing an investment goal. This strategy favorably shapes the entire probability distribution of returns, as it simultaneously seeks a desired expected return, cuts off downside risk and implicitly caps volatility and higher moments. To illustrate the effectiveness of this investment strategy, we study a multiperiod portfolio optimization problem with transaction costs and develop a two-stage regression approach that improves the classical least squares Monte Carlo (LSMC) algorithm when dealing with difficult payoffs, such as highly concave, abruptly changing or discontinuous functions. Our numerical results show substantial improvements over the classical LSMC algorithm for both the constant relative risk-aversion (CRRA) utility approach and the proposed skewed target range strategy (STRS). Our numerical results illustrate the ability of the STRS to contain the portfolio value within the targeted range. When compared with the CRRA utility approach, the STRS achieves a similar mean-variance efficient frontier while delivering a better downside risk-return trade-off.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-04-03T03:50:05Z</published>
+    <arxiv:comment>25 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <arxiv:journal_ref>Journal of Computational Finance 23(1) 97-127 (2019)</arxiv:journal_ref>
+    <author>
+      <name>Rongju Zhang</name>
+    </author>
+    <author>
+      <name>Nicolas Langrené</name>
+    </author>
+    <author>
+      <name>Yu Tian</name>
+    </author>
+    <author>
+      <name>Zili Zhu</name>
+    </author>
+    <author>
+      <name>Fima Klebaner</name>
+    </author>
+    <author>
+      <name>Kais Hamza</name>
+    </author>
+    <arxiv:doi>10.21314/JCF.2019.368</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.21314/JCF.2019.368" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2107.06194v5</id>
+    <title>Geometric insights into robust portfolio construction</title>
+    <updated>2024-12-02T08:47:36Z</updated>
+    <link href="https://arxiv.org/abs/2107.06194v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.06194v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate and extend the result that an alpha-weight angle from unconstrained quadratic portfolio optimisations has an upper bound dependent on the condition number of the covariance matrix. This is known to imply that better conditioned covariance matrices produce weights from unconstrained mean-variance optimisations that are better aligned with each assets expected return. Here we relate the inequality between the alpha-weight angle and the condition number to extend the result to include portfolio optimisations with gearing constraints to provide an extended family of robust optimisations. We use this to argue that in general the equally weighted portfolio is not preferable to the mean-variance portfolio even with poor forecast ability and a badly conditioned covariance matrix. We confirm the distribution free theoretical arguments with a simple Gaussian simulation.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-13T15:49:56Z</published>
+    <arxiv:comment>24 pages, 20 Figures, 5 Tables</arxiv:comment>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <arxiv:journal_ref>International Journal of Theoretical and Applied Finance, 2024</arxiv:journal_ref>
+    <author>
+      <name>Lara Dalmeyer</name>
+    </author>
+    <author>
+      <name>Tim Gebbie</name>
+    </author>
+    <arxiv:doi>10.1142/S0219024924500249</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S0219024924500249" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.08105v1</id>
+    <title>Model-Free Market Risk Hedging Using Crowding Networks</title>
+    <updated>2023-06-13T19:50:03Z</updated>
+    <link href="https://arxiv.org/abs/2306.08105v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.08105v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Crowding is widely regarded as one of the most important risk factors in designing portfolio strategies. In this paper, we analyze stock crowding using network analysis of fund holdings, which is used to compute crowding scores for stocks. These scores are used to construct costless long-short portfolios, computed in a distribution-free (model-free) way and without using any numerical optimization, with desirable properties of hedge portfolios. More specifically, these long-short portfolios provide protection for both small and large market price fluctuations, due to their negative correlation with the market and positive convexity as a function of market returns. By adding our long-short portfolio to a baseline portfolio such as a traditional 60/40 portfolio, our method provides an alternative way to hedge portfolio risk including tail risk, which does not require costly option-based strategies or complex numerical optimization. The total cost of such hedging amounts to the total cost of rebalancing the hedge portfolio.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-13T19:50:03Z</published>
+    <arxiv:comment>8 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <author>
+      <name>Vadim Zlotnikov</name>
+    </author>
+    <author>
+      <name>Jiayu Liu</name>
+    </author>
+    <author>
+      <name>Igor Halperin</name>
+    </author>
+    <author>
+      <name>Fei He</name>
+    </author>
+    <author>
+      <name>Lisa Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1605.03551v1</id>
+    <title>Global Gauge Symmetries, Risk-Free Portfolios, and the Risk-Free Rate</title>
+    <updated>2016-05-11T19:04:27Z</updated>
+    <link href="https://arxiv.org/abs/1605.03551v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1605.03551v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We define risk-free portfolios using three gauge invariant differential operators that require such portfolios to be insensitive to price changes, to be self-financing, and to produce a zero real return so there are no risk-free profits. This definition identifies the risk-free rate as the return of an infinitely diversified portfolio rather than as an arbitrary external parameter. The risk-free rate measures the rate of global price rescaling, which is a gauge symmetry of economies. We explore the properties of risk-free rates, rederive the Black Scholes equation with a new interpretation of the risk-free rate parameter as a that background gauge field, and discuss gauge invariant discounting of cash flows.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-05-11T19:04:27Z</published>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Martin Gremm</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1301.4881v2</id>
+    <title>On the optimal allocation of assets in investment portfolio with application of modern portfolio and nonlinear dynamic chaos theories in investment, commercial and central banks</title>
+    <updated>2013-02-04T11:16:26Z</updated>
+    <link href="https://arxiv.org/abs/1301.4881v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1301.4881v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The investment economy is a main characteristic of prosperous society. The investment portfolio management is a main financial problem, which has to be solved by the investment, commercial and central banks with the application of modern portfolio theory in the investment economy. We use the learning analytics together with the integrative creative imperative intelligent conceptual co-lateral adaptive thinking with the purpose to advance our scientific knowledge on the diversified investment portfolio management in the nonlinear dynamic financial system. We apply the econophysics principles and the econometrics methods with the aim to find the solution to the problem of the optimal allocation of assets in the investment portfolio, using the advanced risk management techniques with the efficient frontier modeling in agreement with the modern portfolio theory and using the stability management techniques with the dynamic regimes modeling on the bifurcation diagram in agreement with the dynamic chaos theory. We show that the bifurcation diagram, created with the use of the logistic function in Matlab, can provide some valuable information on the stability of combining risky investments in the investment portfolio, solving the problem of optimization of assets allocation in the investment portfolio. We propose the Ledenyov investment portfolio theorem, based on the Lyapunov stability criteria, with the aim to create the optimized investment portfolio with the uncorrelated diversified assets, which can deliver the increased expected returns to the institutional and private investors in the nonlinear dynamic financial system in the frames of investment economy.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-01-21T14:48:33Z</published>
+    <arxiv:comment>34 pages, 35 figures, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Dimitri O. Ledenyov</name>
+    </author>
+    <author>
+      <name>Viktor O. Ledenyov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.13398v1</id>
+    <title>Portfolio Diversification Revisited</title>
+    <updated>2022-04-28T10:28:42Z</updated>
+    <link href="https://arxiv.org/abs/2204.13398v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.13398v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We relax a number of assumptions in Alexeev and Tapon (2012) in order to account for non-normally distributed, skewed, multi-regime, and leptokurtic asset return distributions. We calibrate a Markov-modulated Levy process model to equity market data to demonstrate the merits of our approach, and show that the calibrated models do a good job of matching the empirical moments. Finally, we argue that much of the related literature on portfolio diversification relies on assumptions that are in tension with certain observable regularities and which, if ignored, may lead to underestimation of risk.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-28T10:28:42Z</published>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <author>
+      <name>Charles Shaw</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.18240v1</id>
+    <title>Periodic portfolio selection with quasi-hyperbolic discounting</title>
+    <updated>2024-10-23T19:34:45Z</updated>
+    <link href="https://arxiv.org/abs/2410.18240v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.18240v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce an infinite-horizon, continuous-time portfolio selection problem faced by an agent with periodic S-shaped preference and present bias. The inclusion of a quasi-hyperbolic discount function leads to time-inconsistency and we characterize the optimal portfolio for a pre-committing, naive and sophisticated agent respectively. In the more theoretically challenging problem with a sophisticated agent, the time-consistent planning strategy can be formulated as an equilibrium to a static mean field game. Interestingly, present bias and naivety do not necessarily result in less desirable risk taking behaviors, while agent's sophistication may lead to excessive leverage (underinvestement) in the bad (good) states of the world.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-23T19:34:45Z</published>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <author>
+      <name>Yushi Hamaguchi</name>
+    </author>
+    <author>
+      <name>Alex S. L. Tse</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.13458v1</id>
+    <title>Interpretable Systematic Risk around the Clock</title>
+    <updated>2026-04-15T04:24:40Z</updated>
+    <link href="https://arxiv.org/abs/2604.13458v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.13458v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, I present the first comprehensive, around-the-clock analysis of systematic jump risk by combining high-frequency market data with contemporaneous news narratives identified as the underlying causes of market jumps. These narratives are retrieved and classified using a state-of-the-art open-source reasoning LLM. Decomposing market risk into interpretable jump categories reveals significant heterogeneity in risk premia, with macroeconomic news commanding the largest and most persistent premium. Leveraging this insight, I construct an annually rebalanced real-time Fama-MacBeth factor-mimicking portfolio that isolates the most strongly priced jump risk, achieving a high out-of-sample Sharpe ratio and delivering significant alphas relative to standard factor models. The results highlight the value of around-the-clock analysis and LLM-based narrative understanding for identifying and managing priced risks in real time.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-15T04:24:40Z</published>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Songrun He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1603.06047v2</id>
+    <title>The Circle of Investment: Connecting the Dots of the Portfolio Management Cycle...</title>
+    <updated>2016-03-31T03:21:09Z</updated>
+    <link href="https://arxiv.org/abs/1603.06047v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1603.06047v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We will look at the entire cycle of the investment process relating to all aspects of, formulating an investment hypothesis, constructing a portfolio based on that, executing the trades to implement it, on-going risk management, periodically measuring the performance of the portfolio, and rebalancing the portfolio either due to an increase in the risk parameters or due to a deviation from the intended asset allocation. We provide several illustrative analogies that are meant to intuitively explain the pleasures and the pitfalls that can arise while managing a portfolio. If we consider the entire investment management procedure as being akin to connecting the dots of a circle, then the Circle of Investment can be represented as a dotted circle with many dots falling approximately on the circumference and with no clue about the exact location of the centre or the length of the radius. We represent the investment process as a dotted circle since there is a lot of ambiguity in the various steps involved. The circle also indicates the repetitive nature of many steps that are continuously carried out while investing. This work introduces two new points pertaining to this dotted circle and improves the ability, to understand how far-off this dotted circle is, from a more well-defined circle and, to create a well-formed circle. The two innovations we introduce are:
+  1. The first, relating to the limitations that apply to any finding in the social sciences, would be the additional point we introduce that lies near the centre of the circle. We title this as, 'The Uncertainty Principle of the Social Sciences'.
+  2. The second, relating to establishing confidence levels in a systematic manner for each view we associate with a security or group of securities as required by the Black-Litterman framework, would be the new point we present near the circumference of the circle.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-03-19T05:29:40Z</published>
+    <arxiv:comment>Expanded into a book "The Circle of Investment", Available at http://www.amazon.com</arxiv:comment>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <arxiv:journal_ref>International Journal of Economics and Finance, Vol. 6, No. 5 (2014), pp. 244-263</arxiv:journal_ref>
+    <author>
+      <name>Ravi Kashyap</name>
+    </author>
+    <arxiv:doi>10.5539/ijef.v6n5p244</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5539/ijef.v6n5p244" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.08148v1</id>
+    <title>Unwitting Markowitz' Simplification of Portfolio Random Returns</title>
+    <updated>2025-08-11T16:24:37Z</updated>
+    <link href="https://arxiv.org/abs/2508.08148v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.08148v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In his famous paper, Markowitz (1952) derived the dependence of portfolio random returns on the random returns of its securities. This result allowed Markowitz to obtain his famous expression for portfolio variance. We show that Markowitz's equation for portfolio random returns and the expression for portfolio variance, which results from it, describe a simplified approximation of the real markets when the volumes of all consecutive trades with the securities are assumed to be constant during the averaging interval. To show this, we consider the investor who doesn't trade shares of securities of his portfolio. The investor only observes the trades made in the market with his securities and derives the time series that model the trades with his portfolio as with a single security. These time series describe the portfolio return and variance in exactly the same way as the time series of trades with securities describe their returns and variances. The portfolio time series reveal the dependence of portfolio random returns on the random returns of securities and on the ratio of the random volumes of trades with the securities to the random volumes of trades with the portfolio. If we assume that all volumes of the consecutive trades with securities are constant, obtain Markowitz's equation for the portfolio's random returns. The market-based variance of the portfolio accounts for the effects of random fluctuations of the volumes of the consecutive trades. The use of Markowitz variance may give significantly higher or lower estimates than market-based portfolio variance.</summary>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-11T16:24:37Z</published>
+    <arxiv:comment>10 pages. arXiv admin note: text overlap with arXiv:2507.21824</arxiv:comment>
+    <arxiv:primary_category term="econ.GN"/>
+    <author>
+      <name>Victor Olkhov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.08753v3</id>
+    <title>Information Geometry of Risks and Returns</title>
+    <updated>2023-06-02T13:47:19Z</updated>
+    <link href="https://arxiv.org/abs/2206.08753v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.08753v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We reveal a geometric structure underlying both hedging and investment products. The structure follows from a simple formula expressing investment risks in terms of returns. This informs optimal product designs. Optimal pure hedging (including cost-optimal products) and hybrid hedging (where a partial hedge is built into an optimal investment product) are considered. Duality between hedging and investment is demonstrated with applications to optimal risk recycling. A geometric interpretation of rationality is presented.</summary>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-09T14:43:04Z</published>
+    <arxiv:comment>25 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="econ.GN"/>
+    <arxiv:journal_ref>Risk, June (2023)</arxiv:journal_ref>
+    <author>
+      <name>Andrei N. Soklakov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.05991v1</id>
+    <title>Forecasting of volatility and risk premia in electricity markets</title>
+    <updated>2026-06-04T10:38:46Z</updated>
+    <link href="https://arxiv.org/abs/2606.05991v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.05991v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study forecasting of the realized covariation in electricity markets. The realized covariation in this context is a matrix-valued representation of the latent infinite-dimensional covariance operator and a parsimonious matrix-HAR type model is constructed to facilitate estimation. We test the model on one-week ahead forecasts of the weekly realized covariation and find that the inclusion of longer time horizons and renewable generation information adds important predictive power. We also investigate the prediction of risk premia in electricity forward markets and find that our variance forecasts provide substantially improved forecasts of spread risk premia compared to standard methods relying on backward looking volatility.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-04T10:38:46Z</published>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Thomas K. Kloster</name>
+    </author>
+    <author>
+      <name>Fred Espen Benth</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1907.09704v2</id>
+    <title>A Note on Universal Bilinear Portfolios</title>
+    <updated>2022-10-20T23:28:30Z</updated>
+    <link href="https://arxiv.org/abs/1907.09704v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1907.09704v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This note provides a neat and enjoyable expansion and application of the magnificent Ordentlich-Cover theory of "universal portfolios." I generalize Cover's benchmark of the best constant-rebalanced portfolio (or 1-linear trading strategy) in hindsight by considering the best bilinear trading strategy determined in hindsight for the realized sequence of asset prices. A bilinear trading strategy is a mini two-period active strategy whose final capital growth factor is linear separately in each period's gross return vector for the asset market. I apply Cover's ingenious (1991) performance-weighted averaging technique to construct a universal bilinear portfolio that is guaranteed (uniformly for all possible market behavior) to compound its money at the same asymptotic rate as the best bilinear trading strategy in hindsight. Thus, the universal bilinear portfolio asymptotically dominates the original (1-linear) universal portfolio in the same technical sense that Cover's universal portfolios asymptotically dominate all constant-rebalanced portfolios and all buy-and-hold strategies. In fact, like so many Russian dolls, one can get carried away and use these ideas to construct an endless hierarchy of ever more dominant $H$-linear universal portfolios.</summary>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.TH" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-07-23T05:55:28Z</published>
+    <arxiv:comment>This paper has been withdrawn by the author</arxiv:comment>
+    <arxiv:primary_category term="q-fin.MF"/>
+    <author>
+      <name>Alex Garivaltis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1907.11162v3</id>
+    <title>On the Statistical Differences between Binary Forecasts and Real World Payoffs</title>
+    <updated>2019-12-29T12:35:57Z</updated>
+    <link href="https://arxiv.org/abs/1907.11162v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1907.11162v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>What do binary (or probabilistic) forecasting abilities have to do with overall performance? We map the difference between (univariate) binary predictions, bets and "beliefs" (expressed as a specific "event" will happen/will not happen) and real-world continuous payoffs (numerical benefits or harm from an event) and show the effect of their conflation and mischaracterization in the decision-science literature. We also examine the differences under thin and fat tails. The effects are:
+  A- Spuriousness of many psychological results particularly those documenting that humans overestimate tail probabilities and rare events, or that they overreact to fears of market crashes, ecological calamities, etc. Many perceived "biases" are just mischaracterizations by psychologists. There is also a misuse of Hayekian arguments in promoting prediction markets.
+  We quantify such conflations with a metric for "pseudo-overestimation".
+  B- Being a "good forecaster" in binary space doesn't lead to having a good actual performance}, and vice versa, especially under nonlinearities. A binary forecasting record is likely to be a reverse indicator under some classes of distributions. Deeper uncertainty or more complicated and realistic probability distribution worsen the conflation .
+  C- Machine Learning: Some nonlinear payoff functions, while not lending themselves to verbalistic expressions and "forecasts", are well captured by ML or expressed in option contracts.
+  D- Fattailedness: The difference is exacerbated in the power law classes of probability distributions.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-07-24T11:32:47Z</published>
+    <arxiv:comment>Minor revisions for the accepted version</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <arxiv:journal_ref>International Journal of Forecasting, April 4, 2020</arxiv:journal_ref>
+    <author>
+      <name>Nassim Nicholas Taleb</name>
+    </author>
+    <arxiv:doi>10.1016/j.ijforecast.2019.12.004</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ijforecast.2019.12.004" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.05877v3</id>
+    <title>General Equilibrium Under Convex Portfolio Constraints and Heterogeneous Risk Preferences</title>
+    <updated>2018-06-18T09:51:05Z</updated>
+    <link href="https://arxiv.org/abs/1706.05877v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.05877v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper characterizes the equilibrium in a continuous time financial market populated by heterogeneous agents who differ in their rate of relative risk aversion and face convex portfolio constraints. The model is studied in an application to margin constraints and found to match real world observations about financial variables and leverage cycles. It is shown how margin constraints increase the market price of risk and decrease the interest rate by forcing more risk averse agents to hold more risky assets, producing a higher equity risk premium. In addition, heterogeneity and margin constraints are shown to produce both pro- and counter-cyclical leverage cycles. Beyond two types, it is shown how constraints can cascade and how leverage can exhibit highly non-linear dynamics. Finally, empirical results are given, documenting a novel stylized fact which is predicted by the model, namely that the leverage cycle is both pro- and counter-cyclical.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-19T11:00:40Z</published>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Tyler Abbot</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.02279v2</id>
+    <title>The Self Driving Portfolio: Agentic Architecture for Institutional Asset Management</title>
+    <updated>2026-09-21T15:11:31Z</updated>
+    <link href="https://arxiv.org/abs/2604.02279v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.02279v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic AI shifts the investor's role from analytical execution to oversight. We present an agentic strategic asset allocation pipeline in which 44 specialized agents produce capital market assumptions, construct portfolios using 21 competing methods, and critique and vote on each other's outputs. A researcher agent proposes new portfolio construction methods not yet represented, and a meta agent compares past forecasts against realized returns and rewrites agent code and prompts to improve future performance. The entire pipeline is governed by the Investment Policy Statement - the same document that guides human portfolio managers can now constrain and direct autonomous agents.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-02T17:13:04Z</published>
+    <arxiv:comment>39 pages, 11 exhibits</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Andrew Ang</name>
+    </author>
+    <author>
+      <name>Nazym Azimbayev</name>
+    </author>
+    <author>
+      <name>Andrey Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1211.4598v3</id>
+    <title>How Non-Arbitrage, Viability and Numéraire Portfolio are Related</title>
+    <updated>2014-06-19T19:34:08Z</updated>
+    <link href="https://arxiv.org/abs/1211.4598v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1211.4598v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes two approaches that quantify the exact relationship among the viability, the absence of arbitrage, and/or the existence of the numéraire portfolio under minimal assumptions and for general continuous-time market models. Precisely, our first and principal contribution proves the equivalence among the No-Unbounded-Profit-with-Bounded-Risk condition (NUPBR hereafter), the existence of the numéraire portfolio, and the existence of the optimal portfolio under an equivalent probability measure for any "nice" utility and positive initial capital. Herein, a 'nice" utility is any smooth von Neumann-Morgenstern utility satisfying Inada's conditions and the elasticity assumptions of Kramkov and Schachermayer. Furthermore, the equivalent probability measure ---under which the utility maximization problems have solutions--- can be chosen as close to the real-world probability measure as we want (but might not be equal). Without changing the underlying probability measure and under mild assumptions, our second contribution proves that the NUPBR is equivalent to the "{\it local}" existence of the optimal portfolio. This constitutes an alternative to the first contribution, if one insists on working under the real-world probability. These two contributions lead naturally to new types of viability that we call weak and local viabilities.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-11-19T21:26:50Z</published>
+    <arxiv:comment>21 pages</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Tahir Choulli</name>
+    </author>
+    <author>
+      <name>Jun Deng</name>
+    </author>
+    <author>
+      <name>Junfeng Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.13790v1</id>
+    <title>Market-Based Variance of Market Portfolio and of Entire Market</title>
+    <updated>2025-10-15T17:46:57Z</updated>
+    <link href="https://arxiv.org/abs/2510.13790v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.13790v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present the unified market-based description of returns and variances of the trades with shares of a particular security, of the trades with shares of all securities in the market, and of the trades with the market portfolio. We consider the investor who doesn't trade the shares of his portfolio he collected at time t0 in the past. The investor observes the time series of the current trades with all securities made in the market during the averaging interval. The investor may convert these time series into the time series that model the trades with all securities as the trades with a single security and into the time series that model the trades with the market portfolio as the trades with a single security. That establishes the same description of the returns and variances of the trades with a single security, the trades with all securities in the market, and the market portfolio. We show that the market-based variance, which accounts for the impact of random change of the volumes of consecutive trades with securities, takes the form of Markowitz's (1952) portfolio variance if the volumes of consecutive trades with all market securities are assumed constant. That highlights that Markowitz's (1952) variance ignores the effects of random volumes of consecutive trades. We compare the market-based variances of the market portfolio and of the trades with all market securities, consider the importance of the duration of the averaging interval, and explain the economic obstacles that limit the accuracy of the predictions of the returns and variances at best by Gaussian distributions. The same methods describe the returns and variances of any portfolio and the trades with its securities.</summary>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-15T17:46:57Z</published>
+    <arxiv:comment>28 pages</arxiv:comment>
+    <arxiv:primary_category term="econ.GN"/>
+    <author>
+      <name>Victor Olkhov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.06986v2</id>
+    <title>Inverse Portfolio Optimization with Synthetic Investor Data: Recovering Risk Preferences under Uncertainty</title>
+    <updated>2025-10-13T17:30:17Z</updated>
+    <link href="https://arxiv.org/abs/2510.06986v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.06986v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study develops an inverse portfolio optimization framework for recovering latent investor preferences including risk aversion, transaction cost sensitivity, and ESG orientation from observed portfolio allocations. Using controlled synthetic data, we assess the estimator's statistical properties such as consistency, coverage, and dynamic regret. The model integrates robust optimization and regret-based inference to quantify welfare losses under preference misspecification and market shocks. Simulation experiments demonstrate accurate recovery of transaction cost parameters, partial identifiability of ESG penalties, and sublinear regret even under stochastic volatility and liquidity shocks. A real-data illustration using ETFs confirms that transaction-cost shocks dominate volatility shocks in welfare impact. The framework thus provides a statistically rigorous and economically interpretable tool for robust preference inference and portfolio design under uncertainty.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-08T13:11:07Z</published>
+    <arxiv:comment>48 pages, 8 figures, appendix included (We only updated author affiliation for Jaeyoung Cho)</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Jinho Cha</name>
+    </author>
+    <author>
+      <name>Long Pham</name>
+    </author>
+    <author>
+      <name>Thi Le Hoa Vo</name>
+    </author>
+    <author>
+      <name>Jaeyoung Cho</name>
+    </author>
+    <author>
+      <name>Jaejin Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.11888v1</id>
+    <title>Tri-criterion model for constructing low-carbon mutual fund portfolios: a preference-based multi-objective genetic algorithm approach</title>
+    <updated>2020-06-21T19:41:51Z</updated>
+    <link href="https://arxiv.org/abs/2006.11888v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.11888v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sustainable finance, which integrates environmental, social and governance (ESG) criteria on financial decisions rests on the fact that money should be used for good purposes. Thus, the financial sector is also expected to play a more important role to decarbonise the global economy. To align financial flows with a pathway towards a low-carbon economy, investors should be able to integrate in their financial decisions additional criteria beyond return and risk to manage climate risk. We propose a tri-criterion portfolio selection model to extend the classical Markowitz mean-variance approach in order to include investors preferences on the portfolio carbon risk exposure as an additional criterion. To approximate the 3D Pareto front we apply an efficient multi-objective genetic algorithm called ev-MOGA which is based on the concept of e-dominance. Furthermore, we introduce an a posteriori approach to incorporate the investor's preferences into the solution process regarding their sustainability preferences measured by the carbon risk exposure and his/her loss-adverse attitude. We test the performance of the proposed algorithm in a cross section of European SRI open-end funds to assess the extent to which climate related risk could be embedded in the portfolio according to the investor's preferences.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-21T19:41:51Z</published>
+    <arxiv:comment>14 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>A. Hilario-Caballero</name>
+    </author>
+    <author>
+      <name>A. Garcia-Bernabeu</name>
+    </author>
+    <author>
+      <name>J. V. Salcedo</name>
+    </author>
+    <author>
+      <name>M. Vercher</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.03394v4</id>
+    <title>Deep Learning, Predictability, and Optimal Portfolio Returns</title>
+    <updated>2026-02-13T09:30:50Z</updated>
+    <link href="https://arxiv.org/abs/2009.03394v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.03394v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the dynamic portfolio selection of an investor who uses deep learning methods to forecast stock market excess returns. In a two-asset allocation problem, deep neural networks -- both feedforward and long short-term memory (LSTM) recurrent architectures -- deliver economically significant gains in terms of certainty equivalent returns and Sharpe ratios relative to linear predictive regressions. These gains are robust to alternative performance measures, the inclusion of transaction costs, borrowing and short-selling constraints, different rebalancing horizons, and subsample splits, and are particularly pronounced during NBER recessions and periods with large return swings. Within the class of neural networks we consider, economic performance is broadly similar across architectures, with the recurrent LSTM specification providing incremental benefits with more frequent rebalancing. Overall, our evidence suggests that exploiting the time-series structure of standard predictor variables via deep learning can generate meaningful portfolio improvements for investors beyond those obtained from linear models.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-07T19:50:40Z</published>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Mykola Babiak</name>
+    </author>
+    <author>
+      <name>Jozef Barunik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.13711v2</id>
+    <title>The Network Effect in Credit Concentration Risk</title>
+    <updated>2019-07-08T11:15:03Z</updated>
+    <link href="https://arxiv.org/abs/1905.13711v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.13711v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Measurement and management of credit concentration risk is critical for banks and relevant for micro-prudential requirements. While several methods exist for measuring credit concentration risk within institutions, the systemic effect of different institutions' exposures to the same counterparties has been less explored so far. In this paper, we propose a measure of the systemic credit concentration risk that arises because of common exposures between different institutions within a financial system. This approach is based on a network model that describes the effect of overlapping portfolios. This network metric is applied to synthetic and real world data to illustrate that the effect of common exposures is not fully reflected in single portfolio concentration measures. It also allows to quantify several aspects of the interplay between interconnectedness and credit risk. Using this network measure, we formulate an analytical approximation for the additional capital requirement corresponding to the systemic risk arising from credit concentration interconnectedness. Our methodology also avoids double counting between the granularity adjustment and the common exposure adjustment. Although approximated, this common exposure adjustment is able to capture, with only two parameters, an aspect of systemic risk that can extend single portfolios view to a system-wide one.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-31T16:41:20Z</published>
+    <arxiv:comment>22 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Davide Cellai</name>
+    </author>
+    <author>
+      <name>Trevor Fitzpatrick</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.09834v1</id>
+    <title>The Logic of Factor Portfolios: Boolean Rules, Interactions, and Trading Costs</title>
+    <updated>2026-11-06T18:17:58Z</updated>
+    <link href="https://arxiv.org/abs/2611.09834v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.09834v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Investors turn signals into holdings through decision rules: buy the top decile, hold stocks with high momentum and low volatility, exclude stocks that fail a screen. Many such rules are Boolean functions of threshold statements about signal ranks, and writing them this way shows both what a rule holds and how often it trades. A Walsh decomposition splits the return of any rule into exposures to individual signals and to interactions among signals; an intersection and a union of the same two screens, for example, have opposite interaction exposures. The same coefficients, together with the persistence of the underlying statements, determine turnover. Interactions are less persistent than their components, so rules that load on higher-order interactions trade more, and thresholds discard information, so at equal risk threshold implementations of interactions trade more than smooth ones. In U.S. stocks from 1973 to 2024, these predictions hold closely: predicted and realized persistence have correlations of at least 0.999, predicted turnover matches realized turnover with a slope of 1.02, and the same interactions are more persistent as products of ranks than as threshold rules. Trading costs rise with order, and because premia fall with order, 58% of single-signal portfolios have absolute premia above their quoted-spread costs over 1995-2024, against 24% of two-signal and 6% of three-signal interaction portfolios. Out of sample, interaction portfolios raise the Sharpe ratio of single-signal tangency portfolios, and over 1995-2024 they reject a six-factor model that conventional sorts on the same signals do not reject.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-06T18:17:58Z</published>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <author>
+      <name>Ziyao Wang</name>
+    </author>
+    <author>
+      <name>Svetlozar T. Rachev</name>
+    </author>
+    <author>
+      <name>Frank J. Fabozzi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1202.1374v1</id>
+    <title>Predatory trading and risk minimisation: how to (b)eat the competition</title>
+    <updated>2012-02-07T09:02:24Z</updated>
+    <link href="https://arxiv.org/abs/1202.1374v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1202.1374v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a model of predatory traders interacting with each other in the presence of a central reserve (which dissipates their wealth through say, taxation), as well as inflation. This model is examined on a network for the purposes of correlating complexity of interactions with systemic risk. We suggest the use of selective networking to enhance the survival rates of arbitrarily chosen traders. Our conclusions show that networking with 'doomed' traders is the most risk-free scenario, and that if a trader is to network with peers, it is far better to do so with those who have less intrinsic wealth than himself to ensure individual, and perhaps systemic stability.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-02-07T09:02:24Z</published>
+    <arxiv:comment>19 pages, 13 figures, written for the Proceedings of the International Workshop on the "Econophysics of systemic risk and network dynamics" (Springer Verlag Italia)</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Anita Mehta</name>
+    </author>
+    <arxiv:doi>10.1007/978-88-470-2553-0_10</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-88-470-2553-0_10" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.05924v1</id>
+    <title>Geopolitical and Institutional Constraints on Adaptive Market Efficiency -- A Feasibility Diagnostic for Robust Portfolio Construction</title>
+    <updated>2026-01-09T16:38:06Z</updated>
+    <link href="https://arxiv.org/abs/2601.05924v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.05924v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper develops a structural framework for characterizing the informational feasibility of financial markets under heterogeneous institutional and geopolitical conditions. Departing from the assumption of uniform and time-invariant market efficiency, adaptive efficiency is conceptualized as a localized and state-dependent property emerging from the interaction between economic scale, institutional enforcement, and geopolitical embedding. To operationalize this perspective, the paper introduces the Geopolitical-Adaptive Efficiency Ratio (GAER), a descriptive cross-sectional indicator measuring the concentration of adaptive-efficiency-supporting mass within institutionally and geopolitically central assets. GAER is not a return-predictive signal, factor, or regime classifier. Instead, it functions as a diagnostic boundary condition, delimiting the domain in which ranking-based and robustness-oriented portfolio construction methods are plausibly applicable. The framework integrates insights from adaptive market theory, institutional economics, and political economy, linking disclosure continuity, liquidity provision, and enforcement credibility to the persistence of informational signals in asset prices. GAER is formalized, its theoretical properties are discussed, and its interpretation is illustrated using a global equity snapshot based on publicly observable information. The contribution separates informational feasibility from portfolio construction and execution, providing a conceptual foundation for constraint-aware financial modeling without reliance on forecast-driven assumptions or parametric optimization.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-09T16:38:06Z</published>
+    <arxiv:comment>14 pages, 1 table, conceptual and methodological preprint proposing a diagnostic measure of informational feasibility in equity markets</arxiv:comment>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <author>
+      <name>Roberto Garrone</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.01194v1</id>
+    <title>Risk Management and Return Prediction</title>
+    <updated>2020-06-28T21:58:20Z</updated>
+    <link href="https://arxiv.org/abs/2007.01194v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.01194v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the good development in the financial industry, the market starts to catch people's eyes, not only by the diversified investing choices ranging from bonds and stocks to futures and options but also by the general "high-risk, high-reward" mindset prompting people to put money in the financial market. People are interested in reducing risk at a given level of return since there is no way of having both high returns and low risk. Many researchers have been studying this issue, and the most pioneering one is Harry Markowitz's Modern Portfolio Theory developed in 1952, which is the cornerstone of investment portfolio management and aims at "maximum the return at the given risk". In contrast to that, fifty years later, E. Robert Fernholz's Stochastic Portfolio Theory, as opposed to the normative assumption served as the basis of earlier modern portfolio theory, is consistent with the observable characteristics of actual portfolios and markets. In this paper, after introducing some basic theories of Markowitz's MPT and Fernholz's SPT, then we step across to the application side, trying to figure out under four basic models based on Markowitz Efficient Frontier, including Markowitz Model, Constant Correlation Model, Single Index Model, and Multi-Factor Model, which portfolios will be selected and how do these portfolios perform in the real world. Here we also involve universal Portfolio Algorithmby Thomas M. Cover to select portfolios as a comparison. Besides, each portfolio value at Risk, Expected Shortfall, and corresponding bootstrap confidence interval for risk management will be evaluated. Finally, by utilizing factor analysis and time series models, we could predict the future performance of our four models.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-28T21:58:20Z</published>
+    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Qingyin Ge</name>
+    </author>
+    <author>
+      <name>Yunuo Ma</name>
+    </author>
+    <author>
+      <name>Yuezhi Liao</name>
+    </author>
+    <author>
+      <name>Rongyu Li</name>
+    </author>
+    <author>
+      <name>Tianle Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1310.6486v1</id>
+    <title>Systemic Risk Identification, Modelling, Analysis, and Monitoring: An Integrated Approach</title>
+    <updated>2013-10-24T05:03:25Z</updated>
+    <link href="https://arxiv.org/abs/1310.6486v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1310.6486v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Research capacity is critical in understanding systemic risk and informing new regulation. Banking regulation has not kept pace with all the complexities of financial innovation. The academic literature on systemic risk is rapidly expanding. The majority of papers analyse a single source or a consolidated source of risk and its effect. A fraction of publications quantify systemic risk measures or formulate penalties for systemically important financial institutions that are of practical regulatory relevance. The challenges facing systemic risk evaluation and regulation still persist, as the definition of systemic risk is somewhat unsettled and that affects attempts to provide solutions. Our understanding of systemic risk is evolving and the awareness of data relevance is rising gradually; this challenge is reflected in the focus of major international research initiatives. There is a consensus that the direct and indirect costs of a systemic crisis are enormous as opposed to preventing it, and that without regulation the externalities will not be prevented; but there is no consensus yet on the extent and detail of regulation, and research expectations are to facilitate the regulatory process. This report outlines an integrated approach for systemic risk evaluation based on multiple types of interbank exposures through innovative modelling approaches as tensorial multilayer networks, suggests how to relate underlying economic data and how to extend the network to cover financial market information. We reason about data requirements and time scale effects, and outline a multi-model hypernetwork of systemic risk knowledge as a scenario analysis and policy support tool. The argument is that logical steps forward would incorporate the range of risk sources and their interrelated effects as contributions towards an overall systemic risk indicator, would perform an integral analysis of ...</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-10-24T05:03:25Z</published>
+    <arxiv:comment>The author is grateful to J Doyne Farmer and Yaneer Bar-Yam for their constructive comments and time, and to Kevin James for the opportunity to attend and present at the Bank of England seminars on systemic risk and financial stability. Would like to thank Jeffrey Johnson for kindly providing a copy of his forthcoming book in advance, and to Marzena Rostek for sending a recent unpublished</arxiv:comment>
+    <arxiv:primary_category term="cs.CE"/>
+    <author>
+      <name>Antoaneta Sergueiva</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.02307v1</id>
+    <title>Why do investors buy shares of actively managed equity mutual funds? Considering the Correct Reference Portfolio from an Uninformed Investor's Perspective 1, 2</title>
+    <updated>2022-12-05T14:35:01Z</updated>
+    <link href="https://arxiv.org/abs/2212.02307v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.02307v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We use the Grossman \&amp; Stiglitz (1980) framework to build a reference portfolio for uninformed investors and employ this portfolio to assess the performance of actively managed equity mutual funds. We propose an empirical methodology to construct this reference portfolio using the information on prices and supply. We show that mutual funds provide, on average, an insignificant alpha of 23 basis points per year when considering this portfolio as a reference. With the stock market index as a proxy for the market portfolio, the average fund alpha is negative and highly significant, --128 basis points per year. The results are robust when considering various subsets of funds based on their characteristics and their degree of selectivity. In line with rational expectations equilibrium models considering asymmetrically informed investors and partially revealing equilibrium prices, our study supports that active management adds value for uniformed investors.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-05T14:35:01Z</published>
+    <arxiv:comment>Finance, In press</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Radu Burlacu</name>
+      <arxiv:affiliation>CERAG</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Patrice Fontaine</name>
+      <arxiv:affiliation>EUROFIDAI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sonia Jimenez-Garcès</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1602.06295v1</id>
+    <title>Solar energy production: Short-term forecasting and risk management</title>
+    <updated>2016-02-19T16:25:16Z</updated>
+    <link href="https://arxiv.org/abs/1602.06295v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1602.06295v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Electricity production via solar energy is tackled via short-term forecasts and risk management. Our main tool is a new setting on time series. It allows the definition of "confidence bands" where the Gaussian assumption, which is not satisfied by our concrete data, may be abandoned. Those bands are quite convenient and easily implementable. Numerous computer simulations are presented.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-02-19T16:25:16Z</published>
+    <arxiv:comment>8th IFAC Conference on Manufacturing Modelling, Management &amp; Control (Troyes, France, June 2016)</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Cédric Join</name>
+    </author>
+    <author>
+      <name>Michel Fliess</name>
+    </author>
+    <author>
+      <name>Cyril Voyant</name>
+    </author>
+    <author>
+      <name>Frédéric Chaxel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1804.02289v1</id>
+    <title>Pricing Financial Derivatives Subject to Counterparty Risk and Credit Value Adjustment</title>
+    <updated>2018-04-05T15:05:56Z</updated>
+    <link href="https://arxiv.org/abs/1804.02289v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1804.02289v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article presents a generic model for pricing financial derivatives subject to counterparty credit risk. Both unilateral and bilateral types of credit risks are considered. Our study shows that credit risk should be modeled as American style options in most cases, which require a backward induction valuation. To correct a common mistake in the literature, we emphasize that the market value of a defaultable derivative is actually a risky value rather than a risk-free value. Credit value adjustment (CVA) is also elaborated. A practical framework is developed for pricing defaultable derivatives and calculating their CVAs at a portfolio level.</summary>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-04-05T15:05:56Z</published>
+    <arxiv:comment>arXiv admin note: text overlap with arXiv:1803.07843 by other authors</arxiv:comment>
+    <arxiv:primary_category term="q-fin.PR"/>
+    <author>
+      <name>David Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.22880v1</id>
+    <title>Portfolio Optimization under Recursive Utility via Reinforcement Learning</title>
+    <updated>2026-03-24T07:25:30Z</updated>
+    <link href="https://arxiv.org/abs/2603.22880v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.22880v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study whether a risk-sensitive objective from asset-pricing theory -- recursive utility -- improves reinforcement learning for portfolio allocation. The Bellman equation under recursive utility involves a certainty equivalent (CE) of future value that has no closed form under observed returns; we approximate it by $K$-sample Monte Carlo and train actor-critic (PPO, A2C) on the resulting value target and an approximate advantage estimate (AAE) that generalizes the Bellman residual to multi-step with state-dependent weights. This formulation applies only to critic-based algorithms. On 10 chronological train/test splits of South Korean ETF data, the recursive-utility agent improves on the discounted (naive) baseline in Sharpe ratio, max drawdown, and cumulative return. Derivations, world model and metrics, and full result tables are in the appendices.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-24T07:25:30Z</published>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Minkey Chang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.05536v1</id>
+    <title>sPortfolio: Stratified Visual Analysis of Stock Portfolios</title>
+    <updated>2019-10-12T09:26:11Z</updated>
+    <link href="https://arxiv.org/abs/1910.05536v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.05536v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantitative Investment, built on the solid foundation of robust financial theories, is at the center stage in investment industry today. The essence of quantitative investment is the multi-factor model, which explains the relationship between the risk and return of equities. However, the multi-factor model generates enormous quantities of factor data, through which even experienced portfolio managers find it difficult to navigate. This has led to portfolio analysis and factor research being limited by a lack of intuitive visual analytics tools. Previous portfolio visualization systems have mainly focused on the relationship between the portfolio return and stock holdings, which is insufficient for making actionable insights or understanding market trends. In this paper, we present sPortfolio, which, to the best of our knowledge, is the first visualization that attempts to explore the factor investment area. In particular, sPortfolio provides a holistic overview of the factor data and aims to facilitate the analysis at three different levels: a Risk-Factor level, for a general market situation analysis; a Multiple-Portfolio level, for understanding the portfolio strategies; and a Single-Portfolio level, for investigating detailed operations. The system's effectiveness and usability are demonstrated through three case studies. The system has passed its pilot study and is soon to be deployed in industry.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-12T09:26:11Z</published>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Xuanwu Yue</name>
+    </author>
+    <author>
+      <name>Jiaxin Bai</name>
+    </author>
+    <author>
+      <name>Qinhan Liu</name>
+    </author>
+    <author>
+      <name>Yiyang Tang</name>
+    </author>
+    <author>
+      <name>Abishek Puri</name>
+    </author>
+    <author>
+      <name>Ke Li</name>
+    </author>
+    <author>
+      <name>Huamin Qu</name>
+    </author>
+    <arxiv:doi>10.1109/TVCG.2019.2934660</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TVCG.2019.2934660" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.14699v3</id>
+    <title>Managing Risk in DeFi Portfolios</title>
+    <updated>2022-09-25T16:27:52Z</updated>
+    <link href="https://arxiv.org/abs/2205.14699v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.14699v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decentralized Finance (DeFi) is a new financial industry built on blockchain technologies. Decentralized financial services have consequently increased the ability to lend, borrow, and invest in decentralized investment vehicles, allowing investors to bypass third party intermediaries. DeFi's promise is to reduce the cost of transaction and management fees whilst increasing trust between agents of the Financial Industry 3.0. This paper provides an overview of the different components of DeFi, as well as the risks involved in investing through these new vehicles. We will also propose an allocation methodology which will integrate and quantify these risks.</summary>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-29T16:00:29Z</published>
+    <arxiv:primary_category term="q-fin.PM"/>
+    <author>
+      <name>Hugo Inzirillo</name>
+    </author>
+    <author>
+      <name>Stanislas de Quenetain</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.04114v3</id>
+    <title>Theoretically Motivated Data Augmentation and Regularization for Portfolio Construction</title>
+    <updated>2022-12-22T07:18:22Z</updated>
+    <link href="https://arxiv.org/abs/2106.04114v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.04114v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The task we consider is portfolio construction in a speculative market, a fundamental problem in modern finance. While various empirical works now exist to explore deep learning in finance, the theory side is almost non-existent. In this work, we focus on developing a theoretical framework for understanding the use of data augmentation for deep-learning-based approaches to quantitative finance. The proposed theory clarifies the role and necessity of data augmentation for finance; moreover, our theory implies that a simple algorithm of injecting a random noise of strength $\sqrt{|r_{t-1}|}$ to the observed return $r_{t}$ is better than not injecting any noise and a few other financially irrelevant data augmentation techniques.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-08T05:26:58Z</published>
+    <arxiv:comment>The full version of our work published at 3rd ACM International Conference on AI in Finance (ICAIF'22)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Liu Ziyin</name>
+    </author>
+    <author>
+      <name>Kentaro Minami</name>
+    </author>
+    <author>
+      <name>Kentaro Imajo</name>
+    </author>
+    <arxiv:doi>10.1145/3533271.3561720</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3533271.3561720" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.22600v1</id>
+    <title>Impact IRR: Leveraging Modern Portfolio Theory to Define Impact Investments</title>
+    <updated>2025-09-26T17:18:23Z</updated>
+    <link href="https://arxiv.org/abs/2509.22600v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.22600v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The impact investment market has an estimated value of almost $1.6 trillion. Significant progress has been made in determining the financial returns of impact investing. Investors are still, however, in the early stages of determining impact return. In this study, the author proposes the use of impact internal rate of return (impact IRR) to evaluate and monitor impact investments. This approach, which utilizes components of modern portfolio theory, adapted financial tools, and existing datasets, is demonstrated herein through initial use cases and examples showing how it can be employed to optimize impact.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-26T17:18:23Z</published>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Daniel Soliman</name>
+    </author>
+    <arxiv:doi>10.3905/jesg.2025.1.131</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3905/jesg.2025.1.131" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.03123v1</id>
+    <title>Pricing foreseeable and unforeseeable risks in insurance portfolios</title>
+    <updated>2020-07-15T10:25:27Z</updated>
+    <link href="https://arxiv.org/abs/2008.03123v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.03123v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this manuscript we propose a method for pricing insurance products that cover not only traditional risks, but also unforeseen ones. By considering the Poisson process parameter to be a mixed random variable, we capture the heterogeneity of foreseeable and unforeseeable risks. To illustrate, we estimate the weights for the two risk streams for a real dataset from a Portuguese insurer. To calculate the premium, we set the frequency and severity as distributions that belong to the linear exponential family. Under a Bayesian setup , we show that when working with a finite mixture of conjugate priors, the premium can be estimated by a mixture of posterior means, with updated parameters, depending on claim histories. We emphasise the riskiness of the unforeseeable trend, by choosing heavy-tailed distributions. After estimating distribution parameters involved using the Expectation-Maximization algorithm, we found that Bayesian premiums derived are more reactive to claim trends than traditional ones.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-15T10:25:27Z</published>
+    <arxiv:comment>arXiv admin note: substantial text overlap with arXiv:1905.07157</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Weihong Ni</name>
+      <arxiv:affiliation>ICJ, PSPM</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Corina Constantinescu</name>
+      <arxiv:affiliation>ICJ, PSPM</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alfredo Egídio dos Reis</name>
+      <arxiv:affiliation>ICJ, PSPM</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Véronique Maume-Deschamps</name>
+      <arxiv:affiliation>ICJ, PSPM</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.04639v2</id>
+    <title>Dynamic Network Risk</title>
+    <updated>2020-07-11T10:23:53Z</updated>
+    <link href="https://arxiv.org/abs/2006.04639v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.04639v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper examines the pricing of short-term and long-term dynamic network risk in the cross-section of stock returns. Stocks with high sensitivities to dynamic network risk earn lower returns. We rationalize our finding with economic theory that allows the stochastic discount factor to load on network risk through the precautionary savings channel. A one-standard deviation increase in long-term (short-term) network risk loadings associate with a 7.66% (6.71%) drop in annualized expected returns.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-08T14:37:04Z</published>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Jozef Barunik</name>
+    </author>
+    <author>
+      <name>Michael Ellington</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1506.04663v2</id>
+    <title>The Network of Counterparty Risk: Analysing Correlations in OTC Derivatives</title>
+    <updated>2015-09-15T15:07:52Z</updated>
+    <link href="https://arxiv.org/abs/1506.04663v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1506.04663v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Counterparty risk denotes the risk that a party defaults in a bilateral contract. This risk not only depends on the two parties involved, but also on the risk from various other contracts each of these parties holds. In rather informal markets, such as the OTC (over-the-counter) derivative market, institutions only report their aggregated quarterly risk exposure, but no details about their counterparties. Hence, little is known about the diversification of counterparty risk. In this paper, we reconstruct the weighted and time-dependent network of counterparty risk in the OTC derivatives market of the United States between 1998 and 2012. To proxy unknown bilateral exposures, we first study the co-occurrence patterns of institutions based on their quarterly activity and ranking in the official report. The network obtained this way is further analysed by a weighted k-core decomposition, to reveal a core-periphery structure. This allows us to compare the activity-based ranking with a topology-based ranking, to identify the most important institutions and their mutual dependencies. We also analyse correlations in these activities, to show strong similarities in the behavior of the core institutions. Our analysis clearly demonstrates the clustering of counterparty risk in a small set of about a dozen US banks. This not only increases the default risk of the central institutions, but also the default risk of peripheral institutions which have contracts with the central ones. Hence, all institutions indirectly have to bear (part of) the counterparty risk of all others, which needs to be better reflected in the price of OTC derivatives.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-06-15T16:49:13Z</published>
+    <arxiv:comment>36 pages, 18 figures, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <arxiv:journal_ref>PLoS ONE 10(9): e0136638, 2015</arxiv:journal_ref>
+    <author>
+      <name>Vahan Nanumyan</name>
+    </author>
+    <author>
+      <name>Antonios Garas</name>
+    </author>
+    <author>
+      <name>Frank Schweitzer</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pone.0136638</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pone.0136638" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1707.07322v2</id>
+    <title>Extended Gini-type measures of risk and variability</title>
+    <updated>2018-03-20T14:52:32Z</updated>
+    <link href="https://arxiv.org/abs/1707.07322v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1707.07322v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The aim of this paper is to introduce a risk measure that extends the Gini-type measures of risk and variability, the Extended Gini Shortfall, by taking risk aversion into consideration. Our risk measure is coherent and catches variability, an important concept for risk management. The analysis is made under the Choquet integral representations framework. We expose results for analytic computation under well-known distribution functions. Furthermore, we provide a practical application.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-07-23T17:06:58Z</published>
+    <arxiv:comment>This is a working paper consisting of 20 pages</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Mohammed Berkhouch</name>
+    </author>
+    <author>
+      <name>Ghizlane Lakhnati</name>
+    </author>
+    <author>
+      <name>Marcelo Brutti Righi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2108.02283v7</id>
+    <title>Machine Learning Classification and Portfolio Construction: Does the Loss Function Matter?</title>
+    <updated>2026-09-15T05:04:11Z</updated>
+    <link href="https://arxiv.org/abs/2108.02283v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.02283v7" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Classification outperforms regression across matched machine learning models in portfolio construction. A stacking ensemble of gradient boosted trees, random forest, and neural network yields a value-weighted annualized Sharpe ratio of 2.08 for classification and 1.39 for regression. This outperformance strengthens with class granularity and persists across subsamples and after transaction costs. Spanning tests show that classification retains economically large alphas after we control for regression, whereas regression alphas shrink substantially once we control for classification. These results indicate that classification extracts more return information than matched regression. Our diagnostics trace classification's advantage to more precise separation of return deciles.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-08-04T20:48:27Z</published>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Yang Bai</name>
+    </author>
+    <author>
+      <name>Kuntara Pukthuanthong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.01430v1</id>
+    <title>Portfolio Optimization of 40 Stocks Using the DWave Quantum Annealer</title>
+    <updated>2020-07-02T22:51:31Z</updated>
+    <link href="https://arxiv.org/abs/2007.01430v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.01430v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the use of quantum computers for building a portfolio out of a universe of U.S. listed, liquid equities that contains an optimal set of stocks. Starting from historical market data, we look at various problem formulations on the D-Wave Systems Inc. D-Wave 2000Q(TM) System (hereafter called DWave) to find the optimal risk vs return portfolio; an optimized portfolio based on the Markowitz formulation and the Sharpe ratio, a simplified Chicago Quantum Ratio (CQR), then a new Chicago Quantum Net Score (CQNS). We approach this first classically, then by our new method on DWave. Our results show that practitioners can use a DWave to select attractive portfolios out of 40 U.S. liquid equities.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-02T22:51:31Z</published>
+    <arxiv:comment>15 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Jeffrey Cohen</name>
+    </author>
+    <author>
+      <name>Alex Khan</name>
+    </author>
+    <author>
+      <name>Clark Alexander</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1811.07188v2</id>
+    <title>A Big data analytical framework for portfolio optimization</title>
+    <updated>2018-11-24T16:42:27Z</updated>
+    <link href="https://arxiv.org/abs/1811.07188v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1811.07188v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the advent of Web 2.0, various types of data are being produced every day. This has led to the revolution of big data. Huge amount of structured and unstructured data are produced in financial markets. Processing these data could help an investor to make an informed investment decision. In this paper, a framework has been developed to incorporate both structured and unstructured data for portfolio optimization. Portfolio optimization consists of three processes: Asset selection, Asset weighting and Asset management. This framework proposes to achieve the first two processes using a 5-stage methodology. The stages include shortlisting stocks using Data Envelopment Analysis (DEA), incorporation of the qualitative factors using text mining, stock clustering, stock ranking and optimizing the portfolio using heuristics. This framework would help the investors to select appropriate assets to make portfolio, invest in them to minimize the risk and maximize the return and monitor their performance.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-11-17T17:07:56Z</published>
+    <arxiv:comment>Workshop on Internet and BigData Finance (WIBF 14)</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Dhanya Jothimani</name>
+    </author>
+    <author>
+      <name>Ravi Shankar</name>
+    </author>
+    <author>
+      <name>Surendra S. Yadav</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1107.4632v3</id>
+    <title>From Smile Asymptotics to Market Risk Measures</title>
+    <updated>2012-07-16T20:51:47Z</updated>
+    <link href="https://arxiv.org/abs/1107.4632v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1107.4632v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The left tail of the implied volatility skew, coming from quotes on out-of-the-money put options, can be thought to reflect the market's assessment of the risk of a huge drop in stock prices. We analyze how this market information can be integrated into the theoretical framework of convex monetary measures of risk. In particular, we make use of indifference pricing by dynamic convex risk measures, which are given as solutions of backward stochastic differential equations (BSDEs), to establish a link between these two approaches to risk measurement. We derive a characterization of the implied volatility in terms of the solution of a nonlinear PDE and provide a small time-to-maturity expansion and numerical solutions. This procedure allows to choose convex risk measures in a conveniently parametrized class, distorted entropic dynamic risk measures, which we introduce here, such that the asymptotic volatility skew under indifference pricing can be matched with the market skew. We demonstrate this in a calibration exercise to market implied volatility data.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-07-22T21:41:50Z</published>
+    <arxiv:comment>24 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <arxiv:journal_ref>Math. Finance 25:2, 400-425 (2015)</arxiv:journal_ref>
+    <author>
+      <name>Ronnie Sircar</name>
+    </author>
+    <author>
+      <name>Stephan Sturm</name>
+    </author>
+    <arxiv:doi>10.1111/mafi.12015</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1111/mafi.12015" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.08669v1</id>
+    <title>Portfolio Optimization of 60 Stocks Using Classical and Quantum Algorithms</title>
+    <updated>2020-08-19T21:10:29Z</updated>
+    <link href="https://arxiv.org/abs/2008.08669v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.08669v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We continue to investigate the use of quantum computers for building an optimal portfolio out of a universe of 60 U.S. listed, liquid equities. Starting from historical market data, we apply our unique problem formulation on the D-Wave Systems Inc. D-Wave 2000Q (TM) quantum annealing system (hereafter called D-Wave) to find the optimal risk vs return portfolio. We approach this first classically, then using the D-Wave, to select efficient buy and hold portfolios. Our results show that practitioners can use either classical or quantum annealing methods to select attractive portfolios. This builds upon our prior work on optimization of 40 stocks.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-19T21:10:29Z</published>
+    <arxiv:comment>19 pages, 15 figures, 21 references</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Jeffrey Cohen</name>
+    </author>
+    <author>
+      <name>Alex Khan</name>
+    </author>
+    <author>
+      <name>Clark Alexander</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.02582v2</id>
+    <title>Making heads or tails of systemic risk measures</title>
+    <updated>2023-04-26T13:13:28Z</updated>
+    <link href="https://arxiv.org/abs/2206.02582v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.02582v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper shows that the CoVaR,$Δ$-CoVaR,CoES,$Δ$-CoES and MES systemic risk measures can be represented in terms of the univariate risk measure evaluated at a quantile determined by the copula. The result is applied to derive empirically relevant properties of these measures concerning their sensitivity to power-law tails, outliers and their properties under aggregation. Furthermore, a novel empirical estimator for the CoES is proposed. The power-law result is applied to derive a novel empirical estimator for the power-law coefficient which depends on $Δ\text{-CoVaR}/Δ\text{-CoES}$. To show empirical performance simulations and an application of the methods to a large dataset of financial institutions are used. This paper finds that the MES is not suitable for measuring extreme risks. Also, the ES-based measures are more sensitive to power-law tails and large losses. This makes these measures more useful for measuring network risk but less so for systemic risk. The robustness analysis also shows that all $Δ$ measures can underestimate due to the occurrence of intermediate losses. Lastly, it is found that the power-law tail coefficient estimator can be used as an early-warning indicator of systemic risk.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-06T12:43:06Z</published>
+    <arxiv:comment>Revised version of the $Δ$-CoES paper, now with a better estimator and clear theoretical results. Main body: 22 pages. Appendix contains: proofs, explanation of the data cleaning/pre-processing procedure, supplementary figures, tables and details of the software/computer setup</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Aleksy Leeuwenkamp</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1406.5817v1</id>
+    <title>Reduction of systemic risk by means of Pigouvian taxation</title>
+    <updated>2014-06-23T06:40:44Z</updated>
+    <link href="https://arxiv.org/abs/1406.5817v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1406.5817v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analyze the possibility of reduction of systemic risk in financial markets through Pigouvian taxation of financial institutions which is used to support the rescue fund. We introduce the concept of the cascade risk with a clear operational definition as a subclass and a network related measure of the systemic risk. Using financial networks constructed from real Italian money market data and using realistic parameters, we show that the cascade risk can be substantially reduced by a small rate of taxation and by means of a simple strategy of the money transfer from the rescue fund to interbanking market subjects. Furthermore, we show that while negative effects on the return on investment ($ROI$) are direct and certain, an overall positive effect on risk adjusted return on investments ($ROI^{RA}$) is visible. Please note that \emph{the taxation} is introduced as a monetary/regulatory, not as a fiscal measure, as the term could suggest. \emph{The rescue fund} is implemented in a form of a common reserve fund.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-06-23T06:40:44Z</published>
+    <arxiv:comment>19 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Vinko Zlatić</name>
+    </author>
+    <author>
+      <name>Giampaolo Gabbi</name>
+    </author>
+    <author>
+      <name>Hrvoje Abraham</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pone.0114928</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pone.0114928" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1412.5452v2</id>
+    <title>Aggregation operators for the measurement of systemic risk</title>
+    <updated>2014-12-27T00:00:26Z</updated>
+    <link href="https://arxiv.org/abs/1412.5452v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1412.5452v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The policy objective of safeguarding financial stability has stimulated a wave of research on systemic risk analytics, yet it still faces challenges in measurability. This paper models systemic risk by tapping into expert knowledge of financial supervisors. We decompose systemic risk into a number of interconnected segments, for which the level of vulnerability is measured. The system is modeled in the form of a Fuzzy Cognitive Map (FCM), in which nodes represent vulnerability in segments and links their interconnectedness. A main problem tackled in this paper is the aggregation of values in different interrelated nodes of the network to obtain an estimate systemic risk. To this end, the Choquet integral is employed for aggregating expert evaluations of measures, as it allows for the integration of interrelations among factors in the aggregation process. The approach is illustrated through two applications in a European setting. First, we provide an estimation of systemic risk with a of pan-European set-up. Second, we estimate country-level risks, allowing for a more granular decomposition. This sets a starting point for the use of the rich, oftentimes tacit, knowledge in policy organizations.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-12-17T15:55:00Z</published>
+    <arxiv:comment>Submitted</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Jozsef Mezei</name>
+    </author>
+    <author>
+      <name>Peter Sarlin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.01987v2</id>
+    <title>The Impact of LIBOR Linked Borrowing to Cover Venture Bank Investment Loans Creates a New Systemic Risk</title>
+    <updated>2019-12-31T21:16:34Z</updated>
+    <link href="https://arxiv.org/abs/1809.01987v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.01987v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A scenario in which regulators take the drastic step of requiring coverage of all venture bank investment loans using interbank borrowed funds is considered. In this scenario, a minimal amount of default insurance is used, such that Tier 1 and 2 capital requirements are still met. To do this, the default insurance percentage on all investment loans is cut to 3.88%, although the minimum is 2.88%. Results: For a portfolio of 1.31X (ten year total conventional return) or better, at interest rates of 2% or better, the venture bank survives and can have excellent returns. For a portfolio of 1.5X (ten year total conventional return) the bank can have extraordinary returns below 1.5% interest and survive up to 3%. interest. However, if returns fall, or interest rates rise, then venture banks go underwater quite rapidly. Conclusion: Using LIBOR funds limits profitability, and damages stability of the bank, with no visible benefit to any party, thus creating a new systemic risk to the banking system.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-10T21:19:56Z</published>
+    <arxiv:comment>7 pages, 4 figures. This is part of the work for Venture Bank design/modeling. arXiv admin note: substantial text overlap with arXiv:1707.08078; EDCS terminology, miscellaneous clarifications</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Brian P. Hanley</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1204.0922v2</id>
+    <title>A proposal for impact-adjusted valuation: Critical leverage and execution risk</title>
+    <updated>2012-08-27T08:03:32Z</updated>
+    <link href="https://arxiv.org/abs/1204.0922v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1204.0922v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The practice of valuation by marking-to-market with current trading prices is seriously flawed. Under leverage the problem is particularly dramatic: due to the concave form of market impact, selling always initially causes the expected leverage to increase. There is a critical leverage above which it is impossible to exit a portfolio without leverage going to infinity and bankruptcy becoming likely. Standard risk-management methods give no warning of this problem, which easily occurs for aggressively leveraged positions in illiquid markets. We propose an alternative accounting procedure based on the estimated market impact of liquidation that removes the illusion of profit. This should curb the leverage cycle and contribute to an enhanced stability of financial markets.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-04-04T11:13:13Z</published>
+    <arxiv:comment>19 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Fabio Caccioli</name>
+    </author>
+    <author>
+      <name>Jean-Philippe Bouchaud</name>
+    </author>
+    <author>
+      <name>J. Doyne Farmer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.15212v1</id>
+    <title>Is the medium the message? Social disclosure channels and firm risk</title>
+    <updated>2026-08-15T12:56:16Z</updated>
+    <link href="https://arxiv.org/abs/2608.15212v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.15212v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Investors interpret social disclosures from a risk perspective, yet relevant information can reach them through channels that differ sharply in regulatory enforcement and materiality: SEC filings, sustainability reports, or financial reports. We analyse how social disclosure via each channel relates to idiosyncratic risk. Studying S&amp;P 1,500 constituents, we distinguish between initiated and continued disclosure along the three disclosure channels. We find first-time disclosure of social issues via SEC filings is related to increased idiosyncratic firm risk, highlighting that unexpected information is published. Continuous disclosure of social issues is related to lower idiosyncratic risk for sustainability and financial reports, which is in line with the literature. The SEC filing effect is robust for downside idiosyncratic risk measures, the separation of social disclosure into human capital, product liabilities, and stakeholder engagement, and for propensity score matching. Our findings suggest that the risk impacts of sustainability disclosure depend on the newness of information and disclosure channels.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-15T12:56:16Z</published>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Andreas G. F. Hoepner</name>
+    </author>
+    <author>
+      <name>Blerita Korca</name>
+    </author>
+    <author>
+      <name>Frank Schiemann</name>
+    </author>
+    <author>
+      <name>Fabiola I. Schneider</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1507.07216v2</id>
+    <title>Model Risk Analysis via Investment Structuring</title>
+    <updated>2015-07-28T17:58:31Z</updated>
+    <link href="https://arxiv.org/abs/1507.07216v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1507.07216v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>"What are the origins of risks?" and "How material are they?" -- these are the two most fundamental questions of any risk analysis. Quantitative Structuring -- a technology for building financial products -- provides economically meaningful answers for both of these questions. It does so by considering risk as an investment opportunity. The structure of the investment reveals the precise sources of risk and its expected performance measures materiality. We demonstrate these capabilities of Quantitative Structuring using a concrete practical example -- model risk in options on vol-targeted indices.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-07-26T16:19:17Z</published>
+    <arxiv:comment>11 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Andrei N. Soklakov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1312.7346v1</id>
+    <title>Bankruptcy Risk Induced by Career Concerns of Regulators</title>
+    <updated>2013-12-27T13:00:45Z</updated>
+    <link href="https://arxiv.org/abs/1312.7346v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1312.7346v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a model in which a regulator employs mechanism design to embed her human capital beta signal(s) in a firm's capital structure, in order to enhance the value of her post career change indexed executive stock option contract with the firm. We prove that the agency cost of this revolving door behavior increases the firm's financial leverage, bankruptcy risk, and affects estimation of firm value at risk (VaR).</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-12-27T13:00:45Z</published>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Godfrey Charles-Cadogan</name>
+    </author>
+    <author>
+      <name>John A. Cole</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1307.0785v1</id>
+    <title>Explicit Description of HARA Forward Utilities and Their Optimal Portfolios</title>
+    <updated>2013-07-02T18:23:22Z</updated>
+    <link href="https://arxiv.org/abs/1307.0785v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1307.0785v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper deals with forward performances of HARA type. Precisely, for a market model in which stock price processes are modeled by a locally bounded $d$-dimensional semimartingale, we elaborate a complete and explicit characterization for this type of forward utilities. Furthermore, the optimal portfolios for each of these forward utilities are explicitly described. Our approach is based on the minimal Hellinger martingale densities that are obtained from the important statistical concept of Hellinger process. These martingale densities were introduced recently, and appeared herein tailor-made for these forward utilities. After outlining our parametrization method for the HARA forward, we provide illustrations on discrete-time market models. Finally, we conclude our paper by pointing out a number of related open questions.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-07-02T18:23:22Z</published>
+    <arxiv:comment>39 pages</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Tahir Choulli</name>
+    </author>
+    <author>
+      <name>Junfeng Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1812.04603v2</id>
+    <title>Game-Theoretic Optimal Portfolios for Jump Diffusions</title>
+    <updated>2022-10-20T23:52:58Z</updated>
+    <link href="https://arxiv.org/abs/1812.04603v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1812.04603v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies a two-person trading game in continuous time that generalizes Garivaltis (2018) to allow for stock prices that both jump and diffuse. Analogous to Bell and Cover (1988) in discrete time, the players start by choosing fair randomizations of the initial dollar, by exchanging it for a random wealth whose mean is at most 1. Each player then deposits the resulting capital into some continuously-rebalanced portfolio that must be adhered to over $[0,t]$. We solve the corresponding `investment $φ$-game,' namely the zero-sum game with payoff kernel $\mathbb{E}[φ\{\textbf{W}_1V_t(b)/(\textbf{W}_2V_t(c))\}]$, where $\textbf{W}_i$ is player $i$'s fair randomization, $V_t(b)$ is the final wealth that accrues to a one dollar deposit into the rebalancing rule $b$, and $φ(\bullet)$ is any increasing function meant to measure relative performance. We show that the unique saddle point is for both players to use the (leveraged) Kelly rule for jump diffusions, which is ordinarily defined by maximizing the asymptotic almost-sure continuously-compounded capital growth rate. Thus, the Kelly rule for jump diffusions is the correct behavior for practically anybody who wants to outperform other traders (on any time frame) with respect to practically any measure of relative performance.</summary>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.TH" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-12-11T18:43:09Z</published>
+    <arxiv:comment>This paper has been withdrawn by the author</arxiv:comment>
+    <arxiv:primary_category term="econ.GN"/>
+    <arxiv:journal_ref>Games 10(1), 8 (2019)</arxiv:journal_ref>
+    <author>
+      <name>Alex Garivaltis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2211.03604v1</id>
+    <title>Dynamic Estimates Of The Arrow-Pratt Absolute And Relative Risk Aversion Coefficients</title>
+    <updated>2022-11-07T14:50:37Z</updated>
+    <link href="https://arxiv.org/abs/2211.03604v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2211.03604v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We derive a closed-form expression capturing the degree of Relative Risk Aversion (RRA) of investors for non-"fair" lotteries. We argue that our formula is superior to earlier methods that have been proposed, as it is a function of only three variables. Namely, the Treasury yields, the returns and the market capitalization of a specific market index. Our formula, is tested on CAC 40, EURO, S&amp;P 500 and STOXX 600, with respect to the market capitalization of each index, for different time periods. We deduce that the investors in these markets exhibit Decreasing Absolute Risk Aversion (DARA) through all the different time periods that we consider, while the degree of RRA has altered between being constant, decreasing or increasing. Furthermore, we propose a simple and intuitive way to measure the degree to which a wrong assumption with respect to the utility function of an investor will affect the structure of his portfolio. Our method is built on a two asset portfolio framework. Namely, a portfolio consisting of one risky and one risk-free asset. Applying our method, the empirical findings indicate that the weight invested in the risky asset varies substantially even among utility functions with similar characteristics.</summary>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-11-07T14:50:37Z</published>
+    <arxiv:primary_category term="econ.GN"/>
+    <author>
+      <name>George Samartzis</name>
+    </author>
+    <author>
+      <name>Nikitas Pittis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.13762v1</id>
+    <title>Assessing Stablecoin Credit Risks</title>
+    <updated>2024-11-21T00:21:09Z</updated>
+    <link href="https://arxiv.org/abs/2411.13762v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.13762v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper delves into the spectrum of credit risks associated with decentralized stablecoin issuance, ranging from overcollateralized lending to business-to-business credit. It examines the mechanisms, risks, and mitigation strategies at each layer, highlighting the potential for scaling decentralized stablecoins while ensuring systemic health.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-21T00:21:09Z</published>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Yuval Boneh</name>
+    </author>
+    <author>
+      <name>Ethan Jones</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1302.4595v1</id>
+    <title>Collateral-Enhanced Default Risk</title>
+    <updated>2013-02-19T12:58:26Z</updated>
+    <link href="https://arxiv.org/abs/1302.4595v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1302.4595v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Changes in collateralization have been implicated in significant default (or near-default) events during the financial crisis, most notably with AIG. We have developed a framework for quantifying this effect based on moving between Merton-type and Black-Cox-type structural default models. Our framework leads to a single equation that emcompasses the range of possibilities, including collateralization remargining frequency (i.e. discrete observations). We show that increases in collateralization, by exposing entities to daily mark-to-market volatility, enhance default probability. This quantifies the well-known problem with collateral triggers. Furthermore our model can be used to quantify the degree to which central counterparties, whilst removing credit risk transmission, systematically increase default risk.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-02-19T12:58:26Z</published>
+    <arxiv:comment>12 pages; 5 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Chris Kenyon</name>
+    </author>
+    <author>
+      <name>Andrew Green</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.03204v4</id>
+    <title>Can Volatility Solve the Naive Portfolio Puzzle?</title>
+    <updated>2022-02-14T16:21:20Z</updated>
+    <link href="https://arxiv.org/abs/2005.03204v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.03204v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate whether sophisticated volatility estimation improves the out-of-sample performance of mean-variance portfolio strategies relative to the naive 1/N strategy. The portfolio strategies rely solely upon second moments. Using a diverse group of econometric and portfolio models across multiple datasets, most models achieve higher Sharpe ratios and lower portfolio volatility that are statistically and economically significant relative to the naive rule, even after controlling for turnover costs. Our results suggest benefits to employing more sophisticated econometric models than the sample covariance matrix, and that mean-variance strategies often outperform the naive portfolio across multiple datasets and assessment criteria.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-07T02:06:28Z</published>
+    <arxiv:comment>36 pages</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Michael Curran</name>
+    </author>
+    <author>
+      <name>Patrick O'Sullivan</name>
+    </author>
+    <author>
+      <name>Ryan Zalla</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.17778v1</id>
+    <title>Heterogeneity of household stock portfolios in a national market</title>
+    <updated>2025-03-22T14:05:48Z</updated>
+    <link href="https://arxiv.org/abs/2503.17778v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.17778v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the long term dynamics of the stock portfolios owned by single Finnish legal entities in the Helsinki venue of the Nasdaq Nordic between 2001 and 2021. Using the Herfindahl-Hirschman index as a measure of concentration for the composition of stock portfolios, we investigate the concentration of Finnish household portfolios both at the level of each individual household and tracking the time evolution of an aggregated Finnish household portfolio. We also consider aggregated portfolios of two other macro categories of investors one comprising Finnish institutional investors and the other comprising foreign investors. Different macro categories of investors present a different degree of concentration of aggregated stock portfolios with highest concentration observed for foreign investors. For individual Finnish retail investors, portfolio concentration estimated by the Herfindahl-Hirschman index presents high values for more than half of the total number of retail investors. In spite of the observation that retail stock portfolios are often composed by just a few stocks, the concentration of the aggregated stock portfolio for Finnish retail investors has a portfolio concentration comparable with the one of Finnish institutional investors. Within retail investors, stock portfolios of women present a similar pattern of portfolios of men but with a systematic higher level of concentration observed for women both at individual and at aggregated level.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-22T14:05:48Z</published>
+    <arxiv:comment>18 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Matteo Milazzo</name>
+    </author>
+    <author>
+      <name>Federico Musciotto</name>
+    </author>
+    <author>
+      <name>Jyrki Piilo</name>
+    </author>
+    <author>
+      <name>Rosario N. Mantegna</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.03274v2</id>
+    <title>Financial Dynamics and Interconnected Risk of Liquid Restaking</title>
+    <updated>2026-08-13T15:17:47Z</updated>
+    <link href="https://arxiv.org/abs/2604.03274v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.03274v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decentralized finance introduces new business models and use cases as part of digital finance. Restaking has recently emerged as a transformative mechanism in DeFi, promising extra yields but introducing complex and interconnected risks. The paper monitors the current restaking landscape, empirically analyzes the revenue drivers of a liquid restaking protocol, and conducts a technical investigation on the emitted risk arising from the interconnection between liquid restaking and other protocols. The revenue dynamics of Renzo Protocol are analyzed by employing an OLS regression model, Granger-causality and random forest feature importance tests. Our results identify that revenue is primarily predicted by the value locked in the underlying EigenLayer ecosystem, the yield of Renzo protocol's liquid restaking token and the multi-blockchain expansion of that token. The multi-blockchain expansion of the liquid restaking token presents a double-edged sword: bridging to other networks is crucial for user adoption, but it adds the bridge risks to the existing risks of restaking. We investigate the cross-contamination risk between different DeFi services and the liquid restaking protocol. By mapping the asset flow across the decentralized finance ecosystem, it is detected that the bridge risk of the current size of Renzo's liquid-restaking assets does not impose a systemic risk on the current restaking and staking ecosystem. To address the potential consequences of the emphasized interconnection risks, we introduce two hypothetical scenarios and a stress test, assuming a large number of compromised liquid restaking tokens and a smart contract logic failure in a DeFi protocol. Considering the overall liquid-restaking protocols and the growing interconnection, this analysis requires further work to explore the growing complexities.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-23T10:58:01Z</published>
+    <arxiv:comment>Accepted as a full paper for IEEE BCCA2026</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Hasret Ozan Sevim</name>
+    </author>
+    <author>
+      <name>Christof Ferreira Torres</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.12007v1</id>
+    <title>Mapping Microscopic and Systemic Risks in TradFi and DeFi: a literature review</title>
+    <updated>2025-08-16T10:33:40Z</updated>
+    <link href="https://arxiv.org/abs/2508.12007v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.12007v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work explores the formation and propagation of systemic risks across traditional finance (TradFi) and decentralized finance (DeFi), offering a comparative framework that bridges these two increasingly interconnected ecosystems. We propose a conceptual model for systemic risk formation in TradFi, grounded in well-established mechanisms such as leverage cycles, liquidity crises, and interconnected institutional exposures. Extending this analysis to DeFi, we identify unique structural and technological characteristics - such as composability, smart contract vulnerabilities, and algorithm-driven mechanisms - that shape the emergence and transmission of risks within decentralized systems. Through a conceptual mapping, we highlight risks with similar foundations (e.g., trading vulnerabilities, liquidity shocks), while emphasizing how these risks manifest and propagate differently due to the contrasting architectures of TradFi and DeFi. Furthermore, we introduce the concept of crosstagion, a bidirectional process where instability in DeFi can spill over into TradFi, and vice versa. We illustrate how disruptions such as liquidity crises, regulatory actions, or political developments can cascade across these systems, leveraging their growing interdependence. By analyzing this mutual dynamics, we highlight the importance of understanding systemic risks not only within TradFi and DeFi individually, but also at their intersection. Our findings contribute to the evolving discourse on risk management in a hybrid financial ecosystem, offering insights for policymakers, regulators, and financial stakeholders navigating this complex landscape.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-16T10:33:40Z</published>
+    <arxiv:comment>61 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Sabrina Aufiero</name>
+    </author>
+    <author>
+      <name>Silvia Bartolucci</name>
+    </author>
+    <author>
+      <name>Fabio Caccioli</name>
+    </author>
+    <author>
+      <name>Pierpaolo Vivo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1306.3704v1</id>
+    <title>How interbank lending amplifies overlapping portfolio contagion: A case study of the Austrian banking network</title>
+    <updated>2013-06-16T20:57:25Z</updated>
+    <link href="https://arxiv.org/abs/1306.3704v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1306.3704v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In spite of the growing theoretical literature on cascades of failures in interbank lending networks, empirical results seem to suggest that networks of direct exposures are not the major channel of financial contagion. In this paper we show that networks of interbank exposures can however significantly amplify contagion due to overlapping portfolios. To illustrate this point, we consider the case of the Austrian interbank network and perform stress tests on it according to different protocols. We consider in particular contagion due to (i) counterparty loss; (ii) roll-over risk; and (iii) overlapping portfolios. We find that the average number of bankruptcies caused by counterparty loss and roll-over risk is fairly small if these contagion mechanisms are considered in isolation. Once portfolio overlaps are also accounted for, however, we observe that the network of direct interbank exposures significantly contributes to systemic risk.</summary>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-06-16T20:57:25Z</published>
+    <arxiv:comment>24 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.GN"/>
+    <author>
+      <name>Fabio Caccioli</name>
+    </author>
+    <author>
+      <name>J. Doyne Farmer</name>
+    </author>
+    <author>
+      <name>Nick Foti</name>
+    </author>
+    <author>
+      <name>Daniel Rockmore</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.18679v2</id>
+    <title>Identifying Risk Variables From Raw ESG Data Using Its Hierarchical Structure</title>
+    <updated>2026-05-03T04:19:51Z</updated>
+    <link href="https://arxiv.org/abs/2508.18679v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.18679v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Environmental, Social, and Governance (ESG) data provides non-financial insights into corporations. In this study, we aim to identify relevant ESG raw variables to assess financial risk, measured by logarithmic volatility of return. We propose a framework specifically designed for ESG datasets characterized by a hierarchical data structure and a significantly larger number of variables than observations. We show that raw variables selected by the proposed framework are significantly more relevant to financial risk than aggregated ESG scores. Furthermore, these selected risk variables provide additional insights beyond the traditional financial factors. We validate the robustness of this framework using out-of-sample data. We illustrate our framework using company data from various sectors of the US economy. We further identify the specific ESG risk variables relevant to large and small companies within each sector.</summary>
+    <category term="q-fin.RM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-26T04:52:55Z</published>
+    <arxiv:comment>25 pages, 9 Figures, 11 Tables</arxiv:comment>
+    <arxiv:primary_category term="q-fin.RM"/>
+    <author>
+      <name>Zhi Chen</name>
+    </author>
+    <author>
+      <name>Zachary Feinstein</name>
+    </author>
+    <author>
+      <name>Ionut Florescu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.18764v2</id>
+    <title>An Analytical Approach to (Meta)Relational Models Theory, and its Application to Triple Bottom Line (Profit, People, Planet) -- Towards Social Relations Portfolio Management</title>
+    <updated>2025-09-28T09:06:35Z</updated>
+    <link href="https://arxiv.org/abs/2402.18764v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.18764v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Investigating the optimal nature of social interactions among actors (e.g., people or firms), who seek to achieve certain mutually-agreed objectives, has been the subject of extensive academic research. Using the relational models theory (describing all social interactions as combinations of four basic sociality ingredients: Communal Sharing, Authority Ranking, Equality Matching, and Market Pricing), the common approach revolves around qualitative arguments for determining sociality configurations most effective in realizing specific purposes, at times supplemented by empirical data. In the current treatment, we formulate this question as a mathematical optimization problem, in order to quantitatively derive the most suitable combination of sociality forms for dyadic actors, which optimizes their mutually-agreed objective. For this purpose, we develop an analytical framework of the (meta)relational models theory, and demonstrate that combining the four sociality forms to define a specific meaningful social situation inevitably prompts an inherent tension among them, codified by a single elementary and universal metarelation. In analogy with financial portfolio management, we subsequently introduce the concept of Social Relations Portfolio (SRP) management, and propose a generalizable methodology capable of quantitatively identifying the efficient SRP, which, in turn, enables effective stakeholder and change management initiatives. As an important illustration, the methodology is applied to the Triple Bottom Line (Profit, People, Planet) paradigm to derive its efficient SRP. This serves as a guide to practitioners for precisely measuring, monitoring, reporting and steering stakeholder and change management efforts concerning Corporate Social Responsibility (CSR) and Environmental, Social and Governance (ESG) within and / or across organizations.</summary>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-29T00:12:55Z</published>
+    <arxiv:comment>Ver. 2: feedback from community experts incorporated, along with refinements in the text and updated acknowledgement. 41 pages, 8 pdf figures and tables</arxiv:comment>
+    <arxiv:primary_category term="physics.soc-ph"/>
+    <author>
+      <name>Arsham Farzinnia</name>
+    </author>
+    <author>
+      <name>Corine Boon</name>
+    </author>
+  </entry>
+</feed>

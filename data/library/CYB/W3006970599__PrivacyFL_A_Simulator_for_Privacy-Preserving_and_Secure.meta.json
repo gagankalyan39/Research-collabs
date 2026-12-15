@@ -1,0 +1,49 @@
+{
+  "title": "PrivacyFL: A Simulator for Privacy-Preserving and Secure Federated Learning",
+  "title_overridden": true,
+  "authors": [
+    "Vaikkunth Mugunthan",
+    "Anton Peraire-Bueno",
+    "Lalana Kagal"
+  ],
+  "abstract": "Federated learning is a technique that enables distributed clients to collaboratively learn a shared machine learning model without sharing their training data. This reduces data privacy risks, however, privacy concerns still exist since it is possible to leak information about the training dataset from the trained model's weights or parameters. Therefore, it is important to develop federated learning algorithms that train highly accurate models in a privacy-preserving manner. Setting up a federated learning environment, especially with security and privacy guarantees, is a time-consuming process with numerous configurations and parameters that can be manipulated. In order to help clients ensure that collaboration is feasible and to check that it improves their model accuracy, a real-world simulator for privacy-preserving and secure federated learning is required. In this paper, we introduce PrivacyFL, which is an extensible, easily configurable, and scalable simulator for federated learning environments. Its key features include latency simulation, robustness to client departure/failure, support for both centralized (with one or more servers) and decentralized (serverless) learning, and configurable privacy and security mechanisms based on differential privacy and secure multiparty computation (MPC). In this paper, we motivate our research, describe the architecture of the simulator and associated protocols, and discuss its evaluation in numerous scenarios that highlight its wide range of functionality and its advantages. Our paper addresses a significant real-world problem: checking the feasibility of participating in a federated learning environment under a variety of circumstances. It also has a strong practical impact because organizations such as hospitals, banks, and research institutes, which have large amounts of sensitive data and would like to collaborate, would greatly benefit from having a system that enables them to do so in a privacy-preserving and secure manner.",
+  "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+  "published_year": 2020,
+  "published_date": "2020-10-19",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W3006970599__PrivacyFL_A_Simulator_for_Privacy-Preserving_and_Secure.pdf",
+  "doi": "10.1145/3340531.3412771",
+  "arxiv_id": "2002.08423",
+  "openalex_id": "W3006970599",
+  "source_url": "https://arxiv.org/pdf/2002.08423.pdf",
+  "department": "CYB",
+  "topics": [
+    "Privacy-Preserving Technologies in Data",
+    "Cryptography and Data Security",
+    "Cloud Data Security Solutions",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning"
+  ],
+  "cited_by_count": 76,
+  "referenced_works": [
+    "W1562783580",
+    "W1873763122",
+    "W1966072539",
+    "W2002394060",
+    "W2088492763",
+    "W2535690855",
+    "W2767079719",
+    "W2777914285",
+    "W2784621220",
+    "W2891866930",
+    "W2898291644",
+    "W2902114605",
+    "W2913570153",
+    "W2930926105",
+    "W2944525415"
+  ],
+  "sha256": "824a45e76aeafbb1bf109c0114219ef85f1cc0c8fbc1f38ce32fe3fa21bd5e6f",
+  "page_count": 11
+}

@@ -1,0 +1,2107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ZEUUyne00pjWUZBDOvrMDXVRUPM</id>
+  <title>arXiv Query: search_query=cat:cs.RO AND (all:SLAM OR all:manipulation OR all:navigation)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:01:06Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.RO+AND+(all:SLAM+OR+(all:manipulation+OR+all:navigation))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>23142</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2410.10669v2</id>
+    <title>MLP-SLAM: Multilayer Perceptron-Based Simultaneous Localization and Mapping</title>
+    <updated>2025-11-06T06:18:06Z</updated>
+    <link href="https://arxiv.org/abs/2410.10669v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.10669v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Visual Simultaneous Localization and Mapping (V-SLAM) system has seen significant development in recent years, demonstrating high precision in environments with limited dynamic objects. However, their performance significantly deteriorates when deployed in settings with a higher presence of movable objects, such as environments with pedestrians, cars, and buses, which are common in outdoor scenes. To address this issue, we propose a Multilayer Perceptron (MLP)-based real-time stereo SLAM system that leverages complete geometry information to avoid information loss. Moreover, there is currently no publicly available dataset for directly evaluating the effectiveness of dynamic and static feature classification methods, and to bridge this gap, we have created a publicly available dataset containing over 50,000 feature points. Experimental results demonstrate that our MLP-based dynamic and static feature point discriminator has achieved superior performance compared to other methods on this dataset. Furthermore, the MLP-based real-time stereo SLAM system has shown the highest average precision and fastest speed on the outdoor KITTI tracking datasets compared to other dynamic SLAM systems.The open-source code and datasets are available at https://github.com/TaozheLi/MLP-SLAM.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-14T16:13:52Z</published>
+    <arxiv:comment>Dynamic SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Taozhe Li</name>
+    </author>
+    <author>
+      <name>Wei Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.14191v4</id>
+    <title>MCGS-SLAM: A Multi-Camera SLAM Framework Using Gaussian Splatting for High-Fidelity Mapping</title>
+    <updated>2026-09-07T00:29:40Z</updated>
+    <link href="https://arxiv.org/abs/2509.14191v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.14191v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent progress in dense SLAM has primarily targeted monocular setups, often at the expense of robustness and geometric coverage. We present MCGS-SLAM, the first purely RGB-based multi-camera SLAM system built on 3D Gaussian Splatting (3DGS). Unlike prior methods relying on sparse maps or inertial data, MCGS-SLAM fuses dense RGB inputs from multiple viewpoints into a unified, continuously optimized Gaussian map. A multi-camera bundle adjustment (MCBA) jointly refines poses and depths via dense photometric and geometric residuals, while a scale consistency module enforces metric alignment across views using low-rank priors. The system supports RGB input and maintains real-time performance at large scale. Experiments on synthetic and real-world datasets show that MCGS-SLAM consistently yields accurate trajectories and photorealistic reconstructions, usually outperforming monocular baselines. Notably, the wide field of view from multi-camera input enables reconstruction of side-view regions that monocular setups miss, critical for safe autonomous operation. These results highlight the promise of multi-camera Gaussian Splatting SLAM for high-fidelity mapping in robotics and autonomous driving.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-17T17:27:53Z</published>
+    <arxiv:comment>Accepted to IEEE International Conference on Robotics and Automation (ICRA) 2026. Code: https://github.com/mcgs-slam/mcgs-slam</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Zhihao Cao</name>
+    </author>
+    <author>
+      <name>Hanyu Wu</name>
+    </author>
+    <author>
+      <name>Li Wa Tang</name>
+    </author>
+    <author>
+      <name>Zizhou Luo</name>
+    </author>
+    <author>
+      <name>Wei Zhang</name>
+    </author>
+    <author>
+      <name>Marc Pollefeys</name>
+    </author>
+    <author>
+      <name>Zihan Zhu</name>
+    </author>
+    <author>
+      <name>Martin R. Oswald</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.08279v2</id>
+    <title>MBA-SLAM: Motion Blur Aware Gaussian Splatting SLAM</title>
+    <updated>2025-08-08T10:42:49Z</updated>
+    <link href="https://arxiv.org/abs/2411.08279v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.08279v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Emerging 3D scene representations, such as Neural Radiance Fields (NeRF) and 3D Gaussian Splatting (3DGS), have demonstrated their effectiveness in Simultaneous Localization and Mapping (SLAM) for photo-realistic rendering, particularly when using high-quality video sequences as input. However, existing methods struggle with motion-blurred frames, which are common in real-world scenarios like low-light or long-exposure conditions. This often results in a significant reduction in both camera localization accuracy and map reconstruction quality. To address this challenge, we propose a dense visual deblur SLAM pipeline (i.e. MBA-SLAM) to handle severe motion-blurred inputs and enhance image deblurring. Our approach integrates an efficient motion blur-aware tracker with either neural radiance fields or Gaussian Splatting based mapper. By accurately modeling the physical image formation process of motion-blurred images, our method simultaneously learns 3D scene representation and estimates the cameras' local trajectory during exposure time, enabling proactive compensation for motion blur caused by camera movement. In our experiments, we demonstrate that MBA-SLAM surpasses previous state-of-the-art methods in both camera localization and map reconstruction, showcasing superior performance across a range of datasets, including synthetic and real datasets featuring sharp images as well as those affected by motion blur, highlighting the versatility and robustness of our approach. Code is available at https://github.com/WU-CVGL/MBA-SLAM.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-13T01:38:06Z</published>
+    <arxiv:comment>Accepted to TPAMI; Deblur Gaussian Splatting SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Peng Wang</name>
+    </author>
+    <author>
+      <name>Lingzhe Zhao</name>
+    </author>
+    <author>
+      <name>Yin Zhang</name>
+    </author>
+    <author>
+      <name>Shiyu Zhao</name>
+    </author>
+    <author>
+      <name>Peidong Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.16205v1</id>
+    <title>VAR-SLAM: Visual Adaptive and Robust SLAM for Dynamic Environments</title>
+    <updated>2025-10-17T20:36:49Z</updated>
+    <link href="https://arxiv.org/abs/2510.16205v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.16205v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Visual SLAM in dynamic environments remains challenging, as several existing methods rely on semantic filtering that only handles known object classes, or use fixed robust kernels that cannot adapt to unknown moving objects, leading to degraded accuracy when they appear in the scene. We present VAR-SLAM (Visual Adaptive and Robust SLAM), an ORB-SLAM3-based system that combines a lightweight semantic keypoint filter to deal with known moving objects, with Barron's adaptive robust loss to handle unknown ones. The shape parameter of the robust kernel is estimated online from residuals, allowing the system to automatically adjust between Gaussian and heavy-tailed behavior. We evaluate VAR-SLAM on the TUM RGB-D, Bonn RGB-D Dynamic, and OpenLORIS datasets, which include both known and unknown moving objects. Results show improved trajectory accuracy and robustness over state-of-the-art baselines, achieving up to 25% lower ATE RMSE than NGD-SLAM on challenging sequences, while maintaining performance at 27 FPS on average.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-17T20:36:49Z</published>
+    <arxiv:comment>Code available at https://github.com/iit-DLSLab/VAR-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>João Carlos Virgolino Soares</name>
+    </author>
+    <author>
+      <name>Gabriel Fischer Abati</name>
+    </author>
+    <author>
+      <name>Claudio Semini</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.16909v2</id>
+    <title>SLAM-Former: Putting SLAM into One Transformer</title>
+    <updated>2026-07-27T07:54:30Z</updated>
+    <link href="https://arxiv.org/abs/2509.16909v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.16909v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present SLAM-Former, a neural approach that integrates full SLAM capabilities into a single transformer. Similar to traditional SLAM systems, SLAM-Former comprises both a frontend and a back-end that operate in tandem. The frontend processes sequential monocular images in real-time for incremental mapping and tracking, while the backend performs global refinement to ensure a geometrically consistent result. This alternating execution allows the frontend and back-end to mutually promote one another, enhancing overall system performance. Comprehensive experimental results demonstrate that SLAM- Former achieves superior or highly competitive performance compared to state-of-the-art dense SLAM methods.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-21T04:04:47Z</published>
+    <arxiv:comment>Published on ECCV 2026, Project Page:https://tsinghua-mars-lab.github.io/SLAM-Former</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yijun Yuan</name>
+    </author>
+    <author>
+      <name>Zhuoguang Chen</name>
+    </author>
+    <author>
+      <name>Kenan Li</name>
+    </author>
+    <author>
+      <name>Weibang Wang</name>
+    </author>
+    <author>
+      <name>Minghui Qin</name>
+    </author>
+    <author>
+      <name>Zhijian Fang</name>
+    </author>
+    <author>
+      <name>Weicheng Zheng</name>
+    </author>
+    <author>
+      <name>Hang Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.19518v1</id>
+    <title>AMB3R-SLAM: Kilometer-scale SLAM with Hierarchical Backend</title>
+    <updated>2026-09-17T00:11:16Z</updated>
+    <link href="https://arxiv.org/abs/2609.19518v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.19518v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present AMB3R-SLAM, a real-time monocular SLAM system capable of reconstructing kilometer-scale trajectories over 10k frames on a single consumer-grade GPU. Our model couples a lightweight front-end for low-latency online tracking with a hierarchical backend that progressively enforces local, mid-level, and global consistency. By avoiding bundle adjustment that relies on the static world assumption, our system naturally handles complex dynamic scenes out of the box. Furthermore, we demonstrate that our method can be extended to leverage stereo, RGB-D, and LiDAR as additional inputs. AMB3R-SLAM achieves strong camera tracking performance across 9 datasets, reducing the absolute trajectory error (ATE) of previous state-of-the-art methods on VBR and Oxford Spires by over 70%. With additional LiDAR input, our model further reduces ATE to sub-meter level on KITTI and VBR datasets.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-17T00:11:16Z</published>
+    <arxiv:comment>Project page: https://hengyiwang.github.io/projects/amber-slam</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Hengyi Wang</name>
+    </author>
+    <author>
+      <name>Lourdes Agapito</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.38054v1</id>
+    <title>Pow3R-SLAM: Real-Time RGB-D SLAM with 3D Reconstruction Priors</title>
+    <updated>2026-09-29T17:22:24Z</updated>
+    <link href="https://arxiv.org/abs/2609.38054v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.38054v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present Pow3R-SLAM, a real-time RGB-D simultaneous localization and mapping (SLAM) system that uses Pow3R for tracking and mapping. Inspired by MASt3R-SLAM, a recent work on monocular SLAM using two-view 3D reconstruction priors, we extend the work to incorporate depth as a prior on the network's prediction, rather than as geometry to fuse. Where traditional RGB-D SLAM systems struggle with sparsity in the depth images, Pow3R utilizes the available depth to give a better-conditioned pointmap, while inferring the depths in empty regions from the two-view photometric, depth, and intrinsic data. Evaluated against MASt3R-SLAM following its protocol on 24 sequences from TUM, 7-Scenes, and Replica, Pow3R-SLAM runs 1.6x faster in wall time, has 15% lower mean trajectory error, a 3.1x lower unscaled error, and produces denser maps, with a 30% lower Chamfer distance. We also introduce a hybrid variant that runs 2.1x faster than MASt3R-SLAM at 25.3 frames per second (FPS), while maintaining improved tracking and mapping accuracy. Against ORB-SLAM3 in RGB-D mode, Pow3R-SLAM is more accurate on TUM, 7-Scenes, and ETH3D-SLAM, and completes every TUM sequence. While Pow3R-SLAM can struggle on a small set of self-similar scenes, its overall performance shows that adding depth as a prior for two-view 3D reconstruction SLAM can be beneficial. A project webpage is available at: https://ChrisKolios.github.io/Pow3R-SLAM , and code will be made open-source upon acceptance.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-29T17:22:24Z</published>
+    <arxiv:comment>9 pages, 4 figures, 4 tables. Project page: https://chriskolios.github.io/Pow3R-SLAM/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Christopher Kolios</name>
+    </author>
+    <author>
+      <name>Ishaan Mehta</name>
+    </author>
+    <author>
+      <name>Sasa Janjic</name>
+    </author>
+    <author>
+      <name>Yeganeh Bahoo</name>
+    </author>
+    <author>
+      <name>Sajad Saeedi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.11893v3</id>
+    <title>DynoSAM: Open-Source Smoothing and Mapping Framework for Dynamic SLAM</title>
+    <updated>2025-11-20T21:28:00Z</updated>
+    <link href="https://arxiv.org/abs/2501.11893v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.11893v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traditional Visual Simultaneous Localization and Mapping (vSLAM) systems focus solely on static scene structures, overlooking dynamic elements in the environment. Although effective for accurate visual odometry in complex scenarios, these methods discard crucial information about moving objects. By incorporating this information into a Dynamic SLAM framework, the motion of dynamic entities can be estimated, enhancing navigation whilst ensuring accurate localization. However, the fundamental formulation of Dynamic SLAM remains an open challenge, with no consensus on the optimal approach for accurate motion estimation within a SLAM pipeline. Therefore, we developed DynoSAM, an open-source framework for Dynamic SLAM that enables the efficient implementation, testing, and comparison of various Dynamic SLAM optimization formulations. DynoSAM integrates static and dynamic measurements into a unified optimization problem solved using factor graphs, simultaneously estimating camera poses, static scene, object motion or poses, and object structures. We evaluate DynoSAM across diverse simulated and real-world datasets, achieving state-of-the-art motion estimation in indoor and outdoor environments, with substantial improvements over existing systems. Additionally, we demonstrate DynoSAM utility in downstream applications, including 3D reconstruction of dynamic scenes and trajectory prediction, thereby showcasing potential for advancing dynamic object-aware SLAM systems. DynoSAM is open-sourced at https://github.com/ACFR-RPG/DynOSAM.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-21T05:03:06Z</published>
+    <arxiv:comment>20 pages, 10 figures. Submitted to T-RO Visual SLAM SI 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jesse Morris</name>
+    </author>
+    <author>
+      <name>Yiduo Wang</name>
+    </author>
+    <author>
+      <name>Mikolaj Kliniewski</name>
+    </author>
+    <author>
+      <name>Viorela Ila</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.32335v2</id>
+    <title>GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM</title>
+    <updated>2026-11-25T13:50:27Z</updated>
+    <link href="https://arxiv.org/abs/2611.32335v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.32335v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Panoramic cameras capture nearly the entire spherical field of view in a single frame. However, the mismatch between this panoramic coverage and the field of view of LiDAR poses a substantial challenge for panoramic Gaussian splatting SLAM that relies on LiDAR depth priors. We introduce GOLD-SLAM, a Gaussian-splatting Omnidirectional LiDAR-Depth SLAM system that combines high-quality rendering with accurate geometric reconstruction. It performs tracking and mapping in the spherical domain and uses tracked visual features in regions without LiDAR coverage to improve pose estimation. To address insufficient coverage of newly observed surfaces and floating artifacts during incremental mapping, we introduce Depth-Aware Map Extension and Pruning (DAEP). To enable broader evaluation, we collect a new dataset, WHOLE, using a UAV platform across Weak-geometry, High-dynamic, Omnidirectional, Low-light, and Easy scenarios. Extensive experiments on public benchmarks and WHOLE demonstrate competitive rendering quality and improved geometric accuracy relative to perspective systems. Compared with existing panoramic baselines, GOLD-SLAM improves mean PSNR by 5.56-9.10 dB and reduces mean Depth-L1 by 71.9-83.9%. To assess deployment feasibility on resource-constrained platforms such as UAVs, we evaluate an embedded configuration of GOLD-SLAM on a Jetson Orin NX (16 GB), demonstrating online operation at the cost of reconstruction quality.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T10:20:41Z</published>
+    <arxiv:comment>The project repository is available at https://github.com/InSAI-Lab/GOLD-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Weicong Zhang</name>
+    </author>
+    <author>
+      <name>Yuan Huang</name>
+    </author>
+    <author>
+      <name>Yu Zheng</name>
+    </author>
+    <author>
+      <name>Lin Chenxiao</name>
+    </author>
+    <author>
+      <name>Yingying Li</name>
+    </author>
+    <author>
+      <name>Lilong Fan</name>
+    </author>
+    <author>
+      <name>Liangdong Zhuang</name>
+    </author>
+    <author>
+      <name>Yufan Chen</name>
+    </author>
+    <author>
+      <name>Ruiping Liu</name>
+    </author>
+    <author>
+      <name>Junwei Zheng</name>
+    </author>
+    <author>
+      <name>Jiaming Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.12518v4</id>
+    <title>Hier-SLAM: Scaling-up Semantics in SLAM with a Hierarchically Categorical Gaussian Splatting</title>
+    <updated>2025-03-10T05:47:01Z</updated>
+    <link href="https://arxiv.org/abs/2409.12518v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.12518v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose Hier-SLAM, a semantic 3D Gaussian Splatting SLAM method featuring a novel hierarchical categorical representation, which enables accurate global 3D semantic mapping, scaling-up capability, and explicit semantic label prediction in the 3D world. The parameter usage in semantic SLAM systems increases significantly with the growing complexity of the environment, making it particularly challenging and costly for scene understanding. To address this problem, we introduce a novel hierarchical representation that encodes semantic information in a compact form into 3D Gaussian Splatting, leveraging the capabilities of large language models (LLMs). We further introduce a novel semantic loss designed to optimize hierarchical semantic information through both inter-level and cross-level optimization. Furthermore, we enhance the whole SLAM system, resulting in improved tracking and mapping performance. Our \MethodName{} outperforms existing dense SLAM methods in both mapping and tracking accuracy, while achieving a 2x operation speed-up. Additionally, it achieves on-par semantic rendering performance compared to existing methods while significantly reducing storage and training time requirements. Rendering FPS impressively reaches 2,000 with semantic information and 3,000 without it. Most notably, it showcases the capability of handling the complex real-world scene with more than 500 semantic classes, highlighting its valuable scaling-up capability. The open-source code is available at https://github.com/LeeBY68/Hier-SLAM</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-19T07:18:41Z</published>
+    <arxiv:comment>Accepted for publication at ICRA 2025. Code is available at https://github.com/LeeBY68/Hier-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Boying Li</name>
+    </author>
+    <author>
+      <name>Zhixi Cai</name>
+    </author>
+    <author>
+      <name>Yuan-Fang Li</name>
+    </author>
+    <author>
+      <name>Ian Reid</name>
+    </author>
+    <author>
+      <name>Hamid Rezatofighi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.08930v2</id>
+    <title>Dense RGB SLAM with Neural Implicit Maps</title>
+    <updated>2023-02-19T07:19:20Z</updated>
+    <link href="https://arxiv.org/abs/2301.08930v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.08930v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>There is an emerging trend of using neural implicit functions for map representation in Simultaneous Localization and Mapping (SLAM). Some pioneer works have achieved encouraging results on RGB-D SLAM. In this paper, we present a dense RGB SLAM method with neural implicit map representation. To reach this challenging goal without depth input, we introduce a hierarchical feature volume to facilitate the implicit map decoder. This design effectively fuses shape cues across different scales to facilitate map reconstruction. Our method simultaneously solves the camera motion and the neural implicit map by matching the rendered and input video frames. To facilitate optimization, we further propose a photometric warping loss in the spirit of multi-view stereo to better constrain the camera pose and scene geometry. We evaluate our method on commonly used benchmarks and compare it with modern RGB and RGB-D SLAM systems. Our method achieves favorable results than previous methods and even surpasses some recent RGB-D SLAM methods.The code is at poptree.github.io/DIM-SLAM/.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-21T09:54:07Z</published>
+    <arxiv:comment>Accepted by ICLR 2023; Camera-Ready Version; The code is at poptree.github.io/DIM-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Heng Li</name>
+    </author>
+    <author>
+      <name>Xiaodong Gu</name>
+    </author>
+    <author>
+      <name>Weihao Yuan</name>
+    </author>
+    <author>
+      <name>Luwei Yang</name>
+    </author>
+    <author>
+      <name>Zilong Dong</name>
+    </author>
+    <author>
+      <name>Ping Tan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.06365v1</id>
+    <title>Evolution of SLAM: Toward the Robust-Perception of Autonomy</title>
+    <updated>2023-02-13T13:51:50Z</updated>
+    <link href="https://arxiv.org/abs/2302.06365v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.06365v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Simultaneous localisation and mapping (SLAM) is the problem of autonomous robots to construct or update a map of an undetermined unstructured environment while simultaneously estimate the pose in it. The current trend towards self-driving vehicles has influenced the development of robust SLAM techniques over the last 30 years. This problem is addressed by using a standard sensor or a sensor array (Ultrasonic sensor, LIDAR, Camera, Kinect RGB-D) with sensor fusion techniques to achieve the perception step. Sensing method is determined by considering the specifications of the environment to extract the features. Then the usage of classical Filter-based approaches, the global optimisation approach which is a popular method for visual-based SLAM and convolutional neural network-based methods such as deep learning-based SLAM are discussed whereas considering how to overcome the localisation and mapping issues. The robustness and scalability in long-term autonomy, performance and other new directions in the algorithms compared with each other to sort out. This paper is looking at the published previous work with a judgemental perspective from sensors to algorithm development while discussing open challenges and new research frontiers.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-13T13:51:50Z</published>
+    <arxiv:comment>This survey on SLAM algorithms is not published and shared here for the community</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>B. Udugama</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.16144v2</id>
+    <title>LEGO-SLAM: Language-Embedded Gaussian Optimization SLAM</title>
+    <updated>2026-07-14T02:20:10Z</updated>
+    <link href="https://arxiv.org/abs/2511.16144v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.16144v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in 3D Gaussian Splatting (3DGS) have enabled Simultaneous Localization and Mapping (SLAM) systems to build photorealistic maps. However, these maps lack the open-vocabulary semantic understanding required for robotic interaction. Integrating language features into SLAM remains a significant challenge, as storing high-dimensional features incurs excessive memory and rendering overhead, while existing methods with static models lack adaptability for novel environments. We propose LEGO-SLAM (Language-Embedded Gaussian Optimization SLAM), a framework that achieves real-time, open-vocabulary mapping within a 3DGS-based SLAM system. At the core of our method is a scene-adaptive autoencoder that distills high-dimensional language embeddings into a compact 16-dimensional feature space, reducing the memory per Gaussian and accelerating rendering. Unlike static approaches, our encoder adapts online to unseen scenes. These compact features also enable a language-guided pruning strategy that identifies semantic redundancy, reducing the map's Gaussian count by up to 58% while maintaining rendering quality. Furthermore, we introduce a language-based loop detection approach that reuses the language features already extracted for mapping, eliminating the need for a separate detection model. Experiments demonstrate that LEGO-SLAM achieves competitive mapping quality and tracking accuracy, all while providing open-vocabulary capabilities at 15 FPS. Our project page is available at https://lab-of-ai-and-robotics.github.io/LEGO-SLAM/</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-20T08:31:34Z</published>
+    <arxiv:comment>Project page :https://lab-of-ai-and-robotics.github.io/LEGO-SLAM/ Submitted to IEEE RA-L</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Sibaek Lee</name>
+    </author>
+    <author>
+      <name>Seongbo Ha</name>
+    </author>
+    <author>
+      <name>Kyeongsu Kang</name>
+    </author>
+    <author>
+      <name>Joonyeol Choi</name>
+    </author>
+    <author>
+      <name>Seungjun Tak</name>
+    </author>
+    <author>
+      <name>Hyeonwoo Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.16095v1</id>
+    <title>CG-SLAM: Efficient Dense RGB-D SLAM in a Consistent Uncertainty-aware 3D Gaussian Field</title>
+    <updated>2024-03-24T11:19:59Z</updated>
+    <link href="https://arxiv.org/abs/2403.16095v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.16095v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently neural radiance fields (NeRF) have been widely exploited as 3D representations for dense simultaneous localization and mapping (SLAM). Despite their notable successes in surface modeling and novel view synthesis, existing NeRF-based methods are hindered by their computationally intensive and time-consuming volume rendering pipeline. This paper presents an efficient dense RGB-D SLAM system, i.e., CG-SLAM, based on a novel uncertainty-aware 3D Gaussian field with high consistency and geometric stability. Through an in-depth analysis of Gaussian Splatting, we propose several techniques to construct a consistent and stable 3D Gaussian field suitable for tracking and mapping. Additionally, a novel depth uncertainty model is proposed to ensure the selection of valuable Gaussian primitives during optimization, thereby improving tracking efficiency and accuracy. Experiments on various datasets demonstrate that CG-SLAM achieves superior tracking and mapping performance with a notable tracking speed of up to 15 Hz. We will make our source code publicly available. Project page: https://zju3dv.github.io/cg-slam.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-24T11:19:59Z</published>
+    <arxiv:comment>Project Page: https://zju3dv.github.io/cg-slam</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jiarui Hu</name>
+    </author>
+    <author>
+      <name>Xianhao Chen</name>
+    </author>
+    <author>
+      <name>Boyin Feng</name>
+    </author>
+    <author>
+      <name>Guanglin Li</name>
+    </author>
+    <author>
+      <name>Liangjing Yang</name>
+    </author>
+    <author>
+      <name>Hujun Bao</name>
+    </author>
+    <author>
+      <name>Guofeng Zhang</name>
+    </author>
+    <author>
+      <name>Zhaopeng Cui</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.05155v1</id>
+    <title>Learning to Explore using Active Neural SLAM</title>
+    <updated>2020-04-10T17:57:29Z</updated>
+    <link href="https://arxiv.org/abs/2004.05155v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.05155v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work presents a modular and hierarchical approach to learn policies for exploring 3D environments, called `Active Neural SLAM'. Our approach leverages the strengths of both classical and learning-based methods, by using analytical path planners with learned SLAM module, and global and local policies. The use of learning provides flexibility with respect to input modalities (in the SLAM module), leverages structural regularities of the world (in global policies), and provides robustness to errors in state estimation (in local policies). Such use of learning within each module retains its benefits, while at the same time, hierarchical decomposition and modular training allow us to sidestep the high sample complexities associated with training end-to-end policies. Our experiments in visually and physically realistic simulated 3D environments demonstrate the effectiveness of our approach over past learning and geometry-based approaches. The proposed model can also be easily transferred to the PointGoal task and was the winning entry of the CVPR 2019 Habitat PointGoal Navigation Challenge.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-10T17:57:29Z</published>
+    <arxiv:comment>Published in ICLR-2020. See the project webpage at https://devendrachaplot.github.io/projects/Neural-SLAM for supplementary videos. The code is available at https://github.com/devendrachaplot/Neural-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Devendra Singh Chaplot</name>
+    </author>
+    <author>
+      <name>Dhiraj Gandhi</name>
+    </author>
+    <author>
+      <name>Saurabh Gupta</name>
+    </author>
+    <author>
+      <name>Abhinav Gupta</name>
+    </author>
+    <author>
+      <name>Ruslan Salakhutdinov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.09221v1</id>
+    <title>HANDO: Hierarchical Autonomous Navigation and Dexterous Omni-loco-manipulation</title>
+    <updated>2025-10-10T10:04:30Z</updated>
+    <link href="https://arxiv.org/abs/2510.09221v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.09221v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Seamless loco-manipulation in unstructured environments requires robots to leverage autonomous exploration alongside whole-body control for physical interaction. In this work, we introduce HANDO (Hierarchical Autonomous Navigation and Dexterous Omni-loco-manipulation), a two-layer framework designed for legged robots equipped with manipulators to perform human-centered mobile manipulation tasks. The first layer utilizes a goal-conditioned autonomous exploration policy to guide the robot to semantically specified targets, such as a black office chair in a dynamic environment. The second layer employs a unified whole-body loco-manipulation policy to coordinate the arm and legs for precise interaction tasks-for example, handing a drink to a person seated on the chair. We have conducted an initial deployment of the navigation module, and will continue to pursue finer-grained deployment of whole-body loco-manipulation.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-10T10:04:30Z</published>
+    <arxiv:comment>4 pages, 2 figures, this paper has been accepted for the workshop Perception and Planning for Mobile Manipulation in Changing Environments (PM2CE) at IROS 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jingyuan Sun</name>
+    </author>
+    <author>
+      <name>Chaoran Wang</name>
+    </author>
+    <author>
+      <name>Mingyu Zhang</name>
+    </author>
+    <author>
+      <name>Cui Miao</name>
+    </author>
+    <author>
+      <name>Hongyu Ji</name>
+    </author>
+    <author>
+      <name>Zihan Qu</name>
+    </author>
+    <author>
+      <name>Han Sun</name>
+    </author>
+    <author>
+      <name>Bing Wang</name>
+    </author>
+    <author>
+      <name>Qingyi Si</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.08379v2</id>
+    <title>DS-SLAM: A Semantic Visual SLAM towards Dynamic Environments</title>
+    <updated>2018-12-05T14:16:51Z</updated>
+    <link href="https://arxiv.org/abs/1809.08379v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.08379v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Simultaneous Localization and Mapping (SLAM) is considered to be a fundamental capability for intelligent mobile robots. Over the past decades, many impressed SLAM systems have been developed and achieved good performance under certain circumstances. However, some problems are still not well solved, for example, how to tackle the moving objects in the dynamic environments, how to make the robots truly understand the surroundings and accomplish advanced tasks. In this paper, a robust semantic visual SLAM towards dynamic environments named DS-SLAM is proposed. Five threads run in parallel in DS-SLAM: tracking, semantic segmentation, local mapping, loop closing, and dense semantic map creation. DS-SLAM combines semantic segmentation network with moving consistency check method to reduce the impact of dynamic objects, and thus the localization accuracy is highly improved in dynamic environments. Meanwhile, a dense semantic octo-tree map is produced, which could be employed for high-level tasks. We conduct experiments both on TUM RGB-D dataset and in the real-world environment. The results demonstrate the absolute trajectory accuracy in DS-SLAM can be improved by one order of magnitude compared with ORB-SLAM2. It is one of the state-of-the-art SLAM systems in high-dynamic environments. Now the code is available at our github: https://github.com/ivipsourcecode/DS-SLAM</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-09-22T04:23:26Z</published>
+    <arxiv:comment>7 pages, accepted at the 2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2018). Now the code is available at our github: https://github.com/ivipsourcecode/DS-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Chao Yu</name>
+    </author>
+    <author>
+      <name>Zuxin Liu</name>
+    </author>
+    <author>
+      <name>Xinjun Liu</name>
+    </author>
+    <author>
+      <name>Fugui Xie</name>
+    </author>
+    <author>
+      <name>Yi Yang</name>
+    </author>
+    <author>
+      <name>Qi Wei</name>
+    </author>
+    <author>
+      <name>Qiao Fei</name>
+    </author>
+    <arxiv:doi>10.1109/IROS.2018.8593691</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/IROS.2018.8593691" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.02436v1</id>
+    <title>GO-SLAM: Global Optimization for Consistent 3D Instant Reconstruction</title>
+    <updated>2023-09-05T17:59:58Z</updated>
+    <link href="https://arxiv.org/abs/2309.02436v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.02436v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Neural implicit representations have recently demonstrated compelling results on dense Simultaneous Localization And Mapping (SLAM) but suffer from the accumulation of errors in camera tracking and distortion in the reconstruction. Purposely, we present GO-SLAM, a deep-learning-based dense visual SLAM framework globally optimizing poses and 3D reconstruction in real-time. Robust pose estimation is at its core, supported by efficient loop closing and online full bundle adjustment, which optimize per frame by utilizing the learned global geometry of the complete history of input frames. Simultaneously, we update the implicit and continuous surface representation on-the-fly to ensure global consistency of 3D reconstruction. Results on various synthetic and real-world datasets demonstrate that GO-SLAM outperforms state-of-the-art approaches at tracking robustness and reconstruction accuracy. Furthermore, GO-SLAM is versatile and can run with monocular, stereo, and RGB-D input.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-05T17:59:58Z</published>
+    <arxiv:comment>ICCV 2023. Code: https://github.com/youmi-zym/GO-SLAM - Project Page: https://youmi-zym.github.io/projects/GO-SLAM/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Youmin Zhang</name>
+    </author>
+    <author>
+      <name>Fabio Tosi</name>
+    </author>
+    <author>
+      <name>Stefano Mattoccia</name>
+    </author>
+    <author>
+      <name>Matteo Poggi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.20568v1</id>
+    <title>sqrtVINS-Based 360 Visual-Inertial SLAM Systems: Hilti-Trimble SLAM Challenge 2026 Entry</title>
+    <updated>2026-11-16T05:50:01Z</updated>
+    <link href="https://arxiv.org/abs/2611.20568v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.20568v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This report describes our submission to the 2026 Hilti-Trimble SLAM Challenge. The system is a 360-camera visual-inertial pipeline that uses only the provided dual-fisheye image streams and IMU measurements. First, raw images are preprocessed with low-light enhancement and static/dynamic masking, and then fed into a $\sqrt{\text{VINS}}$ frontend as the local odometry, with deep learning-based SuperPoint features, ELSED line segments, and LightGlue matching. The resulting trajectory is refined using a GTSAM-based backend that performs tightly-coupled factor graph optimization with SALAD global descriptor and visual bundle adjustment (BA). The backend performs local-to-global structureless BA, tightly regularized intrinsic and extrinsic refinement, and global scale adjustment supported by the known inter-camera baseline and cross-view constraints. The design targets long indoor sequences with dark regions, repetitive corridors, dynamic objects, and limited geometric parallax, while keeping the pipeline reproducible in the provided ROS2 workspace. Fig. 1 demonstrates that our proposed method aligns well with the floorplan across several indoor sequences.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-16T05:50:01Z</published>
+    <arxiv:comment>2026 Hilti x Trimble SLAM Challenge at ICRA 2026 (2nd Place in the SLAM Category)</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jungwoo Lee</name>
+    </author>
+    <author>
+      <name>Hogyun Kim</name>
+    </author>
+    <author>
+      <name>Jiwon Choi</name>
+    </author>
+    <author>
+      <name>Jinyong Jeong</name>
+    </author>
+    <author>
+      <name>Younggun Cho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.15679v1</id>
+    <title>BDIS-SLAM: A lightweight CPU-based dense stereo SLAM for surgery</title>
+    <updated>2023-12-25T10:07:37Z</updated>
+    <link href="https://arxiv.org/abs/2312.15679v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.15679v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Purpose: Common dense stereo Simultaneous Localization and Mapping (SLAM) approaches in Minimally Invasive Surgery (MIS) require high-end parallel computational resources for real-time implementation. Yet, it is not always feasible since the computational resources should be allocated to other tasks like segmentation, detection, and tracking. To solve the problem of limited parallel computational power, this research aims at a lightweight dense stereo SLAM system that works on a single-core CPU and achieves real-time performance (more than 30 Hz in typical scenarios). Methods: A new dense stereo mapping module is integrated with the ORB-SLAM2 system and named BDIS-SLAM. Our new dense stereo mapping module includes stereo matching and 3D dense depth mosaic methods. Stereo matching is achieved with the recently proposed CPU-level real-time matching algorithm Bayesian Dense Inverse Searching (BDIS). A BDIS-based shape recovery and a depth mosaic strategy are integrated as a new thread and coupled with the backbone ORB-SLAM2 system for real-time stereo shape recovery. Results: Experiments on in-vivo data sets show that BDIS-SLAM runs at over 30 Hz speed on modern single-core CPU in typical endoscopy/colonoscopy scenarios. BDIS-SLAM only consumes around an additional 12% time compared with the backbone ORB-SLAM2. Although our lightweight BDIS-SLAM simplifies the process by ignoring deformation and fusion procedures, it can provide a usable dense mapping for modern MIS on computationally constrained devices. Conclusion: The proposed BDIS-SLAM is a lightweight stereo dense SLAM system for MIS. It achieves 30 Hz on a modern single-core CPU in typical endoscopy/colonoscopy scenarios (image size around 640*480). BDIS-SLAM provides a low-cost solution for dense mapping in MIS and has the potential to be applied in surgical robots and AR systems.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-25T10:07:37Z</published>
+    <arxiv:comment>This paper has been accepted by International Journal of Computer Assisted Radiology and Surgery. Code is available at https://github.com/JingweiSong/BDIS-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jingwei Song</name>
+    </author>
+    <author>
+      <name>Ray Zhang</name>
+    </author>
+    <author>
+      <name>Qiuchen Zhu</name>
+    </author>
+    <author>
+      <name>Jianyu Lin</name>
+    </author>
+    <author>
+      <name>Maani Ghaffari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.07808v1</id>
+    <title>Characterizing SLAM Benchmarks and Methods for the Robust Perception Age</title>
+    <updated>2019-05-19T20:51:18Z</updated>
+    <link href="https://arxiv.org/abs/1905.07808v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.07808v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The diversity of SLAM benchmarks affords extensive testing of SLAM algorithms to understand their performance, individually or in relative terms. The ad-hoc creation of these benchmarks does not necessarily illuminate the particular weak points of a SLAM algorithm when performance is evaluated. In this paper, we propose to use a decision tree to identify challenging benchmark properties for state-of-the-art SLAM algorithms and important components within the SLAM pipeline regarding their ability to handle these challenges. Establishing what factors of a particular sequence lead to track failure or degradation relative to these characteristics is important if we are to arrive at a strong understanding for the core computational needs of a robust SLAM algorithm. Likewise, we argue that it is important to profile the computational performance of the individual SLAM components for use when benchmarking. In particular, we advocate the use of time-dilation during ROS bag playback, or what we refer to as slo-mo playback. Using slo-mo to benchmark SLAM instantiations can provide clues to how SLAM implementations should be improved at the computational component level. Three prevalent VO/SLAM algorithms and two low-latency algorithms of our own are tested on selected typical sequences, which are generated from benchmark characterization, to further demonstrate the benefits achieved from computationally efficient components.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-19T20:51:18Z</published>
+    <arxiv:comment>7 pages, 5 figures, accepted at ICRA 2019 Workshop on Dataset Generation and Benchmarking of SLAM Algorithms for Robotics and VR/AR</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Wenkai Ye</name>
+    </author>
+    <author>
+      <name>Yipu Zhao</name>
+    </author>
+    <author>
+      <name>Patricio A. Vela</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.10672v3</id>
+    <title>gradSLAM: Automagically differentiable SLAM</title>
+    <updated>2020-11-19T18:53:59Z</updated>
+    <link href="https://arxiv.org/abs/1910.10672v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.10672v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Blending representation learning approaches with simultaneous localization and mapping (SLAM) systems is an open question, because of their highly modular and complex nature. Functionally, SLAM is an operation that transforms raw sensor inputs into a distribution over the state(s) of the robot and the environment. If this transformation (SLAM) were expressible as a differentiable function, we could leverage task-based error signals to learn representations that optimize task performance. However, several components of a typical dense SLAM system are non-differentiable. In this work, we propose gradSLAM, a methodology for posing SLAM systems as differentiable computational graphs, which unifies gradient-based learning and SLAM. We propose differentiable trust-region optimizers, surface measurement and fusion schemes, and raycasting, without sacrificing accuracy. This amalgamation of dense SLAM with computational graphs enables us to backprop all the way from 3D maps to 2D pixels, opening up new possibilities in gradient-based learning for SLAM.
+  TL;DR: We leverage the power of automatic differentiation frameworks to make dense SLAM differentiable.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-23T17:13:41Z</published>
+    <arxiv:comment>Video: https://youtu.be/2ygtSJTmo08 . Project page and code: https://gradslam.github.io This tech report is an extended version of the ICRA 2020 paper "gradSLAM: Dense SLAM meets automatic differentiation". The first two authors contributed equally</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Krishna Murthy Jatavallabhula</name>
+    </author>
+    <author>
+      <name>Soroush Saryazdi</name>
+    </author>
+    <author>
+      <name>Ganesh Iyer</name>
+    </author>
+    <author>
+      <name>Liam Paull</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.00923v1</id>
+    <title>MM3DGS SLAM: Multi-modal 3D Gaussian Splatting for SLAM Using Vision, Depth, and Inertial Measurements</title>
+    <updated>2024-04-01T04:57:41Z</updated>
+    <link href="https://arxiv.org/abs/2404.00923v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.00923v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Simultaneous localization and mapping is essential for position tracking and scene understanding. 3D Gaussian-based map representations enable photorealistic reconstruction and real-time rendering of scenes using multiple posed cameras. We show for the first time that using 3D Gaussians for map representation with unposed camera images and inertial measurements can enable accurate SLAM. Our method, MM3DGS, addresses the limitations of prior neural radiance field-based representations by enabling faster rendering, scale awareness, and improved trajectory tracking. Our framework enables keyframe-based mapping and tracking utilizing loss functions that incorporate relative pose transformations from pre-integrated inertial measurements, depth estimates, and measures of photometric rendering quality. We also release a multi-modal dataset, UT-MM, collected from a mobile robot equipped with a camera and an inertial measurement unit. Experimental evaluation on several scenes from the dataset shows that MM3DGS achieves 3x improvement in tracking and 5% improvement in photometric rendering quality compared to the current 3DGS SLAM state-of-the-art, while allowing real-time rendering of a high-resolution dense 3D map. Project Webpage: https://vita-group.github.io/MM3DGS-SLAM</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-01T04:57:41Z</published>
+    <arxiv:comment>Project Webpage: https://vita-group.github.io/MM3DGS-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Lisong C. Sun</name>
+    </author>
+    <author>
+      <name>Neel P. Bhatt</name>
+    </author>
+    <author>
+      <name>Jonathan C. Liu</name>
+    </author>
+    <author>
+      <name>Zhiwen Fan</name>
+    </author>
+    <author>
+      <name>Zhangyang Wang</name>
+    </author>
+    <author>
+      <name>Todd E. Humphreys</name>
+    </author>
+    <author>
+      <name>Ufuk Topcu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.32626v1</id>
+    <title>World SLAM Model: Joint World Modeling for SLAM and Navigation</title>
+    <updated>2026-09-26T13:44:57Z</updated>
+    <link href="https://arxiv.org/abs/2609.32626v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.32626v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce World SLAM Model (WSM), a unified framework that brings the SLAM paradigm directly into downstream navigation. Rather than treating SLAM merely as an upstream module that provides poses, maps or tokens, WSM adopts its core mechanisms, including incremental state updates with persistent memory and backend refinement of accumulated errors, to maintain a consistent world state during interaction. Given the current observation and a navigation goal, WSM predicts future visual states and jointly estimates their camera motion and dense geometry, grounding visual prediction in an evolving spatial world state. This spatial state is continuously updated as new observations arrive and provides the basis for action generation and closed-loop navigation. WSM is trained end-to-end with a joint navigation--SLAM objective, enabling downstream navigation to benefit directly from SLAM-style state maintenance and refinement while preserving accurate geometric estimation. Experiments demonstrate improved navigation performance together with strong SLAM accuracy, highlighting the potential of SLAM as an intrinsic mechanism for long-horizon world modeling and embodied interaction.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-26T13:44:57Z</published>
+    <arxiv:comment>Website: https://tsinghua-mars-lab.github.io/WorldSLAMModel</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Minghui Qin</name>
+    </author>
+    <author>
+      <name>Yijun Yuan</name>
+    </author>
+    <author>
+      <name>Weicheng Zheng</name>
+    </author>
+    <author>
+      <name>Kenan Li</name>
+    </author>
+    <author>
+      <name>Weibang Wang</name>
+    </author>
+    <author>
+      <name>Chang Sun</name>
+    </author>
+    <author>
+      <name>Junhao Huang</name>
+    </author>
+    <author>
+      <name>Anmin Liu</name>
+    </author>
+    <author>
+      <name>Yicheng Yao</name>
+    </author>
+    <author>
+      <name>Hang Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.04612v1</id>
+    <title>OKVIS2-X: Open Keyframe-based Visual-Inertial SLAM Configurable with Dense Depth or LiDAR, and GNSS</title>
+    <updated>2025-10-06T09:23:36Z</updated>
+    <link href="https://arxiv.org/abs/2510.04612v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.04612v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To empower mobile robots with usable maps as well as highest state estimation accuracy and robustness, we present OKVIS2-X: a state-of-the-art multi-sensor Simultaneous Localization and Mapping (SLAM) system building dense volumetric occupancy maps, while scalable to large environments and operating in realtime. Our unified SLAM framework seamlessly integrates different sensor modalities: visual, inertial, measured or learned depth, LiDAR and Global Navigation Satellite System (GNSS) measurements. Unlike most state-of-the-art SLAM systems, we advocate using dense volumetric map representations when leveraging depth or range-sensing capabilities. We employ an efficient submapping strategy that allows our system to scale to large environments, showcased in sequences of up to 9 kilometers. OKVIS2-X enhances its accuracy and robustness by tightly-coupling the estimator and submaps through map alignment factors. Our system provides globally consistent maps, directly usable for autonomous navigation. To further improve the accuracy of OKVIS2-X, we also incorporate the option of performing online calibration of camera extrinsics. Our system achieves the highest trajectory accuracy in EuRoC against state-of-the-art alternatives, outperforms all competitors in the Hilti22 VI-only benchmark, while also proving competitive in the LiDAR version, and showcases state of the art accuracy in the diverse and large-scale sequences from the VBR dataset.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-06T09:23:36Z</published>
+    <arxiv:comment>IEEE Transactions on Robotics (T-RO) - Special Issue: Visual SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Simon Boche</name>
+    </author>
+    <author>
+      <name>Jaehyung Jung</name>
+    </author>
+    <author>
+      <name>Sebastián Barbas Laina</name>
+    </author>
+    <author>
+      <name>Stefan Leutenegger</name>
+    </author>
+    <arxiv:doi>10.1109/TRO.2025.3619051</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TRO.2025.3619051" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.12392v2</id>
+    <title>MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors</title>
+    <updated>2025-06-02T13:44:10Z</updated>
+    <link href="https://arxiv.org/abs/2412.12392v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.12392v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a real-time monocular dense SLAM system designed bottom-up from MASt3R, a two-view 3D reconstruction and matching prior. Equipped with this strong prior, our system is robust on in-the-wild video sequences despite making no assumption on a fixed or parametric camera model beyond a unique camera centre. We introduce efficient methods for pointmap matching, camera tracking and local fusion, graph construction and loop closure, and second-order global optimisation. With known calibration, a simple modification to the system achieves state-of-the-art performance across various benchmarks. Altogether, we propose a plug-and-play monocular SLAM system capable of producing globally-consistent poses and dense geometry while operating at 15 FPS.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-16T23:00:05Z</published>
+    <arxiv:comment>CVPR 2025 Highlight. The first two authors contributed equally to this work. Project Page: https://edexheim.github.io/mast3r-slam/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Riku Murai</name>
+    </author>
+    <author>
+      <name>Eric Dexheimer</name>
+    </author>
+    <author>
+      <name>Andrew J. Davison</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.09786v1</id>
+    <title>Human-centered manipulation and navigation with Robot DE NIRO</title>
+    <updated>2018-10-23T11:30:33Z</updated>
+    <link href="https://arxiv.org/abs/1810.09786v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.09786v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Social assistance robots in health and elderly care have the potential to support and ease human lives. Given the macrosocial trends of aging and long-lived populations, robotics-based care research mainly focused on helping the elderly live independently. In this paper, we introduce Robot DE NIRO, a research platform that aims to support the supporter (the caregiver) and also offers direct human-robot interaction for the care recipient. Augmented by several sensors, DE NIRO is capable of complex manipulation tasks. It reliably interacts with humans and can autonomously and swiftly navigate through dynamically changing environments. We describe preliminary experiments in a demonstrative scenario and discuss DE NIRO's design and capabilities. We put particular emphases on safe, human-centered interaction procedures implemented in both hardware and software, including collision avoidance in manipulation and navigation as well as an intuitive perception stack through speech and face recognition.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-23T11:30:33Z</published>
+    <arxiv:comment>In Proceedings of the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2018) Workshop "Towards Robots that Exhibit Manipulation Intelligence", Madrid, Spain, Oct. 1, 2018</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Fabian Falck</name>
+    </author>
+    <author>
+      <name>Sagar Doshi</name>
+    </author>
+    <author>
+      <name>Nico Smuts</name>
+    </author>
+    <author>
+      <name>John Lingi</name>
+    </author>
+    <author>
+      <name>Kim Rants</name>
+    </author>
+    <author>
+      <name>Petar Kormushev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.07593v2</id>
+    <title>Differentiable SLAM-net: Learning Particle SLAM for Visual Navigation</title>
+    <updated>2021-05-19T14:12:02Z</updated>
+    <link href="https://arxiv.org/abs/2105.07593v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.07593v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Simultaneous localization and mapping (SLAM) remains challenging for a number of downstream applications, such as visual robot navigation, because of rapid turns, featureless walls, and poor camera quality. We introduce the Differentiable SLAM Network (SLAM-net) along with a navigation architecture to enable planar robot navigation in previously unseen indoor environments. SLAM-net encodes a particle filter based SLAM algorithm in a differentiable computation graph, and learns task-oriented neural network components by backpropagating through the SLAM algorithm. Because it can optimize all model components jointly for the end-objective, SLAM-net learns to be robust in challenging conditions. We run experiments in the Habitat platform with different real-world RGB and RGB-D datasets. SLAM-net significantly outperforms the widely adapted ORB-SLAM in noisy conditions. Our navigation architecture with SLAM-net improves the state-of-the-art for the Habitat Challenge 2020 PointNav task by a large margin (37% to 64% success). Project website: http://sites.google.com/view/slamnet</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-17T03:54:34Z</published>
+    <arxiv:comment>CVPR 2021, extended results</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Peter Karkus</name>
+    </author>
+    <author>
+      <name>Shaojun Cai</name>
+    </author>
+    <author>
+      <name>David Hsu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.15305v2</id>
+    <title>SLAM-Based Navigation and Fault Resilience in a Surveillance Quadcopter with Embedded Vision Systems</title>
+    <updated>2025-04-23T03:17:04Z</updated>
+    <link href="https://arxiv.org/abs/2504.15305v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.15305v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present an autonomous aerial surveillance platform, Veg, designed as a fault-tolerant quadcopter system that integrates visual SLAM for GPS-independent navigation, advanced control architecture for dynamic stability, and embedded vision modules for real-time object and face recognition. The platform features a cascaded control design with an LQR inner-loop and PD outer-loop trajectory control. It leverages ORB-SLAM3 for 6-DoF localization and loop closure, and supports waypoint-based navigation through Dijkstra path planning over SLAM-derived maps. A real-time Failure Detection and Identification (FDI) system detects rotor faults and executes emergency landing through re-routing. The embedded vision system, based on a lightweight CNN and PCA, enables onboard object detection and face recognition with high precision. The drone operates fully onboard using a Raspberry Pi 4 and Arduino Nano, validated through simulations and real-world testing. This work consolidates real-time localization, fault recovery, and embedded AI on a single platform suitable for constrained environments.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-18T17:10:26Z</published>
+    <arxiv:comment>18 pages, 21 figures, 15 tables. Onboard processing using Raspberry Pi 4 and Arduino Nano. Includes ORB-SLAM3-based navigation, LQR control, rotor fault recovery, object detection, and PCA face recognition. Real-world and simulation tests included. Designed for GPS-denied autonomous UAV surveillance</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Abhishek Tyagi</name>
+    </author>
+    <author>
+      <name>Charu Gaur</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.16143v1</id>
+    <title>All-St3R SLAM: Real-time RGB Dynamic SLAM with Pixel-wise Motion Masking</title>
+    <updated>2026-10-12T04:04:33Z</updated>
+    <link href="https://arxiv.org/abs/2610.16143v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.16143v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>SLAM (Simultaneous Localization and Mapping) is a core technology in autonomous systems that enables them to estimate their own position and build a map of unknown environments simultaneously. SLAM systems in dynamic environments are of great practical importance. However, existing dynamic SLAM approaches still have several limitations like over-removal and high computational costs. To address these limitations, we propose a real-time RGB Dynamic SLAM framework that precisely removes moving objects at the pixel level without relying on predefined labels or segmentation models. Our system combines pixel motion predicted by ego-motion using DUSt3R with point tracking from All-Tracker, removing only actually moving pixels by analyzing discrepancies between the two motion sources. Unlike object-level masking methods, our approach eliminates only currently moving regions, allowing temporarily static parts to be utilized for tracking. Operating at approximately 10 FPS, the system achieves real-time performance on standard 30 FPS video streams by subsampling every 3 frames. Relying solely on RGB inputs, this significantly improves upon state-of-the-art dense dynamic SLAM approaches (0.5-3 FPS), presenting a highly practical solution.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-12T04:04:33Z</published>
+    <arxiv:comment>Accepted to the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026. Project Page: https://yellowon0103.github.io/all-st3r-slam/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yewon Kim</name>
+    </author>
+    <author>
+      <name>Paul Hongsuck Seo</name>
+    </author>
+    <author>
+      <name>Sang Chul Ahn</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1509.02054v1</id>
+    <title>Underwater Doppler Navigation with Self-calibration</title>
+    <updated>2015-09-07T14:20:32Z</updated>
+    <link href="https://arxiv.org/abs/1509.02054v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1509.02054v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Precise autonomous navigation remains a substantial challenge to all underwater platforms. Inertial Measurement Units (IMU) and Doppler Velocity Logs (DVL) have complementary characteristics and are promising sensors that could enable fully autonomous underwater navigation in unexplored areas without relying on additional external Global Positioning System (GPS) or acoustic beacons. This paper addresses the combined IMU/DVL navigation system from the viewpoint of observability. We show by analysis that under moderate conditions the combined system is observable. Specifically, the DVL parameters, including the scale factor and misalignment angles, can be calibrated in-situ without using external GPS or acoustic beacon sensors. Simulation results using a practical estimator validate the analytic conclusions.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-09-07T14:20:32Z</published>
+    <arxiv:comment>To appear in Journal of Navigation</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Xianfei Pan</name>
+    </author>
+    <author>
+      <name>Yuanxin Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.10143v2</id>
+    <title>P2U-SLAM: A Monocular Wide-FoV SLAM System Based on Point Uncertainty and Pose Uncertainty</title>
+    <updated>2026-01-03T13:47:22Z</updated>
+    <link href="https://arxiv.org/abs/2409.10143v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.10143v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents P2U-SLAM, a visual Simultaneous Localization And Mapping (SLAM) system with a wide Field of View (FoV) camera, which utilizes pose uncertainty and point uncertainty. While the wide FoV enables considerable repetitive observations of historical map points for matching cross-view features, the data properties of the historical map points and the poses of historical keyframes have changed during the optimization process. The neglect of data property changes results in the lack of partial information matrices in optimization, increasing the risk of long-term positioning performance degradation. The purpose of our research is to mitigate the risks posed by wide-FoV visual input to the SLAM system. Based on the conditional probability model, this work reveals the definite impacts of the above data properties changes on the optimization process, concretizes these impacts as point uncertainty and pose uncertainty, and gives their specific mathematical form. P2U-SLAM embeds point uncertainty into the tracking module and pose uncertainty into the local mapping module respectively, and updates these uncertainties after each optimization operation including local mapping, map merging, and loop closing. We present an exhaustive evaluation on 27 sequences from two popular public datasets with wide-FoV visual input. P2U-SLAM shows excellent performance compared with other state-of-the-art methods. The source code will be made publicly available at https://github.com/BambValley/P2U-SLAM.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-16T10:13:34Z</published>
+    <arxiv:comment>Accepted to IEEE Transactions on Intelligent Transportation Systems (T-ITS). The source code will be made publicly available at https://github.com/BambValley/P2U-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yufan Zhang</name>
+    </author>
+    <author>
+      <name>Kailun Yang</name>
+    </author>
+    <author>
+      <name>Ze Wang</name>
+    </author>
+    <author>
+      <name>Kaiwei Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.16573v3</id>
+    <title>Task-driven SLAM Benchmarking For Robot Navigation</title>
+    <updated>2025-08-07T04:14:12Z</updated>
+    <link href="https://arxiv.org/abs/2409.16573v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.16573v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A critical use case of SLAM for mobile assistive robots is to support localization during a navigation-based task. Current SLAM benchmarks overlook the significance of repeatability (precision), despite its importance in real-world deployments. To address this gap, we propose a task-driven approach to SLAM benchmarking, TaskSLAM-Bench. It employs precision as a key metric, accounts for SLAM's mapping capabilities, and has easy-to-meet implementation requirements. Simulated and real-world testing scenarios of SLAM methods provide insights into the navigation performance properties of modern visual and LiDAR SLAM solutions. The outcomes show that passive stereo SLAM operates at a level of precision comparable to LiDAR SLAM in typical indoor environments. TaskSLAM-Bench complements existing benchmarks and offers richer assessment of SLAM performance in navigation-focused scenarios. Publicly available code permits in-situ SLAM testing in custom environments with properly equipped robots.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-25T03:03:34Z</published>
+    <arxiv:comment>7 pages, 8 figures, 1 table. Accepted to IROS 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yanwei Du</name>
+    </author>
+    <author>
+      <name>Shiyu Feng</name>
+    </author>
+    <author>
+      <name>Carlton G. Cort</name>
+    </author>
+    <author>
+      <name>Patricio A. Vela</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.08142v5</id>
+    <title>MAVIS: Multi-Camera Augmented Visual-Inertial SLAM using SE2(3) Based Exact IMU Pre-integration</title>
+    <updated>2024-07-16T13:08:13Z</updated>
+    <link href="https://arxiv.org/abs/2309.08142v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.08142v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a novel optimization-based Visual-Inertial SLAM system designed for multiple partially overlapped camera systems, named MAVIS. Our framework fully exploits the benefits of wide field-of-view from multi-camera systems, and the metric scale measurements provided by an inertial measurement unit (IMU). We introduce an improved IMU pre-integration formulation based on the exponential function of an automorphism of SE_2(3), which can effectively enhance tracking performance under fast rotational motion and extended integration time. Furthermore, we extend conventional front-end tracking and back-end optimization module designed for monocular or stereo setup towards multi-camera systems, and introduce implementation details that contribute to the performance of our system in challenging scenarios. The practical validity of our approach is supported by our experiments on public datasets. Our MAVIS won the first place in all the vision-IMU tracks (single and multi-session SLAM) on Hilti SLAM Challenge 2023 with 1.7 times the score compared to the second place.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-15T04:15:37Z</published>
+    <arxiv:comment>OpenMAVIS available at: https://github.com/MAVIS-SLAM/ORB_SLAM3_MULTI</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yifu Wang</name>
+    </author>
+    <author>
+      <name>Yonhon Ng</name>
+    </author>
+    <author>
+      <name>Inkyu Sa</name>
+    </author>
+    <author>
+      <name>Alvaro Parra</name>
+    </author>
+    <author>
+      <name>Cristian Rodriguez</name>
+    </author>
+    <author>
+      <name>Tao Jun Lin</name>
+    </author>
+    <author>
+      <name>Hongdong Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.12730v2</id>
+    <title>EAO-SLAM: Monocular Semi-Dense Object SLAM Based on Ensemble Data Association</title>
+    <updated>2020-07-29T07:36:13Z</updated>
+    <link href="https://arxiv.org/abs/2004.12730v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.12730v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Object-level data association and pose estimation play a fundamental role in semantic SLAM, which remain unsolved due to the lack of robust and accurate algorithms. In this work, we propose an ensemble data associate strategy for integrating the parametric and nonparametric statistic tests. By exploiting the nature of different statistics, our method can effectively aggregate the information of different measurements, and thus significantly improve the robustness and accuracy of data association. We then present an accurate object pose estimation framework, in which an outliers-robust centroid and scale estimation algorithm and an object pose initialization algorithm are developed to help improve the optimality of pose estimation results. Furthermore, we build a SLAM system that can generate semi-dense or lightweight object-oriented maps with a monocular camera. Extensive experiments are conducted on three publicly available datasets and a real scenario. The results show that our approach significantly outperforms state-of-the-art techniques in accuracy and robustness. The source code is available on: https://github.com/yanmin-wu/EAO-SLAM.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-27T11:59:28Z</published>
+    <arxiv:comment>Accepted to IROS 2020. Project Page: https://yanmin-wu.github.io/project/eaoslam/; Code: https://github.com/yanmin-wu/EAO-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <arxiv:journal_ref>2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Las Vegas, NV, USA, 2020, pp. 4966-4973</arxiv:journal_ref>
+    <author>
+      <name>Yanmin Wu</name>
+    </author>
+    <author>
+      <name>Yunzhou Zhang</name>
+    </author>
+    <author>
+      <name>Delong Zhu</name>
+    </author>
+    <author>
+      <name>Yonghui Feng</name>
+    </author>
+    <author>
+      <name>Sonya Coleman</name>
+    </author>
+    <author>
+      <name>Dermot Kerr</name>
+    </author>
+    <arxiv:doi>10.1109/IROS45743.2020.9341757</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/IROS45743.2020.9341757" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.35700v2</id>
+    <title>LQR-ArUco Fusion: Robust Hierarchical Control for Navigation and Asymmetric Manipulation in Two-Wheeled Robots</title>
+    <updated>2026-10-04T12:18:53Z</updated>
+    <link href="https://arxiv.org/abs/2609.35700v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.35700v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a hierarchical control framework to address severe dynamic instabilities and navigational drift that arise when a two-wheeled inverted pendulum (TWIP) robot attempts asymmetric object manipulation. While two-wheeled platforms are highly manoeuvrable, their constant balancing adjustments make onboard odometry highly unreliable for precise navigation. Furthermore, the addition of a side-mounted robotic arm introduces unactuated lateral roll moments when a payload is lifted, a challenge heavily compounded on uneven terrain. To solve these coupled problems, our architecture divides the workload. An offboard vision system tracks overhead ArUco markers to provide high-latency global waypoint navigation, bypassing odometry drift. Simultaneously, a low-latency onboard control loop rejects active physical disturbances using inertial and encoder data. In our physical experiments, this dual-loop approach enabled the custom-built robot to navigate accurately, reject transient impacts from speed bumps, adapt to a dynamic seesaw ramp, and carry a payload securely without falling over its narrow wheelbase.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-28T17:41:14Z</published>
+    <arxiv:comment>6 pages, 9 figures, 2 tables. Accepted for presentation at the 2026 IEEE International Conference on Intelligent Navigation and Systems (CINS), Dubai, UAE</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Anupam Chatterjee</name>
+    </author>
+    <author>
+      <name>Arpita Kumari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.07462v3</id>
+    <title>PL-VINS: Real-Time Monocular Visual-Inertial SLAM with Point and Line Features</title>
+    <updated>2022-04-15T01:33:10Z</updated>
+    <link href="https://arxiv.org/abs/2009.07462v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.07462v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Leveraging line features to improve localization accuracy of point-based visual-inertial SLAM (VINS) is gaining interest as they provide additional constraints on scene structure. However, real-time performance when incorporating line features in VINS has not been addressed. This paper presents PL-VINS, a real-time optimization-based monocular VINS method with point and line features, developed based on the state-of-the-art point-based VINS-Mono \cite{vins}. We observe that current works use the LSD \cite{lsd} algorithm to extract line features; however, LSD is designed for scene shape representation instead of the pose estimation problem, which becomes the bottleneck for the real-time performance due to its high computational cost. In this paper, a modified LSD algorithm is presented by studying a hidden parameter tuning and length rejection strategy. The modified LSD can run at least three times as fast as LSD. Further, by representing space lines with the Plücker coordinates, the residual error in line estimation is modeled in terms of the point-to-line distance, which is then minimized by iteratively updating the minimum four-parameter orthonormal representation of the Plücker coordinates. Experiments in a public benchmark dataset show that the localization error of our method is 12-16\% less than that of VINS-Mono at the same pose update frequency. %For the benefit of the community, The source code of our method is available at: https://github.com/cnqiangfu/PL-VINS.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-16T04:27:33Z</published>
+    <arxiv:comment>Visual-Inertial SLAM, LSD, Lines, SLAM, VINS-Mono</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Qiang Fu</name>
+    </author>
+    <author>
+      <name>Jialong Wang</name>
+    </author>
+    <author>
+      <name>Hongshan Yu</name>
+    </author>
+    <author>
+      <name>Islam Ali</name>
+    </author>
+    <author>
+      <name>Feng Guo</name>
+    </author>
+    <author>
+      <name>Yijia He</name>
+    </author>
+    <author>
+      <name>Hong Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.12351v2</id>
+    <title>LongNav-R1: Horizon-Adaptive Multi-Turn RL for Long-Horizon VLA Navigation</title>
+    <updated>2026-09-08T09:46:26Z</updated>
+    <link href="https://arxiv.org/abs/2602.12351v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.12351v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper develops LongNav-R1, an end-to-end multi-turn reinforcement learning (RL) framework designed to optimize Visual-Language-Action (VLA) models for long-horizon navigation. Unlike existing single-turn paradigm, LongNav-R1 reformulates the navigation decision process as a continuous multi-turn conversation between the VLA policy and the embodied environment. This multi-turn RL framework offers two distinct advantages: i) it enables the agent to reason about the causal effects of historical interactions and sequential future outcomes; and ii) it allows the model to learn directly from online interactions, fostering diverse trajectory generation and avoiding the behavioral rigidity often imposed by human demonstrations. Furthermore, we introduce Horizon-Adaptive Policy Optimization. This mechanism explicitly accounts for varying horizon lengths during advantage estimation, facilitating accurate temporal credit assignment over extended sequences. Consequently, the agent develops diverse navigation behaviors and resists collapse during long-horizon tasks. Experiments on object navigation benchmarks validate the framework's efficacy: With 4,000 rollout trajectories, LongNav-R1 boosts the Qwen3-VL-2B success rate from 64.3% to 73.0%. These results demonstrate superior sample efficiency and significantly outperform state-of-the-art methods. The model's generalizability and robustness are further validated by its zero-shot performance in long-horizon real-world navigation settings. All source code is open-sourced at https://github.com/UMich-CURLY/LongNav-R1.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-12T19:22:52Z</published>
+    <arxiv:comment>VLA, Navigation</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <arxiv:journal_ref>RSS 2026</arxiv:journal_ref>
+    <author>
+      <name>Yue Hu</name>
+    </author>
+    <author>
+      <name>Avery Xi</name>
+    </author>
+    <author>
+      <name>Qixin Xiao</name>
+    </author>
+    <author>
+      <name>Seth Isaacson</name>
+    </author>
+    <author>
+      <name>Henry X. Liu</name>
+    </author>
+    <author>
+      <name>Ram Vasudevan</name>
+    </author>
+    <author>
+      <name>Maani Ghaffari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.01178v1</id>
+    <title>Visual-UWB Navigation System for Unknown Environments</title>
+    <updated>2019-12-03T03:40:52Z</updated>
+    <link href="https://arxiv.org/abs/1912.01178v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.01178v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Navigation applications relying on the Global Navigation Satellite System (GNSS) are limited in indoor environments and GNSS-denied outdoor terrains such as dense urban or forests. In this paper, we present a novel accurate, robust and low-cost GNSS-independent navigation system, which is composed of a monocular camera and Ultra-wideband (UWB) transceivers. Visual techniques have gained excellent results when computing the incremental motion of the sensor, and UWB methods have proved to provide promising localization accuracy due to the high time resolution of the UWB ranging signals. However, the monocular visual techniques with scale ambiguity are not suitable for applications requiring metric results, and UWB methods assume that the positions of the UWB transceiver anchor are pre-calibrated and known, thus precluding their application in unknown and challenging environments. To this end, we advocate leveraging the monocular camera and UWB to create a map of visual features and UWB anchors. We propose a visual-UWB Simultaneous Localization and Mapping (SLAM) algorithm which tightly combines visual and UWB measurements to form a joint non-linear optimization problem on Lie-Manifold. The 6 Degrees of Freedom (DoF) state of the vehicles and the map are estimated by minimizing the UWB ranging errors and landmark reprojection errors. Our navigation system starts with an exploratory task which performs the real-time visual-UWB SLAM to obtain the global map, then the navigation task by reusing this global map. The tasks can be performed by different vehicles in terms of equipped sensors and payload capability in a heterogeneous team. We validate our system on the public datasets, achieving typical centimeter accuracy and 0.1% scale error.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-03T03:40:52Z</published>
+    <arxiv:comment>Proceedings of the 31st International Technical Meeting of the Satellite Division of The Institute of Navigation (ION GNSS+ 2018)</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Qin Shi</name>
+    </author>
+    <author>
+      <name>Xiaowei Cui</name>
+    </author>
+    <author>
+      <name>Wei Li</name>
+    </author>
+    <author>
+      <name>Yu Xia</name>
+    </author>
+    <author>
+      <name>Mingquan Lu</name>
+    </author>
+    <arxiv:doi>10.33012/2018.15962</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.33012/2018.15962" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2107.12030v2</id>
+    <title>Pluto: Motion Detection for Navigation in a VR Headset</title>
+    <updated>2021-08-11T15:40:34Z</updated>
+    <link href="https://arxiv.org/abs/2107.12030v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.12030v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Untethered, inside-out tracking is considered a new goalpost for virtual reality, which became attainable with advent of machine learning in SLAM. Yet computer vision-based navigation is always at risk of a tracking failure due to poor illumination or saliency of the environment. An extension for a navigation system is proposed, which recognizes agents motion and stillness states with 87% accuracy from accelerometer data. 40% reduction in navigation drift is demonstrated in a repeated tracking failure scenario on a challenging dataset.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-26T08:38:50Z</published>
+    <arxiv:comment>to appear in 2021 International Conference on Indoor Positioning and Indoor Navigation (IPIN), 29 Nov. - 2 Dec. 2021, Lloret de Mar, Spain</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Dmitri Kovalenko</name>
+    </author>
+    <author>
+      <name>Artem Migukin</name>
+    </author>
+    <author>
+      <name>Svetlana Ryabkova</name>
+    </author>
+    <author>
+      <name>Vitaly Chernov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.21416v1</id>
+    <title>GLAM-SLAM: Real-time Gaussian Large-scale Mapping via Flow Densification and Spatial Decomposition</title>
+    <updated>2026-07-23T15:22:42Z</updated>
+    <link href="https://arxiv.org/abs/2607.21416v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.21416v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing Gaussian-splatting-based monocular Simultaneous Localization and Mapping (SLAM) systems are either tailored to short sequences, are not real-time, or suffer from prohibitive GPU memory requirements, limiting their applicability in realistic, long-horizon scenarios. To address this, we present GLAM-SLAM, a real-time, decoupled Gaussian-splatting SLAM system designed for large-scale outdoor scenes. We ensure lightweight tracking using a robust, feature-based SLAM frontend, while for mapping, we adopt a structured, sparse anchor grid representation that ensures scalable operation and maintains scene coherence across long-term sequences. To satisfy the dense initialization requirements of 3D Gaussian Splatting (3DGS), we introduce a geometry-based flow-densification anchoring strategy using epipolar constraints. Furthermore, by treating mapping as a multi-scene problem, we propose a scene-partitioning strategy that introduces a strong spatial inductive bias via MLP initializations to generate localized Gaussians. We evaluate our system on the challenging, long-sequence KITTI Odometry, Oxford RobotCar, and M'alaga datasets. Extensive ablations and comparisons demonstrate a 15% improvement in reconstruction quality over the second-best performer, while maintaining real-time performance and the ability to scale to longer sequences. Code is publicly available for the benefit of the community.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-23T15:22:42Z</published>
+    <arxiv:comment>Accepted to IROS 2026. Project page: https://glamslam.github.io/ Code: https://github.com/pmermigkas/GLAM-SLAM/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Panagiotis Mermigkas</name>
+    </author>
+    <author>
+      <name>Argyris Manetas</name>
+    </author>
+    <author>
+      <name>Petros Maragos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2107.04001v2</id>
+    <title>Incorporating Gaze into Social Navigation</title>
+    <updated>2021-07-10T15:14:43Z</updated>
+    <link href="https://arxiv.org/abs/2107.04001v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.04001v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Most current approaches to social navigation focus on the trajectory and position of participants in the interaction. Our current work on the topic focuses on integrating gaze into social navigation, both to cue nearby pedestrians as to the intended trajectory of the robot and to enable the robot to read the intentions of nearby pedestrians. This paper documents a series of experiments in our laboratory investigating the role of gaze in social navigation.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-08T17:46:32Z</published>
+    <arxiv:comment>Accepted for publication in the Robotics: Science and Systems Workshop on Social Robot Navigation (RSS 2021)</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Justin Hart</name>
+    </author>
+    <author>
+      <name>Reuth Mirsky</name>
+    </author>
+    <author>
+      <name>Xuesu Xiao</name>
+    </author>
+    <author>
+      <name>Peter Stone</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.05167v3</id>
+    <title>LF-VISLAM: A SLAM Framework for Large Field-of-View Cameras with Negative Imaging Plane on Mobile Agents</title>
+    <updated>2023-10-12T03:09:25Z</updated>
+    <link href="https://arxiv.org/abs/2209.05167v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.05167v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Simultaneous Localization And Mapping (SLAM) has become a crucial aspect in the fields of autonomous driving and robotics. One crucial component of visual SLAM is the Field-of-View (FoV) of the camera, as a larger FoV allows for a wider range of surrounding elements and features to be perceived. However, when the FoV of the camera reaches the negative half-plane, traditional methods for representing image feature points using [u,v,1]^T become ineffective. While the panoramic FoV is advantageous for loop closure, its benefits are not easily realized under large-attitude-angle differences where loop-closure frames cannot be easily matched by existing methods. As loop closure on wide-FoV panoramic data further comes with a large number of outliers, traditional outlier rejection methods are not directly applicable. To address these issues, we propose LF-VISLAM, a Visual Inertial SLAM framework for cameras with extremely Large FoV with loop closure. A three-dimensional vector with unit length is introduced to effectively represent feature points even on the negative half-plane. The attitude information of the SLAM system is leveraged to guide the feature point detection of the loop closure. Additionally, a new outlier rejection method based on the unit length representation is integrated into the loop closure module. We collect the PALVIO dataset using a Panoramic Annular Lens (PAL) system with an entire FoV of 360°x(40°~120°) and an Inertial Measurement Unit (IMU) for Visual Inertial Odometry (VIO) to address the lack of panoramic SLAM datasets. Experiments on the established PALVIO and public datasets show that the proposed LF-VISLAM outperforms state-of-the-art SLAM methods. Our code will be open-sourced at https://github.com/flysoaryun/LF-VISLAM.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-12T11:51:20Z</published>
+    <arxiv:comment>Accepted to IEEE Transactions on Automation Science and Engineering (T-ASE). Extended version of IROS2022 paper arXiv:2202.12613. Code and dataset will be open-sourced at https://github.com/flysoaryun/LF-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Ze Wang</name>
+    </author>
+    <author>
+      <name>Kailun Yang</name>
+    </author>
+    <author>
+      <name>Hao Shi</name>
+    </author>
+    <author>
+      <name>Peng Li</name>
+    </author>
+    <author>
+      <name>Fei Gao</name>
+    </author>
+    <author>
+      <name>Jian Bai</name>
+    </author>
+    <author>
+      <name>Kaiwei Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1804.04817v1</id>
+    <title>Offline and Online calibration of Mobile Robot and SLAM Device for Navigation</title>
+    <updated>2018-04-13T07:48:44Z</updated>
+    <link href="https://arxiv.org/abs/1804.04817v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1804.04817v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robot navigation technology is required to accomplish difficult tasks in various environments. In navigation, it is necessary to know the information of the external environments and the state of the robot under the environment. On the other hand, various studies have been done on SLAM technology, which is also used for navigation, but also applied to devices for Mixed Reality and the like.
+  In this paper, we propose a robot-device calibration method for navigation with a device using SLAM technology on a robot. The calibration is performed by using the position and orientation information given by the robot and the device. In the calibration, the most efficient way of movement is clarified according to the restriction of the robot movement. Furthermore, we also show a method to dynamically correct the position and orientation of the robot so that the information of the external environment and the shape information of the robot maintain consistency in order to reduce the dynamic error occurring during navigation.
+  Our method can be easily used for various kinds of robots and localization with sufficient precision for navigation is possible with offline calibration and online position correction. In the experiments, we confirm the parameters obtained by two types of offline calibration according to the degree of freedom of robot movement and validate the effectiveness of online correction method by plotting localized position error during robot's intense movement. Finally, we show the demonstration of navigation using SLAM device.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-04-13T07:48:44Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Ryoichi Ishikawa</name>
+    </author>
+    <author>
+      <name>Takeshi Oishi</name>
+    </author>
+    <author>
+      <name>Katsushi Ikeuchi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.07896v1</id>
+    <title>NoMaD: Goal Masked Diffusion Policies for Navigation and Exploration</title>
+    <updated>2023-10-11T21:07:14Z</updated>
+    <link href="https://arxiv.org/abs/2310.07896v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.07896v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robotic learning for navigation in unfamiliar environments needs to provide policies for both task-oriented navigation (i.e., reaching a goal that the robot has located), and task-agnostic exploration (i.e., searching for a goal in a novel setting). Typically, these roles are handled by separate models, for example by using subgoal proposals, planning, or separate navigation strategies. In this paper, we describe how we can train a single unified diffusion policy to handle both goal-directed navigation and goal-agnostic exploration, with the latter providing the ability to search novel environments, and the former providing the ability to reach a user-specified goal once it has been located. We show that this unified policy results in better overall performance when navigating to visually indicated goals in novel environments, as compared to approaches that use subgoal proposals from generative models, or prior methods based on latent variable models. We instantiate our method by using a large-scale Transformer-based policy trained on data from multiple ground robots, with a diffusion model decoder to flexibly handle both goal-conditioned and goal-agnostic navigation. Our experiments, conducted on a real-world mobile robot platform, show effective navigation in unseen environments in comparison with five alternative methods, and demonstrate significant improvements in performance and lower collision rates, despite utilizing smaller models than state-of-the-art approaches. For more videos, code, and pre-trained model checkpoints, see https://general-navigation-models.github.io/nomad/</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-11T21:07:14Z</published>
+    <arxiv:comment>Project page https://general-navigation-models.github.io/nomad/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Ajay Sridhar</name>
+    </author>
+    <author>
+      <name>Dhruv Shah</name>
+    </author>
+    <author>
+      <name>Catherine Glossop</name>
+    </author>
+    <author>
+      <name>Sergey Levine</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.06230v3</id>
+    <title>Swarm-SLAM : Sparse Decentralized Collaborative Simultaneous Localization and Mapping Framework for Multi-Robot Systems</title>
+    <updated>2024-01-12T21:53:31Z</updated>
+    <link href="https://arxiv.org/abs/2301.06230v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.06230v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Collaborative Simultaneous Localization And Mapping (C-SLAM) is a vital component for successful multi-robot operations in environments without an external positioning system, such as indoors, underground or underwater. In this paper, we introduce Swarm-SLAM, an open-source C-SLAM system that is designed to be scalable, flexible, decentralized, and sparse, which are all key properties in swarm robotics. Our system supports inertial, lidar, stereo, and RGB-D sensing, and it includes a novel inter-robot loop closure prioritization technique that reduces communication and accelerates convergence. We evaluated our ROS-2 implementation on five different datasets, and in a real-world experiment with three robots communicating through an ad-hoc network. Our code is publicly available: https://github.com/MISTLab/Swarm-SLAM</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-16T01:41:35Z</published>
+    <arxiv:comment>Code: https://github.com/MISTLab/Swarm-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Pierre-Yves Lajoie</name>
+    </author>
+    <author>
+      <name>Giovanni Beltrame</name>
+    </author>
+    <arxiv:doi>10.1109/LRA.2023.3333742</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/LRA.2023.3333742" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.20549v2</id>
+    <title>Deep Learning-Powered Visual SLAM Aimed at Assisting Visually Impaired Navigation</title>
+    <updated>2026-04-09T16:06:02Z</updated>
+    <link href="https://arxiv.org/abs/2510.20549v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.20549v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite advancements in SLAM technologies, robust operation under challenging conditions such as low-texture, motion-blur, or challenging lighting remains an open challenge. Such conditions are common in applications such as assistive navigation for the visually impaired. These challenges undermine localization accuracy and tracking stability, reducing navigation reliability and safety. To overcome these limitations, we present SELM-SLAM3, a deep learning-enhanced visual SLAM framework that integrates SuperPoint and LightGlue for robust feature extraction and matching. We evaluated our framework using TUM RGB-D, ICL-NUIM, and TartanAir datasets, which feature diverse and challenging scenarios. SELM-SLAM3 outperforms conventional ORB-SLAM3 by an average of 87.84% and exceeds state-of-the-art RGB-D SLAM systems by 36.77%. Our framework demonstrates enhanced performance under challenging conditions, such as low-texture scenes and fast motion, providing a reliable platform for developing navigation aids for the visually impaired.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-23T13:35:12Z</published>
+    <arxiv:comment>8 pages, 7 figures, 4 tables. Published in the Proceedings of the 20th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications (VISIGRAPP 2025), VISAPP</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Marziyeh Bamdad</name>
+    </author>
+    <author>
+      <name>Hans-Peter Hutter</name>
+    </author>
+    <author>
+      <name>Alireza Darvishy</name>
+    </author>
+    <arxiv:doi>10.5220/0013338200003912</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5220/0013338200003912" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1712.03931v1</id>
+    <title>MINOS: Multimodal Indoor Simulator for Navigation in Complex Environments</title>
+    <updated>2017-12-11T18:24:58Z</updated>
+    <link href="https://arxiv.org/abs/1712.03931v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1712.03931v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present MINOS, a simulator designed to support the development of multisensory models for goal-directed navigation in complex indoor environments. The simulator leverages large datasets of complex 3D environments and supports flexible configuration of multimodal sensor suites. We use MINOS to benchmark deep-learning-based navigation methods, to analyze the influence of environmental complexity on navigation performance, and to carry out a controlled study of multimodality in sensorimotor learning. The experiments show that current deep reinforcement learning approaches fail in large realistic environments. The experiments also indicate that multimodality is beneficial in learning to navigate cluttered scenes. MINOS is released open-source to the research community at http://minosworld.org . A video that shows MINOS can be found at https://youtu.be/c0mL9K64q84</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-12-11T18:24:58Z</published>
+    <arxiv:comment>MINOS is a simulator designed to support research on end-to-end navigation</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Manolis Savva</name>
+    </author>
+    <author>
+      <name>Angel X. Chang</name>
+    </author>
+    <author>
+      <name>Alexey Dosovitskiy</name>
+    </author>
+    <author>
+      <name>Thomas Funkhouser</name>
+    </author>
+    <author>
+      <name>Vladlen Koltun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.04286v2</id>
+    <title>Simulation of Dynamic Environments for SLAM</title>
+    <updated>2023-05-26T09:32:14Z</updated>
+    <link href="https://arxiv.org/abs/2305.04286v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.04286v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Simulation engines are widely adopted in robotics. However, they lack either full simulation control, ROS integration, realistic physics, or photorealism. Recently, synthetic data generation and realistic rendering has advanced tasks like target tracking and human pose estimation. However, when focusing on vision applications, there is usually a lack of information like sensor measurements or time continuity. On the other hand, simulations for most robotics tasks are performed in (semi)static environments, with specific sensors and low visual fidelity. To solve this, we introduced in our previous work a fully customizable framework for generating realistic animated dynamic environments (GRADE) [1]. We use GRADE to generate an indoor dynamic environment dataset and then compare multiple SLAM algorithms on different sequences. By doing that, we show how current research over-relies on known benchmarks, failing to generalize. Our tests with refined YOLO and Mask R-CNN models provide further evidence that additional research in dynamic SLAM is necessary. The code, results, and generated data are provided as open-source at https://eliabntt.github.io/grade-rrSimulation of Dynamic Environments for SLAM</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-07T14:19:01Z</published>
+    <arxiv:comment>CITE AS: @inproceedings{ bonetto2023dynamicSLAM, title={{S}imulation of {D}ynamic {E}nvironments for {SLAM}}, author={Elia Bonetto and Chenghao Xu and Aamir Ahmad}, booktitle={ICRA2023 Workshop on Active Methods in Autonomous Navigation}, year={2023}, url={https://robotics.pme.duth.gr/workshop_active2/wp-content/uploads/2023/05/01.-Simulation-of-Dynamic-Environments-for-SLAM.pdf} }. arXiv admin note: substantial text overlap with arXiv:2303.04466</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Elia Bonetto</name>
+    </author>
+    <author>
+      <name>Chenghao Xu</name>
+    </author>
+    <author>
+      <name>Aamir Ahmad</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.21258v2</id>
+    <title>Spectral GS-SLAM: Observability-Aware, Degeneracy-Robust Tracking for Real-Time 3D Gaussian Splatting SLAM</title>
+    <updated>2026-10-10T10:03:40Z</updated>
+    <link href="https://arxiv.org/abs/2606.21258v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.21258v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent 3DGS-SLAM systems enable real-time operation by leveraging conventional feature matching or ICP-based tracking, thereby avoiding the heavy dense photometric optimization used in earlier approaches. However, feature matching remains prone to failure in textureless environments, while ICP-based tracking struggles in structureless or geometrically degenerate scenes due to ill-conditioned optimization. To address this issue, we propose Spectral GS-SLAM, an efficient yet robust tracking framework that integrates ICP with complementary feature-based constraints. Our method mitigates numerical instability by adaptively compensating under-constrained directions in degenerate scenarios, without interfering with the shared Gaussian representation used for mapping. We further introduce a Gaussian-aware planarity weighting mechanism that exploits the intrinsic covariance structure of 3D Gaussians to characterize scene geometry and guide information fusion. Extensive evaluations on challenging TUM RGB-D sequences demonstrate that Spectral GS-SLAM achieves real-time performance (40.14 FPS) while maintaining consistent tracking in both structureless and featureless environments. The proposed method preserves trajectory integrity in degenerate scenes while maintaining competitive performance in non-adverse conditions.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-19T09:33:11Z</published>
+    <arxiv:comment>This work has been accepted to IROS 2026. Project site: https://edward62740.github.io/spectralgsslam, Code: https://github.com/edward62740/Spectral-GS-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Edward Beng Wai Tan</name>
+    </author>
+    <author>
+      <name>Siew-Kei Lam</name>
+    </author>
+    <author>
+      <name>Dongshuo Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.00298v1</id>
+    <title>End-to-End UAV Simulation for Visual SLAM and Navigation</title>
+    <updated>2020-12-01T06:39:30Z</updated>
+    <link href="https://arxiv.org/abs/2012.00298v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.00298v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Visual Simultaneous Localization and Mapping (v-SLAM) and navigation of multirotor Unmanned Aerial Vehicles (UAV) in an unknown environment have grown in popularity for both research and education. However, due to the complex hardware setup, safety precautions, and battery constraints, extensive physical testing can be expensive and time-consuming. As an alternative solution, simulation tools lower the barrier to carry out the algorithm testing and validation before field trials. In this letter, we customize the ROS-Gazebo-PX4 simulator in deep and provide an end-to-end simulation solution for the UAV v-SLAM and navigation study. A set of localization, mapping, and path planning kits were also integrated into the simulation platform. In our simulation, various aspects, including complex environments and onboard sensors, can simultaneously interact with our navigation framework to achieve specific surveillance missions. In this end-to-end simulation, we achieved click and fly level autonomy UAV navigation. The source code is open to the research community.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-01T06:39:30Z</published>
+    <arxiv:comment>9pages,11 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>S. Chen</name>
+    </author>
+    <author>
+      <name>H. Chen</name>
+    </author>
+    <author>
+      <name>W. Zhou</name>
+    </author>
+    <author>
+      <name>C. -Y. Wen</name>
+    </author>
+    <author>
+      <name>B. Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.03996v1</id>
+    <title>Rethinking Trajectory Evaluation for SLAM: a Probabilistic, Continuous-Time Approach</title>
+    <updated>2019-06-10T14:14:39Z</updated>
+    <link href="https://arxiv.org/abs/1906.03996v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.03996v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the existence of different error metrics for trajectory evaluation in SLAM, their theoretical justifications and connections are rarely studied, and few methods handle temporal association properly. In this work, we propose to formulate the trajectory evaluation problem in a probabilistic, continuous-time framework. By modeling the groundtruth as random variables, the concepts of absolute and relative error are generalized to be likelihood. Moreover, the groundtruth is represented as a piecewise Gaussian Process in continuous-time. Within this framework, we are able to establish theoretical connections between relative and absolute error metrics and handle temporal association in a principled manner.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-10T14:14:39Z</published>
+    <arxiv:comment>Accepted at ICRA19 Workshop on Dataset Generation and Benchmarking of SLAM Algorithms for Robotics and VR/AR. Best paper award</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Zichao Zhang</name>
+    </author>
+    <author>
+      <name>Davide Scaramuzza</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.16000v1</id>
+    <title>Quantum Artificial Intelligence for Secure Autonomous Vehicle Navigation: An Architectural Proposal</title>
+    <updated>2025-06-19T03:45:49Z</updated>
+    <link href="https://arxiv.org/abs/2506.16000v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.16000v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Navigation is a very crucial aspect of autonomous vehicle ecosystem which heavily relies on collecting and processing large amounts of data in various states and taking a confident and safe decision to define the next vehicle maneuver. In this paper, we propose a novel architecture based on Quantum Artificial Intelligence by enabling quantum and AI at various levels of navigation decision making and communication process in Autonomous vehicles : Quantum Neural Networks for multimodal sensor fusion, Nav-Q for Quantum reinforcement learning for navigation policy optimization and finally post-quantum cryptographic protocols for secure communication. Quantum neural networks uses quantum amplitude encoding to fuse data from various sensors like LiDAR, radar, camera, GPS and weather etc., This approach gives a unified quantum state representation between heterogeneous sensor modalities. Nav-Q module processes the fused quantum states through variational quantum circuits to learn optimal navigation policies under swift dynamic and complex conditions. Finally, post quantum cryptographic protocols are used to secure communication channels for both within vehicle communication and V2X (Vehicle to Everything) communications and thus secures the autonomous vehicle communication from both classical and quantum security threats. Thus, the proposed framework addresses fundamental challenges in autonomous vehicles navigation by providing quantum performance and future proof security. Index Terms Quantum Computing, Autonomous Vehicles, Sensor Fusion</summary>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-19T03:45:49Z</published>
+    <arxiv:comment>5 pages, 2 figures, 17 references. Architectural proposal for quantum AI integration in autonomous vehicle navigation systems for secured navigation</arxiv:comment>
+    <arxiv:primary_category term="cs.ET"/>
+    <author>
+      <name>Hemanth Kannamarlapudi</name>
+    </author>
+    <author>
+      <name>Sowmya Chintalapudi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.06058v3</id>
+    <title>Structure PLP-SLAM: Efficient Sparse Mapping and Localization using Point, Line and Plane for Monocular, RGB-D and Stereo Cameras</title>
+    <updated>2023-01-29T03:55:53Z</updated>
+    <link href="https://arxiv.org/abs/2207.06058v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.06058v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a visual SLAM system that uses both points and lines for robust camera localization, and simultaneously performs a piece-wise planar reconstruction (PPR) of the environment to provide a structural map in real-time. One of the biggest challenges in parallel tracking and mapping with a monocular camera is to keep the scale consistent when reconstructing the geometric primitives. This further introduces difficulties in graph optimization of the bundle adjustment (BA) step. We solve these problems by proposing several run-time optimizations on the reconstructed lines and planes. Our system is able to run with depth and stereo sensors in addition to the monocular setting. Our proposed SLAM tightly incorporates the semantic and geometric features to boost both frontend pose tracking and backend map optimization. We evaluate our system exhaustively on various datasets, and show that we outperform state-of-the-art methods in terms of trajectory precision. The code of PLP-SLAM has been made available in open-source for the research community (https://github.com/PeterFWS/Structure-PLP-SLAM).</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-13T09:05:35Z</published>
+    <arxiv:comment>Accepted to ICRA 2023, supplementary materials attached, code open-source: https://github.com/PeterFWS/Structure-PLP-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Fangwen Shu</name>
+    </author>
+    <author>
+      <name>Jiaxuan Wang</name>
+    </author>
+    <author>
+      <name>Alain Pagani</name>
+    </author>
+    <author>
+      <name>Didier Stricker</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1903.11863v2</id>
+    <title>On Inertial Navigation and Attitude Initialization in Polar Areas</title>
+    <updated>2019-03-29T01:31:10Z</updated>
+    <link href="https://arxiv.org/abs/1903.11863v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1903.11863v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inertial navigation and attitude initialization in polar areas become a hot topic in recent years in the navigation community, as the widely-used navigation mechanization of the local level frame encounters the inherent singularity when the latitude approaches 90 degrees. Great endeavors have been devoted to devising novel navigation mechanizations such as the grid or transversal frames. This paper highlights the fact that the common Earth-frame mechanization is sufficiently good to well handle the singularity problem in polar areas. Simulation results are reported to demonstrate the singularity problem and the effectiveness of the Earth-frame mechanization.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-03-28T09:50:47Z</published>
+    <arxiv:comment>10 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <arxiv:journal_ref>Satellite Navigation, 2020</arxiv:journal_ref>
+    <author>
+      <name>Yuanxin Wu</name>
+    </author>
+    <author>
+      <name>Chao He</name>
+    </author>
+    <author>
+      <name>Gang Liu</name>
+    </author>
+    <arxiv:doi>10.1186/s43020-019-0002-4</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1186/s43020-019-0002-4" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.10910v1</id>
+    <title>Sound Adversarial Audio-Visual Navigation</title>
+    <updated>2022-02-22T14:19:42Z</updated>
+    <link href="https://arxiv.org/abs/2202.10910v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.10910v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Audio-visual navigation task requires an agent to find a sound source in a realistic, unmapped 3D environment by utilizing egocentric audio-visual observations. Existing audio-visual navigation works assume a clean environment that solely contains the target sound, which, however, would not be suitable in most real-world applications due to the unexpected sound noise or intentional interference. In this work, we design an acoustically complex environment in which, besides the target sound, there exists a sound attacker playing a zero-sum game with the agent. More specifically, the attacker can move and change the volume and category of the sound to make the agent suffer from finding the sounding object while the agent tries to dodge the attack and navigate to the goal under the intervention. Under certain constraints to the attacker, we can improve the robustness of the agent towards unexpected sound attacks in audio-visual navigation. For better convergence, we develop a joint training mechanism by employing the property of a centralized critic with decentralized actors. Experiments on two real-world 3D scan datasets, Replica, and Matterport3D, verify the effectiveness and the robustness of the agent trained under our designed environment when transferred to the clean environment or the one containing sound attackers with random policy. Project: \url{https://yyf17.github.io/SAAVN}.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-22T14:19:42Z</published>
+    <arxiv:comment>This work aims to do an adversarial sound intervention for robust audio-visual navigation</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Yinfeng Yu</name>
+    </author>
+    <author>
+      <name>Wenbing Huang</name>
+    </author>
+    <author>
+      <name>Fuchun Sun</name>
+    </author>
+    <author>
+      <name>Changan Chen</name>
+    </author>
+    <author>
+      <name>Yikai Wang</name>
+    </author>
+    <author>
+      <name>Xiaohong Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.13151v1</id>
+    <title>Manipulate-to-Navigate: Reinforcement Learning with Visual Affordances and Manipulability Priors</title>
+    <updated>2025-08-18T17:58:57Z</updated>
+    <link href="https://arxiv.org/abs/2508.13151v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.13151v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mobile manipulation in dynamic environments is challenging due to movable obstacles blocking the robot's path. Traditional methods, which treat navigation and manipulation as separate tasks, often fail in such 'manipulate-to-navigate' scenarios, as obstacles must be removed before navigation. In these cases, active interaction with the environment is required to clear obstacles while ensuring sufficient space for movement. To address the manipulate-to-navigate problem, we propose a reinforcement learning-based approach for learning manipulation actions that facilitate subsequent navigation. Our method combines manipulability priors to focus the robot on high manipulability body positions with affordance maps for selecting high-quality manipulation actions. By focusing on feasible and meaningful actions, our approach reduces unnecessary exploration and allows the robot to learn manipulation strategies more effectively. We present two new manipulate-to-navigate simulation tasks called Reach and Door with the Boston Dynamics Spot robot. The first task tests whether the robot can select a good hand position in the target area such that the robot base can move effectively forward while keeping the end effector position fixed. The second task requires the robot to move a door aside in order to clear the navigation path. Both of these tasks need first manipulation and then navigating the base forward. Results show that our method allows a robot to effectively interact with and traverse dynamic environments. Finally, we transfer the learned policy to a real Boston Dynamics Spot robot, which successfully performs the Reach task.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-18T17:58:57Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yuying Zhang</name>
+    </author>
+    <author>
+      <name>Joni Pajarinen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.02535v1</id>
+    <title>Flying with Cartographer: Adapting the Cartographer 3D Graph SLAM Stack for UAV Navigation</title>
+    <updated>2021-06-04T15:04:40Z</updated>
+    <link href="https://arxiv.org/abs/2106.02535v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.02535v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper describes an application of the Cartographer graph SLAM stack as a pose sensor in a UAV feedback control loop, with certain application-specific changes in the SLAM stack such as smoothing of the optimized pose. Pose estimation is performed by fusing 3D LiDAR/IMU-based proprioception with GPS position measurements by means of pose graph optimisation. Moreover, partial environment maps built from the LiDAR data (submaps) within the Cartographer SLAM stack are marshalled into OctoMap, an Octree-based voxel map implementation. The OctoMap is further used for navigation tasks such as path planning and obstacle avoidance.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-04T15:04:40Z</published>
+    <arxiv:comment>Submitted to AIRPHARO 2021</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Juraj Orsulić</name>
+    </author>
+    <author>
+      <name>Robert Milijas</name>
+    </author>
+    <author>
+      <name>Ana Batinovic</name>
+    </author>
+    <author>
+      <name>Lovro Markovic</name>
+    </author>
+    <author>
+      <name>Antun Ivanovic</name>
+    </author>
+    <author>
+      <name>Stjepan Bogdan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.11583v2</id>
+    <title>Semantic Audio-Visual Navigation</title>
+    <updated>2021-04-07T01:59:26Z</updated>
+    <link href="https://arxiv.org/abs/2012.11583v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.11583v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent work on audio-visual navigation assumes a constantly-sounding target and restricts the role of audio to signaling the target's position. We introduce semantic audio-visual navigation, where objects in the environment make sounds consistent with their semantic meaning (e.g., toilet flushing, door creaking) and acoustic events are sporadic or short in duration. We propose a transformer-based model to tackle this new semantic AudioGoal task, incorporating an inferred goal descriptor that captures both spatial and semantic properties of the target. Our model's persistent multimodal memory enables it to reach the goal even long after the acoustic event stops. In support of the new task, we also expand the SoundSpaces audio simulations to provide semantically grounded sounds for an array of objects in Matterport3D. Our method strongly outperforms existing audio-visual navigation methods by learning to associate semantic, acoustic, and visual cues.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-21T18:59:04Z</published>
+    <arxiv:comment>Project page: http://vision.cs.utexas.edu/projects/semantic-audio-visual-navigation</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Changan Chen</name>
+    </author>
+    <author>
+      <name>Ziad Al-Halah</name>
+    </author>
+    <author>
+      <name>Kristen Grauman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.06643v3</id>
+    <title>HuMI: Humanoid Whole-Body Manipulation from Humanoid-Free Demonstrations</title>
+    <updated>2026-11-06T23:37:28Z</updated>
+    <link href="https://arxiv.org/abs/2602.06643v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.06643v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Current approaches for humanoid whole-body manipulation, primarily relying on teleoperation or visual sim-to-real reinforcement learning, are hindered by hardware logistics and complex reward engineering. Consequently, demonstrated autonomous skills remain limited and are typically restricted to controlled environments. In this paper, we present the Humanoid Manipulation Interface (HuMI), a portable and efficient framework for learning diverse whole-body manipulation tasks across various environments. HuMI enables humanoid-free data collection by capturing rich whole-body motion using portable hardware. This data drives a hierarchical learning pipeline that translates human motions into dexterous and feasible humanoid skills. Extensive experiments across five whole-body tasks--including kneeling, squatting, tossing, walking, and bimanual manipulation--demonstrate that HuMI achieves a 3x increase in data collection efficiency compared to teleoperation and attains a 70% success rate in unseen environments.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-06T12:10:47Z</published>
+    <arxiv:comment>Website: https://humanoid-manipulation-interface.github.io</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Ruiqian Nai</name>
+    </author>
+    <author>
+      <name>Boyuan Zheng</name>
+    </author>
+    <author>
+      <name>Junming Zhao</name>
+    </author>
+    <author>
+      <name>Haodong Zhu</name>
+    </author>
+    <author>
+      <name>Sicong Dai</name>
+    </author>
+    <author>
+      <name>Zunhao Chen</name>
+    </author>
+    <author>
+      <name>Yihang Hu</name>
+    </author>
+    <author>
+      <name>Yingdong Hu</name>
+    </author>
+    <author>
+      <name>Tong Zhang</name>
+    </author>
+    <author>
+      <name>Chuan Wen</name>
+    </author>
+    <author>
+      <name>Yang Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.00396v2</id>
+    <title>Dexterous Cable Manipulation: Taxonomy, Multi-Fingered Hand Design, and Long-Horizon Manipulation</title>
+    <updated>2025-02-06T00:36:18Z</updated>
+    <link href="https://arxiv.org/abs/2502.00396v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.00396v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing research that addressed cable manipulation relied on two-fingered grippers, which make it difficult to perform similar cable manipulation tasks that humans perform. However, unlike dexterous manipulation of rigid objects, the development of dexterous cable manipulation skills in robotics remains underexplored due to the unique challenges posed by a cable's deformability and inherent uncertainty. In addition, using a dexterous hand introduces specific difficulties in tasks, such as cable grasping, pulling, and in-hand bending, for which no dedicated task definitions, benchmarks, or evaluation metrics exist. Furthermore, we observed that most existing dexterous hands are designed with structures identical to humans', typically featuring only one thumb, which often limits their effectiveness during dexterous cable manipulation. Lastly, existing non-task-specific methods did not have enough generalization ability to solve these cable manipulation tasks or are unsuitable due to the designed hardware. We have three contributions in real-world dexterous cable manipulation in the following steps: (1) We first defined and organized a set of dexterous cable manipulation tasks into a comprehensive taxonomy, covering most short-horizon action primitives and long-horizon tasks for one-handed cable manipulation. This taxonomy revealed that coordination between the thumb and the index finger is critical for cable manipulation, which decomposes long-horizon tasks into simpler primitives. (2) We designed a novel five-fingered hand with 25 degrees of freedom (DoF), featuring two symmetric thumb-index configurations and a rotatable joint on each fingertip, which enables dexterous cable manipulation. (3) We developed a demonstration collection pipeline for this non-anthropomorphic hand, which is difficult to operate by previous motion capture methods.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-01T11:01:42Z</published>
+    <arxiv:comment>17 pages, 14 figures, Project Link:https://sites.google.com/view/dexterous-cable-manipulation/home</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Sun Zhaole</name>
+    </author>
+    <author>
+      <name>Xiao Gao</name>
+    </author>
+    <author>
+      <name>Xiaofeng Mao</name>
+    </author>
+    <author>
+      <name>Jihong Zhu</name>
+    </author>
+    <author>
+      <name>Aude Billard</name>
+    </author>
+    <author>
+      <name>Robert B. Fisher</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2104.14040v2</id>
+    <title>Pushing it out of the Way: Interactive Visual Navigation</title>
+    <updated>2021-05-02T00:41:22Z</updated>
+    <link href="https://arxiv.org/abs/2104.14040v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2104.14040v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We have observed significant progress in visual navigation for embodied agents. A common assumption in studying visual navigation is that the environments are static; this is a limiting assumption. Intelligent navigation may involve interacting with the environment beyond just moving forward/backward and turning left/right. Sometimes, the best way to navigate is to push something out of the way. In this paper, we study the problem of interactive navigation where agents learn to change the environment to navigate more efficiently to their goals. To this end, we introduce the Neural Interaction Engine (NIE) to explicitly predict the change in the environment caused by the agent's actions. By modeling the changes while planning, we find that agents exhibit significant improvements in their navigational capabilities. More specifically, we consider two downstream tasks in the physics-enabled, visually rich, AI2-THOR environment: (1) reaching a target while the path to the target is blocked (2) moving an object to a target location by pushing it. For both tasks, agents equipped with an NIE significantly outperform agents without the understanding of the effect of the actions indicating the benefits of our approach.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-04-28T22:46:41Z</published>
+    <arxiv:comment>14 pages, 13 figures, CVPR 2021, https://prior.allenai.org/projects/interactive-visual-navigation, https://youtu.be/GvTI5XCMvPw</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Kuo-Hao Zeng</name>
+    </author>
+    <author>
+      <name>Luca Weihs</name>
+    </author>
+    <author>
+      <name>Ali Farhadi</name>
+    </author>
+    <author>
+      <name>Roozbeh Mottaghi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.03820v3</id>
+    <title>Satellite Autonomous Clock Fault Monitoring with Inter-Satellite Ranges Using Euclidean Distance Matrices</title>
+    <updated>2026-02-17T01:07:29Z</updated>
+    <link href="https://arxiv.org/abs/2505.03820v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.03820v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To address the need for robust positioning, navigation, and timing services in lunar environments, this paper proposes a novel onboard clock phase jump detection framework for satellite constellations using range measurements obtained from dual one-way inter-satellite links. Our approach leverages vertex redundantly rigid graphs to detect faults without relying on prior knowledge of satellite positions or clock biases, providing flexibility for lunar satellite networks with diverse satellite types and operators. We model satellite constellations as graphs, where satellites are vertices and inter-satellite links are edges. The proposed algorithm detects and identifies satellites with clock jumps by monitoring the singular values of the geometric-centered Euclidean distance matrix (GCEDM) of 5-clique sub-graphs. The proposed method is validated through simulations of a GPS constellation and a notional constellation around the Moon, demonstrating its effectiveness in various configurations.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-02T22:47:43Z</published>
+    <arxiv:comment>This manuscript was submitted to the NAVIGATION: Journal of the Institute of Navigation</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <arxiv:journal_ref>NAVIGATION: Journal of the Institute of Navigation May 2026, 73 navi.764;</arxiv:journal_ref>
+    <author>
+      <name>Keidai Iiyama</name>
+    </author>
+    <author>
+      <name>Daniel Neamati</name>
+    </author>
+    <author>
+      <name>Grace Gao</name>
+    </author>
+    <arxiv:doi>10.33012/navi.764</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.33012/navi.764" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.05443v2</id>
+    <title>A Protocol for Validating Social Navigation Policies</title>
+    <updated>2022-04-30T02:50:01Z</updated>
+    <link href="https://arxiv.org/abs/2204.05443v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.05443v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Enabling socially acceptable behavior for situated agents is a major goal of recent robotics research. Robots should not only operate safely around humans, but also abide by complex social norms. A key challenge for developing socially-compliant policies is measuring the quality of their behavior. Social behavior is enormously complex, making it difficult to create reliable metrics to gauge the performance of algorithms. In this paper, we propose a protocol for social navigation benchmarking that defines a set of canonical social navigation scenarios and an in-situ metric for evaluating performance on these scenarios using questionnaires. Our experiments show this protocol is realistic, scalable, and repeatable across runs and physical spaces. Our protocol can be replicated verbatim or it can be used to define a social navigation benchmark for novel scenarios. Our goal is to introduce a protocol for benchmarking social scenarios that is homogeneous and comparable.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-11T23:38:04Z</published>
+    <arxiv:comment>IEEE International Conference on Robotics and Automation; Workshop: Social Robot Navigation: Advances and Evaluation</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Sören Pirk</name>
+    </author>
+    <author>
+      <name>Edward Lee</name>
+    </author>
+    <author>
+      <name>Xuesu Xiao</name>
+    </author>
+    <author>
+      <name>Leila Takayama</name>
+    </author>
+    <author>
+      <name>Anthony Francis</name>
+    </author>
+    <author>
+      <name>Alexander Toshev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.09618v1</id>
+    <title>Aerial Mobile Manipulator System to Enable Dexterous Manipulations with Increased Precision</title>
+    <updated>2020-10-19T15:57:46Z</updated>
+    <link href="https://arxiv.org/abs/2010.09618v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.09618v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Problems associated with physical interactions using aerial mobile manipulators (AMM) are being independently addressed with respect to mobility and manipulability. Multirotor unmanned aerial vehicles (UAV) are a common choice for mobility while on-board manipulators are increasingly be used for manipulability. However, the dynamic coordination between the UAV and on-board manipulator remains a significant obstacle to enable dexterous manipulation with high precision. This paper presents an AMM system configuration to addresses both the mobility and manipulability issues together. A fully-actuated UAV is chosen to achieve dexterous aerial mobile manipulation, but is limited by the actuation range of the UAV. An on-board manipulator is employed to enhance the performance in terms of dexterity and precision at the end-effector. Experimental results on position keeping of the dexterous hexrotor by withstanding the disturbances caused by the motions of the on-board manipulator and external wind disturbances are presented. Preliminary simulation results on end-point tracking in a simple planar on-board manipulator case is presented.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-19T15:57:46Z</published>
+    <arxiv:comment>Accepted and Presented at ICRA 2019 workshop on High Accuracy Mobile Manipulation in Challenging Environments</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <arxiv:journal_ref>2019 International Conference on Robotics and Automation</arxiv:journal_ref>
+    <author>
+      <name>Abbaraju Praveen</name>
+    </author>
+    <author>
+      <name>Haoguang Yang</name>
+    </author>
+    <author>
+      <name>Hyukjun Jang</name>
+    </author>
+    <author>
+      <name>Richard M Voyles</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.02094v2</id>
+    <title>Coupling Vision and Proprioception for Navigation of Legged Robots</title>
+    <updated>2022-07-24T06:10:34Z</updated>
+    <link href="https://arxiv.org/abs/2112.02094v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.02094v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We exploit the complementary strengths of vision and proprioception to develop a point-goal navigation system for legged robots, called VP-Nav. Legged systems are capable of traversing more complex terrain than wheeled robots, but to fully utilize this capability, we need a high-level path planner in the navigation system to be aware of the walking capabilities of the low-level locomotion policy in varying environments. We achieve this by using proprioceptive feedback to ensure the safety of the planned path by sensing unexpected obstacles like glass walls, terrain properties like slipperiness or softness of the ground and robot properties like extra payload that are likely missed by vision. The navigation system uses onboard cameras to generate an occupancy map and a corresponding cost map to reach the goal. A fast marching planner then generates a target path. A velocity command generator takes this as input to generate the desired velocity for the walking policy. A safety advisor module adds sensed unexpected obstacles to the occupancy map and environment-determined speed limits to the velocity command generator. We show superior performance compared to wheeled robot baselines, and ablation studies which have disjoint high-level planning and low-level control. We also show the real-world deployment of VP-Nav on a quadruped robot with onboard sensors and computation. Videos at https://navigation-locomotion.github.io</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-03T18:59:59Z</published>
+    <arxiv:comment>CVPR 2022 final version. Website at https://navigation-locomotion.github.io</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Zipeng Fu</name>
+    </author>
+    <author>
+      <name>Ashish Kumar</name>
+    </author>
+    <author>
+      <name>Ananye Agarwal</name>
+    </author>
+    <author>
+      <name>Haozhi Qi</name>
+    </author>
+    <author>
+      <name>Jitendra Malik</name>
+    </author>
+    <author>
+      <name>Deepak Pathak</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.05337v1</id>
+    <title>Development of an indoor localization and navigation system based on monocular SLAM for mobile robots</title>
+    <updated>2024-11-08T05:26:10Z</updated>
+    <link href="https://arxiv.org/abs/2411.05337v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.05337v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Localization and navigation are two crucial issues for mobile robots. In this paper, we propose an approach for localization and navigation systems for a differential-drive robot based on monocular SLAM. The system is implemented on the Robot Operating System (ROS). The hardware includes a differential-drive robot with an embedded computing platform (Jetson Xavier AGX), a 2D camera, and a LiDAR sensor for collecting external environmental information. The A* algorithm and Dynamic Window Approach (DWA) are used for path planning based on a 2D grid map. The ORB_SLAM3 algorithm is utilized to extract environmental features, providing the robot's pose for the localization and navigation processes. Finally, the system is tested in the Gazebo simulation environment and visualized through Rviz, demonstrating the efficiency and potential of the system for indoor localization and navigation of mobile robots.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-08T05:26:10Z</published>
+    <arxiv:comment>In The 25th National Conference on Electronics, Communications and Information Technology (REV-ECIT 2022), Hanoi, Vietnam. in Vietnamese language</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Thanh Nguyen Canh</name>
+    </author>
+    <author>
+      <name>Duc Manh Do</name>
+    </author>
+    <author>
+      <name>Xiem HoangVan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.10823v2</id>
+    <title>Adaptive Acoustic Flow-Based Navigation with 3D Sonar Sensor Fusion</title>
+    <updated>2023-03-28T13:36:03Z</updated>
+    <link href="https://arxiv.org/abs/2208.10823v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.10823v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Navigating spatially varied and dynamic environments is one of the key tasks for autonomous agents. In this paper we present a novel method of navigating a mobile platform with one or multiple 3D-sonar sensors. Moving a mobile platform and subsequently any 3D-sonar sensor on it, will create signature variations over time of the echoed reflections in the sensor readings. An approach is presented to create a predictive model of these signature variations for any motion type. Furthermore, the model is adaptive and works for any position and orientation of one or multiple sonar sensors on a mobile platform. We propose to use this adaptive model and fuse all sensory readings to create a layered control system allowing a mobile platform to perform a set of primitive motions such as collision avoidance, obstacle avoidance, wall following and corridor following behaviours to navigate an environment with dynamically moving objects within it. This paper describes the underlying theoretical base of the entire navigation model and validates it in a simulated environment with results that shows the system is stable and delivers expected behaviour for several tested spatial configurations of one or multiple sonar sensors that can complete an autonomous navigation task.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-23T09:10:22Z</published>
+    <arxiv:comment>2021 International Conference on Indoor Positioning and Indoor Navigation (IPIN)</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Wouter Jansen</name>
+    </author>
+    <author>
+      <name>Dennis Laurijssen</name>
+    </author>
+    <author>
+      <name>Jan Steckel</name>
+    </author>
+    <arxiv:doi>10.1109/IPIN51156.2021.9662596</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/IPIN51156.2021.9662596" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.14358v2</id>
+    <title>InCrowd-VI: A Realistic Visual-Inertial Dataset for Evaluating SLAM in Indoor Pedestrian-Rich Spaces for Human Navigation</title>
+    <updated>2024-12-17T06:40:05Z</updated>
+    <link href="https://arxiv.org/abs/2411.14358v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.14358v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Simultaneous localization and mapping (SLAM) techniques can be used to navigate the visually impaired, but the development of robust SLAM solutions for crowded spaces is limited by the lack of realistic datasets. To address this, we introduce InCrowd-VI, a novel visual-inertial dataset specifically designed for human navigation in indoor pedestrian-rich environments. Recorded using Meta Aria Project glasses, it captures realistic scenarios without environmental control. InCrowd-VI features 58 sequences totaling a 5 km trajectory length and 1.5 hours of recording time, including RGB, stereo images, and IMU measurements. The dataset captures important challenges such as pedestrian occlusions, varying crowd densities, complex layouts, and lighting changes. Ground-truth trajectories, accurate to approximately 2 cm, are provided in the dataset, originating from the Meta Aria project machine perception SLAM service. In addition, a semi-dense 3D point cloud of scenes is provided for each sequence. The evaluation of state-of-the-art visual odometry (VO) and SLAM algorithms on InCrowd-VI revealed severe performance limitations in these realistic scenarios. Under challenging conditions, systems exceeded the required localization accuracy of 0.5 meters and the 1\% drift threshold, with classical methods showing drift up to 5-10\%. While deep learning-based approaches maintained high pose estimation coverage (&gt;90\%), they failed to achieve real-time processing speeds necessary for walking pace navigation. These results demonstrate the need and value of a new dataset to advance SLAM research for visually impaired navigation in complex indoor environments. The dataset and associated tools are publicly available at https://incrowd-vi.cloudlab.zhaw.ch/.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-21T17:58:07Z</published>
+    <arxiv:comment>24 pages, 8 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Marziyeh Bamdad</name>
+    </author>
+    <author>
+      <name>Hans-Peter Hutter</name>
+    </author>
+    <author>
+      <name>Alireza Darvishy</name>
+    </author>
+    <arxiv:doi>10.3390/s24248164</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3390/s24248164" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.06341v1</id>
+    <title>RTAB-Map as an Open-Source Lidar and Visual SLAM Library for Large-Scale and Long-Term Online Operation</title>
+    <updated>2024-03-10T23:27:32Z</updated>
+    <link href="https://arxiv.org/abs/2403.06341v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.06341v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed as an open source library since 2013, RTAB-Map started as an appearance-based loop closure detection approach with memory management to deal with large-scale and long-term online operation. It then grew to implement Simultaneous Localization and Mapping (SLAM) on various robots and mobile platforms. As each application brings its own set of contraints on sensors, processing capabilities and locomotion, it raises the question of which SLAM approach is the most appropriate to use in terms of cost, accuracy, computation power and ease of integration. Since most of SLAM approaches are either visual or lidar-based, comparison is difficult. Therefore, we decided to extend RTAB-Map to support both visual and lidar SLAM, providing in one package a tool allowing users to implement and compare a variety of 3D and 2D solutions for a wide range of applications with different robots and sensors. This paper presents this extended version of RTAB-Map and its use in comparing, both quantitatively and qualitatively, a large selection of popular real-world datasets (e.g., KITTI, EuRoC, TUM RGB-D, MIT Stata Center on PR2 robot), outlining strengths and limitations of visual and lidar SLAM configurations from a practical perspective for autonomous navigation applications.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-10T23:27:32Z</published>
+    <arxiv:comment>40 pages, 19 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <arxiv:journal_ref>M. Labbé and F. Michaud, RTAB-Map as an Open-Source Lidar and Visual SLAM Library for Large-Scale and Long-Term Online Operation, in Journal of Field Robotics, vol. 36, no. 2, pp. 416-446, 2019</arxiv:journal_ref>
+    <author>
+      <name>Mathieu Labbé</name>
+    </author>
+    <author>
+      <name>François Michaud</name>
+    </author>
+    <arxiv:doi>10.1002/rob.21831</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/rob.21831" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.12256v2</id>
+    <title>Neural Topological SLAM for Visual Navigation</title>
+    <updated>2020-05-28T22:56:12Z</updated>
+    <link href="https://arxiv.org/abs/2005.12256v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.12256v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies the problem of image-goal navigation which involves navigating to the location indicated by a goal image in a novel previously unseen environment. To tackle this problem, we design topological representations for space that effectively leverage semantics and afford approximate geometric reasoning. At the heart of our representations are nodes with associated semantic features, that are interconnected using coarse geometric information. We describe supervised learning-based algorithms that can build, maintain and use such representations under noisy actuation. Experimental study in visually and physically realistic simulation suggests that our method builds effective representations that capture structural regularities and efficiently solve long-horizon navigation problems. We observe a relative improvement of more than 50% over existing methods that study this task.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-25T17:56:29Z</published>
+    <arxiv:comment>Published in CVPR 2020. See the project webpage at https://devendrachaplot.github.io/projects/Neural-Topological-SLAM</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Devendra Singh Chaplot</name>
+    </author>
+    <author>
+      <name>Ruslan Salakhutdinov</name>
+    </author>
+    <author>
+      <name>Abhinav Gupta</name>
+    </author>
+    <author>
+      <name>Saurabh Gupta</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1806.08899v1</id>
+    <title>Robust Navigation In GNSS Degraded Environment Using Graph Optimization</title>
+    <updated>2018-06-23T03:04:36Z</updated>
+    <link href="https://arxiv.org/abs/1806.08899v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1806.08899v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robust navigation in urban environments has received a considerable amount of both academic and commercial interest over recent years. This is primarily due to large commercial organizations such as Google and Uber stepping into the autonomous navigation market. Most of this research has shied away from Global Navigation Satellite System (GNSS) based navigation. The aversion to utilizing GNSS data is due to the degraded nature of the data in urban environment (e.g., multipath, poor satellite visibility). The degradation of the GNSS data in urban environments makes it such that traditional (GNSS) positioning methods (e.g., extended Kalman filter, particle filters) perform poorly. However, recent advances in robust graph theoretic based sensor fusion methods, primarily applied to Simultaneous Localization and Mapping (SLAM) based robotic applications, can also be applied to GNSS data processing. This paper will utilize one such method known as the factor graph in conjunction several robust optimization techniques to evaluate their applicability to robust GNSS data processing. The goals of this study are two-fold. First, for GNSS applications, we will experimentally evaluate the effectiveness of robust optimization techniques within a graph-theoretic estimation framework. Second, by releasing the software developed and data sets used for this study, we will introduce a new open-source front-end to the Georgia Tech Smoothing and Mapping (GTSAM) library for the purpose of integrating GNSS pseudorange observations.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-06-23T03:04:36Z</published>
+    <arxiv:comment>7 pages, 8 figures, Proceedings of the 30th International Technical Meeting of The Satellite Division of the Institute of Navigation (ION GNSS+ 2017)</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Ryan M. Watson</name>
+    </author>
+    <author>
+      <name>Jason N. Gross</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.00678v2</id>
+    <title>ABot-M0.5: Unified Mobility-and-Manipulation World Action Model</title>
+    <updated>2026-07-06T08:13:44Z</updated>
+    <link href="https://arxiv.org/abs/2607.00678v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.00678v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mobile manipulation is a key capability for general-purpose robots, yet remains challenging for current embodied learning methods. VLA policies are typically reactive and lack explicit world modeling, while existing World Action Models (WAMs) are still poorly aligned with the structure of mobile manipulation: they operate on coarse video chunks, model entangled navigation-manipulation actions, and train inverse dynamics under supervision that does not match autoregressive inference. As a result, they often miss fine-grained contact dynamics, suffer from action-distribution conflicts, and accumulate errors over long-horizon rollouts. We propose ABot-M0.5, a new WAM built on the insight that mobile manipulation requires alignment at three levels: temporal granularity, action space, and train-test consistency. To align temporal granularity, we introduce intermediate latent actions that capture local visual state transitions and serve as an bridging action space between video latents and embodiment-specific controls. To align action space, we design a dual-level Mixture-of-Transformers architecture that disentangles both modality representations and heterogeneous action subspaces such as base movement and arm manipulation. To align inference conditions, we propose the dream-forcing training strategy that progressively trains inverse dynamics on model-predicted videos, improving train-test alignment and robustness during autoregressive prediction. Experiments on challenging mobile and fine-grained manipulation benchmarks demonstrate that ABot-M0.5 achieves state-of-the-art performance in both long-horizon task success and finegrained control accuracy. These results highlight the critical importance of granularity-aligned, action-disentangled, and inference-consistent world-action modeling.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-01T09:21:20Z</published>
+    <arxiv:comment>Code: https://github.com/amap-cvlab/ABot-Manipulation</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Ronghan Chen</name>
+    </author>
+    <author>
+      <name>Yandan Yang</name>
+    </author>
+    <author>
+      <name>Zuojin Tang</name>
+    </author>
+    <author>
+      <name>Dongjie Huo</name>
+    </author>
+    <author>
+      <name>Tong Lin</name>
+    </author>
+    <author>
+      <name>Haoning Wu</name>
+    </author>
+    <author>
+      <name>Haoyun Liu</name>
+    </author>
+    <author>
+      <name>Yuzhi Chen</name>
+    </author>
+    <author>
+      <name>Lulu Zheng</name>
+    </author>
+    <author>
+      <name>Botai Yuan</name>
+    </author>
+    <author>
+      <name>Tianlun Li</name>
+    </author>
+    <author>
+      <name>Mingxin Wang</name>
+    </author>
+    <author>
+      <name>Dekang Qi</name>
+    </author>
+    <author>
+      <name>Bin Hu</name>
+    </author>
+    <author>
+      <name>Wei Mei</name>
+    </author>
+    <author>
+      <name>Yuze Xuan</name>
+    </author>
+    <author>
+      <name>Haolong Yang</name>
+    </author>
+    <author>
+      <name>Yanqing Zhu</name>
+    </author>
+    <author>
+      <name>Mu Xu</name>
+    </author>
+    <author>
+      <name>Zhiheng Ma</name>
+    </author>
+    <author>
+      <name>Xinyuan Chang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.17229v1</id>
+    <title>Visual SLAM with DEM Anchoring for Lunar Surface Navigation</title>
+    <updated>2026-03-18T00:24:05Z</updated>
+    <link href="https://arxiv.org/abs/2603.17229v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.17229v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Future lunar missions will require autonomous rovers capable of traversing tens of kilometers across challenging terrain while maintaining accurate localization and producing globally consistent maps. However, the absence of global positioning systems, extreme illumination, and low-texture regolith make long-range navigation on the Moon particularly difficult, as visual-inertial odometry pipelines accumulate drift over extended traverses. To address this challenge, we present a stereo visual simultaneous localization and mapping (SLAM) system that integrates learned feature detection and matching with global constraints from digital elevation models (DEMs). Our front-end employs learning-based feature extraction and matching to achieve robustness to illumination extremes and repetitive terrain, while the back-end incorporates DEM-derived height and surface-normal factors into a pose graph, providing absolute surface constraints that mitigate long-term drift. We validate our approach using both simulated lunar traverse data generated in Unreal Engine and real Moon/Mars analog data collected from Mt. Etna. Results demonstrate that DEM anchoring consistently reduces absolute trajectory error compared to baseline SLAM methods, lowering drift in long-range navigation even in repetitive or visually aliased terrain.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-18T00:24:05Z</published>
+    <arxiv:comment>Accepted to IEEE Aerospace Conference 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Adam Dai</name>
+    </author>
+    <author>
+      <name>Guillem Casadesus Vila</name>
+    </author>
+    <author>
+      <name>Grace Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.09144v1</id>
+    <title>Satellite Navigation for the Age of Autonomy</title>
+    <updated>2020-05-19T00:19:45Z</updated>
+    <link href="https://arxiv.org/abs/2005.09144v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.09144v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Global Navigation Satellite Systems (GNSS) brought navigation to the masses. Coupled with smartphones, the blue dot in the palm of our hands has forever changed the way we interact with the world. Looking forward, cyber-physical systems such as self-driving cars and aerial mobility are pushing the limits of what localization technologies including GNSS can provide. This autonomous revolution requires a solution that supports safety-critical operation, centimeter positioning, and cyber-security for millions of users. To meet these demands, we propose a navigation service from Low Earth Orbiting (LEO) satellites which deliver precision in-part through faster motion, higher power signals for added robustness to interference, constellation autonomous integrity monitoring for integrity, and encryption / authentication for resistance to spoofing attacks. This paradigm is enabled by the 'New Space' movement, where highly capable satellites and components are now built on assembly lines and launch costs have decreased by more than tenfold. Such a ubiquitous positioning service enables a consistent and secure standard where trustworthy information can be validated and shared, extending the electronic horizon from sensor line of sight to an entire city. This enables the situational awareness needed for true safe operation to support autonomy at scale.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-19T00:19:45Z</published>
+    <arxiv:comment>11 pages, 8 figures, 2020 IEEE/ION Position, Location and Navigation Symposium (PLANS)</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE/ION PLANS, Portland, OR, pp. 342-352, 2020</arxiv:journal_ref>
+    <author>
+      <name>Tyler G. R. Reid</name>
+    </author>
+    <author>
+      <name>Bryan Chan</name>
+    </author>
+    <author>
+      <name>Ashish Goel</name>
+    </author>
+    <author>
+      <name>Kazuma Gunning</name>
+    </author>
+    <author>
+      <name>Brian Manning</name>
+    </author>
+    <author>
+      <name>Jerami Martin</name>
+    </author>
+    <author>
+      <name>Andrew Neish</name>
+    </author>
+    <author>
+      <name>Adrien Perkins</name>
+    </author>
+    <author>
+      <name>Paul Tarantino</name>
+    </author>
+    <arxiv:doi>10.1109/PLANS46316.2020.9109938</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/PLANS46316.2020.9109938" title="doi"/>
+  </entry>
+</feed>

@@ -1,0 +1,2095 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/g6lWtxi8MrMNjDJVczK7rPlkXuI</id>
+  <title>arXiv Query: search_query=cat:cs.IR AND (all:dense OR all:retrieval OR all:recommendation OR all:ranking)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:00:53Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.IR+AND+(all:dense+OR+(all:retrieval+OR+(all:recommendation+OR+all:ranking)))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>28343</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2602.00899v1</id>
+    <title>Domain-Adaptive and Scalable Dense Retrieval for Content-Based Recommendation</title>
+    <updated>2026-01-31T20:58:23Z</updated>
+    <link href="https://arxiv.org/abs/2602.00899v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.00899v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>E-commerce recommendation and search commonly rely on sparse keyword matching (e.g., BM25), which breaks down under vocabulary mismatch when user intent has limited lexical overlap with product metadata. We cast content-based recommendation as recommendation-as-retrieval: given a natural-language intent signal (a query or review), retrieve the top-K most relevant items from a large catalog via semantic similarity.
+  We present a scalable dense retrieval system based on a two-tower bi-encoder, fine-tuned on the Amazon Reviews 2023 (Fashion) subset using supervised contrastive learning with Multiple Negatives Ranking Loss. We construct training pairs from review text (as a query proxy) and item metadata (as the positive document) and fine-tune on 50,000 sampled interactions with a maximum sequence length of 500 tokens.
+  For efficient serving, we combine FAISS HNSW indexing with an ONNX Runtime inference pipeline using INT8 dynamic quantization. On a review-to-title benchmark over 826,402 catalog items, our approach improves Recall@10 from 0.26 (BM25) to 0.66, while meeting practical latency and model-size constraints: 6.1 ms median CPU inference latency (batch size 1) and a 4x reduction in model size.
+  Overall, we provide an end-to-end, reproducible blueprint for taking domain-adapted dense retrieval from offline training to CPU-efficient serving at catalog scale.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-31T20:58:23Z</published>
+    <arxiv:comment>13 pages, 4 figures. Semantic dense retrieval for content-based recommendation on Amazon Reviews 2023 (Category - Fashion). Dataset statistics: 2.0M users; 825.9K items; 2.5M ratings; 94.9M review tokens; 510.5M metadata tokens. Timespan: May 1996 to September 2023. Metadata includes: user reviews (ratings, text, helpfulness votes, etc.); item metadata (descriptions, price, raw images, etc.)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Mritunjay Pandey</name>
+      <arxiv:affiliation>Aditya Birla Group</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.27656v1</id>
+    <title>Developing an Intelligent Job Recommendation System Using Semantic Retrieval and Explainable AI Techniques</title>
+    <updated>2026-05-26T20:16:42Z</updated>
+    <link href="https://arxiv.org/abs/2605.27656v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.27656v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Online recruitment platforms require recommendation methods capable of retrieving relevant job opportunities from large and heterogeneous collections of job postings. Keyword-based search is efficient and interpretable, but it may fail to retrieve relevant postings when equivalent roles are expressed using different terminology. This study presents a metadata-driven job recommendation system that combines TF-IDF lexical matching, Sentence-BERT semantic retrieval, query-aware filtering, optional Cross-Encoder re-ranking, and explanation generation. The proposed system utilizes structured metadata fields including job title, company name, location, seniority level, job function, employment type, and industry without relying on full job descriptions or user interaction histories. Experiments conducted on a cleaned LinkedIn job posting dataset containing 31262 records demonstrate that the best hybrid configuration achieved a Precision at 10 score of 0.8032 and an nDCG at 10 score of 0.9496. Under the internal evaluation protocol, Cross-Encoder re-ranking improved Precision at 10 from 0.7896 to 0.7948 and nDCG at 10 from 0.9666 to 0.9739. These findings indicate that lexical and semantic retrieval techniques can be effectively combined to provide explainable job recommendations when only structured metadata is available.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-26T20:16:42Z</published>
+    <arxiv:comment>11 pages, 5 figures, IEEE-style paper on semantic retrieval and explainable AI for intelligent job recommendation</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Hussein Al Awad</name>
+    </author>
+    <author>
+      <name>Khaled Fathi Omar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.11903v2</id>
+    <title>Neural ranking models for document retrieval</title>
+    <updated>2021-11-02T01:05:49Z</updated>
+    <link href="https://arxiv.org/abs/2102.11903v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.11903v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ranking models are the main components of information retrieval systems. Several approaches to ranking are based on traditional machine learning algorithms using a set of hand-crafted features. Recently, researchers have leveraged deep learning models in information retrieval. These models are trained end-to-end to extract features from the raw data for ranking tasks, so that they overcome the limitations of hand-crafted features. A variety of deep learning models have been proposed, and each model presents a set of neural network components to extract features that are used for ranking. In this paper, we compare the proposed models in the literature along different dimensions in order to understand the major contributions and limitations of each model. In our discussion of the literature, we analyze the promising neural components, and propose future research directions. We also show the analogy between document retrieval and other retrieval tasks where the items to be ranked are structured documents, answers, images and videos.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-23T19:30:37Z</published>
+    <arxiv:comment>Published in the Information Retrieval Journal (2021)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Mohamed Trabelsi</name>
+    </author>
+    <author>
+      <name>Zhiyu Chen</name>
+    </author>
+    <author>
+      <name>Brian D. Davison</name>
+    </author>
+    <author>
+      <name>Jeff Heflin</name>
+    </author>
+    <arxiv:doi>10.1007/s10791-021-09398-0</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10791-021-09398-0" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.08228v1</id>
+    <title>Domain-specific information retrieval</title>
+    <updated>2026-11-05T16:12:53Z</updated>
+    <link href="https://arxiv.org/abs/2611.08228v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.08228v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Information Retrieval (IR) is much more than ad hoc web search: a large portion of the information seeking activities takes place in specific domains, often addressing work-related tasks. Examples are lawyers finding relevant prior cases for a legal case and academic researchers studying the background material for a paper. In Chapter 2 we outline the most common domain-specific tasks, datasets and applications. Domain-specific IR has a number of challenges that make set it apart from simple web search tasks: they often deal with long documents, long queries and long sessions with specific user needs. We discuss these in Chapter 3. We also address issues related to bias and fairness of models. In Chapter 4, we describe the models and methods developed for domain-specific tasks and data, addressing the specific challenges, including user aspects related to domain-specific IR tasks, dealing with queries, user models, and user interactions. We show that many of the methodological advances in domain-specific IR are transferable to other domains and even to open-domain web search. We conclude with the main takeaways and propose research directions for the near future.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-05T16:12:53Z</published>
+    <arxiv:comment>Published in Foundations and Trends in Information Retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Foundations and Trends in Information Retrieval (2026) 20 (5): 381-495</arxiv:journal_ref>
+    <author>
+      <name>Suzan Verberne</name>
+    </author>
+    <author>
+      <name>Florina Piroi</name>
+    </author>
+    <author>
+      <name>Allan Hanbury</name>
+    </author>
+    <arxiv:doi>10.1108/FTINR-09-2025-0088</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1108/FTINR-09-2025-0088" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1811.08772v1</id>
+    <title>Overcoming low-utility facets for complex answer retrieval</title>
+    <updated>2018-11-21T15:09:00Z</updated>
+    <link href="https://arxiv.org/abs/1811.08772v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1811.08772v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many questions cannot be answered simply; their answers must include numerous nuanced details and additional context. Complex Answer Retrieval (CAR) is the retrieval of answers to such questions. In their simplest form, these questions are constructed from a topic entity (e.g., `cheese') and a facet (e.g., `health effects'). While topic matching has been thoroughly explored, we observe that some facets use general language that is unlikely to appear verbatim in answers. We call these low-utility facets. In this work, we present an approach to CAR that identifies and addresses low-utility facets. We propose two estimators of facet utility. These include exploiting the hierarchical structure of CAR queries and using facet frequency information from training data. To improve the retrieval performance on low-utility headings, we also include entity similarity scores using knowledge graph embeddings. We apply our approaches to a leading neural ranking technique, and evaluate using the TREC CAR dataset. We find that our approach perform significantly better than the unmodified neural ranker and other leading CAR techniques. We also provide a detailed analysis of our results, and verify that low-utility facets are indeed more difficult to match, and that our approach improves the performance for these difficult queries.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-11-21T15:09:00Z</published>
+    <arxiv:comment>This is a pre-print of an article published in Information Retrieval Journal. The final authenticated version (including additional experimental results, analysis, etc.) is available online at: https://doi.org/10.1007/s10791-018-9343-0</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Information Retrieval Journal 2018</arxiv:journal_ref>
+    <author>
+      <name>Sean MacAvaney</name>
+    </author>
+    <author>
+      <name>Andrew Yates</name>
+    </author>
+    <author>
+      <name>Arman Cohan</name>
+    </author>
+    <author>
+      <name>Luca Soldaini</name>
+    </author>
+    <author>
+      <name>Kai Hui</name>
+    </author>
+    <author>
+      <name>Nazli Goharian</name>
+    </author>
+    <author>
+      <name>Ophir Frieder</name>
+    </author>
+    <arxiv:doi>10.1007/s10791-018-9343-0</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10791-018-9343-0" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.02303v1</id>
+    <title>Analysing the Robustness of Dual Encoders for Dense Retrieval Against Misspellings</title>
+    <updated>2022-05-04T19:48:13Z</updated>
+    <link href="https://arxiv.org/abs/2205.02303v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.02303v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dense retrieval is becoming one of the standard approaches for document and passage ranking. The dual-encoder architecture is widely adopted for scoring question-passage pairs due to its efficiency and high performance. Typically, dense retrieval models are evaluated on clean and curated datasets. However, when deployed in real-life applications, these models encounter noisy user-generated text. That said, the performance of state-of-the-art dense retrievers can substantially deteriorate when exposed to noisy text. In this work, we study the robustness of dense retrievers against typos in the user question. We observe a significant drop in the performance of the dual-encoder model when encountering typos and explore ways to improve its robustness by combining data augmentation with contrastive learning. Our experiments on two large-scale passage ranking and open-domain question answering datasets show that our proposed approach outperforms competing approaches. Additionally, we perform a thorough analysis on robustness. Finally, we provide insights on how different typos affect the robustness of embeddings differently and how our method alleviates the effect of some typos but not of others.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-04T19:48:13Z</published>
+    <arxiv:comment>Accepted at the 45th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2022)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Georgios Sidiropoulos</name>
+    </author>
+    <author>
+      <name>Evangelos Kanoulas</name>
+    </author>
+    <arxiv:doi>10.1145/3477495.3531818</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3477495.3531818" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2108.06279v2</id>
+    <title>On Single and Multiple Representations in Dense Passage Retrieval</title>
+    <updated>2021-08-19T08:08:05Z</updated>
+    <link href="https://arxiv.org/abs/2108.06279v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.06279v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The advent of contextualised language models has brought gains in search effectiveness, not just when applied for re-ranking the output of classical weighting models such as BM25, but also when used directly for passage indexing and retrieval, a technique which is called dense retrieval. In the existing literature in neural ranking, two dense retrieval families have become apparent: single representation, where entire passages are represented by a single embedding (usually BERT's [CLS] token, as exemplified by the recent ANCE approach), or multiple representations, where each token in a passage is represented by its own embedding (as exemplified by the recent ColBERT approach). These two families have not been directly compared. However, because of the likely importance of dense retrieval moving forward, a clear understanding of their advantages and disadvantages is paramount. To this end, this paper contributes a direct study on their comparative effectiveness, noting situations where each method under/over performs w.r.t. each other, and w.r.t. a BM25 baseline. We observe that, while ANCE is more efficient than ColBERT in terms of response time and memory usage, multiple representations are statistically more effective than the single representations for MAP and MRR@10. We also show that multiple representations obtain better improvements than single representations for queries that are the hardest for BM25, as well as for definitional queries, and those with complex information needs.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-08-13T15:01:53Z</published>
+    <arxiv:comment>Published at the 11th Italian Information Retrieval Workshop (IIR 2021)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Craig Macdonald</name>
+    </author>
+    <author>
+      <name>Nicola Tonellotto</name>
+    </author>
+    <author>
+      <name>Iadh Ounis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.08443v1</id>
+    <title>SequenceO1: End-to-End Ultra-Long (100K) Sequence Modeling in Recommendation with Low-Rank Caching</title>
+    <updated>2026-09-08T08:49:44Z</updated>
+    <link href="https://arxiv.org/abs/2609.08443v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.08443v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modeling long-term user behavior is central to sequential recommendation and billion-scale industrial recommender systems, yet production ranking models operate under strict latency, memory, communication, and training-throughput constraints. At the 100K scale, the challenge extends beyond attention complexity: raw sequence features must be stored, transferred, and repeatedly processed during training and online serving. Existing approaches based on history truncation, multi-stage behavior retrieval, compressed lifelong histories, or train-short/infer-long extrapolation either weaken end-to-end optimization or retain substantial length-dependent cost. We present SequenceO1, an end-to-end framework for ultra-long user behavior sequence modeling, deployed at full traffic on Douyin with histories of up to 100K interactions. SequenceO1 follows a compress-then-reason design. Its Sketch Attention (SA) uses learnable prototypes and prototype-wise normalization to compress the raw history into a fixed-size, target-agnostic user representation. Target-conditioned Stacked Target-to-History Cross Attention (STCA) then models complementary time scales: a recent 10K suffix for short-term interests and the compact sketch for long-term preferences. To make training and inference practical, SequenceO1 combines low-rank user representation caching, multi-request user-level batching, pipeline lift, and a fused FlashSA kernel to amortize feature storage, communication, and computation across targets, training instances, and consecutive requests. Production experiments show consistent offline and online gains, while the compact cached sketch retains most of the benefit of directly scaling end-to-end sequence ranking to 100K. These results provide a practical model-system approach to efficient attention, sequence compression, and scalable long-sequence and long-context recommendation systems.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-08T08:49:44Z</published>
+    <arxiv:comment>RecSys'26 Industry Track, accepted as a long oral presentation. Production deployment on Douyin. Topics: industrial recommender systems, sequential recommendation, ultra-long user behavior sequence modeling, long-term user modeling, end-to-end ranking, CTR prediction, efficient attention, sequence compression, user representation caching, and large-scale recommendation systems</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Lin Guan</name>
+    </author>
+    <author>
+      <name>Jia-Qi Yang</name>
+    </author>
+    <author>
+      <name>Zhishan Zhao</name>
+    </author>
+    <author>
+      <name>Jiaqi Huang</name>
+    </author>
+    <author>
+      <name>Hangyu Wang</name>
+    </author>
+    <author>
+      <name>Longbin Li</name>
+    </author>
+    <author>
+      <name>Beichuan Zhang</name>
+    </author>
+    <author>
+      <name>Haonan Jiang</name>
+    </author>
+    <author>
+      <name>Jinan Ni</name>
+    </author>
+    <author>
+      <name>Xiangyu Fan</name>
+    </author>
+    <author>
+      <name>Xiaowen Li</name>
+    </author>
+    <author>
+      <name>Ziyao Ren</name>
+    </author>
+    <author>
+      <name>Yuhang Qi</name>
+    </author>
+    <author>
+      <name>Xiaolong Zhu</name>
+    </author>
+    <author>
+      <name>Xuanyuan Luo</name>
+    </author>
+    <author>
+      <name>Qiwei Chen</name>
+    </author>
+    <author>
+      <name>Yi Cheng</name>
+    </author>
+    <author>
+      <name>Lele Yu</name>
+    </author>
+    <arxiv:doi>10.1145/3773078.3831864</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3773078.3831864" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1705.06979v2</id>
+    <title>End-to-End Cross-Modality Retrieval with CCA Projections and Pairwise Ranking Loss</title>
+    <updated>2018-04-16T14:03:05Z</updated>
+    <link href="https://arxiv.org/abs/1705.06979v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1705.06979v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cross-modality retrieval encompasses retrieval tasks where the fetched items are of a different type than the search query, e.g., retrieving pictures relevant to a given text query. The state-of-the-art approach to cross-modality retrieval relies on learning a joint embedding space of the two modalities, where items from either modality are retrieved using nearest-neighbor search. In this work, we introduce a neural network layer based on Canonical Correlation Analysis (CCA) that learns better embedding spaces by analytically computing projections that maximize correlation. In contrast to previous approaches, the CCA Layer (CCAL) allows us to combine existing objectives for embedding space learning, such as pairwise ranking losses, with the optimal projections of CCA. We show the effectiveness of our approach for cross-modality retrieval on three different scenarios (text-to-image, audio-sheet-music and zero-shot retrieval), surpassing both Deep CCA and a multi-view network using freely learned projections optimized by a pairwise ranking loss, especially when little training data is available (the code for all three methods is released at: https://github.com/CPJKU/cca_layer).</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-05-19T13:23:46Z</published>
+    <arxiv:comment>Preliminary version of a paper published in the International Journal of Multimedia Information Retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Matthias Dorfer</name>
+    </author>
+    <author>
+      <name>Jan Schlüter</name>
+    </author>
+    <author>
+      <name>Andreu Vall</name>
+    </author>
+    <author>
+      <name>Filip Korzeniowski</name>
+    </author>
+    <author>
+      <name>Gerhard Widmer</name>
+    </author>
+    <arxiv:doi>10.1007/s13735-018-0151-5"</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s13735-018-0151-5&quot;" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.05512v1</id>
+    <title>On the Interpolation of Contextualized Term-based Ranking with BM25 for Query-by-Example Retrieval</title>
+    <updated>2022-10-11T15:03:39Z</updated>
+    <link href="https://arxiv.org/abs/2210.05512v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.05512v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Term-based ranking with pre-trained transformer-based language models has recently gained attention as they bring the contextualization power of transformer models into the highly efficient term-based retrieval. In this work, we examine the generalizability of two of these deep contextualized term-based models in the context of query-by-example (QBE) retrieval in which a seed document acts as the query to find relevant documents. In this setting -- where queries are much longer than common keyword queries -- BERT inference at query time is problematic as it involves quadratic complexity. We investigate TILDE and TILDEv2, both of which leverage BERT tokenizer as their query encoder. With this approach, there is no need for BERT inference at query time, and also the query can be of any length. Our extensive evaluation on the four QBE tasks of SciDocs benchmark shows that in a query-by-example retrieval setting TILDE and TILDEv2 are still less effective than a cross-encoder BERT ranker. However, we observe that BM25 could show a competitive ranking quality compared to TILDE and TILDEv2 which is in contrast to the findings about the relative performance of these three models on retrieval for short queries reported in prior work. This result raises the question about the use of contextualized term-based ranking models being beneficial in QBE setting. We follow-up on our findings by studying the score interpolation between the relevance score from TILDE (TILDEv2) and BM25. We conclude that these two contextualized term-based ranking models capture different relevance signals than BM25 and combining the different term-based rankers results in statistically significant improvements in QBE retrieval. Our work sheds light on the challenges of retrieval settings different from the common evaluation benchmarks.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-11T15:03:39Z</published>
+    <arxiv:comment>Proceedings of the 2022 ACM SIGIR International Conference on the Theory of Information Retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Amin Abolghasemi</name>
+    </author>
+    <author>
+      <name>Arian Askari</name>
+    </author>
+    <author>
+      <name>Suzan Verberne</name>
+    </author>
+    <arxiv:doi>10.1145/3539813.3545133</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3539813.3545133" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.18814v2</id>
+    <title>Unifying Generative and Dense Retrieval for Sequential Recommendation</title>
+    <updated>2024-12-06T23:09:05Z</updated>
+    <link href="https://arxiv.org/abs/2411.18814v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.18814v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sequential dense retrieval models utilize advanced sequence learning techniques to compute item and user representations, which are then used to rank relevant items for a user through inner product computation between the user and all item representations. However, this approach requires storing a unique representation for each item, resulting in significant memory requirements as the number of items grow. In contrast, the recently proposed generative retrieval paradigm offers a promising alternative by directly predicting item indices using a generative model trained on semantic IDs that encapsulate items' semantic information. Despite its potential for large-scale applications, a comprehensive comparison between generative retrieval and sequential dense retrieval under fair conditions is still lacking, leaving open questions regarding performance, and computation trade-offs. To address this, we compare these two approaches under controlled conditions on academic benchmarks and propose LIGER (LeveragIng dense retrieval for GEnerative Retrieval), a hybrid model that combines the strengths of these two widely used methods. LIGER integrates sequential dense retrieval into generative retrieval, mitigating performance differences and enhancing cold-start item recommendation in the datasets evaluated. This hybrid approach provides insights into the trade-offs between these approaches and demonstrates improvements in efficiency and effectiveness for recommendation systems in small-scale benchmarks.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-27T23:36:59Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Liu Yang</name>
+    </author>
+    <author>
+      <name>Fabian Paischer</name>
+    </author>
+    <author>
+      <name>Kaveh Hassani</name>
+    </author>
+    <author>
+      <name>Jiacheng Li</name>
+    </author>
+    <author>
+      <name>Shuai Shao</name>
+    </author>
+    <author>
+      <name>Zhang Gabriel Li</name>
+    </author>
+    <author>
+      <name>Yun He</name>
+    </author>
+    <author>
+      <name>Xue Feng</name>
+    </author>
+    <author>
+      <name>Nima Noorshams</name>
+    </author>
+    <author>
+      <name>Sem Park</name>
+    </author>
+    <author>
+      <name>Bo Long</name>
+    </author>
+    <author>
+      <name>Robert D Nowak</name>
+    </author>
+    <author>
+      <name>Xiaoli Gao</name>
+    </author>
+    <author>
+      <name>Hamid Eghbalzadeh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1407.4832v1</id>
+    <title>Collaborative Filtering Ensemble for Personalized Name Recommendation</title>
+    <updated>2014-07-16T12:07:36Z</updated>
+    <link href="https://arxiv.org/abs/1407.4832v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1407.4832v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Out of thousands of names to choose from, picking the right one for your child is a daunting task. In this work, our objective is to help parents making an informed decision while choosing a name for their baby. We follow a recommender system approach and combine, in an ensemble, the individual rankings produced by simple collaborative filtering algorithms in order to produce a personalized list of names that meets the individual parents' taste. Our experiments were conducted using real-world data collected from the query logs of 'nameling' (nameling.net), an online portal for searching and exploring names, which corresponds to the dataset released in the context of the ECML PKDD Discover Challenge 2013. Our approach is intuitive, easy to implement, and features fast training and prediction steps.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-07-16T12:07:36Z</published>
+    <arxiv:comment>Top-N recommendation; personalized ranking; given name recommendation</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Proceedings of the ECML PKDD Discovery Challenge - Recommending Given Names. Co-located with ECML PKDD 2013. Prague, Czech Republic, September 27, 2013</arxiv:journal_ref>
+    <author>
+      <name>Bernat Coma-Puig</name>
+    </author>
+    <author>
+      <name>Ernesto Diaz-Aviles</name>
+    </author>
+    <author>
+      <name>Wolfgang Nejdl</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.05181v2</id>
+    <title>Lightweight and Direct Document Relevance Optimization for Generative Information Retrieval</title>
+    <updated>2025-04-24T23:04:52Z</updated>
+    <link href="https://arxiv.org/abs/2504.05181v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.05181v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative information retrieval (GenIR) is a promising neural retrieval paradigm that formulates document retrieval as a document identifier (docid) generation task, allowing for end-to-end optimization toward a unified global retrieval objective. However, existing GenIR models suffer from token-level misalignment, where models trained to predict the next token often fail to capture document-level relevance effectively. While reinforcement learning-based methods, such as reinforcement learning from relevance feedback (RLRF), aim to address this misalignment through reward modeling, they introduce significant complexity, requiring the optimization of an auxiliary reward function followed by reinforcement fine-tuning, which is computationally expensive and often unstable. To address these challenges, we propose direct document relevance optimization (DDRO), which aligns token-level docid generation with document-level relevance estimation through direct optimization via pairwise ranking, eliminating the need for explicit reward modeling and reinforcement learning. Experimental results on benchmark datasets, including MS MARCO document and Natural Questions, show that DDRO outperforms reinforcement learning-based methods, achieving a 7.4% improvement in MRR@10 for MS MARCO and a 19.9% improvement for Natural Questions. These findings highlight DDRO's potential to enhance retrieval effectiveness with a simplified optimization approach. By framing alignment as a direct optimization problem, DDRO simplifies the ranking optimization pipeline of GenIR models while offering a viable alternative to reinforcement learning-based methods.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-07T15:27:37Z</published>
+    <arxiv:comment>12 pages, 3 figures. SIGIR '25 Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval July 13--18, 2025 Padua, Italy. Code and pretrained models available at: https://github.com/kidist-amde/ddro/</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '25), pages 1327-1338, 2025</arxiv:journal_ref>
+    <author>
+      <name>Kidist Amde Mekonnen</name>
+    </author>
+    <author>
+      <name>Yubao Tang</name>
+    </author>
+    <author>
+      <name>Maarten de Rijke</name>
+    </author>
+    <arxiv:doi>10.1145/3726302.3730023</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3726302.3730023" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.23718v1</id>
+    <title>UNIQUE: A Unified Retrieval and Ranking System for Large-Scale Feed Recommendation</title>
+    <updated>2026-09-20T15:54:06Z</updated>
+    <link href="https://arxiv.org/abs/2609.23718v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.23718v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Industrial mobile feed systems rely on a retrieval-ranking pipeline to serve large-scale, heterogeneous, and fast-changing content under strict latency constraints. However, existing pipelines still suffer from two critical issues: hierarchical quantization instability in candidate retrieval and information loss between separated retrieval and ranking stages. These issues hurt long-tail and cold-start recommendation and complicate efficient serving. To address them, we present UNIQUE, a unified retrieval and ranking recommendation framework with single-layer flat quantization. UNIQUE integrates generative code-based retrieval and target-aware ranking into one early-fusion architecture, enabling end-to-end training under a shared representation while preserving efficient candidate generation. A balanced quantization mechanism is further introduced to mitigate codebook imbalance and improve long-tail representation. Offline experiments evaluate UNIQUE from both retrieval and ranking perspectives, while codebook analysis shows more balanced resource allocation than hierarchical quantization. We deploy UNIQUE in the homepage feed, discovery-page, and short-video recommendation scenarios of Mobile Baidu, serving large-scale real-world traffic. Online A/B tests achieve a 0.96% gain in total watch duration and a 1.08% gain in total distribution volume, with notable improvements for new users and highly active users. Serving measurements show 89 ms P99 latency and 44.23% online inference MFU. These results show that UNIQUE provides a stable, efficient, and production-ready framework for unified retrieval and ranking in industrial recommendation.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-20T15:54:06Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Zhuang Liu</name>
+    </author>
+    <author>
+      <name>Yongkang Fu</name>
+    </author>
+    <author>
+      <name>Zuodong Yang</name>
+    </author>
+    <author>
+      <name>Guangxing Chen</name>
+    </author>
+    <author>
+      <name>Zonggang Wu</name>
+    </author>
+    <author>
+      <name>Yuqi Lu</name>
+    </author>
+    <author>
+      <name>Shouke Qin</name>
+    </author>
+    <author>
+      <name>Shantao Li</name>
+    </author>
+    <author>
+      <name>Maolin Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/cs/0610039v1</id>
+    <title>The Application of Fuzzy Logic to the Construction of the Ranking Function of Information Retrieval Systems</title>
+    <updated>2006-10-08T05:34:12Z</updated>
+    <link href="https://arxiv.org/abs/cs/0610039v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/cs/0610039v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The quality of the ranking function is an important factor that determines the quality of the Information Retrieval system. Each document is assigned a score by the ranking function; the score indicates the likelihood of relevance of the document given a query. In the vector space model, the ranking function is defined by a mathematic expression. We propose a fuzzy logic (FL) approach to defining the ranking function. FL provides a convenient way of converting knowledge expressed in a natural language into fuzzy logic rules. The resulting ranking function could be easily viewed, extended, and verified: * if (tf is high) and (idf is high) &gt; (relevance is high); * if (overlap is high) &gt; (relevance is high). By using above FL rules, we are able to achieve performance approximately equal to the state of the art search engine Apache Lucene (deltaP10 +0.92%; deltaMAP -0.1%). The fuzzy logic approach allows combining the logic-based model with the vector model. The resulting model possesses simplicity and formalism of the logic based model, and the flexibility and performance of the vector model.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-10-08T05:34:12Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>N. Rubens. The application of fuzzy logic to the construction of the ranking function of information retrieval systems. Computer Modelling and New Technologies, 10(1):20-27, 2006</arxiv:journal_ref>
+    <author>
+      <name>Neil Rubens</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.32590v1</id>
+    <title>LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation</title>
+    <updated>2026-11-24T13:26:54Z</updated>
+    <link href="https://arxiv.org/abs/2611.32590v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.32590v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern industrial recommendation systems typically divide retrieval and ranking into two separate cascaded stages, leading to inconsistent optimization objectives, redundant encoding of user sequences, and a waste of computational resources. Previous efforts have investigated using Transformers to model both retrieval and ranking simultaneously. However, these studies still face two major limitations: (1) Since retrieval and ranking share a single Transformer backbone, the gradient conflict arises when the gradient directions of the two tasks are inconsistent. (2) When gradient conflict occurs, the model cannot determine a reliable direction for gradient updates. To this end, we propose a Unified Retrieval and Ranking approach for Multi-scenario Industrial Recommendation, termed as LazUnirec. Specifically, we construct task-shared and task-private parameters on the Transformer backbone to mitigate the gradient conflict. Wherein, for the attention components, we propose LoRA-modulated attention, enabling retrieval and ranking to share attention parameters while preserving task-private parameters. For the feed-forward networks (FFN), we present task-adaptive sparse mixture-of-experts (MoE) to mitigate gradient conflict by constructing task-shared and task-private experts. Moreover, we propose an uncertainty estimation that evaluates the gradient reliability of the retrieval and ranking, thereby guiding the model toward a more reliable gradient update direction when gradient conflict occurs. In addition, knowledge distillation from ranking to retrieval further enables cross-task knowledge transfer. Extensive offline experiments and online A/B testing demonstrate the effectiveness and superiority of LazUnirec. LazUnirec has been deployed in online multi-scenario industrial recommendation system and currently delivers significant gains for the platform.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T13:26:54Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Xiaodong Li</name>
+    </author>
+    <author>
+      <name>Junfeng Zhang</name>
+    </author>
+    <author>
+      <name>Shichao Nie</name>
+    </author>
+    <author>
+      <name>Ziyue Guo</name>
+    </author>
+    <author>
+      <name>Yiming Liu</name>
+    </author>
+    <author>
+      <name>Xinxin Xu</name>
+    </author>
+    <author>
+      <name>Xurong Li</name>
+    </author>
+    <author>
+      <name>Jinyuan Dang</name>
+    </author>
+    <author>
+      <name>Zhanming Ou</name>
+    </author>
+    <author>
+      <name>Jianan Yan</name>
+    </author>
+    <author>
+      <name>Tao Luo</name>
+    </author>
+    <author>
+      <name>Xiaoyi Zeng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.04853v2</id>
+    <title>Leveraging LLMs for Unsupervised Dense Retriever Ranking</title>
+    <updated>2024-05-23T04:36:44Z</updated>
+    <link href="https://arxiv.org/abs/2402.04853v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.04853v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we present Large Language Model Assisted Retrieval Model Ranking (LARMOR), an effective unsupervised approach that leverages LLMs for selecting which dense retriever to use on a test corpus (target). Dense retriever selection is crucial for many IR applications that rely on using dense retrievers trained on public corpora to encode or search a new, private target corpus. This is because when confronted with domain shift, where the downstream corpora, domains, or tasks of the target corpus differ from the domain/task the dense retriever was trained on, its performance often drops. Furthermore, when the target corpus is unlabeled, e.g., in a zero-shot scenario, the direct evaluation of the model on the target corpus becomes unfeasible. Unsupervised selection of the most effective pre-trained dense retriever becomes then a crucial challenge. Current methods for dense retriever selection are insufficient in handling scenarios with domain shift. Our proposed solution leverages LLMs to generate pseudo-relevant queries, labels and reference lists based on a set of documents sampled from the target corpus. Dense retrievers are then ranked based on their effectiveness on these generated pseudo-relevant signals. Notably, our method is the first approach that relies solely on the target corpus, eliminating the need for both training corpora and test labels. To evaluate the effectiveness of our method, we construct a large pool of state-of-the-art dense retrievers. The proposed approach outperforms existing baselines with respect to both dense retriever selection and ranking. We make our code and results publicly available at https://github.com/ielab/larmor/.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-07T13:52:11Z</published>
+    <arxiv:comment>SIGIR2024 full paper</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ekaterina Khramtsova</name>
+    </author>
+    <author>
+      <name>Shengyao Zhuang</name>
+    </author>
+    <author>
+      <name>Mahsa Baktashmotlagh</name>
+    </author>
+    <author>
+      <name>Guido Zuccon</name>
+    </author>
+    <arxiv:doi>10.1145/3626772.3657798</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3626772.3657798" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.10939v1</id>
+    <title>Improving the Robustness of Dense Retrievers Against Typos via Multi-Positive Contrastive Learning</title>
+    <updated>2024-03-16T14:43:30Z</updated>
+    <link href="https://arxiv.org/abs/2403.10939v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.10939v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dense retrieval has become the new paradigm in passage retrieval. Despite its effectiveness on typo-free queries, it is not robust when dealing with queries that contain typos. Current works on improving the typo-robustness of dense retrievers combine (i) data augmentation to obtain the typoed queries during training time with (ii) additional robustifying subtasks that aim to align the original, typo-free queries with their typoed variants. Even though multiple typoed variants are available as positive samples per query, some methods assume a single positive sample and a set of negative ones per anchor and tackle the robustifying subtask with contrastive learning; therefore, making insufficient use of the multiple positives (typoed queries). In contrast, in this work, we argue that all available positives can be used at the same time and employ contrastive learning that supports multiple positives (multi-positive). Experimental results on two datasets show that our proposed approach of leveraging all positives simultaneously and employing multi-positive contrastive learning on the robustifying subtask yields improvements in robustness against using contrastive learning with a single positive.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-16T14:43:30Z</published>
+    <arxiv:comment>Accepted at the 46th European Conference on Information Retrieval (ECIR 2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Georgios Sidiropoulos</name>
+    </author>
+    <author>
+      <name>Evangelos Kanoulas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.17673v1</id>
+    <title>RALI@iKAT 2026: Retrieval-aware User Profile Denoising via Personalized Conversational Dense Retrieval</title>
+    <updated>2026-10-13T03:59:13Z</updated>
+    <link href="https://arxiv.org/abs/2610.17673v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.17673v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern conversational information access systems continuously extract user information from conversations to build user profiles for personalized retrieval. As user profiles accumulate over time, they inevitably become noisy, making effective user profile denoising a fundamental challenge. Existing personalized conversational query reformulation methods rely on the black-box reasoning capability of LLMs to expand the original query with relevant user profile phrases, producing a verbose query for retrieval. Such rewrite-then-retrieve pipelines reduce user profile denoising to the explicit selection of profile phrases in the sparse token space, separating personalization from downstream relevance modeling. Consequently, they often fail to identify user information that is truly beneficial for retrieval.
+  To enable retrieval-aware user profile denoising, we propose Personalized Conversational Dense Retrieval (PCDR), which learns to jointly project the conversation history and user profile into a latent embedding space dedicated to retrieval. By inheriting the context denoising capability from conversational dense retrievers, PCDR requires only a handful of personalized relevance annotations for training. We evaluate PCDR on the iKAT 2026 tasks, where it serves as the core retrieval component of a conversational AI agent assisting users with complex information needs.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-13T03:59:13Z</published>
+    <arxiv:comment>12 pages, 4 figures. Presented at the SCAI Workshop at SIGIR 2026. Ranked 1st in both retrieval performance and response quality at iKAT 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yuchen Hui</name>
+    </author>
+    <author>
+      <name>Fengran Mo</name>
+    </author>
+    <author>
+      <name>Jia Ao Sun</name>
+    </author>
+    <author>
+      <name>Yuxing Tian</name>
+    </author>
+    <author>
+      <name>Wenhao Xu</name>
+    </author>
+    <author>
+      <name>Jian-Yun Nie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.16669v3</id>
+    <title>An In-depth Analysis of Passage-Level Label Transfer for Contextual Document Ranking</title>
+    <updated>2023-12-06T16:29:11Z</updated>
+    <link href="https://arxiv.org/abs/2103.16669v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.16669v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pre-trained contextual language models such as BERT, GPT, and XLnet work quite well for document retrieval tasks. Such models are fine-tuned based on the query-document/query-passage level relevance labels to capture the ranking signals. However, the documents are longer than the passages and such document ranking models suffer from the token limitation (512) of BERT. Researchers proposed ranking strategies that either truncate the documents beyond the token limit or chunk the documents into units that can fit into the BERT. In the later case, the relevance labels are either directly transferred from the original query-document pair or learned through some external model. In this paper, we conduct a detailed study of the design decisions about splitting and label transfer on retrieval effectiveness and efficiency. We find that direct transfer of relevance labels from documents to passages introduces label noise that strongly affects retrieval effectiveness for large training datasets. We also find that query processing times are adversely affected by fine-grained splitting schemes. As a remedy, we propose a careful passage level labelling scheme using weak supervision that delivers improved performance (3-14% in terms of nDCG score) over most of the recently proposed models for ad-hoc retrieval while maintaining manageable computational complexity on four diverse document retrieval datasets.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-30T20:28:02Z</published>
+    <arxiv:comment>Paper is about the performance analysis of contextual ranking strategies in an ad-hoc document retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Koustav Rudra</name>
+    </author>
+    <author>
+      <name>Zeon Trevor Fernando</name>
+    </author>
+    <author>
+      <name>Avishek Anand</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.25787v1</id>
+    <title>Harmonizing Generative Retrieval and Ranking in Chain-of-Recommendation</title>
+    <updated>2026-04-28T15:56:11Z</updated>
+    <link href="https://arxiv.org/abs/2604.25787v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.25787v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative recommender systems have recently emerged as a promising paradigm by formulating next-item prediction as an auto-regressive semantic IDs generation, such as OneRec series works. However, with the next-item-agnostic prediction paradigm, its could beam out some next potential items via Semantic IDs but hard to estimate which items are better from them, e.g., select the top-10 from beam-256 items, leading to a gap between generation and ranking performance. To fulfill this gap, we propose RecoChain, a unified generative retrieval and ranking framework that integrates candidate generation and ranking within a single Transformer backbone. Specifically, in inference, the model first generates candidate items via hierarchical semantic ID prediction, then performs the SIM-based ranking process to estimate the click possibility of corresponding item candidate continuously. Extensive experiments on large-scale real-world datasets demonstrate that our approach effectively bridges the gap between generative retrieval and ranking, achieving improved Top-K recommendation performance while maintaining strong generative capability.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-28T15:56:11Z</published>
+    <arxiv:comment>Work in progress</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yu Liu</name>
+    </author>
+    <author>
+      <name>Jiangxia Cao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.16304v1</id>
+    <title>Evaluating Brand Retrieval and Ranking in Large Language Model Recommendations</title>
+    <updated>2026-09-14T20:09:12Z</updated>
+    <link href="https://arxiv.org/abs/2609.16304v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.16304v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are increasingly used for product recommendation, but evaluating their recommendations presents challenges that differ from conventional information retrieval and recommender systems. LLMs can generate recommendations without an explicit candidate set, and repeated responses to the same query can produce different brands and rankings. We introduce a framework for evaluating open-ended LLM brand recommendations that defines the competitive set independently of model outputs and estimates recommendation prevalence and prominence through repeated sampling. We operationalize these constructs using Brand Recommendation Probability (BRP@$k$) and Mean Reciprocal Rank (MRR@$k$), and apply the framework to six LLMs across five product categories. Category-only queries reveal substantial omission of established brands and limited evidence that recommendation prominence follows conventional brand popularity. Instead, prominence is associated with broader marketplace-visibility signals, particularly search interest and online brand conversation. Needs-based queries show that contextualizing users' goals and constraints changes which brands are retrieved, while diagnostic positioning probes demonstrate that brands omitted from ordinary recommendations can remain conditionally retrievable when distinctive cues are supplied. These findings highlight the need to evaluate LLM recommendation as a stochastic retrieval-and-ranking process rather than from individual generated lists. We provide open-source software and data to support reproducible evaluation of LLM-generated brand recommendations.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-14T20:09:12Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Edward Malthouse</name>
+    </author>
+    <author>
+      <name>Kun-Yu Lee</name>
+    </author>
+    <author>
+      <name>Jing Yang</name>
+    </author>
+    <author>
+      <name>Sanchary Pal</name>
+    </author>
+    <author>
+      <name>Xueyan Feng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.05110v1</id>
+    <title>Embedding Surgery: Localized Updates for Adaptive Ranking Correction in Dense Retrieval</title>
+    <updated>2026-09-04T13:06:26Z</updated>
+    <link href="https://arxiv.org/abs/2609.05110v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.05110v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dense retrieval systems are core components of modern search engines, recommendation platforms, and retrieval-augmented generation pipelines. They encode documents and queries into dense embeddings, enabling efficient semantic search via vector similarity. However, because document embeddings are computed offline and stored in static indexes, these systems struggle to adapt to user feedback or evolving search intent. To address this limitation, we introduce \emph{embedding surgery}, a lightweight approach for adaptive ranking correction in dense retrieval. The method applies localized, minimal updates to selected document embeddings at query time, guided by editorial feedback, user interactions, or pseudo-labels from large language models. We formulate embedding surgery as a convex optimization problem that enforces ranking constraints while minimizing modifications to the affected document representations. We integrate embedding surgery into standard dense retrieval pipelines and evaluate it on TREC Deep Learning, TREC Robust, TREC CAsT, and MS MARCO benchmarks. Results show consistent improvements (e.g., up to +60.64\% relative improvement in nDCG@10 on DL-Hard under editorial feedback), even under noisy or shifting feedback, with low computational cost and without disrupting the global structure of the embedding space. Extensive experiments show that ranking corrections propagate to semantically related queries and that embedding updates can be applied safely and efficiently to scalable Approximate Nearest Neighbor indexes via simple in-place overwriting, without requiring costly index reconstruction. Finally, embedding surgery complements query adaptation methods such as CoRocchio, yielding additional gains while being more robust to noisy feedback.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-04T13:06:26Z</published>
+    <arxiv:comment>Accepted at the 35th ACM International Conference on Information and Knowledge Management (CIKM 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Maddalena Amendola</name>
+    </author>
+    <author>
+      <name>Antonio Mallia</name>
+    </author>
+    <author>
+      <name>Raffaele Perego</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.05508v1</id>
+    <title>Do the Findings of Document and Passage Retrieval Generalize to the Retrieval of Responses for Dialogues?</title>
+    <updated>2023-01-13T12:18:43Z</updated>
+    <link href="https://arxiv.org/abs/2301.05508v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.05508v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A number of learned sparse and dense retrieval approaches have recently been proposed and proven effective in tasks such as passage retrieval and document retrieval. In this paper we analyze with a replicability study if the lessons learned generalize to the retrieval of responses for dialogues, an important task for the increasingly popular field of conversational search. Unlike passage and document retrieval where documents are usually longer than queries, in response ranking for dialogues the queries (dialogue contexts) are often longer than the documents (responses). Additionally, dialogues have a particular structure, i.e. multiple utterances by different users. With these differences in mind, we here evaluate how generalizable the following major findings from previous works are: (F1) query expansion outperforms a no-expansion baseline; (F2) document expansion outperforms a no-expansion baseline; (F3) zero-shot dense retrieval underperforms sparse baselines; (F4) dense retrieval outperforms sparse baselines; (F5) hard negative sampling is better than random sampling for training dense models. Our experiments -- based on three different information-seeking dialogue datasets -- reveal that four out of five findings (F2-F5) generalize to our domain</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-13T12:18:43Z</published>
+    <arxiv:comment>Accepted for publication in the European Conference on Information Retrieval (ECIR'23). arXiv admin note: substantial text overlap with arXiv:2204.10558</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Gustavo Penha</name>
+    </author>
+    <author>
+      <name>Claudia Hauff</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.10558v1</id>
+    <title>Sparse and Dense Approaches for the Full-rank Retrieval of Responses for Dialogues</title>
+    <updated>2022-04-22T08:15:15Z</updated>
+    <link href="https://arxiv.org/abs/2204.10558v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.10558v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ranking responses for a given dialogue context is a popular benchmark in which the setup is to re-rank the ground-truth response over a limited set of $n$ responses, where $n$ is typically 10. The predominance of this setup in conversation response ranking has lead to a great deal of attention to building neural re-rankers, while the first-stage retrieval step has been overlooked. Since the correct answer is always available in the candidate list of $n$ responses, this artificial evaluation setup assumes that there is a first-stage retrieval step which is always able to rank the correct response in its top-$n$ list. In this paper we focus on the more realistic task of full-rank retrieval of responses, where $n$ can be up to millions of responses. We investigate both dialogue context and response expansion techniques for sparse retrieval, as well as zero-shot and fine-tuned dense retrieval approaches. Our findings based on three different information-seeking dialogue datasets reveal that a learned response expansion technique is a solid baseline for sparse retrieval. We find the best performing method overall to be dense retrieval with intermediate training, i.e. a step after the language model pre-training where sentence representations are learned, followed by fine-tuning on the target conversational data. We also investigate the intriguing phenomena that harder negatives sampling techniques lead to worse results for the fine-tuned dense retrieval models. The code and datasets are available at https://github.com/Guzpenha/transformer_rankers/tree/full_rank_retrieval_dialogues.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-22T08:15:15Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Gustavo Penha</name>
+    </author>
+    <author>
+      <name>Claudia Hauff</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.07129v2</id>
+    <title>RRCM: Ranking-Driven Retrieval over Collaborative and Meta Memories for LLM Recommendation</title>
+    <updated>2026-09-27T19:16:36Z</updated>
+    <link href="https://arxiv.org/abs/2605.07129v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.07129v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have emerged as a promising paradigm for next-generation recommender systems, offering strong semantic understanding and natural-language reasoning abilities. Despite recent progress, current LLM-based recommenders still face key challenges in constructing decision-relevant contexts from heterogeneous evidence. First, existing methods often rely on fixed context construction strategies: collaborative behavioral evidence and item-side metadata are typically incorporated through predefined prompts, static retrieval pipelines, or handcrafted injection mechanisms, making it difficult to determine what information is truly beneficial for each instance. Second, heterogeneous evidence introduces a severe context-efficiency bottleneck. Rich metadata and collaborative interaction records can quickly overwhelm the context window, while aggressive compression or heuristic filtering may discard fine-grained evidence critical for accurate recommendation. To address these challenges, we propose RRCM, a ranking-driven retrieval-and-reasoning framework over collaborative and metadata memories for LLM-based agentic recommendation. RRCM starts from a lightweight user-history context and learns whether to recommend directly, retrieve collaborative evidence, retrieve item metadata, or interleave both through reasoning. Both memories are represented in natural language and accessed through a unified retrieval interface, enabling flexible evidence acquisition without handcrafted CF injection or fixed retrieval rules. We optimize this memory-reading policy with an outcome-only ranking reward, instantiated using group relative policy optimization, so that retrieval decisions are directly driven by final top-k recommendation quality. Extensive experiments show that RRCM significantly outperforms traditional baselines and diverse LLM-based recommendation approaches.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-08T02:07:30Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Shijun Li</name>
+    </author>
+    <author>
+      <name>Pranav Belligundu</name>
+    </author>
+    <author>
+      <name>Tianxin Wei</name>
+    </author>
+    <author>
+      <name>Wooseong Yang</name>
+    </author>
+    <author>
+      <name>Yu Wang</name>
+    </author>
+    <author>
+      <name>Joydeep Ghosh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.16454v1</id>
+    <title>Killing Two Birds with One Stone: Unifying Retrieval and Ranking with a Single Generative Recommendation Model</title>
+    <updated>2025-04-23T06:43:54Z</updated>
+    <link href="https://arxiv.org/abs/2504.16454v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.16454v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recommendation systems, the traditional multi-stage paradigm, which includes retrieval and ranking, often suffers from information loss between stages and diminishes performance. Recent advances in generative models, inspired by natural language processing, suggest the potential for unifying these stages to mitigate such loss. This paper presents the Unified Generative Recommendation Framework (UniGRF), a novel approach that integrates retrieval and ranking into a single generative model. By treating both stages as sequence generation tasks, UniGRF enables sufficient information sharing without additional computational costs, while remaining model-agnostic. To enhance inter-stage collaboration, UniGRF introduces a ranking-driven enhancer module that leverages the precision of the ranking stage to refine retrieval processes, creating an enhancement loop. Besides, a gradient-guided adaptive weighter is incorporated to dynamically balance the optimization of retrieval and ranking, ensuring synchronized performance improvements. Extensive experiments demonstrate that UniGRF significantly outperforms existing models on benchmark datasets, confirming its effectiveness in facilitating information transfer. Ablation studies and further experiments reveal that UniGRF not only promotes efficient collaboration between stages but also achieves synchronized optimization. UniGRF provides an effective, scalable, and compatible framework for generative recommendation systems.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-23T06:43:54Z</published>
+    <arxiv:comment>This paper has been accepted at SIGIR 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Luankang Zhang</name>
+    </author>
+    <author>
+      <name>Kenan Song</name>
+    </author>
+    <author>
+      <name>Yi Quan Lee</name>
+    </author>
+    <author>
+      <name>Wei Guo</name>
+    </author>
+    <author>
+      <name>Hao Wang</name>
+    </author>
+    <author>
+      <name>Yawen Li</name>
+    </author>
+    <author>
+      <name>Huifeng Guo</name>
+    </author>
+    <author>
+      <name>Yong Liu</name>
+    </author>
+    <author>
+      <name>Defu Lian</name>
+    </author>
+    <author>
+      <name>Enhong Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.19018v1</id>
+    <title>Efficient course recommendations with T5-based ranking and summarization</title>
+    <updated>2024-06-27T09:07:32Z</updated>
+    <link href="https://arxiv.org/abs/2406.19018v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.19018v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we implement and evaluate a two-stage retrieval pipeline for a course recommender system that ranks courses for skill-occupation pairs. The in-production recommender system BrightFit provides course recommendations from multiple sources. Some of the course descriptions are long and noisy, while retrieval and ranking in an online system have to be highly efficient. We developed a two-step retrieval pipeline with RankT5 finetuned on MSMARCO as re-ranker. We compare two summarizers for course descriptions: a LongT5 model that we finetuned for the task, and a generative LLM (Vicuna) with in-context learning. We experiment with quantization to reduce the size of the ranking model and increase inference speed. We evaluate our rankers on two newly labelled datasets, with an A/B test, and with a user questionnaire. On the two labelled datasets, our proposed two-stage ranking with automatic summarization achieves a substantial improvement over the in-production (BM25) ranker: nDCG@10 scores improve from 0.482 to 0.684 and from 0.447 to 0.844 on the two datasets. We also achieve a 40% speed-up by using a quantized version of RankT5. The improved quality of the ranking was confirmed by the questionnaire completed by 29 respondents, but not by the A/B test. In the A/B test, a higher clickthrough rate was observed for the BM25-ranking than for the proposed two-stage retrieval. We conclude that T5-based re-ranking and summarization for online course recommendation can obtain much better effectiveness than single-step lexical retrieval, and that quantization has a large effect on RankT5. In the online evaluation, however, other factors than relevance play a role (such as speed and interpretability of the retrieval results), as well as individual preferences.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-27T09:07:32Z</published>
+    <arxiv:comment>ReNeuIR 2024 (at SIGIR 2024) - 3rd Workshop on Reaching Efficiency in Neural Information Retrieval, 18 July, 2024, Washington D.C, USA</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Thijmen Bijl</name>
+    </author>
+    <author>
+      <name>Niels van Weeren</name>
+    </author>
+    <author>
+      <name>Suzan Verberne</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.11942v1</id>
+    <title>Position: Recommender Systems Should Move Beyond Platform-Centric Ranking toward Personal Agent-Mediated Recommendation</title>
+    <updated>2026-07-21T06:18:06Z</updated>
+    <link href="https://arxiv.org/abs/2609.11942v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.11942v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recommender systems are usually framed as ranking systems: platforms observe users, construct candidate sets, and select items on their behalf. This framing hides a deeper allocation of control, in which platforms also determine candidate access, evidence boundaries, explanations, and the path from user need to recommended output. We argue that the next bottleneck in recommendation is not only preference modeling, but control over evidence acquisition and disclosure. We argue for \textbf{Personal Agent-Mediated Recommendation} (PAMR), a paradigm in which a user-facing personal agent represents the user in discovering, filtering, aggregating, and governing recommendation evidence across distributed sources. The central shift is not simply from one ranking model to another, but from platform-side item ranking to user-side evidence mediation. As a position paper, we define PAMR as a new recommendation paradigm, establish its boundary criteria, identify its core mediation decisions, and propose a mediation-centered evaluation framework. A proof-of-concept study on hard Yelp restaurant recommendation tasks further shows that, under a shared LLM ranker, source selection and controlled disclosure provide the strongest observed utility--traceability--exposure--cost operating point.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-21T06:18:06Z</published>
+    <arxiv:comment>Position paper; 13 pages, 2 figures, and 3 tables. Introduces the PAMR paradigm, a mediation-centered evaluation framework, and a proof-of-concept study on recommendation tasks</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Haohan Yuan</name>
+    </author>
+    <author>
+      <name>Peng He</name>
+    </author>
+    <author>
+      <name>Dan Zhang</name>
+    </author>
+    <author>
+      <name>Jianpeng Liang</name>
+    </author>
+    <author>
+      <name>Junning Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.23396v1</id>
+    <title>Lost in Decoding? Reproducing and Stress-Testing the Look-Ahead Prior in Generative Retrieval</title>
+    <updated>2026-04-25T17:58:15Z</updated>
+    <link href="https://arxiv.org/abs/2604.23396v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.23396v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative retrieval (GR) ranks documents by autoregressively generating document identifiers. Because many GR methods rely on trie-constrained beam search, they are vulnerable to early pruning of relevant prefixes under finite-beam decoding. Planning Ahead in Generative Retrieval (PAG) mitigates this failure mode by using simultaneous decoding to compute a document-level look-ahead prior that guides subsequent sequential decoding. We reproduce PAG at inference time and stress-test its decoding behavior. Using the authors' released checkpoint and identifier/trie artifacts under the reported decoding setup, we reproduce the main effectiveness results on MS MARCO Dev and TREC-DL 2019/2020, and corroborate the reported beam-size-latency trade-off in our hardware setting. Beyond reproduction, we introduce plan drift diagnostics that quantify how intent-preserving query variations alter the planner's top-n candidate set and highest-weight planner tokens, and how these changes affect guided decoding. We find that PAG's planning signal is brittle under lexical surface-form variation: intent-preserving typos can trigger plan collapse, where the planned candidate pool shifts enough that the look-ahead bonus provides little useful guidance, effectively reverting decoding toward weaker unguided search. We further evaluate fixed-index cross-lingual robustness using non-English mMARCO queries against an English index, and assess query-side mitigation strategies that require no re-indexing; query translation provides the strongest recovery in our setting. Overall, our results confirm PAG's reported effectiveness and the benefit of planning-guided decoding under the released inference setup, while showing that these gains depend on the stability of the planning signal under realistic query variation and query-document mismatch.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-25T17:58:15Z</published>
+    <arxiv:comment>12 pages, 5 figures, 9 tables; accepted to the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval, July 20-24, 2026, Melbourne/Naarm, Australia</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '26), pages XXX-XXX, 2026</arxiv:journal_ref>
+    <author>
+      <name>Kidist Amde Mekonnen</name>
+    </author>
+    <author>
+      <name>Yongkang Li</name>
+    </author>
+    <author>
+      <name>Yubao Tang</name>
+    </author>
+    <author>
+      <name>Simon Lupart</name>
+    </author>
+    <author>
+      <name>Maarten de Rijke</name>
+    </author>
+    <arxiv:doi>10.1145/3805712.3808567</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3805712.3808567" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.03481v1</id>
+    <title>FINEST: Stabilizing Recommendations by Rank-Preserving Fine-Tuning</title>
+    <updated>2024-02-05T19:53:34Z</updated>
+    <link href="https://arxiv.org/abs/2402.03481v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.03481v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern recommender systems may output considerably different recommendations due to small perturbations in the training data. Changes in the data from a single user will alter the recommendations as well as the recommendations of other users. In applications like healthcare, housing, and finance, this sensitivity can have adverse effects on user experience. We propose a method to stabilize a given recommender system against such perturbations. This is a challenging task due to (1) the lack of a ``reference'' rank list that can be used to anchor the outputs; and (2) the computational challenges in ensuring the stability of rank lists with respect to all possible perturbations of training data. Our method, FINEST, overcomes these challenges by obtaining reference rank lists from a given recommendation model and then fine-tuning the model under simulated perturbation scenarios with rank-preserving regularization on sampled items. Our experiments on real-world datasets demonstrate that FINEST can ensure that recommender models output stable recommendations under a wide range of different perturbations without compromising next-item prediction accuracy.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-05T19:53:34Z</published>
+    <arxiv:comment>Accepted at the 6th FAccTRec Workshop on Responsible Recommendation @ ACM RecSys 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Sejoon Oh</name>
+    </author>
+    <author>
+      <name>Berk Ustun</name>
+    </author>
+    <author>
+      <name>Julian McAuley</name>
+    </author>
+    <author>
+      <name>Srijan Kumar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1601.04605v1</id>
+    <title>Dynamic Information Retrieval: Theoretical Framework and Application</title>
+    <updated>2016-01-18T17:01:34Z</updated>
+    <link href="https://arxiv.org/abs/1601.04605v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1601.04605v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Theoretical frameworks like the Probability Ranking Principle and its more recent Interactive Information Retrieval variant have guided the development of ranking and retrieval algorithms for decades, yet they are not capable of helping us model problems in Dynamic Information Retrieval which exhibit the following three properties; an observable user signal, retrieval over multiple stages and an overall search intent. In this paper a new theoretical framework for retrieval in these scenarios is proposed. We derive a general dynamic utility function for optimizing over these types of tasks, that takes into account the utility of each stage and the probability of observing user feedback. We apply our framework to experiments over TREC data in the dynamic multi page search scenario as a practical demonstration of its effectiveness and to frame the discussion of its use, its limitations and to compare it against the existing frameworks.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-01-18T17:01:34Z</published>
+    <arxiv:comment>ACM SIGIR International Conference on the Theory of Information Retrieval (ICTIR), 10 pages, 4 figures, 2 algorithms, 3 tables. in Proceedings of the 2015 International Conference on The Theory of Information Retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Marc Sloan</name>
+    </author>
+    <author>
+      <name>Jun Wang</name>
+    </author>
+    <arxiv:doi>10.1145/2808194.2809457</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/2808194.2809457" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.21456v2</id>
+    <title>Revisiting Text Ranking in Deep Research</title>
+    <updated>2026-06-19T07:08:02Z</updated>
+    <link href="https://arxiv.org/abs/2602.21456v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.21456v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep research has emerged as an important task that aims to address hard queries that need extensive open-web exploration. To tackle it, most prior work equips large language model (LLM)-based agents with opaque web search APIs, enabling agents to iteratively issue search queries, retrieve external evidence, and reason over it. Despite search's essential role in deep research, black-box web search APIs leave the behaviour of established text ranking methods in deep research largely unclear. To fill this gap, we reproduce key findings and best practices for text ranking methods in deep research. We examine their effectiveness from three perspectives: (i) retrieval units (documents vs. passages), (ii) pipeline configurations (different retrievers, re-rankers, and re-ranking depths), and (iii) query characteristics (the mismatch between agent-issued queries and the training queries of text rankers). We perform experiments on BrowseComp-Plus, a deep research dataset with a fixed corpus, evaluating 2 open-source agents, 5 retrievers, and 3 re-rankers. We find that agent-issued queries typically follow web-search-style syntax (e.g., quoted exact matches), favouring lexical, learned sparse, and multi-vector retrievers; passage-level units are more efficient under limited context windows, and avoid the difficulties of document length normalisation in lexical retrieval; re-ranking is highly effective. We further propose a query-to-question (Q2Q) method that translates agent-issued queries into natural language questions, significantly reducing the query mismatch.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-25T00:18:07Z</published>
+    <arxiv:comment>Accepted at the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2026), pp. 3006-3016</arxiv:journal_ref>
+    <author>
+      <name>Chuan Meng</name>
+    </author>
+    <author>
+      <name>Litu Ou</name>
+    </author>
+    <author>
+      <name>Sean MacAvaney</name>
+    </author>
+    <author>
+      <name>Jeff Dalton</name>
+    </author>
+    <arxiv:doi>10.1145/3805712.3808557</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3805712.3808557" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.13402v1</id>
+    <title>InfoCIR: Multimedia Analysis for Composed Image Retrieval</title>
+    <updated>2026-02-13T19:08:30Z</updated>
+    <link href="https://arxiv.org/abs/2602.13402v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.13402v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Composed Image Retrieval (CIR) allows users to search for images by combining a reference image with a text prompt that describes desired modifications. While vision-language models like CLIP have popularized this task by embedding multiple modalities into a joint space, developers still lack tools that reveal how these multimodal prompts interact with embedding spaces and why small wording changes can dramatically alter the results. We present InfoCIR, a visual analytics system that closes this gap by coupling retrieval, explainability, and prompt engineering in a single, interactive dashboard. InfoCIR integrates a state-of-the-art CIR back-end (SEARLE arXiv:2303.15247) with a six-panel interface that (i) lets users compose image + text queries, (ii) projects the top-k results into a low-dimensional space using Uniform Manifold Approximation and Projection (UMAP) for spatial reasoning, (iii) overlays similarity-based saliency maps and gradient-derived token-attribution bars for local explanation, and (iv) employs an LLM-powered prompt enhancer that generates counterfactual variants and visualizes how these changes affect the ranking of user-selected target images. A modular architecture built on Plotly-Dash allows new models, datasets, and attribution methods to be plugged in with minimal effort. We argue that InfoCIR helps diagnose retrieval failures, guides prompt enhancement, and accelerates insight generation during model development. All source code allowing for a reproducible demo is available at https://github.com/giannhskp/InfoCIR.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-13T19:08:30Z</published>
+    <arxiv:comment>9+2 pages, 8 figures. Accepted for publication in IEEE PacificVis 2026 (Conference Track). Interactive composed image retrieval (CIR) and ranking explanation</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <arxiv:journal_ref>2026 IEEE 19th Pacific Visualization Conference (PacificVis), Sydney, Australia, 2026</arxiv:journal_ref>
+    <author>
+      <name>Ioannis Dravilas</name>
+    </author>
+    <author>
+      <name>Ioannis Kapetangeorgis</name>
+    </author>
+    <author>
+      <name>Anastasios Latsoudis</name>
+    </author>
+    <author>
+      <name>Conor McCarthy</name>
+    </author>
+    <author>
+      <name>Gonçalo Marcelino</name>
+    </author>
+    <author>
+      <name>Marcel Worring</name>
+    </author>
+    <arxiv:doi>10.1109/PacificVis68791.2026.00041</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/PacificVis68791.2026.00041" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.21439v1</id>
+    <title>Towards Better Instruction Following Retrieval Models</title>
+    <updated>2025-05-27T17:14:37Z</updated>
+    <link href="https://arxiv.org/abs/2505.21439v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.21439v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern information retrieval (IR) models, trained exclusively on standard &lt;query, passage&gt; pairs, struggle to effectively interpret and follow explicit user instructions. We introduce InF-IR, a large-scale, high-quality training corpus tailored for enhancing retrieval models in Instruction-Following IR. InF-IR expands traditional training pairs into over 38,000 expressive &lt;instruction, query, passage&gt; triplets as positive samples. In particular, for each positive triplet, we generate two additional hard negative examples by poisoning both instructions and queries, then rigorously validated by an advanced reasoning model (o3-mini) to ensure semantic plausibility while maintaining instructional incorrectness. Unlike existing corpora that primarily support computationally intensive reranking tasks for decoder-only language models, the highly contrastive positive-negative triplets in InF-IR further enable efficient representation learning for smaller encoder-only models, facilitating direct embedding-based retrieval. Using this corpus, we train InF-Embed, an instruction-aware Embedding model optimized through contrastive learning and instruction-query attention mechanisms to align retrieval outcomes precisely with user intents. Extensive experiments across five instruction-based retrieval benchmarks demonstrate that InF-Embed significantly surpasses competitive baselines by 8.1% in p-MRR, measuring the instruction-following capabilities.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-27T17:14:37Z</published>
+    <arxiv:comment>Retrieval Models, Embedding, Retrieval with Instructions</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yuchen Zhuang</name>
+    </author>
+    <author>
+      <name>Aaron Trinh</name>
+    </author>
+    <author>
+      <name>Rushi Qiang</name>
+    </author>
+    <author>
+      <name>Haotian Sun</name>
+    </author>
+    <author>
+      <name>Chao Zhang</name>
+    </author>
+    <author>
+      <name>Hanjun Dai</name>
+    </author>
+    <author>
+      <name>Bo Dai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.15720v2</id>
+    <title>Enhancing the Ranking Context of Dense Retrieval Methods through Reciprocal Nearest Neighbors</title>
+    <updated>2023-10-22T05:21:35Z</updated>
+    <link href="https://arxiv.org/abs/2305.15720v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.15720v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sparse annotation poses persistent challenges to training dense retrieval models; for example, it distorts the training signal when unlabeled relevant documents are used spuriously as negatives in contrastive learning. To alleviate this problem, we introduce evidence-based label smoothing, a novel, computationally efficient method that prevents penalizing the model for assigning high relevance to false negatives. To compute the target relevance distribution over candidate documents within the ranking context of a given query, we assign a non-zero relevance probability to those candidates most similar to the ground truth based on the degree of their similarity to the ground-truth document(s).
+  To estimate relevance we leverage an improved similarity metric based on reciprocal nearest neighbors, which can also be used independently to rerank candidates in post-processing. Through extensive experiments on two large-scale ad hoc text retrieval datasets, we demonstrate that reciprocal nearest neighbors can improve the ranking effectiveness of dense retrieval models, both when used for label smoothing, as well as for reranking. This indicates that by considering relationships between documents and queries beyond simple geometric distance we can effectively enhance the ranking context.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-25T05:06:49Z</published>
+    <arxiv:comment>EMNLP 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>George Zerveas</name>
+    </author>
+    <author>
+      <name>Navid Rekabsaz</name>
+    </author>
+    <author>
+      <name>Carsten Eickhoff</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.00373v2</id>
+    <title>Improving BERT-based Query-by-Document Retrieval with Multi-Task Optimization</title>
+    <updated>2022-05-23T18:44:13Z</updated>
+    <link href="https://arxiv.org/abs/2202.00373v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.00373v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Query-by-document (QBD) retrieval is an Information Retrieval task in which a seed document acts as the query and the goal is to retrieve related documents -- it is particular common in professional search tasks. In this work we improve the retrieval effectiveness of the BERT re-ranker, proposing an extension to its fine-tuning step to better exploit the context of queries. To this end, we use an additional document-level representation learning objective besides the ranking objective when fine-tuning the BERT re-ranker. Our experiments on two QBD retrieval benchmarks show that the proposed multi-task optimization significantly improves the ranking effectiveness without changing the BERT re-ranker or using additional training samples. In future work, the generalizability of our approach to other retrieval tasks should be further investigated.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-01T12:27:59Z</published>
+    <arxiv:comment>Accepted for publication in the 44th European Conference on Information Retrieval (ECIR2022)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Amin Abolghasemi</name>
+    </author>
+    <author>
+      <name>Suzan Verberne</name>
+    </author>
+    <author>
+      <name>Leif Azzopardi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.25165v1</id>
+    <title>Multilingual Humour-Aware Retrieval with Dense and Re-Ranking Models</title>
+    <updated>2026-05-24T16:50:15Z</updated>
+    <link href="https://arxiv.org/abs/2605.25165v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.25165v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Humour-aware information retrieval poses unique challenges beyond standard semantic retrieval, as systems must account not only for topical relevance but also for humour-specific linguistic phenomena such as wordplay, phonetic ambiguity, and polysemy. In this paper, Team DUTH studies multilingual humour-aware information retrieval using the CLEF 2025 JOKER Task 1 benchmark, which evaluates humour retrieval in English and Portuguese. Our approach combines multilingual XLM-RoBERTa-based dense retrieval with additional system variants, including neural re-ranking, in order to assess the extent to which general-purpose Transformer models can capture humour-specific relevance. The results reveal substantial cross-lingual variation. While the Portuguese runs demonstrate comparatively strong performance across MAP, MRR, and early precision metrics, the English runs perform significantly worse, with relevant humorous documents frequently appearing at lower ranks. These findings highlight the limitations of purely semantic dense representations for humour retrieval, particularly when humour depends on surface-level cues that are not explicitly modelled by multilingual encoders. We further analyse contributing factors to this discrepancy, including dataset characteristics, query-document alignment, and variation in humour mechanisms. Overall, the Team DUTH experiments establish multilingual dense-retrieval and re-ranking baselines and provide insights into the challenges of modelling humour-aware relevance within the JOKER framework.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-24T16:50:15Z</published>
+    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Georgios Arampatzis</name>
+    </author>
+    <author>
+      <name>Avi Arampatzis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2108.03937v1</id>
+    <title>DoSSIER@COLIEE 2021: Leveraging dense retrieval and summarization-based re-ranking for case law retrieval</title>
+    <updated>2021-08-09T11:07:11Z</updated>
+    <link href="https://arxiv.org/abs/2108.03937v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.03937v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we present our approaches for the case law retrieval and the legal case entailment task in the Competition on Legal Information Extraction/Entailment (COLIEE) 2021. As first stage retrieval methods combined with neural re-ranking methods using contextualized language models like BERT achieved great performance improvements for information retrieval in the web and news domain, we evaluate these methods for the legal domain. A distinct characteristic of legal case retrieval is that the query case and case description in the corpus tend to be long documents and therefore exceed the input length of BERT. We address this challenge by combining lexical and dense retrieval methods on the paragraph-level of the cases for the first stage retrieval. Here we demonstrate that the retrieval on the paragraph-level outperforms the retrieval on the document-level. Furthermore the experiments suggest that dense retrieval methods outperform lexical retrieval. For re-ranking we address the problem of long documents by summarizing the cases and fine-tuning a BERT-based re-ranker with the summaries. Overall, our best results were obtained with a combination of BM25 and dense passage retrieval using domain-specific embeddings.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-08-09T11:07:11Z</published>
+    <arxiv:comment>Published in COLIEE 2021</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Sophia Althammer</name>
+    </author>
+    <author>
+      <name>Arian Askari</name>
+    </author>
+    <author>
+      <name>Suzan Verberne</name>
+    </author>
+    <author>
+      <name>Allan Hanbury</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.24268v1</id>
+    <title>RAGPart &amp; RAGMask: Retrieval-Stage Defenses Against Corpus Poisoning in Retrieval-Augmented Generation</title>
+    <updated>2025-12-30T14:43:57Z</updated>
+    <link href="https://arxiv.org/abs/2512.24268v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.24268v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) has emerged as a promising paradigm to enhance large language models (LLMs) with external knowledge, reducing hallucinations and compensating for outdated information. However, recent studies have exposed a critical vulnerability in RAG pipelines corpus poisoning where adversaries inject malicious documents into the retrieval corpus to manipulate model outputs. In this work, we propose two complementary retrieval-stage defenses: RAGPart and RAGMask. Our defenses operate directly on the retriever, making them computationally lightweight and requiring no modification to the generation model. RAGPart leverages the inherent training dynamics of dense retrievers, exploiting document partitioning to mitigate the effect of poisoned points. In contrast, RAGMask identifies suspicious tokens based on significant similarity shifts under targeted token masking. Across two benchmarks, four poisoning strategies, and four state-of-the-art retrievers, our defenses consistently reduce attack success rates while preserving utility under benign conditions. We further introduce an interpretable attack to stress-test our defenses. Our findings highlight the potential and limitations of retrieval-stage defenses, providing practical insights for robust RAG deployments.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-30T14:43:57Z</published>
+    <arxiv:comment>Published at AAAI 2026 Workshop on New Frontiers in Information Retrieval [Oral]</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Pankayaraj Pathmanathan</name>
+    </author>
+    <author>
+      <name>Michael-Andrei Panaitescu-Liess</name>
+    </author>
+    <author>
+      <name>Cho-Yu Jason Chiang</name>
+    </author>
+    <author>
+      <name>Furong Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.15518v2</id>
+    <title>DS@GT at TREC TOT 2025: Bridging Vague Recollection with Fusion Retrieval and Learned Reranking</title>
+    <updated>2026-02-14T04:38:12Z</updated>
+    <link href="https://arxiv.org/abs/2601.15518v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.15518v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a two-stage retrieval system that combines multiple complementary retrieval methods with a learned reranker and LLM-based reranking, to address the TREC Tip-of-the-Tongue (ToT) task. In the first stage, we employ hybrid retrieval that merges LLM-based retrieval, sparse (BM25), and dense (BGE-M3) retrieval methods. We also introduce topic-aware multi-index dense retrieval that partitions the Wikipedia corpus into 24 topical domains. In the second stage, we evaluate both a trained LambdaMART reranker and LLM-based reranking. To support model training, we generate 5000 synthetic ToT queries using LLMs. Our best system achieves recall of 0.66 and NDCG@1000 of 0.41 on the test set by combining hybrid retrieval with Gemini-2.5-flash reranking, demonstrating the effectiveness of fusion retrieval.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-21T23:09:17Z</published>
+    <arxiv:comment>Paper submitted to TREC 2025 (34th Text REtrieval Conference)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Wenxin Zhou</name>
+    </author>
+    <author>
+      <name>Ritesh Mehta</name>
+    </author>
+    <author>
+      <name>Anthony Miyaguchi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.05750v1</id>
+    <title>Beyond Semantic Similarity: Performance and Costs of Agentic Retrieval for Complex Tasks</title>
+    <updated>2026-10-05T03:55:10Z</updated>
+    <link href="https://arxiv.org/abs/2610.05750v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.05750v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern information systems, including many agentic workflows, use dense retrieval to explore large amounts of unstructured data. However, dense retrieval relies on surface-level semantic similarity, which is insufficient for increasingly complex search applications. Here, we investigate agentic retrieval that combines the reasoning capabilities of Large Language Models (LLMs) with the efficient corpus exploration of retrievers in a ReAct agentic loop to solve complex retrieval tasks. In our experiments, we show that agentic retrieval is more effective than standard retrieval, improving nDCG@10 by 8.7 points using the same embedding model. Moreover, while specialized retrieval methods struggle on out-of-domain tasks, agentic retrieval is highly generalizable: the same pipeline achieves competitive results on both the ViDoRe v3 and BRIGHT leaderboards. However, this improvement comes at a cost. On average, agentic retrieval takes 107.4 seconds, compared to 0.67 seconds for standard retrieval, and consumes 764.1K input and 5.8K output tokens per query. In short, our study demonstrates the effectiveness of agentic retrieval in modern data systems and motivates future work on more cost-efficient retrieval agents for large-scale deployment.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-05T03:55:10Z</published>
+    <arxiv:comment>Code: https://github.com/NVIDIA/NeMo-Retriever/tree/main/retrieval-bench</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Reza Esfandiarpoor</name>
+    </author>
+    <author>
+      <name>Radek Osmulski</name>
+    </author>
+    <author>
+      <name>Yauhen Babakhin</name>
+    </author>
+    <author>
+      <name>Gabriel de Souza P. Moreira</name>
+    </author>
+    <author>
+      <name>Oliver Holworthy</name>
+    </author>
+    <author>
+      <name>Jie He</name>
+    </author>
+    <author>
+      <name>Ronay Ak</name>
+    </author>
+    <author>
+      <name>Jiarui Cai</name>
+    </author>
+    <author>
+      <name>Ryan Chesler</name>
+    </author>
+    <author>
+      <name>Bo Liu</name>
+    </author>
+    <author>
+      <name>Even Oldridge</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1807.08061v1</id>
+    <title>A Line in the Sand: Recommendation or Ad-hoc Retrieval?</title>
+    <updated>2018-07-21T00:45:13Z</updated>
+    <link href="https://arxiv.org/abs/1807.08061v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1807.08061v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The popular approaches to recommendation and ad-hoc retrieval tasks are largely distinct in the literature. In this work, we argue that many recommendation problems can also be cast as ad-hoc retrieval tasks. To demonstrate this, we build a solution for the RecSys 2018 Spotify challenge by combining standard ad-hoc retrieval models and using popular retrieval tools sets. We draw a parallel between the playlist continuation task and the task of finding good expansion terms for queries in ad-hoc retrieval, and show that standard pseudo-relevance feedback can be effective as a collaborative filtering approach. We also use ad-hoc retrieval for content-based recommendation by treating the input playlist title as a query and associating all candidate tracks with meta-descriptions extracted from the background data. The recommendations from these two approaches are further supplemented by a nearest neighbor search based on track embeddings learned by a popular neural model. Our final ranked list of recommendations is produced by a learning to rank model. Our proposed solution using ad-hoc retrieval models achieved a competitive performance on the music recommendation task at RecSys 2018 challenge---finishing at rank 7 out of 112 participating teams and at rank 5 out of 31 teams for the main and the creative tracks, respectively.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-07-21T00:45:13Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Surya Kallumadi</name>
+    </author>
+    <author>
+      <name>Bhaskar Mitra</name>
+    </author>
+    <author>
+      <name>Tereza Iofciu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.01737v2</id>
+    <title>Episodes Discovery Recommendation with Multi-Source Augmentations</title>
+    <updated>2023-01-17T00:52:46Z</updated>
+    <link href="https://arxiv.org/abs/2301.01737v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.01737v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recommender systems (RS) commonly retrieve potential candidate items for users from a massive number of items by modeling user interests based on historical interactions. However, historical interaction data is highly sparse, and most items are long-tail items, which limits the representation learning for item discovery. This problem is further augmented by the discovery of novel or cold-start items. For example, after a user displays interest in bitcoin financial investment shows in the podcast space, a recommender system may want to suggest, e.g., a newly released blockchain episode from a more technical show. Episode correlations help the discovery, especially when interaction data of episodes is limited. Accordingly, we build upon the classical Two-Tower model and introduce the novel Multi-Source Augmentations using a Contrastive Learning framework (MSACL) to enhance episode embedding learning by incorporating positive episodes from numerous correlated semantics. Extensive experiments on a real-world podcast recommendation dataset from a large audio streaming platform demonstrate the effectiveness of the proposed framework for user podcast exploration and cold-start episode recommendation.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-04T18:10:26Z</published>
+    <arxiv:comment>5 pages long for episodes discovery recommendation</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ziwei Fan</name>
+    </author>
+    <author>
+      <name>Alice Wang</name>
+    </author>
+    <author>
+      <name>Zahra Nazari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.29298v1</id>
+    <title>Generative Recommenders Forget the Long Tail: Restoring Memorization in Retrieval and Ranking</title>
+    <updated>2026-10-21T06:49:39Z</updated>
+    <link href="https://arxiv.org/abs/2610.29298v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.29298v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative recommenders replace the retrieve-then-rank cascade with a single model: beam search over semantic item identifiers performs retrieval, and the same likelihood performs ranking. We show that this shared score makes them forget long-tail items twice. In retrieval, beam search keeps identifier prefixes by the probability mass of their subtrees, so tail items are pruned early, and a wider beam admits few more of them. In ranking, the likelihood places tail items below head items even when they are admitted, so expanding retrieval alone brings little or no gain. Both failures reflect missing item-level memorization (i.e., direct recall of which items co-occur), which collaborative filtering provides and shared-prefix generation lacks. To this end, we propose CAPE (Co-occurrence-Aware Pool Expansion), a training-free plug-in that restores memorization at both stages: (i) a memorization channel retrieves co-occurrence-supported tail items outside the beam and scores them with the frozen generator, and (ii) memorization-calibrated ranking fuses the generator likelihood with co-occurrence evidence while keeping the generator's first item. Experiments with two generative backbones on product and music domains show that CAPE significantly improves long-tail accuracy over the backbones and over re-ranking baselines that share its candidates, preserves or improves overall accuracy, and adds a small fraction of the latency.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-21T06:49:39Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Xu Huang</name>
+    </author>
+    <author>
+      <name>Jiancan Wu</name>
+    </author>
+    <author>
+      <name>Hongzheng Qin</name>
+    </author>
+    <author>
+      <name>Jiawei Feng</name>
+    </author>
+    <author>
+      <name>Can Ye</name>
+    </author>
+    <author>
+      <name>Wencong Zeng</name>
+    </author>
+    <author>
+      <name>Fengze Li</name>
+    </author>
+    <author>
+      <name>Xiang Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1508.02496v3</id>
+    <title>A Practical Guide to CNNs and Fisher Vectors for Image Instance Retrieval</title>
+    <updated>2015-08-25T11:30:22Z</updated>
+    <link href="https://arxiv.org/abs/1508.02496v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1508.02496v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With deep learning becoming the dominant approach in computer vision, the use of representations extracted from Convolutional Neural Nets (CNNs) is quickly gaining ground on Fisher Vectors (FVs) as favoured state-of-the-art global image descriptors for image instance retrieval. While the good performance of CNNs for image classification are unambiguously recognised, which of the two has the upper hand in the image retrieval context is not entirely clear yet. In this work, we propose a comprehensive study that systematically evaluates FVs and CNNs for image retrieval. The first part compares the performances of FVs and CNNs on multiple publicly available data sets. We investigate a number of details specific to each method. For FVs, we compare sparse descriptors based on interest point detectors with dense single-scale and multi-scale variants. For CNNs, we focus on understanding the impact of depth, architecture and training data on retrieval results. Our study shows that no descriptor is systematically better than the other and that performance gains can usually be obtained by using both types together. The second part of the study focuses on the impact of geometrical transformations such as rotations and scale changes. FVs based on interest point detectors are intrinsically resilient to such transformations while CNNs do not have a built-in mechanism to ensure such invariance. We show that performance of CNNs can quickly degrade in presence of rotations while they are far less affected by changes in scale. We then propose a number of ways to incorporate the required invariances in the CNN pipeline. Overall, our work is intended as a reference guide offering practically useful and simply implementable guidelines to anyone looking for state-of-the-art global descriptors best suited to their specific image instance retrieval problem.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-08-11T07:15:07Z</published>
+    <arxiv:comment>Deep Convolutional Neural Networks for instance retrieval, Fisher Vectors, instance retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Vijay Chandrasekhar</name>
+    </author>
+    <author>
+      <name>Jie Lin</name>
+    </author>
+    <author>
+      <name>Olivier Morère</name>
+    </author>
+    <author>
+      <name>Hanlin Goh</name>
+    </author>
+    <author>
+      <name>Antoine Veillard</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.26819v1</id>
+    <title>RAGEAR: Retrieval-Augmented Graph-Enhanced Academic Recommender</title>
+    <updated>2026-05-26T10:37:44Z</updated>
+    <link href="https://arxiv.org/abs/2605.26819v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.26819v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present RAGEAR (Retrieval-Augmented Graph-Enhanced Academic Recommender), a neurosymbolic recommender system for academic course recommendation. RAGEAR combines dense retrieval over full lecture transcripts with a symbolic Knowledge Graph modelling courses, lessons, transcript chunks, credits, study plans, and curricular information. The Knowledge Graph supports symbolic filtering and contextualisation based on structured constraints, such as credits, academic disciplines, study plans, and prerequisites. Unlike metadata-based approaches, it exploits fine-grained instructional content by retrieving transcript chunks semantically aligned with a student's query. The main contribution is a graph-aware aggregation function that propagates chunk-level evidence to course-level recommendations. The score combines three factors: the share of retrieved similarity associated with a course, the rank-based strength of its relevant chunks, and the distribution of evidence across lessons. We evaluate RAGEAR on 152 student-like queries through a human evaluation sample and a large-scale LLM-based relevance assessment. Results show that lecture transcripts improve over metadata-only retrieval, and that RAGEAR further improves ranking quality over a transcript-based normalized SumP baseline, especially for top-ranked recommendations.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-26T10:37:44Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Francesco Granata</name>
+    </author>
+    <author>
+      <name>Lorenzo Lamazzi</name>
+    </author>
+    <author>
+      <name>Misael Mongiovì</name>
+    </author>
+    <author>
+      <name>Francesco Poggi</name>
+    </author>
+    <author>
+      <name>Valeria Secchini</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.23013v2</id>
+    <title>DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation</title>
+    <updated>2026-11-03T07:29:40Z</updated>
+    <link href="https://arxiv.org/abs/2503.23013v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.23013v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hybrid retrieval techniques in Retrieval-Augmented Generation (RAG) systems enhance information retrieval by combining dense and sparse (e.g., BM25-based) retrieval methods. However, existing approaches struggle with adaptability, as fixed weighting schemes fail to adjust to different queries. To address this, we propose DAT (Dynamic Alpha Tuning), a novel hybrid retrieval framework that dynamically balances dense retrieval and BM25 for each query. DAT leverages a large language model (LLM) to evaluate the effectiveness of the top-1 results from both retrieval methods, assigning an effectiveness score to each. It then calibrates the optimal weighting factor through effectiveness score normalization, ensuring a more adaptive and query-aware weighting between the two approaches. Empirical results show that DAT consistently significantly outperforms fixed-weighting hybrid retrieval methods across various evaluation metrics. Even on smaller models, DAT delivers strong performance, highlighting its efficiency and adaptability.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-29T08:35:01Z</published>
+    <arxiv:comment>18 pages, 3 figures, 10 tables. v2 adds Frontier-DAT (Section 7 and Appendix B), which replaces weight prediction with selection over executable retrieval outcomes</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Hsin-Ling Hsu</name>
+    </author>
+    <author>
+      <name>Jerry Wang</name>
+    </author>
+    <author>
+      <name>Jengnan Tzeng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.03757v2</id>
+    <title>Semantic Entity Retrieval Toolkit</title>
+    <updated>2017-07-17T14:30:49Z</updated>
+    <link href="https://arxiv.org/abs/1706.03757v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.03757v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unsupervised learning of low-dimensional, semantic representations of words and entities has recently gained attention. In this paper we describe the Semantic Entity Retrieval Toolkit (SERT) that provides implementations of our previously published entity representation models. The toolkit provides a unified interface to different representation learning algorithms, fine-grained parsing configuration and can be used transparently with GPUs. In addition, users can easily modify existing models or implement their own models in the framework. After model training, SERT can be used to rank entities according to a textual query and extract the learned entity/word representation for use in downstream algorithms, such as clustering or recommendation.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-12T17:51:05Z</published>
+    <arxiv:comment>SIGIR 2017 Workshop on Neural Information Retrieval (Neu-IR'17). 2017</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Christophe Van Gysel</name>
+    </author>
+    <author>
+      <name>Maarten de Rijke</name>
+    </author>
+    <author>
+      <name>Evangelos Kanoulas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.13468v1</id>
+    <title>DESIRE-ME: Domain-Enhanced Supervised Information REtrieval using Mixture-of-Experts</title>
+    <updated>2024-03-20T10:18:05Z</updated>
+    <link href="https://arxiv.org/abs/2403.13468v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.13468v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Open-domain question answering requires retrieval systems able to cope with the diverse and varied nature of questions, providing accurate answers across a broad spectrum of query types and topics. To deal with such topic heterogeneity through a unique model, we propose DESIRE-ME, a neural information retrieval model that leverages the Mixture-of-Experts framework to combine multiple specialized neural models. We rely on Wikipedia data to train an effective neural gating mechanism that classifies the incoming query and that weighs the predictions of the different domain-specific experts correspondingly. This allows DESIRE-ME to specialize adaptively in multiple domains. Through extensive experiments on publicly available datasets, we show that our proposal can effectively generalize domain-enhanced neural models. DESIRE-ME excels in handling open-domain questions adaptively, boosting by up to 12% in NDCG@10 and 22% in P@1, the underlying state-of-the-art dense retrieval model.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-20T10:18:05Z</published>
+    <arxiv:comment>Accepted at the 46th European Conference on Information Retrieval (ECIR 2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Pranav Kasela</name>
+    </author>
+    <author>
+      <name>Gabriella Pasi</name>
+    </author>
+    <author>
+      <name>Raffaele Perego</name>
+    </author>
+    <author>
+      <name>Nicola Tonellotto</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-031-56060-6_8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-031-56060-6_8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.01614v2</id>
+    <title>PARM: A Paragraph Aggregation Retrieval Model for Dense Document-to-Document Retrieval</title>
+    <updated>2022-08-14T23:32:23Z</updated>
+    <link href="https://arxiv.org/abs/2201.01614v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.01614v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dense passage retrieval (DPR) models show great effectiveness gains in first stage retrieval for the web domain. However in the web domain we are in a setting with large amounts of training data and a query-to-passage or a query-to-document retrieval task. We investigate in this paper dense document-to-document retrieval with limited labelled target data for training, in particular legal case retrieval. In order to use DPR models for document-to-document retrieval, we propose a Paragraph Aggregation Retrieval Model (PARM) which liberates DPR models from their limited input length. PARM retrieves documents on the paragraph-level: for each query paragraph, relevant documents are retrieved based on their paragraphs. Then the relevant results per query paragraph are aggregated into one ranked list for the whole query document. For the aggregation we propose vector-based aggregation with reciprocal rank fusion (VRRF) weighting, which combines the advantages of rank-based aggregation and topical aggregation based on the dense embeddings. Experimental results show that VRRF outperforms rank-based aggregation strategies for dense document-to-document retrieval with PARM. We compare PARM to document-level retrieval and demonstrate higher retrieval effectiveness of PARM for lexical and dense first-stage retrieval on two different legal case retrieval collections. We investigate how to train the dense retrieval model for PARM on limited target data with labels on the paragraph or the document-level. In addition, we analyze the differences of the retrieved results of lexical and dense retrieval with PARM.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-05T13:51:18Z</published>
+    <arxiv:comment>Accepted at ECIR 2022</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Sophia Althammer</name>
+    </author>
+    <author>
+      <name>Sebastian Hofstätter</name>
+    </author>
+    <author>
+      <name>Mete Sertkan</name>
+    </author>
+    <author>
+      <name>Suzan Verberne</name>
+    </author>
+    <author>
+      <name>Allan Hanbury</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1807.05631v1</id>
+    <title>Joint Modeling and Optimization of Search and Recommendation</title>
+    <updated>2018-07-15T23:34:54Z</updated>
+    <link href="https://arxiv.org/abs/1807.05631v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1807.05631v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the somewhat different techniques used in developing search engines and recommender systems, they both follow the same goal: helping people to get the information they need at the right time. Due to this common goal, search and recommendation models can potentially benefit from each other. The recent advances in neural network technologies make them effective and easily extendable for various tasks, including retrieval and recommendation. This raises the possibility of jointly modeling and optimizing search ranking and recommendation algorithms, with potential benefits to both. In this paper, we present theoretical and practical reasons to motivate joint modeling of search and recommendation as a research direction. We propose a general framework that simultaneously learns a retrieval model and a recommendation model by optimizing a joint loss function. Our preliminary results on a dataset of product data indicate that the proposed joint modeling substantially outperforms the retrieval and recommendation models trained independently. We list a number of future directions for this line of research that can potentially lead to development of state-of-the-art search and recommendation models.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-07-15T23:34:54Z</published>
+    <arxiv:comment>In Proceedings of Design of Experimental Search &amp; Information REtrieval Systems (DESIRES 2018)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Hamed Zamani</name>
+    </author>
+    <author>
+      <name>W. Bruce Croft</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1708.08715v1</id>
+    <title>Design Patterns for Fusion-Based Object Retrieval</title>
+    <updated>2017-08-29T12:05:38Z</updated>
+    <link href="https://arxiv.org/abs/1708.08715v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1708.08715v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We address the task of ranking objects (such as people, blogs, or verticals) that, unlike documents, do not have direct term-based representations. To be able to match them against keyword queries, evidence needs to be amassed from documents that are associated with the given object. We present two design patterns, i.e., general reusable retrieval strategies, which are able to encompass most existing approaches from the past. One strategy combines evidence on the term level (early fusion), while the other does it on the document level (late fusion). We demonstrate the generality of these patterns by applying them to three different object retrieval tasks: expert finding, blog distillation, and vertical ranking.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-08-29T12:05:38Z</published>
+    <arxiv:comment>Proceedings of the 39th European conference on Advances in Information Retrieval (ECIR '17), 2017</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Shuo Zhang</name>
+    </author>
+    <author>
+      <name>Krisztian Balog</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-319-56608-5_66</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-319-56608-5_66" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.23312v2</id>
+    <title>From IR to RecSys: Evaluating LLM-based Judges in Cranfield-style Recommendation Collections</title>
+    <updated>2026-08-17T16:57:57Z</updated>
+    <link href="https://arxiv.org/abs/2511.23312v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.23312v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Cranfield paradigm has long provided reliable, reproducible evaluation in ad hoc retrieval, and recent work has begun extending this framework to recommender systems. A recent development in IR is the use of Large Language Models (LLMs) as automatic relevance judges, showing promising agreement with human assessors. Whether this LLM-judge paradigm---studied predominantly on query--document pairs---transfers to the subjective, profile-driven nature of recommendation remains an open question. This paper bridges the IR and RecSys evaluation traditions by systematically investigating LLM-based judges within a Cranfield-style recommendation collection. Using the ML-32M-ext movie recommendation collection, we first demonstrate that traditional train--test splits yield substantially incomplete relevance labels and unreliable system rankings compared to Cranfield-style pooling. We then assess LLM-judge alignment with human labels, finding that richer item metadata and longer user histories improve agreement, although item-level agreement remains moderate overall. Rankings derived from LLM-judge labels achieve high agreement with human-based rankings (Kendall's tau up to 0.92 for nDCG@100 across 52 system configurations), comparable to values reported for TREC ad hoc retrieval collections. Crucially, LLM-judge recovers system rankings that are distorted under traditional evaluation---correctly identifying systems that are undervalued or overvalued by incomplete labels. An industrial case study in podcast recommendation further demonstrates the practical value of LLM-judge for model selection. Rather than positioning LLM-judges as a replacement for human or interaction-based evaluation, our results support their use as a promising complementary signal: item-level agreement with humans is moderate, yet system-level rankings---which aggregate judgments over many user--item pairs---remain stable.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-28T16:10:39Z</published>
+    <arxiv:comment>v2 paper accepted at the RecSys'26 Unified Search &amp; Recommendation Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Gustavo Penha</name>
+    </author>
+    <author>
+      <name>Aleksandr V. Petrov</name>
+    </author>
+    <author>
+      <name>Claudia Hauff</name>
+    </author>
+    <author>
+      <name>Enrico Palumbo</name>
+    </author>
+    <author>
+      <name>Ali Vardasbi</name>
+    </author>
+    <author>
+      <name>Edoardo D'Amico</name>
+    </author>
+    <author>
+      <name>Francesco Fabbri</name>
+    </author>
+    <author>
+      <name>Alice Wang</name>
+    </author>
+    <author>
+      <name>Praveen Chandar</name>
+    </author>
+    <author>
+      <name>Henrik Lindstrom</name>
+    </author>
+    <author>
+      <name>Hugues Bouchard</name>
+    </author>
+    <author>
+      <name>Mounia Lalmas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.07367v1</id>
+    <title>Enhancing Sequential Music Recommendation with Negative Feedback-informed Contrastive Learning</title>
+    <updated>2024-09-11T15:56:05Z</updated>
+    <link href="https://arxiv.org/abs/2409.07367v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.07367v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern music streaming services are heavily based on recommendation engines to serve content to users. Sequential recommendation -- continuously providing new items within a single session in a contextually coherent manner -- has been an emerging topic in current literature. User feedback -- a positive or negative response to the item presented -- is used to drive content recommendations by learning user preferences. We extend this idea to session-based recommendation to provide context-coherent music recommendations by modelling negative user feedback, i.e., skips, in the loss function. We propose a sequence-aware contrastive sub-task to structure item embeddings in session-based music recommendation, such that true next-positive items (ignoring skipped items) are structured closer in the session embedding space, while skipped tracks are structured farther away from all items in the session. This directly affects item rankings using a K-nearest-neighbors search for next-item recommendations, while also promoting the rank of the true next item. Experiments incorporating this task into SoTA methods for sequential item recommendation show consistent performance gains in terms of next-item hit rate, item ranking, and skip down-ranking on three music recommendation datasets, strongly benefiting from the increasing presence of user feedback.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-11T15:56:05Z</published>
+    <arxiv:comment>To-appear at 18th ACM Conference on Recommendation Systems</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Pavan Seshadri</name>
+    </author>
+    <author>
+      <name>Shahrzad Shashaani</name>
+    </author>
+    <author>
+      <name>Peter Knees</name>
+    </author>
+    <arxiv:doi>10.1145/3640457.3688188</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3640457.3688188" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.18960v1</id>
+    <title>A Surprisingly Simple yet Effective Multi-Query Rewriting Method for Conversational Passage Retrieval</title>
+    <updated>2024-06-27T07:43:03Z</updated>
+    <link href="https://arxiv.org/abs/2406.18960v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.18960v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Conversational passage retrieval is challenging as it often requires the resolution of references to previous utterances and needs to deal with the complexities of natural language, such as coreference and ellipsis. To address these challenges, pre-trained sequence-to-sequence neural query rewriters are commonly used to generate a single de-contextualized query based on conversation history. Previous research shows that combining multiple query rewrites for the same user utterance has a positive effect on retrieval performance. We propose the use of a neural query rewriter to generate multiple queries and show how to integrate those queries in the passage retrieval pipeline efficiently. The main strength of our approach lies in its simplicity: it leverages how the beam search algorithm works and can produce multiple query rewrites at no additional cost. Our contributions further include devising ways to utilize multi-query rewrites in both sparse and dense first-pass retrieval. We demonstrate that applying our approach on top of a standard passage retrieval pipeline delivers state-of-the-art performance without sacrificing efficiency.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-27T07:43:03Z</published>
+    <arxiv:comment>Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ivica Kostric</name>
+    </author>
+    <author>
+      <name>Krisztian Balog</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.11863v1</id>
+    <title>Utilizing Metadata for Better Retrieval-Augmented Generation</title>
+    <updated>2026-01-17T01:11:03Z</updated>
+    <link href="https://arxiv.org/abs/2601.11863v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.11863v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation systems depend on retrieving semantically relevant document chunks to support accurate, grounded outputs from large language models. In structured and repetitive corpora such as regulatory filings, chunk similarity alone often fails to distinguish between documents with overlapping language. Practitioners often flatten metadata into input text as a heuristic, but the impact and trade-offs of this practice remain poorly understood. We present a systematic study of metadata-aware retrieval strategies, comparing plain-text baselines with approaches that embed metadata directly. Our evaluation spans metadata-as-text (prefix and suffix), a dual-encoder unified embedding that fuses metadata and content in a single index, dual-encoder late-fusion retrieval, and metadata-aware query reformulation. Across multiple retrieval metrics and question types, we find that prefixing and unified embeddings consistently outperform plain-text baselines, with the unified at times exceeding prefixing while being easier to maintain. Beyond empirical comparisons, we analyze embedding space, showing that metadata integration improves effectiveness by increasing intra-document cohesion, reducing inter-document confusion, and widening the separation between relevant and irrelevant chunks. Field-level ablations show that structural cues provide strong disambiguating signals. Our code, evaluation framework, and the RAGMATE-10K dataset are publicly hosted.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-17T01:11:03Z</published>
+    <arxiv:comment>The 48th European Conference on Information Retrieval (ECIR 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Raquib Bin Yousuf</name>
+    </author>
+    <author>
+      <name>Shengzhe Xu</name>
+    </author>
+    <author>
+      <name>Mandar Sharma</name>
+    </author>
+    <author>
+      <name>Andrew Neeser</name>
+    </author>
+    <author>
+      <name>Chris Latimer</name>
+    </author>
+    <author>
+      <name>Naren Ramakrishnan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39984v1</id>
+    <title>R2QRec: Learning Recommendation Queries from Retrieval Feedback</title>
+    <updated>2026-10-29T13:09:39Z</updated>
+    <link href="https://arxiv.org/abs/2610.39984v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39984v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Query-based recommendation separates expressing user needs from locating matching items. Its central learning problem is how to turn item interactions into effective retrieval requests when interaction logs do not annotate queries. We present R2QRec, which uses a fixed retrieval system to construct query supervision and evaluate recommendation outcomes. Retrieval verification first selects generated expressions that recover observed items as supervised fine tuning targets, allowing retrieval behavior to determine the target wording. Policy refinement then evaluates generated query sets by the observed item's rank in their fused recommendation list. Log-rank feedback distinguishes outcomes beyond the recommendation cutoff, while a KL penalty constrains policy change relative to the supervised reference. The stages have distinct roles: verification identifies expressions to imitate, and policy refinement improves the combined ranking produced by newly generated queries. Only the query generator is trained; the retriever and item index remain fixed, and no query annotations or learned reward model are required. Across three public datasets, R2QRec achieves state-of-the-art overall recommendation performance among the evaluated methods. Extensive experiments demonstrate the effectiveness of the proposed design and its generalization across generators and domains.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T13:09:39Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Weixin Chen</name>
+    </author>
+    <author>
+      <name>Shuchang Liu</name>
+    </author>
+    <author>
+      <name>Hailan Yang</name>
+    </author>
+    <author>
+      <name>Yuhan Zhao</name>
+    </author>
+    <author>
+      <name>Li Kang</name>
+    </author>
+    <author>
+      <name>Xuefeng Zhang</name>
+    </author>
+    <author>
+      <name>Chenghao Zhang</name>
+    </author>
+    <author>
+      <name>Xinyuan Wang</name>
+    </author>
+    <author>
+      <name>Hanchen Yang</name>
+    </author>
+    <author>
+      <name>Yinghao Wu</name>
+    </author>
+    <author>
+      <name>Hua Huang</name>
+    </author>
+    <author>
+      <name>Yandong Bai</name>
+    </author>
+    <author>
+      <name>Fan Yang</name>
+    </author>
+    <author>
+      <name>Xiang Li</name>
+    </author>
+    <author>
+      <name>Chunjie Chen</name>
+    </author>
+    <author>
+      <name>Li Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2304.12570v1</id>
+    <title>Learnable Pillar-based Re-ranking for Image-Text Retrieval</title>
+    <updated>2023-04-25T04:33:27Z</updated>
+    <link href="https://arxiv.org/abs/2304.12570v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.12570v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Image-text retrieval aims to bridge the modality gap and retrieve cross-modal content based on semantic similarities. Prior work usually focuses on the pairwise relations (i.e., whether a data sample matches another) but ignores the higher-order neighbor relations (i.e., a matching structure among multiple data samples). Re-ranking, a popular post-processing practice, has revealed the superiority of capturing neighbor relations in single-modality retrieval tasks. However, it is ineffective to directly extend existing re-ranking algorithms to image-text retrieval. In this paper, we analyze the reason from four perspectives, i.e., generalization, flexibility, sparsity, and asymmetry, and propose a novel learnable pillar-based re-ranking paradigm. Concretely, we first select top-ranked intra- and inter-modal neighbors as pillars, and then reconstruct data samples with the neighbor relations between them and the pillars. In this way, each sample can be mapped into a multimodal pillar space only using similarities, ensuring generalization. After that, we design a neighbor-aware graph reasoning module to flexibly exploit the relations and excavate the sparse positive items within a neighborhood. We also present a structure alignment constraint to promote cross-modal collaboration and align the asymmetric modalities. On top of various base backbones, we carry out extensive experiments on two benchmark datasets, i.e., Flickr30K and MS-COCO, demonstrating the effectiveness, superiority, generalization, and transferability of our proposed re-ranking paradigm.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-25T04:33:27Z</published>
+    <arxiv:comment>Accepted by SIGIR'2023</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <arxiv:journal_ref>Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2023)</arxiv:journal_ref>
+    <author>
+      <name>Leigang Qu</name>
+    </author>
+    <author>
+      <name>Meng Liu</name>
+    </author>
+    <author>
+      <name>Wenjie Wang</name>
+    </author>
+    <author>
+      <name>Zhedong Zheng</name>
+    </author>
+    <author>
+      <name>Liqiang Nie</name>
+    </author>
+    <author>
+      <name>Tat-Seng Chua</name>
+    </author>
+    <arxiv:doi>10.1145/3539618.3591712</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3539618.3591712" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.01556v1</id>
+    <title>Retrieved but not ranked: surface-form bias in structural retrieval, from mathematics to agent trajectories</title>
+    <updated>2026-09-01T17:19:57Z</updated>
+    <link href="https://arxiv.org/abs/2609.01556v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.01556v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We evaluate embedding retrieval where surface form and meaning are pulled apart on purpose: retrieving items that share underlying structure but not wording, in two unrelated domains under one protocol, competition mathematics (MathNet-Retrieve; 500 queries, 117,088-item corpus) and embodied-agent trajectories (ALFWorld-derived; 118 queries, 336 trajectories). In mathematics the failure is complete: strict Hit@1 at the heaviest disguise tier is 0.0% for both production embedders (bootstrap 95% CI [0.0, 0.0]) while the correct item sits in the top 10 nearly always, and in 95.2 to 99.8% of misses the winner is more lexically similar to the query than the correct answer. In trajectories, where surface variation is incidental, the same models land at or near hypergeometric chance when gold must involve a different object, and below chance for all three embedders once gold must differ in object and receptacle: retrieval anchors on literal tokens, not task structure. A lexical reranker control hurts in mathematics and helps in trajectories (closing 26 to 36% of the gap, CIs excluding zero); its sign reveals whether a benchmark's surface variation is adversarial or incidental. An LLM reranker recovers 5 to 63% of the gap in mathematics and 43 to 76% in trajectories; direction replicates across three judges (all 21 cells positive), but effect sizes, tier profiles, and the outlier judge change with domain (paired differences excluding zero everywhere). Mathematics gains concentrate on well-known competitions (+19.8 points, CI [+6.7, +33.2], one of six cells), so part of the recovery is memorization. In a paired downstream experiment (210 queries, graders at 96 to 99% agreement), oracle retrieval was indistinguishable from adversarially bad retrieval (McNemar p = 0.678); the solver's 69.5% zero-shot accuracy is largely a truncation proxy (97 to 100% on finished answers), leaving no headroom.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-01T17:19:57Z</published>
+    <arxiv:comment>18 pages, 3 figures, code at https://github.com/nabirarashid/structural-retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Nabira Rashid</name>
+    </author>
+    <author>
+      <name>Manolis Kellis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.09877v1</id>
+    <title>Towards Proactive Information Retrieval in Noisy Text with Wikipedia Concepts</title>
+    <updated>2022-10-18T14:12:06Z</updated>
+    <link href="https://arxiv.org/abs/2210.09877v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.09877v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Extracting useful information from the user history to clearly understand informational needs is a crucial feature of a proactive information retrieval system. Regarding understanding information and relevance, Wikipedia can provide the background knowledge that an intelligent system needs. This work explores how exploiting the context of a query using Wikipedia concepts can improve proactive information retrieval on noisy text. We formulate two models that use entity linking to associate Wikipedia topics with the relevance model. Our experiments around a podcast segment retrieval task demonstrate that there is a clear signal of relevance in Wikipedia concepts while a ranking model can improve precision by incorporating them. We also find Wikifying the background context of a query can help disambiguate the meaning of the query, further helping proactive information retrieval.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-18T14:12:06Z</published>
+    <arxiv:comment>To be published at the First Workshop on Proactive and Agent-Supported Information Retrieval at CIKM 2022</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Tabish Ahmed</name>
+    </author>
+    <author>
+      <name>Sahan Bulathwela</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28589v1</id>
+    <title>OneTrans-V2: Unifying Retrieval, Pre-rank, and Fine-rank with One Transformer in Industrial Recommender</title>
+    <updated>2026-09-23T14:57:10Z</updated>
+    <link href="https://arxiv.org/abs/2609.28589v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28589v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Industrial recommendation systems typically operate as a \emph{cascade} of retrieval, pre-rank, and fine-rank, but these stages are usually trained and served as separate models, causing repeated user-sequence encoding, isolated optimization, and duplicated engineering effort. Building on OneTrans' model-level unification, we present OneTrans-V2, one Transformer that unifies the entire cascade. It encodes the user behavior sequence once as a shared context while preserving stage-specific candidate features and computation. Joint training lets the three stages reinforce one another and enables in-model knowledge distillation from fine-rank to pre-rank. We scale the shared backbone with sparse mixture-of-experts (MoE), which increases capacity with bounded activated computation, and stabilize scaling with $μ$P-style parameterization. To consolidate objective-specific retrieval channels, we introduce Decision-Conditioned Generative Retrieval (DCGR). DCGR predicts a decision prefix describing the upcoming interaction and generates items conditioned on it, allowing business objectives to steer a single generative process. Finally, Sequence-Native Training (SNT) organizes training around each user's lifelong behavior sequence and amortizes its encoding across exposures. Deployed across all three stages of a large-scale industrial recommendation system, OneTrans-V2 improves gross merchandise value (GMV) by 9.74\% and, with a co-designed serving stack, delivers $3.2\times$ the throughput of the cascade it replaces under the same hardware budget.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T14:57:10Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Hannan Cao</name>
+    </author>
+    <author>
+      <name>Jun Guo</name>
+    </author>
+    <author>
+      <name>Haolei Pei</name>
+    </author>
+    <author>
+      <name>Zhaoqi Zhang</name>
+    </author>
+    <author>
+      <name>Tianyu Wang</name>
+    </author>
+    <author>
+      <name>Ziyang Wang</name>
+    </author>
+    <author>
+      <name>Youchen Sun</name>
+    </author>
+    <author>
+      <name>Yue Xue</name>
+    </author>
+    <author>
+      <name>Yucheng Mao</name>
+    </author>
+    <author>
+      <name>Lintao Yan</name>
+    </author>
+    <author>
+      <name>Yufei Feng</name>
+    </author>
+    <author>
+      <name>Shaowei Liu</name>
+    </author>
+    <author>
+      <name>Rongkun Xing</name>
+    </author>
+    <author>
+      <name>Feiling Gong</name>
+    </author>
+    <author>
+      <name>Xinyu Chenli</name>
+    </author>
+    <author>
+      <name>Cong Xu</name>
+    </author>
+    <author>
+      <name>Mingge Zhang</name>
+    </author>
+    <author>
+      <name>Yunjia Zhu</name>
+    </author>
+    <author>
+      <name>Yajing Zhang</name>
+    </author>
+    <author>
+      <name>Pengfei Ren</name>
+    </author>
+    <author>
+      <name>Yue Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.08803v3</id>
+    <title>Mixed-initiative Query Rewriting in Conversational Passage Retrieval</title>
+    <updated>2024-10-17T19:09:13Z</updated>
+    <link href="https://arxiv.org/abs/2307.08803v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.08803v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we report our methods and experiments for the TREC Conversational Assistance Track (CAsT) 2022. In this work, we aim to reproduce multi-stage retrieval pipelines and explore one of the potential benefits of involving mixed-initiative interaction in conversational passage retrieval scenarios: reformulating raw queries. Before the first ranking stage of a multi-stage retrieval pipeline, we propose a mixed-initiative query rewriting module, which achieves query rewriting based on the mixed-initiative interaction between the users and the system, as the replacement for the neural rewriting method. Specifically, we design an algorithm to generate appropriate questions related to the ambiguities in raw queries, and another algorithm to reformulate raw queries by parsing users' feedback and incorporating it into the raw query. For the first ranking stage of our multi-stage pipelines, we adopt a sparse ranking function: BM25, and a dense retrieval method: TCT-ColBERT. For the second-ranking step, we adopt a pointwise reranker: MonoT5, and a pairwise reranker: DuoT5. Experiments on both TREC CAsT 2021 and TREC CAsT 2022 datasets show the effectiveness of our mixed-initiative-based query rewriting (or query reformulation) method on improving retrieval performance compared with two popular reformulators: a neural reformulator: CANARD-T5 and a rule-based reformulator: historical query reformulator(HQE).</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-17T19:38:40Z</published>
+    <arxiv:comment>https://trec.nist.gov/pubs/trec31/papers/udel_fang.C.pdf</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Proceedings of the 31st Text REtrieval Conference (TREC 2022)</arxiv:journal_ref>
+    <author>
+      <name>Dayu Yang</name>
+    </author>
+    <author>
+      <name>Yue Zhang</name>
+    </author>
+    <author>
+      <name>Hui Fang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.01763v2</id>
+    <title>Retrieval Models Aren't Tool-Savvy: Benchmarking Tool Retrieval for Large Language Models</title>
+    <updated>2025-05-26T15:19:40Z</updated>
+    <link href="https://arxiv.org/abs/2503.01763v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.01763v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tool learning aims to augment large language models (LLMs) with diverse tools, enabling them to act as agents for solving practical tasks. Due to the limited context length of tool-using LLMs, adopting information retrieval (IR) models to select useful tools from large toolsets is a critical initial step. However, the performance of IR models in tool retrieval tasks remains underexplored and unclear. Most tool-use benchmarks simplify this step by manually pre-annotating a small set of relevant tools for each task, which is far from the real-world scenarios. In this paper, we propose ToolRet, a heterogeneous tool retrieval benchmark comprising 7.6k diverse retrieval tasks, and a corpus of 43k tools, collected from existing datasets. We benchmark six types of models on ToolRet. Surprisingly, even the models with strong performance in conventional IR benchmarks, exhibit poor performance on ToolRet. This low retrieval quality degrades the task pass rate of tool-use LLMs. As a further step, we contribute a large-scale training dataset with over 200k instances, which substantially optimizes the tool retrieval ability of IR models.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-03T17:37:16Z</published>
+    <arxiv:comment>ACL 2025. Code: https://github.com/mangopy/tool-retrieval-benchmark</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zhengliang Shi</name>
+    </author>
+    <author>
+      <name>Yuhan Wang</name>
+    </author>
+    <author>
+      <name>Lingyong Yan</name>
+    </author>
+    <author>
+      <name>Pengjie Ren</name>
+    </author>
+    <author>
+      <name>Shuaiqiang Wang</name>
+    </author>
+    <author>
+      <name>Dawei Yin</name>
+    </author>
+    <author>
+      <name>Zhaochun Ren</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.11397v1</id>
+    <title>Generative Retrieval as Dense Retrieval</title>
+    <updated>2023-06-20T09:04:06Z</updated>
+    <link href="https://arxiv.org/abs/2306.11397v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.11397v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative retrieval is a promising new neural retrieval paradigm that aims to optimize the retrieval pipeline by performing both indexing and retrieval with a single transformer model. However, this new paradigm faces challenges with updating the index and scaling to large collections. In this paper, we analyze two prominent variants of generative retrieval and show that they can be conceptually viewed as bi-encoders for dense retrieval. Specifically, we analytically demonstrate that the generative retrieval process can be decomposed into dot products between query and document vectors, similar to dense retrieval. This analysis leads us to propose a new variant of generative retrieval, called Tied-Atomic, which addresses the updating and scaling issues by incorporating techniques from dense retrieval. In experiments on two datasets, NQ320k and the full MSMARCO, we confirm that this approach does not reduce retrieval effectiveness while enabling the model to scale to large collections.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-20T09:04:06Z</published>
+    <arxiv:comment>GenIR@SIGIR2023</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>GenIR@SIGIR2023</arxiv:journal_ref>
+    <author>
+      <name>Thong Nguyen</name>
+    </author>
+    <author>
+      <name>Andrew Yates</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.07220v2</id>
+    <title>Blended RAG: Improving RAG (Retriever-Augmented Generation) Accuracy with Semantic Search and Hybrid Query-Based Retrievers</title>
+    <updated>2024-08-04T15:32:37Z</updated>
+    <link href="https://arxiv.org/abs/2404.07220v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.07220v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) is a prevalent approach to infuse a private knowledge base of documents with Large Language Models (LLM) to build Generative Q\&amp;A (Question-Answering) systems. However, RAG accuracy becomes increasingly challenging as the corpus of documents scales up, with Retrievers playing an outsized role in the overall RAG accuracy by extracting the most relevant document from the corpus to provide context to the LLM. In this paper, we propose the 'Blended RAG' method of leveraging semantic search techniques, such as Dense Vector indexes and Sparse Encoder indexes, blended with hybrid query strategies. Our study achieves better retrieval results and sets new benchmarks for IR (Information Retrieval) datasets like NQ and TREC-COVID datasets. We further extend such a 'Blended Retriever' to the RAG system to demonstrate far superior results on Generative Q\&amp;A datasets like SQUAD, even surpassing fine-tuning performance.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-22T17:13:46Z</published>
+    <arxiv:comment>Paper accepted by MIPR and presented at The 7th IEEE International Conference on Multimedia Information. Processing and Retrieval (IEEE-MIPR 2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>IEEE 15 October 2024</arxiv:journal_ref>
+    <author>
+      <name>Kunal Sawarkar</name>
+    </author>
+    <author>
+      <name>Abhilasha Mangal</name>
+    </author>
+    <author>
+      <name>Shivam Raj Solanki</name>
+    </author>
+    <arxiv:doi>10.1109/MIPR62202.2024.00031</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MIPR62202.2024.00031" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1707.09258v1</id>
+    <title>Patterns of Multistakeholder Recommendation</title>
+    <updated>2017-07-28T14:42:34Z</updated>
+    <link href="https://arxiv.org/abs/1707.09258v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1707.09258v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recommender systems are personalized information systems. However, in many settings, the end-user of the recommendations is not the only party whose needs must be represented in recommendation generation. Incorporating this insight gives rise to the notion of multistakeholder recommendation, in which the interests of multiple parties are represented in recommendation algorithms and evaluation. In this paper, we identify patterns of stakeholder utility that characterize different multistakeholder recommendation applications, and provide a taxonomy of the different possible systems, only some of which have currently been implemented.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-07-28T14:42:34Z</published>
+    <arxiv:comment>Presented at the 2017 Workshop on Value-Aware and Multistakeholder Recommendation</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Robin Burke</name>
+    </author>
+    <author>
+      <name>Himan Abdollahpouri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.07863v1</id>
+    <title>Task-Adaptive Retrieval over Agentic Multi-Modal Web Histories via Learned Graph Memory</title>
+    <updated>2026-04-09T06:24:16Z</updated>
+    <link href="https://arxiv.org/abs/2604.07863v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.07863v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieving relevant observations from long multi-modal web interaction histories is challenging because relevance depends on the evolving task state, modality (screenshots, HTML text, structured signals), and temporal distance. Prior approaches typically rely on static similarity thresholds or fixed-capacity buffers, which fail to adapt relevance to the current task context. We propose \textbf{ACGM}, a learned graph-memory retriever that constructs \emph{task-adaptive} relevance graphs over agent histories using policy-gradient optimization from downstream task success. ACGM captures heterogeneous temporal dynamics with modality-specific decay (visual decays $4.3\times$ faster than text: $λ_v{=}0.47$ vs.\ $λ_x{=}0.11$) and learns sparse connectivity (3.2 edges/node), enabling efficient $O(\log T)$ retrieval. Across WebShop, VisualWebArena, and Mind2Web, ACGM improves retrieval quality to \textbf{82.7 nDCG@10} (+9.3 over GPT-4o, $p{&lt;}0.001$) and \textbf{89.2\% Precision@10} (+7.7), outperforming 19 strong dense, re-ranking, multi-modal, and graph-based baselines. Code to reproduce our results is available at{\color{blue}\href{https://github.com/S-Forouzandeh/ACGM-Agentic-Web}{Saman Forouzandeh}}.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-09T06:24:16Z</published>
+    <arxiv:comment>The 49th International ACM SIGIR Conference on Research and Development in Information Retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Saman Forouzandeh</name>
+    </author>
+    <author>
+      <name>Kamal Berahmand</name>
+    </author>
+    <author>
+      <name>Mahdi Jalili</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.21022v2</id>
+    <title>A Comprehensive Survey on Retrieval Methods in Recommender Systems</title>
+    <updated>2025-10-11T10:05:11Z</updated>
+    <link href="https://arxiv.org/abs/2407.21022v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.21022v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In an era dominated by information overload, effective recommender systems are essential for managing the deluge of data across digital platforms. Multi-stage cascade ranking systems are widely used in the industry, with retrieval and ranking being two typical stages. Retrieval methods sift through vast candidates to filter out irrelevant items, while ranking methods prioritize these candidates to present the most relevant items to users. Unlike studies focusing on the ranking stage, this survey explores the critical yet often overlooked retrieval stage of recommender systems. To achieve precise and efficient personalized retrieval, we summarize existing work in three key areas: improving similarity computation between user and item, enhancing indexing mechanisms for efficient retrieval, and optimizing training methods of retrieval. We also provide a comprehensive set of benchmarking experiments on three public datasets. Furthermore, we highlight current industrial applications through a case study on retrieval practices at a specific company, covering the entire retrieval process and online serving, along with practical implications and challenges. By detailing the retrieval stage, which is fundamental for effective recommendation, this survey aims to bridge the existing knowledge gap and serve as a cornerstone for researchers interested in optimizing this critical component of cascade recommender systems.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-11T07:09:59Z</published>
+    <arxiv:comment>41 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Junjie Huang</name>
+    </author>
+    <author>
+      <name>Jizheng Chen</name>
+    </author>
+    <author>
+      <name>Jianghao Lin</name>
+    </author>
+    <author>
+      <name>Jiarui Qin</name>
+    </author>
+    <author>
+      <name>Ziming Feng</name>
+    </author>
+    <author>
+      <name>Weinan Zhang</name>
+    </author>
+    <author>
+      <name>Yong Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.20114v3</id>
+    <title>FiCo-ITR: bridging fine-grained and coarse-grained image-text retrieval for comparative performance analysis</title>
+    <updated>2026-01-16T07:22:38Z</updated>
+    <link href="https://arxiv.org/abs/2407.20114v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.20114v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the field of Image-Text Retrieval (ITR), recent advancements have leveraged large-scale Vision-Language Pretraining (VLP) for Fine-Grained (FG) instance-level retrieval, achieving high accuracy at the cost of increased computational complexity. For Coarse-Grained (CG) category-level retrieval, prominent approaches employ Cross-Modal Hashing (CMH) to prioritise efficiency, albeit at the cost of retrieval performance. Due to differences in methodologies, FG and CG models are rarely compared directly within evaluations in the literature, resulting in a lack of empirical data quantifying the retrieval performance-efficiency tradeoffs between the two. This paper addresses this gap by introducing the FiCo-ITR library, which standardises evaluation methodologies for both FG and CG models, facilitating direct comparisons. We conduct empirical evaluations of representative models from both subfields, analysing precision, recall, and computational complexity across varying data scales. Our findings offer new insights into the performance-efficiency trade-offs between recent representative FG and CG models, highlighting their respective strengths and limitations. These findings provide the foundation necessary to make more informed decisions regarding model selection for specific retrieval tasks and highlight avenues for future research into hybrid systems that leverage the strengths of both FG and CG approaches.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-29T15:44:22Z</published>
+    <arxiv:comment>Published at the International Journal of Multimedia Information Retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Mikel Williams-Lekuona</name>
+    </author>
+    <author>
+      <name>Georgina Cosma</name>
+    </author>
+    <arxiv:doi>10.1007/s13735-025-00368-6</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s13735-025-00368-6" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1606.04648v1</id>
+    <title>A Study of MatchPyramid Models on Ad-hoc Retrieval</title>
+    <updated>2016-06-15T05:39:30Z</updated>
+    <link href="https://arxiv.org/abs/1606.04648v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1606.04648v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep neural networks have been successfully applied to many text matching tasks, such as paraphrase identification, question answering, and machine translation. Although ad-hoc retrieval can also be formalized as a text matching task, few deep models have been tested on it. In this paper, we study a state-of-the-art deep matching model, namely MatchPyramid, on the ad-hoc retrieval task. The MatchPyramid model employs a convolutional neural network over the interactions between query and document to produce the matching score. We conducted extensive experiments to study the impact of different pooling sizes, interaction functions and kernel sizes on the retrieval performance. Finally, we show that the MatchPyramid models can significantly outperform several recently introduced deep matching models on the retrieval task, but still cannot compete with the traditional retrieval models, such as BM25 and language models.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-06-15T05:39:30Z</published>
+    <arxiv:comment>Neu-IR '16 SIGIR Workshop on Neural Information Retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Liang Pang</name>
+    </author>
+    <author>
+      <name>Yanyan Lan</name>
+    </author>
+    <author>
+      <name>Jiafeng Guo</name>
+    </author>
+    <author>
+      <name>Jun Xu</name>
+    </author>
+    <author>
+      <name>Xueqi Cheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.14488v3</id>
+    <title>Controlling Authority Retrieval: A Missing Retrieval Objective for Authority-Governed Knowledge</title>
+    <updated>2026-04-28T13:48:12Z</updated>
+    <link href="https://arxiv.org/abs/2604.14488v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.14488v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In law, regulatory regimes for pharmaceuticals and software security, newer authorities can revoke older established ones even when semantically distant. We call this CAR: retrieving the currently active authority frontier for a semantic anchor q, that is, front(cl(A_k(q))). This differs from finding the most similar document by relevance score: argmax_d s(q, d). Theorem 4 characterizes when a set R truly covers the active authority set for q with TCA(R, q)=1, providing conditions necessary and sufficient for any retrieved set R: frontier inclusion (front(cl(A_k(q))) contained in R) and no-ignored-superseder (no superseding document exists in the corpus outside R). Proposition 2 shows that TCA@k &lt;= phi(q) * R_anchor(q) in the worst case over any scope-indexed algorithm, proved by an adversarial permutation argument. We evaluated on three real-world datasets: security advisories (Dense TCA@5=0.270, two-stage 0.975), SCOTUS overruling pairs (Dense TCA=0.172, two-stage 0.926), and FDA drug records (Dense TCA=0.064, two-stage 0.774). A GPT-4o-mini experiment shows Dense RAG produces explicit "not patched" claims for 39% of queries where a patch exists; two-stage cuts this to 16%. Four benchmark datasets, domain adapters, and a single-command scorer are released at https://github.com/andremir/car-retrieval.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-15T23:56:35Z</published>
+    <arxiv:comment>23 pages, 13 tables; code and data at https://github.com/andremir/car-retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Andre Bacellar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.11045v1</id>
+    <title>Distilling Knowledge for Fast Retrieval-based Chat-bots</title>
+    <updated>2020-04-23T09:41:37Z</updated>
+    <link href="https://arxiv.org/abs/2004.11045v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.11045v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Response retrieval is a subset of neural ranking in which a model selects a suitable response from a set of candidates given a conversation history. Retrieval-based chat-bots are typically employed in information seeking conversational systems such as customer support agents. In order to make pairwise comparisons between a conversation history and a candidate response, two approaches are common: cross-encoders performing full self-attention over the pair and bi-encoders encoding the pair separately. The former gives better prediction quality but is too slow for practical use. In this paper, we propose a new cross-encoder architecture and transfer knowledge from this model to a bi-encoder model using distillation. This effectively boosts bi-encoder performance at no cost during inference time. We perform a detailed analysis of this approach on three response retrieval datasets.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-23T09:41:37Z</published>
+    <arxiv:comment>Accepted for publication in the 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '20)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Amir Vakili Tahami</name>
+    </author>
+    <author>
+      <name>Kamyar Ghajar</name>
+    </author>
+    <author>
+      <name>Azadeh Shakery</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.07525v1</id>
+    <title>IGMiRAG: Intuition-Guided Retrieval-Augmented Generation with Adaptive Mining of In-Depth Memory</title>
+    <updated>2026-02-07T12:42:31Z</updated>
+    <link href="https://arxiv.org/abs/2602.07525v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.07525v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation (RAG) equips large language models (LLMs) with reliable knowledge memory. To strengthen cross-text associations, recent research integrates graphs and hypergraphs into RAG to capture pairwise and multi-entity relations as structured links. However, their misaligned memory organization necessitates costly, disjointed retrieval. To address these limitations, we propose IGMiRAG, a framework inspired by human intuition-guided reasoning. It constructs a hierarchical heterogeneous hypergraph to align multi-granular knowledge, incorporating deductive pathways to simulate realistic memory structures. During querying, IGMiRAG distills intuitive strategies via a question parser to control mining depth and memory window, and activates instantaneous memories as anchors using dual-focus retrieval. Mirroring human intuition, the framework guides retrieval resource allocation dynamically. Furthermore, we design a bidirectional diffusion algorithm that navigates deductive paths to mine in-depth memories, emulating human reasoning processes. Extensive evaluations indicate IGMiRAG outperforms the state-of-the-art baseline by 4.8% EM and 5.0% F1 overall, with token costs adapting to task complexity (average 6.3k+, minimum 3.0k+). This work presents a cost-effective RAG paradigm that improves both efficiency and effectiveness.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-07T12:42:31Z</published>
+    <arxiv:comment>29 pages, Information Retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Xingliang Hou</name>
+    </author>
+    <author>
+      <name>Yuyan Liu</name>
+    </author>
+    <author>
+      <name>Qi Sun</name>
+    </author>
+    <author>
+      <name>haoxiu wang</name>
+    </author>
+    <author>
+      <name>Hao Hu</name>
+    </author>
+    <author>
+      <name>Shaoyi Du</name>
+    </author>
+    <author>
+      <name>Zhiqiang Tian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.20854v2</id>
+    <title>How important is Recall for Measuring Retrieval Quality?</title>
+    <updated>2026-05-07T05:40:37Z</updated>
+    <link href="https://arxiv.org/abs/2512.20854v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.20854v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In realistic retrieval settings with large and evolving knowledge bases, the total number of documents relevant to a query is typically unknown, and recall cannot be computed. In this paper, we evaluate several established strategies for handling this limitation by measuring the correlation between retrieval quality metrics and LLM-based judgments of response quality, where responses are generated from the retrieved documents. We conduct experiments across multiple datasets with a relatively low number of relevant documents (2-15). We also introduce a simple retrieval quality measure that performs well without requiring knowledge of the total number of relevant documents.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-24T00:16:31Z</published>
+    <arxiv:comment>Dataset: https://huggingface.co/datasets/primer-ai/retrieval-response</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Shelly Schwartz</name>
+    </author>
+    <author>
+      <name>Oleg Vasilyev</name>
+    </author>
+    <author>
+      <name>Randy Sawaya</name>
+    </author>
+  </entry>
+</feed>

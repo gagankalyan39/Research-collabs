@@ -1,0 +1,34 @@
+{
+  "title": "Localization of Energetic Frustration in Proteins",
+  "title_overridden": true,
+  "authors": [
+    "A. Brenda Guzovsky",
+    "Nicholas P. Schafer",
+    "Peter G. Wolynes",
+    "Diego U. Ferreiro"
+  ],
+  "abstract": "We present a detailed heuristic method to quantify the degree of local energetic frustration manifested by protein molecules. Current applications are realized in computational experiments where a protein structure is visualized highlighting the energetic conflicts or the concordance of the local interactions in that structure. Minimally frustrated linkages highlight the stable folding core of the molecule. Sites of high local frustration, in contrast, often indicate functionally relevant regions such as binding, active or allosteric sites.",
+  "venue": "arXiv",
+  "published_year": 2018,
+  "published_date": "2018-12-14",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1812.05965v1__Localization_of_Energetic_Frustration_in_Proteins.pdf",
+  "doi": null,
+  "arxiv_id": "1812.05965v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1812.05965v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "18d12fab1f0fdbd39b5bc443608fe2f0ea5a4c4c6fa2ed64cd00648fa754d56e",
+  "page_count": 17
+}

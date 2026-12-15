@@ -1,0 +1,38 @@
+{
+  "title": "CABS-flex standalone 3: an open command-line platform for protein flexibility simulation, peptide structure modeling, and protein-peptide docking",
+  "title_overridden": true,
+  "authors": [
+    "Chandran Nithin",
+    "Karol Wroblewski",
+    "Piotr Szukalo",
+    "Ayomide Fasemire",
+    "Aleksander Kuriata",
+    "Mateusz Kurcinski",
+    "Andrzej Kolinski",
+    "Sebastian Kmiecik"
+  ],
+  "abstract": "Summary: CABS-flex standalone 3 is an open command-line platform for fast CABS-based coarse-grained modeling of protein flexibility, peptide structures, and global or information-guided protein-peptide docking, coupled with all-atom reconstruction and analysis. The package builds on the established CABS-flex and CABS-dock ecosystem, widely used in structural bioinformatics for protein flexibility simulations and flexible protein-peptide docking. It provides a Python 3 implementation that brings together previous standalone functionality with recent developments in protein flexibility simulation, linear and cyclic peptide modeling, extended reporting and visualization, and deep-learning-based all-atom reconstruction with cg2all. Availability and Implementation: CABS-flex standalone 3 is implemented in Python 3 and is freely available as an open-source command-line package. Documentation is available at https://cabsflex.lcbio.pl. Source code is available at https://github.com/LCBio/CABSflex_standalone.",
+  "venue": "arXiv",
+  "published_year": 2026,
+  "published_date": "2026-06-23",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2606.24487v1__CABS-flex_standalone_3_an_open_command-line_platform_for.pdf",
+  "doi": null,
+  "arxiv_id": "2606.24487v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2606.24487v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "6fe6345e64c9d3194d76969d870bd58175df95d9504d3a8f54cc577a89322578",
+  "page_count": 8
+}

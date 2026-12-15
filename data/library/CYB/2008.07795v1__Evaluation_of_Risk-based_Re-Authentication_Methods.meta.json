@@ -1,0 +1,34 @@
+{
+  "title": "Evaluation of Risk-based Re-Authentication Methods",
+  "title_overridden": true,
+  "authors": [
+    "Stephan Wiefling",
+    "Tanvi Patil",
+    "Markus Dürmuth",
+    "Luigi Lo Iacono"
+  ],
+  "abstract": "Risk-based Authentication (RBA) is an adaptive security measure that improves the security of password-based authentication by protecting against credential stuffing, password guessing, or phishing attacks. RBA monitors extra features during login and requests for an additional authentication step if the observed feature values deviate from the usual ones in the login history. In state-of-the-art RBA re-authentication deployments, users receive an email with a numerical code in its body, which must be entered on the online service. Although this procedure has a major impact on RBA's time exposure and usability, these aspects were not studied so far. We introduce two RBA re-authentication variants supplementing the de facto standard with a link-based and another code-based approach. Then, we present the results of a between-group study (N=592) to evaluate these three approaches. Our observations show with significant results that there is potential to speed up the RBA re-authentication process without reducing neither its security properties nor its security perception. The link-based re-authentication via \"magic links\", however, makes users significantly more anxious than the code-based approaches when perceived for the first time. Our evaluations underline the fact that RBA re-authentication is not a uniform procedure. We summarize our findings and provide recommendations.",
+  "venue": "35th IFIP TC-11 International Conference on Information Security and Privacy Protection (IFIP SEC 2020). IFIP Advances in Information and Communication Technology, vol. 580, pp. 280-294. Springer, Cham",
+  "published_year": 2020,
+  "published_date": "2020-08-18",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2008.07795v1__Evaluation_of_Risk-based_Re-Authentication_Methods.pdf",
+  "doi": "10.1007/978-3-030-58201-2_19",
+  "arxiv_id": "2008.07795v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2008.07795v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "cs.HC",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "afba8090a765cb387c7b2e9c2257c965f214cda8613422c0c9cb8e5f846eda4f",
+  "page_count": 14
+}

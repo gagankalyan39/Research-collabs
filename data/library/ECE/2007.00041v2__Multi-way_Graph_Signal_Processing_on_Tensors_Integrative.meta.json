@@ -1,0 +1,33 @@
+{
+  "title": "Multi-way Graph Signal Processing on Tensors: Integrative analysis of irregular geometries",
+  "title_overridden": true,
+  "authors": [
+    "Jay S. Stanley",
+    "Eric C. Chi",
+    "Gal Mishne"
+  ],
+  "abstract": "Graph signal processing (GSP) is an important methodology for studying data residing on irregular structures. As acquired data is increasingly taking the form of multi-way tensors, new signal processing tools are needed to maximally utilize the multi-way structure within the data. In this paper, we review modern signal processing frameworks generalizing GSP to multi-way data, starting from graph signals coupled to familiar regular axes such as time in sensor networks, and then extending to general graphs across all tensor modes. This widely applicable paradigm motivates reformulating and improving upon classical problems and approaches to creatively address the challenges in tensor-based data. We synthesize common themes arising from current efforts to combine GSP with tensor analysis and highlight future directions in extending GSP to the multi-way paradigm.",
+  "venue": "arXiv",
+  "published_year": 2020,
+  "published_date": "2020-06-30",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2007.00041v2__Multi-way_Graph_Signal_Processing_on_Tensors_Integrative.pdf",
+  "doi": "10.1109/MSP.2020.3013555",
+  "arxiv_id": "2007.00041v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2007.00041v2",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "cs.LG",
+    "stat.ML",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "0731170efb01742d5aefcbbc18c890444839c3fa53fe7362cc0d968f2a68ba8c",
+  "page_count": 20
+}

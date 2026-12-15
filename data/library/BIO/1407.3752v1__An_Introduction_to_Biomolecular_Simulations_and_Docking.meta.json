@@ -1,0 +1,32 @@
+{
+  "title": "An Introduction to Biomolecular Simulations and Docking",
+  "title_overridden": true,
+  "authors": [
+    "Cameron Mura",
+    "Charles E. McAnany"
+  ],
+  "abstract": "The biomolecules in and around a living cell -- proteins, nucleic acids, lipids, carbohydrates -- continuously sample myriad conformational states that are thermally accessible at physiological temperatures. Simultaneously, a given biomolecule also samples (and is sampled by) a rapidly fluctuating local environment comprised of other biopolymers, small molecules, water, ions, etc. that diffuse to within a few nanometers, leading to inter-molecular contacts that stitch together large supramolecular assemblies. Indeed, all biological systems can be viewed as dynamic networks of molecular interactions. As a complement to experimentation, molecular simulation offers a uniquely powerful approach to analyze biomolecular structure, mechanism, and dynamics; this is possible because the molecular contacts that define a complicated biomolecular system are governed by the same physical principles (forces, energetics) that characterize individual small molecules, and these simpler systems are relatively well-understood. With modern algorithms and computing capabilities, simulations are now an indispensable tool for examining biomolecular assemblies in atomic detail, from the conformational motion in an individual protein to the diffusional dynamics and inter-molecular collisions in the early stages of formation of cellular-scale assemblies such as the ribosome. This text introduces the physicochemical foundations of molecular simulations and docking, largely from the perspective of biomolecular interactions.",
+  "venue": "arXiv",
+  "published_year": 2014,
+  "published_date": "2014-07-14",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1407.3752v1__An_Introduction_to_Biomolecular_Simulations_and_Docking.pdf",
+  "doi": "10.1080/08927022.2014.935372",
+  "arxiv_id": "1407.3752v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1407.3752v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "b43d28acb2b1a42eefa08010c959d9f0bdd89845772a60cb02e3b05910b55050",
+  "page_count": 41
+}

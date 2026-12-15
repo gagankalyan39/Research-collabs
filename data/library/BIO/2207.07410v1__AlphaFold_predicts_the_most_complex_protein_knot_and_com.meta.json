@@ -1,0 +1,34 @@
+{
+  "title": "AlphaFold predicts the most complex protein knot and composite protein knots",
+  "title_overridden": true,
+  "authors": [
+    "Maarten A. Brems",
+    "Robert Runkel",
+    "Todd O. Yeates",
+    "Peter Virnau"
+  ],
+  "abstract": "The computer artificial intelligence system AlphaFold has recently predicted previously unknown three-dimensional structures of thousands of proteins. Focusing on the subset with high-confidence scores, we algorithmically analyze these predictions for cases where the protein backbone exhibits rare topological complexity, i.e. knotting. Amongst others, we discovered a $7_1$-knot, the most topologically complex knot ever found in a protein, as well several 6-crossing composite knots comprised of two methyltransferase or carbonic anhydrase domains, each containing a simple trefoil knot. These deeply embedded composite knots occur evidently by gene duplication and interconnection of knotted dimers. Finally, we report two new five-crossing knots including the first $5_1$-knot. Our list of analyzed structures forms the basis for future experimental studies to confirm these novel knotted topologies and to explore their complex folding mechanisms.",
+  "venue": "Protein Science. 2022; 31( 8):e4380",
+  "published_year": 2022,
+  "published_date": "2022-07-15",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2207.07410v1__AlphaFold_predicts_the_most_complex_protein_knot_and_com.pdf",
+  "doi": "10.1002/pro.4380",
+  "arxiv_id": "2207.07410v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2207.07410v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cond-mat.soft",
+    "physics.bio-ph",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "ecbc1af3cfd6d2f6f320b56df2b3751fcf0d8d8f74c6f0d725e9d6c6df2035b5",
+  "page_count": 6
+}

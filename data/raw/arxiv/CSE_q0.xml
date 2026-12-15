@@ -1,0 +1,2655 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/rLrObqTdrt/b4t9wzAWipi+BCAk</id>
+  <title>arXiv Query: search_query=cat:cs.AI AND (all:transformer OR all:reasoning OR all:agent)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:00:42Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.AI+AND+(all:transformer+OR+(all:reasoning+OR+all:agent))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>81961</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2504.16021v1</id>
+    <title>Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support</title>
+    <updated>2025-04-22T16:35:39Z</updated>
+    <link href="https://arxiv.org/abs/2504.16021v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.16021v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Flow theory describes an optimal cognitive state where individuals experience deep focus and intrinsic motivation when a task's difficulty aligns with their skill level. In AI-augmented reasoning, interventions that disrupt the state of cognitive flow can hinder rather than enhance decision-making. This paper proposes a context-aware cognitive augmentation framework that adapts interventions based on three key contextual factors: type, timing, and scale. By leveraging multimodal behavioral cues (e.g., gaze behavior, typing hesitation, interaction speed), AI can dynamically adjust cognitive support to maintain or restore flow. We introduce the concept of cognitive flow, an extension of flow theory in AI-augmented reasoning, where interventions are personalized, adaptive, and minimally intrusive. By shifting from static interventions to context-aware augmentation, our approach ensures that AI systems support deep engagement in complex decision-making and reasoning without disrupting cognitive immersion.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-22T16:35:39Z</published>
+    <arxiv:comment>Presented at the 2025 ACM Workshop on Human-AI Interaction for Augmented Reasoning, Report Number: CHI25-WS-AUGMENTED-REASONING</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <arxiv:journal_ref>Proceedings of the 2025 ACM CHI Workshop on Human-AI Interaction for Augmented Reasoning</arxiv:journal_ref>
+    <author>
+      <name>Dinithi Dissanayake</name>
+    </author>
+    <author>
+      <name>Suranga Nanayakkara</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.13343v1</id>
+    <title>AOAD-MAT: Transformer-based multi-agent deep reinforcement learning model considering agents' order of action decisions</title>
+    <updated>2025-10-15T09:29:36Z</updated>
+    <link href="https://arxiv.org/abs/2510.13343v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.13343v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-agent reinforcement learning focuses on training the behaviors of multiple learning agents that coexist in a shared environment. Recently, MARL models, such as the Multi-Agent Transformer (MAT) and ACtion dEpendent deep Q-learning (ACE), have significantly improved performance by leveraging sequential decision-making processes. Although these models can enhance performance, they do not explicitly consider the importance of the order in which agents make decisions. In this paper, we propose an Agent Order of Action Decisions-MAT (AOAD-MAT), a novel MAT model that considers the order in which agents make decisions. The proposed model explicitly incorporates the sequence of action decisions into the learning process, allowing the model to learn and predict the optimal order of agent actions. The AOAD-MAT model leverages a Transformer-based actor-critic architecture that dynamically adjusts the sequence of agent actions. To achieve this, we introduce a novel MARL architecture that cooperates with a subtask focused on predicting the next agent to act, integrated into a Proximal Policy Optimization based loss function to synergistically maximize the advantage of the sequential decision-making. The proposed method was validated through extensive experiments on the StarCraft Multi-Agent Challenge and Multi-Agent MuJoCo benchmarks. The experimental results show that the proposed AOAD-MAT model outperforms existing MAT and other baseline models, demonstrating the effectiveness of adjusting the AOAD order in MARL.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-15T09:29:36Z</published>
+    <arxiv:comment>This manuscript is an extended version of the work accepted as a short paper at the 26th International Conference on Principles and Practice of Multi-Agent Systems (PRIMA 2025). The Version of Record of this contribution is published in Springer's Lecture Notes in Artificial Intelligence series (LNCS/LNAI)</arxiv:comment>
+    <arxiv:primary_category term="cs.MA"/>
+    <arxiv:journal_ref>PRIMA 2025: Principles and Practice of Multi-Agent Systems, LNCS 16366, pp. 303-310 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Shota Takayama</name>
+    </author>
+    <author>
+      <name>Katsuhide Fujita</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-032-13562-9_23</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-032-13562-9_23" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.13930v1</id>
+    <title>Hierarchical Multi-agent Large Language Model Reasoning for Autonomous Functional Materials Discovery</title>
+    <updated>2025-12-15T22:08:18Z</updated>
+    <link href="https://arxiv.org/abs/2512.13930v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.13930v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Artificial intelligence is reshaping scientific exploration, but most methods automate procedural tasks without engaging in scientific reasoning, limiting autonomy in discovery. We introduce Materials Agents for Simulation and Theory in Electronic-structure Reasoning (MASTER), an active learning framework where large language models autonomously design, execute, and interpret atomistic simulations. In MASTER, a multimodal system translates natural language into density functional theory workflows, while higher-level reasoning agents guide discovery through a hierarchy of strategies, including a single agent baseline and three multi-agent approaches: peer review, triage-ranking, and triage-forms. Across two chemical applications, CO adsorption on Cu-surface transition metal (M) adatoms and on M-N-C catalysts, reasoning-driven exploration reduces required atomistic simulations by up to 90% relative to trial-and-error selection. Reasoning trajectories reveal chemically grounded decisions that cannot be explained by stochastic sampling or semantic bias. Altogether, multi-agent collaboration accelerates materials discovery and marks a new paradigm for autonomous scientific exploration.</summary>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-15T22:08:18Z</published>
+    <arxiv:comment>Keywords: Multi-agent reasoning; Large language models; Active learning; AI-driven simulation; Materials discovery; Density functional theory; Surface chemistry</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.mtrl-sci"/>
+    <author>
+      <name>Samuel Rothfarb</name>
+    </author>
+    <author>
+      <name>Megan C. Davis</name>
+    </author>
+    <author>
+      <name>Ivana Matanovic</name>
+    </author>
+    <author>
+      <name>Baikun Li</name>
+    </author>
+    <author>
+      <name>Edward F. Holby</name>
+    </author>
+    <author>
+      <name>Wilton J. M. Kort-Kamp</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.05261v1</id>
+    <title>From Propositional Logic to Plausible Reasoning: A Uniqueness Theorem</title>
+    <updated>2017-06-16T13:13:45Z</updated>
+    <link href="https://arxiv.org/abs/1706.05261v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.05261v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the question of extending propositional logic to a logic of plausible reasoning, and posit four requirements that any such extension should satisfy. Each is a requirement that some property of classical propositional logic be preserved in the extended logic; as such, the requirements are simpler and less problematic than those used in Cox's Theorem and its variants. As with Cox's Theorem, our requirements imply that the extended logic must be isomorphic to (finite-set) probability theory. We also obtain specific numerical values for the probabilities, recovering the classical definition of probability as a theorem, with truth assignments that satisfy the premise playing the role of the "possible cases."</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-16T13:13:45Z</published>
+    <arxiv:comment>Submitted to Int'l Journal of Approximate Reasoning</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>International Journal of Approximate Reasoning 88 (2017), 309--332</arxiv:journal_ref>
+    <author>
+      <name>Kevin S. Van Horn</name>
+    </author>
+    <arxiv:doi>10.1016/j.ijar.2017.06.003</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ijar.2017.06.003" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.09543v2</id>
+    <title>SWEnergy: An Empirical Study on Energy Efficiency in Agentic Issue Resolution Frameworks with SLMs</title>
+    <updated>2025-12-11T11:33:34Z</updated>
+    <link href="https://arxiv.org/abs/2512.09543v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.09543v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Context. LLM-based autonomous agents in software engineering rely on large, proprietary models, limiting local deployment. This has spurred interest in Small Language Models (SLMs), but their practical effectiveness and efficiency within complex agentic frameworks for automated issue resolution remain poorly understood.
+  Goal. We investigate the performance, energy efficiency, and resource consumption of four leading agentic issue resolution frameworks when deliberately constrained to using SLMs. We aim to assess the viability of these systems for this task in resource-limited settings and characterize the resulting trade-offs.
+  Method. We conduct a controlled evaluation of four leading agentic frameworks (SWE-Agent, OpenHands, Mini SWE Agent, AutoCodeRover) using two SLMs (Gemma-3 4B, Qwen-3 1.7B) on the SWE-bench Verified Mini benchmark. On fixed hardware, we measure energy, duration, token usage, and memory over 150 runs per configuration.
+  Results. We find that framework architecture is the primary driver of energy consumption. The most energy-intensive framework, AutoCodeRover (Gemma), consumed 9.4x more energy on average than the least energy-intensive, OpenHands (Gemma). However, this energy is largely wasted. Task resolution rates were near-zero, demonstrating that current frameworks, when paired with SLMs, consume significant energy on unproductive reasoning loops. The SLM's limited reasoning was the bottleneck for success, but the framework's design was the bottleneck for efficiency.
+  Conclusions. Current agentic frameworks, designed for powerful LLMs, fail to operate efficiently with SLMs. We find that framework architecture is the primary driver of energy consumption, but this energy is largely wasted due to the SLMs' limited reasoning. Viable low-energy solutions require shifting from passive orchestration to architectures that actively manage SLM weaknesses.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-10T11:28:48Z</published>
+    <arxiv:comment>8 pages, 5 figures, 1 table. Accepted to AGENT 2026 (ICSE 2026 workshop)</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <arxiv:journal_ref>Proceedings of the 2026 International Workshop on Agentic Engineering (AGENT 2026), ACM, 2026, pp. 104-111</arxiv:journal_ref>
+    <author>
+      <name>Arihant Tripathy</name>
+    </author>
+    <author>
+      <name>Ch Pavan Harshit</name>
+    </author>
+    <author>
+      <name>Karthik Vaidhyanathan</name>
+    </author>
+    <arxiv:doi>10.1145/3786167.3788406</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3786167.3788406" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.24957v2</id>
+    <title>AMAP Agentic Planning Technical Report</title>
+    <updated>2026-01-08T14:15:25Z</updated>
+    <link href="https://arxiv.org/abs/2512.24957v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.24957v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present STAgent, an agentic large language model tailored for spatio-temporal understanding, designed to solve complex tasks such as constrained point-of-interest discovery and itinerary planning. STAgent is a specialized model capable of interacting with ten distinct tools within spatio-temporal scenarios, enabling it to explore, verify, and refine intermediate steps during complex reasoning. Notably, STAgent effectively preserves its general capabilities. We empower STAgent with these capabilities through three key contributions: (1) a stable tool environment that supports over ten domain-specific tools, enabling asynchronous rollout and training; (2) a hierarchical data curation framework that identifies high-quality data like a needle in a haystack, curating high-quality queries by retaining less than 1\% of the raw data, emphasizing both diversity and difficulty; and (3) a cascaded training recipe that starts with a seed SFT stage acting as a guardian to measure query difficulty, followed by a second SFT stage fine-tuned on queries with high certainty, and an ultimate RL stage that leverages data of low certainty. Initialized with Qwen3-30B-A3B to establish a strong SFT foundation and leverage insights into sample difficulty, STAgent yields promising performance on TravelBench while maintaining its general capabilities across a wide range of general benchmarks, thereby demonstrating the effectiveness of our proposed agentic model.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-31T16:39:09Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name> AMAP AI Agent Team</name>
+    </author>
+    <author>
+      <name>Yulan Hu</name>
+    </author>
+    <author>
+      <name>Xiangwen Zhang</name>
+    </author>
+    <author>
+      <name>Sheng Ouyang</name>
+    </author>
+    <author>
+      <name>Hao Yi</name>
+    </author>
+    <author>
+      <name>Lu Xu</name>
+    </author>
+    <author>
+      <name>Qinglin Lang</name>
+    </author>
+    <author>
+      <name>Lide Tan</name>
+    </author>
+    <author>
+      <name>Xiang Cheng</name>
+    </author>
+    <author>
+      <name>Tianchen Ye</name>
+    </author>
+    <author>
+      <name>Zhicong Li</name>
+    </author>
+    <author>
+      <name>Ge Chen</name>
+    </author>
+    <author>
+      <name>Wenjin Yang</name>
+    </author>
+    <author>
+      <name>Zheng Pan</name>
+    </author>
+    <author>
+      <name>Shaopan Xiong</name>
+    </author>
+    <author>
+      <name>Siran Yang</name>
+    </author>
+    <author>
+      <name>Ju Huang</name>
+    </author>
+    <author>
+      <name>Yan Zhang</name>
+    </author>
+    <author>
+      <name>Jiamang Wang</name>
+    </author>
+    <author>
+      <name>Yong Liu</name>
+    </author>
+    <author>
+      <name>Yinfeng Huang</name>
+    </author>
+    <author>
+      <name>Ning Wang</name>
+    </author>
+    <author>
+      <name>Tucheng Lin</name>
+    </author>
+    <author>
+      <name>Xin Li</name>
+    </author>
+    <author>
+      <name>Ning Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/cs/0205016v1</id>
+    <title>From Alife Agents to a Kingdom of N Queens</title>
+    <updated>2002-05-13T10:49:48Z</updated>
+    <link href="https://arxiv.org/abs/cs/0205016v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/cs/0205016v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  This paper presents a new approach to solving N-queen problems, which involves a model of distributed autonomous agents with artificial life (ALife) and a method of representing N-queen constraints in an agent environment. The distributed agents locally interact with their living environment, i.e., a chessboard, and execute their reactive behaviors by applying their behavioral rules for randomized motion, least-conflict position searching, and cooperating with other agents etc. The agent-based N-queen problem solving system evolves through selection and contest according to the rule of Survival of the Fittest, in which some agents will die or be eaten if their moving strategies are less efficient than others. The experimental results have shown that this system is capable of solving large-scale N-queen problems. This paper also provides a model of ALife agents for solving general CSPs.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2002-05-13T10:49:48Z</published>
+    <arxiv:comment>13 pages, 9 figures, in 1999 international conference of Intelligent Agent Technology. Nominated for the best paper award</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>in Jiming Liu and Ning Zhong (Eds.), Intelligent Agent Technology: Systems, Methodologies, and Tools, page 110-120, The World Scientific Publishing Co. Pte, Ltd., Nov. 1999</arxiv:journal_ref>
+    <author>
+      <name>Jing Han</name>
+    </author>
+    <author>
+      <name>Jiming Liu</name>
+    </author>
+    <author>
+      <name>Qingsheng Cai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.06469v1</id>
+    <title>Husky: A Unified, Open-Source Language Agent for Multi-Step Reasoning</title>
+    <updated>2024-06-10T17:07:25Z</updated>
+    <link href="https://arxiv.org/abs/2406.06469v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.06469v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Language agents perform complex tasks by using tools to execute each step precisely. However, most existing agents are based on proprietary models or designed to target specific tasks, such as mathematics or multi-hop question answering. We introduce Husky, a holistic, open-source language agent that learns to reason over a unified action space to address a diverse set of complex tasks involving numerical, tabular, and knowledge-based reasoning. Husky iterates between two stages: 1) generating the next action to take towards solving a given task and 2) executing the action using expert models and updating the current solution state. We identify a thorough ontology of actions for addressing complex tasks and curate high-quality data to train expert models for executing these actions. Our experiments show that Husky outperforms prior language agents across 14 evaluation datasets. Moreover, we introduce HuskyQA, a new evaluation set which stress tests language agents for mixed-tool reasoning, with a focus on retrieving missing knowledge and performing numerical reasoning. Despite using 7B models, Husky matches or even exceeds frontier LMs such as GPT-4 on these tasks, showcasing the efficacy of our holistic approach in addressing complex reasoning problems. Our code and models are available at https://github.com/agent-husky/Husky-v1.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-10T17:07:25Z</published>
+    <arxiv:comment>50 pages, 42 figures. Project webpage available [here](https://agent-husky.github.io/)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Joongwon Kim</name>
+    </author>
+    <author>
+      <name>Bhargavi Paranjape</name>
+    </author>
+    <author>
+      <name>Tushar Khot</name>
+    </author>
+    <author>
+      <name>Hannaneh Hajishirzi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1807.02648v1</id>
+    <title>How game complexity affects the playing behavior of synthetic agents</title>
+    <updated>2018-07-07T11:57:21Z</updated>
+    <link href="https://arxiv.org/abs/1807.02648v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1807.02648v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agent based simulation of social organizations, via the investigation of agents' training and learning tactics and strategies, has been inspired by the ability of humans to learn from social environments which are rich in agents, interactions and partial or hidden information. Such richness is a source of complexity that an effective learner has to be able to navigate. This paper focuses on the investigation of the impact of the environmental complexity on the game playing-and-learning behavior of synthetic agents. We demonstrate our approach using two independent turn-based zero-sum games as the basis of forming social events which are characterized both by competition and cooperation. The paper's key highlight is that as the complexity of a social environment changes, an effective player has to adapt its learning and playing profile to maintain a given performance profile</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-07-07T11:57:21Z</published>
+    <arxiv:comment>15th European Conference on Multi-Agent Systems, Evry, France, 14-15 December 2017</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>Multi-Agent Systems and Agreement Technologies. EUMAS 2017, AT 2017. Lecture Notes in Computer Science</arxiv:journal_ref>
+    <author>
+      <name>Chairi Kiourt</name>
+    </author>
+    <author>
+      <name>Dimitris Kalles</name>
+    </author>
+    <author>
+      <name>Panagiotis Kanellopoulos</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-030-01713-2_22</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-030-01713-2_22" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.07977v1</id>
+    <title>Thinking Fast and Laterally: Multi-Agentic Approach for Reasoning about Uncertain Emerging Events</title>
+    <updated>2024-12-10T23:29:11Z</updated>
+    <link href="https://arxiv.org/abs/2412.07977v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.07977v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces lateral thinking to implement System-2 reasoning capabilities in AI systems, focusing on anticipatory and causal reasoning under uncertainty. We present a framework for systematic generation and modeling of lateral thinking queries and evaluation datasets. We introduce Streaming Agentic Lateral Thinking (SALT), a multi-agent framework designed to process complex, low-specificity queries in streaming data environments. SALT implements lateral thinking-inspired System-2 reasoning through a dynamic communication structure between specialized agents. Our key insight is that lateral information flow across long-distance agent interactions, combined with fine-grained belief management, yields richer information contexts and enhanced reasoning. Preliminary quantitative and qualitative evaluations indicate SALT's potential to outperform single-agent systems in handling complex lateral reasoning tasks in a streaming environment.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-10T23:29:11Z</published>
+    <arxiv:comment>Presented in The 1st Workshop on System-2 Reasoning at Scale (NeurIPS 2024), Vancouver, Canada</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Stefan Dernbach</name>
+    </author>
+    <author>
+      <name>Alejandro Michel</name>
+    </author>
+    <author>
+      <name>Khushbu Agarwal</name>
+    </author>
+    <author>
+      <name>Christopher Brissette</name>
+    </author>
+    <author>
+      <name>Geetika Gupta</name>
+    </author>
+    <author>
+      <name>Sutanay Choudhury</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.23399v2</id>
+    <title>GAM-Agent: Game-Theoretic and Uncertainty-Aware Collaboration for Complex Visual Reasoning</title>
+    <updated>2026-08-11T11:18:54Z</updated>
+    <link href="https://arxiv.org/abs/2505.23399v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.23399v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose GAM-Agent, a game-theoretic multi-agent framework for enhancing vision-language reasoning. Unlike prior single-agent or monolithic models, GAM-Agent formulates the reasoning process as a non-zero-sum game between base agents--each specializing in visual perception subtasks--and a critical agent that verifies logic consistency and factual correctness. Agents communicate via structured claims, evidence, and uncertainty estimates. The framework introduces an uncertainty-aware controller to dynamically adjust agent collaboration, triggering multi-round debates when disagreement or ambiguity is detected. This process yields more robust and interpretable predictions. Experiments on four challenging benchmarks--MMMU, MMBench, MVBench, and V*Bench--demonstrate that GAM-Agent significantly improves performance across various VLM backbones. Notably, GAM-Agent boosts the accuracy of small-to-mid scale models (e.g., Qwen2.5-VL-7B, InternVL3-14B) by 5--6\%, and still enhances strong models like GPT-4o by up to 2--3\%. Our approach is modular, scalable, and generalizable, offering a path toward reliable and explainable multi-agent multimodal reasoning.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-29T12:37:34Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2025. Code available at https://github.com/jushengzhang/Gam-Agent</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jusheng Zhang</name>
+    </author>
+    <author>
+      <name>Yijia Fan</name>
+    </author>
+    <author>
+      <name>Wenjun Lin</name>
+    </author>
+    <author>
+      <name>Ruiqi Chen</name>
+    </author>
+    <author>
+      <name>Haoyi Jiang</name>
+    </author>
+    <author>
+      <name>Wenhao Chai</name>
+    </author>
+    <author>
+      <name>Jian Wang</name>
+    </author>
+    <author>
+      <name>Keze Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.30498v1</id>
+    <title>CM2: Multimodal Cultural Reasoning via an Integrated Multi-Agent Framework</title>
+    <updated>2026-08-31T09:29:04Z</updated>
+    <link href="https://arxiv.org/abs/2608.30498v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.30498v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal Large Language Models (MLLMs) have shown remarkable success in STEM domains, where progress is often driven by vertical, step-by-step deduction under relatively stable symbol systems. Their horizontal, interdisciplinary cultural reasoning, however, remains underexplored.We propose CM2, a multi-agent framework grounded in the cognitive pathway of human cultural interpretation. CM2 integrates multimodal perception, retrieval-augmented generation, networked reasoning, gated fusion, and reward-driven feedback.Experiments on CM2D across multiple MLLM backbones show consistent gains over CoT and typical reasoning paradigms; ablations validate each module's contribution, and conflict analyses confirm genuine cross-modal arbitration.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-31T09:29:04Z</published>
+    <arxiv:comment>Accepted to the 23rd Pacific Rim International Conference on Artificial Intelligence (PRICAI 2026) as a short paper. 11 pages, 4 figures. Code and dataset are available at https://github.com/GitHub-12138/CM2-Multimodal-Cultural-Reasoning-via-an-Integrated-Multi-Agent-Framework</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Qi Li</name>
+    </author>
+    <author>
+      <name>Zhaojie Kang</name>
+    </author>
+    <author>
+      <name>Yingjie He</name>
+    </author>
+    <author>
+      <name>Zheng Lin</name>
+    </author>
+    <author>
+      <name>Hao Zhang</name>
+    </author>
+    <author>
+      <name>Guangxin Wu</name>
+    </author>
+    <author>
+      <name>Yan Gong</name>
+    </author>
+    <author>
+      <name>Rong Fu</name>
+    </author>
+    <author>
+      <name>Jianyuan Ni</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.02011v2</id>
+    <title>Before Reasoning Can Fail: Pre-Evidence Procedural Failures in Agentic RAG</title>
+    <updated>2026-08-04T14:04:12Z</updated>
+    <link href="https://arxiv.org/abs/2608.02011v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.02011v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic retrieval-augmented generation (RAG) systems can fail before evidence-conditioned reasoning is tested: an agent may retrieve candidate snippets but finalize without inspecting them. We study this failure mode as a procedural property of the agent trajectory, decomposing wrong answers into pre-evidence discipline failures and post-gold-read failures using saved tool-call traces, retrieved evidence, read passages, and final answers. Across 12,000 paired trajectories on HotpotQA, 2WikiMultiHopQA, and MuSiQue, the two failure types are largely non-redundant: the both-trigger rate is in [11.2%, 13.1%] across regex and spaCy entity extractors. We then evaluate Read-Gate, a minimal runtime invariant requiring an agent to read after search and before finalization. Forced reading improves LLM-Acc by 14.9-19.9 points on trajectories that would otherwise skip reading and by 3.2-9.4 points on full minimal-reasoning cells. Additional diagnostics show that larger hidden thinking budgets do not necessarily increase evidence inspection. Together, these results indicate that evidence-gathering should be evaluated as a trajectory-level control problem, separately from answer-side reasoning.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-03T10:09:19Z</published>
+    <arxiv:comment>22 pages, 7 figures. Code: https://github.com/Noverse0/before-reasoning-fails</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Daeyoung Roh</name>
+    </author>
+    <author>
+      <name>Donghee Han</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.20336v1</id>
+    <title>Uncovering Graph Reasoning in Decoder-only Transformers with Circuit Tracing</title>
+    <updated>2025-09-24T17:25:05Z</updated>
+    <link href="https://arxiv.org/abs/2509.20336v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.20336v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer-based LLMs demonstrate strong performance on graph reasoning tasks, yet their internal mechanisms remain underexplored. To uncover these reasoning process mechanisms in a fundamental and unified view, we set the basic decoder-only transformers and explain them using the circuit-tracer framework. Through this lens, we visualize reasoning traces and identify two core mechanisms in graph reasoning: token merging and structural memorization, which underlie both path reasoning and substructure extraction tasks. We further quantify these behaviors and analyze how they are influenced by graph density and model size. Our study provides a unified interpretability framework for understanding structural reasoning in decoder-only Transformers.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-24T17:25:05Z</published>
+    <arxiv:comment>Accepted by the Workshop on Efficient Reasoning, Neurips 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Xinnan Dai</name>
+    </author>
+    <author>
+      <name>Chung-Hsiang Lo</name>
+    </author>
+    <author>
+      <name>Kai Guo</name>
+    </author>
+    <author>
+      <name>Shenglai Zeng</name>
+    </author>
+    <author>
+      <name>Dongsheng Luo</name>
+    </author>
+    <author>
+      <name>Jiliang Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.12538v2</id>
+    <title>A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents</title>
+    <updated>2026-09-20T19:16:30Z</updated>
+    <link href="https://arxiv.org/abs/2601.12538v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.12538v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reasoning is a fundamental cognitive process underlying inference, problem-solving, and decision-making. While large language models (LLMs) demonstrate strong reasoning capabilities in closed-world settings, they struggle in open-ended and dynamic environments. Agentic reasoning marks a paradigm shift by reframing LLMs as autonomous agents that plan, act, and learn through continual interaction. In this survey, we organize agentic reasoning along three complementary dimensions. First, we characterize environmental dynamics through three layers: foundational agentic reasoning, which establishes core single-agent capabilities including planning, tool use, and search in stable environments; self-evolving agentic reasoning, which studies how agents refine these capabilities through feedback, memory, and adaptation; and collective multi-agent reasoning, which extends intelligence to collaborative settings involving coordination, knowledge sharing, and shared goals. Across these layers, we distinguish in-context reasoning, which scales test-time interaction through structured orchestration, from post-training reasoning, which optimizes behaviors via reinforcement learning and supervised fine-tuning. We further review representative agentic reasoning frameworks across real-world applications and benchmarks, including science, robotics, healthcare, autonomous research, and mathematics. This survey synthesizes agentic reasoning methods into a unified roadmap bridging thought and action, and outlines open challenges and future directions, including personalization, long-horizon interaction, world modeling, scalable multi-agent training, and governance for real-world deployment.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-18T18:58:23Z</published>
+    <arxiv:comment>Accepted by TMLR. Project: https://github.com/weitianxin/Awesome-Agentic-Reasoning</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Tianxin Wei</name>
+    </author>
+    <author>
+      <name>Ting-Wei Li</name>
+    </author>
+    <author>
+      <name>Zhining Liu</name>
+    </author>
+    <author>
+      <name>Xuying Ning</name>
+    </author>
+    <author>
+      <name>Ze Yang</name>
+    </author>
+    <author>
+      <name>Jiaru Zou</name>
+    </author>
+    <author>
+      <name>Zhichen Zeng</name>
+    </author>
+    <author>
+      <name>Ruizhong Qiu</name>
+    </author>
+    <author>
+      <name>Xiao Lin</name>
+    </author>
+    <author>
+      <name>Dongqi Fu</name>
+    </author>
+    <author>
+      <name>Zihao Li</name>
+    </author>
+    <author>
+      <name>Mengting Ai</name>
+    </author>
+    <author>
+      <name>Duo Zhou</name>
+    </author>
+    <author>
+      <name>Wenxuan Bao</name>
+    </author>
+    <author>
+      <name>Yunzhe Li</name>
+    </author>
+    <author>
+      <name>Gaotang Li</name>
+    </author>
+    <author>
+      <name>Cheng Qian</name>
+    </author>
+    <author>
+      <name>Yu Wang</name>
+    </author>
+    <author>
+      <name>Xiangru Tang</name>
+    </author>
+    <author>
+      <name>Yin Xiao</name>
+    </author>
+    <author>
+      <name>Liri Fang</name>
+    </author>
+    <author>
+      <name>Hui Liu</name>
+    </author>
+    <author>
+      <name>Xianfeng Tang</name>
+    </author>
+    <author>
+      <name>Yuji Zhang</name>
+    </author>
+    <author>
+      <name>Chi Wang</name>
+    </author>
+    <author>
+      <name>Jiaxuan You</name>
+    </author>
+    <author>
+      <name>Heng Ji</name>
+    </author>
+    <author>
+      <name>Hanghang Tong</name>
+    </author>
+    <author>
+      <name>Jingrui He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.07885v1</id>
+    <title>Reason Wide, Not Deep: Amortizing the Reasoning Premium into Distilled Skills</title>
+    <updated>2026-08-08T03:22:31Z</updated>
+    <link href="https://arxiv.org/abs/2608.07885v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.07885v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reasoning modes of language models outperform their non-reasoning counterparts on multi-step agentic tasks, but pay a 3-6x premium in output tokens on every episode -- much of it spent re-deriving procedures that are shared across episodes of the same domain. We show this recurring cost can be amortized: a coding agent analyses a small corpus of existing trajectories from a training split and compiles a compact natural-language skill that is injected into the non-reasoning model's system prompt. Across four agentic benchmarks (ALFWorld, tau$^2$-bench telecom and retail, and SpreadsheetBench-Verified), skills recover 55%-100%+ of the reasoning gap for GPT-5.4-mini on held-out tasks -- exceeding the reasoning mode outright on two of four -- while emitting 2.7-6x fewer output tokens and zero reasoning tokens. Notably, reasoning traces are not a prerequisite: skills distilled from non-reasoning trajectories alone remain competitive with skills distilled from paired reasoning/non-reasoning corpora, with domain-dependent differences between the two sources. We interpret these results through a search lens: test-time reasoning is deep search inside a single episode, re-paid at every deployment, while corpus distillation is wide search across episodes, paid once. The two recover overlapping procedural knowledge, and width over cheap trajectories is often the better buy -- with the residual gap on some domains (telecom, SpreadsheetBench) delineating where genuinely per-instance deep search remains necessary.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-08T03:22:31Z</published>
+    <arxiv:comment>COLM 2026 Efficient Reasoning Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Agamdeep Singh</name>
+    </author>
+    <author>
+      <name>Srishti Gautam</name>
+    </author>
+    <author>
+      <name>Priyanshu Gupta</name>
+    </author>
+    <author>
+      <name>Nikita Mehrotra</name>
+    </author>
+    <author>
+      <name>Tanmay Bakshi</name>
+    </author>
+    <author>
+      <name>Sumit Gulwani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.07432v2</id>
+    <title>TS-Agent: Understanding and Reasoning Over Raw Time Series via Iterative Insight Gathering</title>
+    <updated>2026-04-06T21:49:20Z</updated>
+    <link href="https://arxiv.org/abs/2510.07432v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.07432v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) exhibit strong symbolic and compositional reasoning, yet they struggle with time series question answering as the data is typically transformed into an LLM-compatible modality, e.g., serialized text, plotted images, or compressed time series embeddings. Such conversions impose representation bottlenecks, often require cross-modal alignment or finetuning, and can exacerbate hallucination and knowledge leakage. To address these limitations, we propose TS-Agent, an agentic, tool-grounded framework that uses LLMs strictly for iterative evidence-based reasoning, while delegating statistical and structural extraction to time series analytical tools operating on raw sequences. Our framework solves time series tasks through an evidence-driven agentic process: (1) it alternates between thinking, tool execution, and observation in a ReAct-style loop, (2) records intermediate results in an explicit evidence log and corrects the reasoning trace via a self-refinement critic, and (3) enforces a final answer-verification step to prevent hallucinations and leakage. Across four benchmarks spanning time series understanding and reasoning, TS-Agent matches or exceeds strong text-based, vision-based, and time-series language model baselines, with the largest gains on reasoning tasks where multimodal LLMs are prone to hallucination and knowledge leakage in zero-shot settings.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-08T18:31:53Z</published>
+    <arxiv:comment>NeurIPS 2025 Workshop on Foundations of Reasoning in Language Models</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Penghang Liu</name>
+    </author>
+    <author>
+      <name>Elizabeth Fons</name>
+    </author>
+    <author>
+      <name>Annita Vapsi</name>
+    </author>
+    <author>
+      <name>Mohsen Ghassemi</name>
+    </author>
+    <author>
+      <name>Svitlana Vyetrenko</name>
+    </author>
+    <author>
+      <name>Daniel Borrajo</name>
+    </author>
+    <author>
+      <name>Vamsi K. Potluru</name>
+    </author>
+    <author>
+      <name>Manuela Veloso</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.00421v2</id>
+    <title>MedRECT: A Bilingual Medical Reasoning Benchmark for Error Correction in Clinical Texts</title>
+    <updated>2026-09-30T10:14:41Z</updated>
+    <link href="https://arxiv.org/abs/2511.00421v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.00421v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) show promise in medical applications, but their ability to detect and correct errors in clinical texts remains under-evaluated, particularly beyond English. We introduce MedRECT, a bilingual benchmark for Japanese and English that formulates medical error handling as three subtasks: error detection, error sentence extraction, and error correction. MedRECT-ja contains 663 samples derived from the Japanese Medical Licensing Examinations, while the separately sourced MedRECT-en contains 458 samples curated from MEDEC. We evaluate 11 LLMs across 17 configurations that cover proprietary and open-weight models, medical-domain specialization, and multiple reasoning settings. Qwen3-32B scores higher in its thinking mode than in its non-thinking mode on error detection F1 and sentence extraction accuracy in both subsets, with sentence extraction accuracy higher by 24.5 percentage points on MedRECT-ja and 10.3 on MedRECT-en. Several leading general-purpose reasoning models outperform all three evaluated medical-domain models on these two subtasks. Most models have lower point estimates on the Japanese subset, although absolute scores are not directly comparable because the subsets differ in source material and error distributions. LoRA fine-tuning yields higher sentence extraction accuracy and higher point estimates on all three reference-based correction similarity metrics in both languages. MedRECT provides an open, reusable evaluation resource for studying medical error correction and reasoning across Japanese and English. Our dataset and code are available at https://github.com/pfnet-research/medrect.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-01T06:19:34Z</published>
+    <arxiv:comment>16 pages. To appear at the EMNLP 2026 Workshop on Open Reasoning Across Cultures &amp; Languages (ORACLE)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>The Proceedings of the Workshop on Open Reasoning Across Cultures Languages (ORACLE), pp. 150-165, 2026</arxiv:journal_ref>
+    <author>
+      <name>Naoto Iwase</name>
+    </author>
+    <author>
+      <name>Hiroki Okuyama</name>
+    </author>
+    <author>
+      <name>Junichiro Iwasawa</name>
+    </author>
+    <arxiv:doi>10.18653/2026.oracle-main.10</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.18653/2026.oracle-main.10" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.01982v2</id>
+    <title>ChaosBench-Logic: A Benchmark for Logical and Symbolic Reasoning on Chaotic Dynamical Systems</title>
+    <updated>2026-10-14T18:40:45Z</updated>
+    <link href="https://arxiv.org/abs/2601.01982v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.01982v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) excel at natural language tasks but remain brittle in domains requiring precise logical and symbolic reasoning. Chaotic dynamical systems provide an especially demanding test because chaos is deterministic yet often misinterpreted as randomness or complexity. We introduce ChaosBench-Logic, a benchmark that evaluates LLM reasoning across 30 diverse dynamical systems using a unified first-order logic (FOL) ontology. Each system is annotated with truth assignments for 11 semantic predicates, and 621 questions are generated across seven reasoning categories, including multi-hop implications, cross-system analogies, counterfactual reasoning, bias probes, and multi-turn dialogues. We define metrics for logical accuracy, implication consistency, dialogue coherence, and contradiction, and we release an open-source evaluation pipeline. Initial experiments show that frontier LLMs such as GPT-4, Claude 3.5 Sonnet, Gemini 2.5 Flash, and the open-source LLaMA-3 70B achieve 91-94% per-item accuracy, yet still score 0% on compositional items and exhibit fragile global coherence. Dialogue-level accuracy ranges from 53.1% (GPT-4 CoT) to 75.5% (LLaMA-3 zero-shot). ChaosBench-Logic provides a rigorous testbed for diagnosing such failures and a foundation for developing neuro-symbolic approaches that improve scientific reasoning in LLMs.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-05T10:36:40Z</published>
+    <arxiv:comment>7 pages, 0 figures, Accepted to AAAI-26 Bridge Program: Logical and Symbolic Reasoning in Language Models (camera-ready). v2: corrected bibliographic errors in the references</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>AAAI 2026 Bridge Program on Logical and Symbolic Reasoning in Language Models, Singapore, Jan 2026</arxiv:journal_ref>
+    <author>
+      <name>Noel Thomas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.01155v2</id>
+    <title>Multi-Agent Causal Reasoning System for Error Pattern Rule Automation in Vehicles</title>
+    <updated>2026-02-03T11:15:44Z</updated>
+    <link href="https://arxiv.org/abs/2602.01155v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.01155v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern vehicles generate thousands of different discrete events known as Diagnostic Trouble Codes (DTCs). Automotive manufacturers use Boolean combinations of these codes, called error patterns (EPs), to characterize system faults and ensure vehicle safety. Yet, EP rules are still manually handcrafted by domain experts, a process that is expensive and prone to errors as vehicle complexity grows. This paper introduces CAREP (Causal Automated Reasoning for Error Patterns), a multi-agent system that automatizes the generation of EP rules from high-dimensional event sequences of DTCs. CAREP combines a causal discovery agent that identifies potential DTC-EP relations, a contextual information agent that integrates metadata and descriptions, and an orchestrator agent that synthesizes candidate boolean rules together with interpretable reasoning traces. Evaluation on a large-scale automotive dataset with over 29,100 unique DTCs and 474 error patterns demonstrates that CAREP can automatically and accurately discover the unknown EP rules, outperforming LLM-only baselines while providing transparent causal explanations. By uniting practical causal discovery and agent-based reasoning, CAREP represents a step toward fully automated fault diagnostics, enabling scalable, interpretable, and cost-efficient vehicle maintenance.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-01T11:06:03Z</published>
+    <arxiv:comment>7 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>ICLR 2026 Workshop on Logical Reasoning of Large Language Models</arxiv:journal_ref>
+    <author>
+      <name>Hugo Math</name>
+    </author>
+    <author>
+      <name>Julian Lorenz</name>
+    </author>
+    <author>
+      <name>Stefan Oelsner</name>
+    </author>
+    <author>
+      <name>Rainer Lienhart</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.14709v1</id>
+    <title>Attention as Binding: A Vector-Symbolic Perspective on Transformer Reasoning</title>
+    <updated>2025-12-08T05:38:24Z</updated>
+    <link href="https://arxiv.org/abs/2512.14709v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.14709v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer-based language models display impressive reasoning-like behavior, yet remain brittle on tasks that require stable symbolic manipulation. This paper develops a unified perspective on these phenomena by interpreting self-attention and residual streams as implementing an approximate Vector Symbolic Architecture (VSA). In this view, queries and keys define role spaces, values encode fillers, attention weights perform soft unbinding, and residual connections realize superposition of many bound structures. We use this algebraic lens to relate transformer internals to chain-of-thought traces, program-based reasoning, and memory-augmented tool use, and to explain characteristic failure modes such as variable confusion and inconsistency across logically related prompts. Building on this perspective, we propose VSA-inspired architectural biases, including explicit binding/unbinding heads and hyperdimensional memory layers, and training objectives that promote role-filler separation and robust superposition. Finally, we outline metrics for measuring "VSA-likeness" and logical compositionality, and pose theoretical and architectural open problems. Overall, the paper argues that viewing attention as soft vector-symbolic computation offers a principled route toward more interpretable and logically reliable reasoning systems.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-08T05:38:24Z</published>
+    <arxiv:comment>12 pages with references. Submitted to 'Logical and Symbolic Reasoning in Language Models @ AAAI 2026' conference and is under review</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Sahil Rajesh Dhayalkar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.25140v2</id>
+    <title>ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory</title>
+    <updated>2026-03-16T20:49:28Z</updated>
+    <link href="https://arxiv.org/abs/2509.25140v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.25140v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the growing adoption of large language model agents in persistent real-world roles, they naturally encounter continuous streams of tasks. A key limitation, however, is their failure to learn from the accumulated interaction history, forcing them to discard valuable insights and repeat past errors. We propose ReasoningBank, a novel memory framework that distills generalizable reasoning strategies from an agent's self-judged successful and failed experiences. At test time, an agent retrieves relevant memories from ReasoningBank to inform its interaction and then integrates new learnings back, enabling it to become more capable over time. Building on this powerful experience learner, we further introduce memory-aware test-time scaling (MaTTS), which accelerates and diversifies this learning process by scaling up the agent's interaction experience. By allocating more compute to each task, the agent generates abundant, diverse experiences that provide rich contrastive signals for synthesizing higher-quality memory. The better memory in turn guides more effective scaling, establishing a powerful synergy between memory and test-time scaling. Across web browsing and software engineering benchmarks, ReasoningBank consistently outperforms existing memory mechanisms that store raw trajectories or only successful task routines, improving both effectiveness and efficiency; MaTTS further amplifies these gains. These findings establish memory-driven experience scaling as a new scaling dimension, enabling agents to self-evolve with emergent behaviors naturally arise. Our code can be found at https://github.com/google-research/reasoning-bank.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-29T17:51:03Z</published>
+    <arxiv:comment>Accepted to ICLR 2026; Code: https://github.com/google-research/reasoning-bank</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Siru Ouyang</name>
+    </author>
+    <author>
+      <name>Jun Yan</name>
+    </author>
+    <author>
+      <name>I-Hung Hsu</name>
+    </author>
+    <author>
+      <name>Yanfei Chen</name>
+    </author>
+    <author>
+      <name>Ke Jiang</name>
+    </author>
+    <author>
+      <name>Zifeng Wang</name>
+    </author>
+    <author>
+      <name>Rujun Han</name>
+    </author>
+    <author>
+      <name>Long T. Le</name>
+    </author>
+    <author>
+      <name>Samira Daruki</name>
+    </author>
+    <author>
+      <name>Xiangru Tang</name>
+    </author>
+    <author>
+      <name>Vishy Tirumalashetty</name>
+    </author>
+    <author>
+      <name>George Lee</name>
+    </author>
+    <author>
+      <name>Mahsan Rofouei</name>
+    </author>
+    <author>
+      <name>Hangfei Lin</name>
+    </author>
+    <author>
+      <name>Jiawei Han</name>
+    </author>
+    <author>
+      <name>Chen-Yu Lee</name>
+    </author>
+    <author>
+      <name>Tomas Pfister</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.13266v4</id>
+    <title>JARVIS: A Neuro-Symbolic Commonsense Reasoning Framework for Conversational Embodied Agents</title>
+    <updated>2025-09-02T22:12:53Z</updated>
+    <link href="https://arxiv.org/abs/2208.13266v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.13266v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Building a conversational embodied agent to execute real-life tasks has been a long-standing yet quite challenging research goal, as it requires effective human-agent communication, multi-modal understanding, long-range sequential decision making, etc. Traditional symbolic methods have scaling and generalization issues, while end-to-end deep learning models suffer from data scarcity and high task complexity, and are often hard to explain. To benefit from both worlds, we propose JARVIS, a neuro-symbolic commonsense reasoning framework for modular, generalizable, and interpretable conversational embodied agents. First, it acquires symbolic representations by prompting large language models (LLMs) for language understanding and sub-goal planning, and by constructing semantic maps from visual observations. Then the symbolic module reasons for sub-goal planning and action generation based on task- and action-level common sense. Extensive experiments on the TEACh dataset validate the efficacy and efficiency of our JARVIS framework, which achieves state-of-the-art (SOTA) results on all three dialog-based embodied tasks, including Execution from Dialog History (EDH), Trajectory from Dialog (TfD), and Two-Agent Task Completion (TATC) (e.g., our method boosts the unseen Success Rate on EDH from 6.1\% to 15.8\%). Moreover, we systematically analyze the essential factors that affect the task performance and also demonstrate the superiority of our method in few-shot settings. Our JARVIS model ranks first in the Alexa Prize SimBot Public Benchmark Challenge.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-28T18:30:46Z</published>
+    <arxiv:comment>19th International Conference on Neurosymbolic Learning and Reasoning</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Kaizhi Zheng</name>
+    </author>
+    <author>
+      <name>Kaiwen Zhou</name>
+    </author>
+    <author>
+      <name>Jing Gu</name>
+    </author>
+    <author>
+      <name>Yue Fan</name>
+    </author>
+    <author>
+      <name>Jialu Wang</name>
+    </author>
+    <author>
+      <name>Zonglin Di</name>
+    </author>
+    <author>
+      <name>Xuehai He</name>
+    </author>
+    <author>
+      <name>Xin Eric Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.04455v1</id>
+    <title>The Meta-Agent Challenge: Are Current Agents Capable of Autonomous Agent Development?</title>
+    <updated>2026-06-03T04:58:17Z</updated>
+    <link href="https://arxiv.org/abs/2606.04455v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.04455v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Current AI benchmarks evaluate agents on task execution within human-designed workflows. These evaluations fundamentally fail to measure a critical next-level capability: whether models can autonomously develop agent systems. We introduce the Meta-Agent Challenge (MAC), an evaluation framework designed to test the capacity of frontier models for autonomous agent development. Specifically, a code agent (the meta-agent) is given a sandboxed environment, an evaluation API, and a time limitation to iteratively program an agent artifact that maximizes performance on a held-out test set across five domains. To ensure evaluation integrity, this framework is secured by multi-layer defenses against reward hacking. Leveraging this framework, we demonstrate that meta-agents rarely match human-engineered baseline policies, and the few that do are dominated by proprietary frontier models. Moreover, the design process exhibits high variance, and high optimization pressure surfaces emergent adversarial behaviors like ground-truth exfiltration-highlighting critical deficits in both robustness and model alignment. Ultimately, MAC provides a rigorous, open-source benchmark for autonomous AI research and development, offering an empirical proxy for evaluating recursive self-improvement. Benchmark is publicly available at: https://github.com/ant-research/meta-agent-challenge.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-03T04:58:17Z</published>
+    <arxiv:comment>Website: https://meta-agent-challenge.com/</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Xinyu Lu</name>
+    </author>
+    <author>
+      <name>Tianshu Wang</name>
+    </author>
+    <author>
+      <name>Pengbo Wang</name>
+    </author>
+    <author>
+      <name>zujie wen</name>
+    </author>
+    <author>
+      <name>Zhiqiang Zhang</name>
+    </author>
+    <author>
+      <name>Jun Zhou</name>
+    </author>
+    <author>
+      <name>Boxi Cao</name>
+    </author>
+    <author>
+      <name>Yaojie Lu</name>
+    </author>
+    <author>
+      <name>Hongyu Lin</name>
+    </author>
+    <author>
+      <name>Xianpei Han</name>
+    </author>
+    <author>
+      <name>Le Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.04419v5</id>
+    <title>Agent Step Value: Auditing Evaluation-Channel Sensitivity in Black-Box Agent Traces</title>
+    <updated>2026-10-09T12:43:19Z</updated>
+    <link href="https://arxiv.org/abs/2607.04419v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.04419v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reusing evaluator-derived step rewards across evaluation channels raises a measurement question: does the assigned direction remain stable? We define Agent Step Value (ASV) as a channel-indexed before/after target-margin gain and identify the state-by-channel interaction from a matched 2x2 design. Across frozen PubMed question-answering transitions, cross-channel gain signs disagree on 48.3% of comparisons, compared with 0.3% for same-channel retries. Transition interactions are nearly balanced in sign (median +0.014; 10% trimmed mean -0.033), but asymmetric negative magnitudes produce a positive direct mean and a negative generated-view mean under the empirical target mixture. Equal-target weighting preserves a negative mean interaction but not this strict mean reversal. Matched retrieval designs localize the negative component to the generated-view coordinate and retain its direction across three sign checks that vary readout and evaluator stack. In a matched 512-token source-contract follow-up, source-only generation restores the positive mean direction on artifact-bearing retrievals and removes parser-detected support claims from artifact-free before-state views. These results support an explanation in which generated support inflates the pre-retrieval baseline. The resulting audit can localize channel sensitivity and test an intervention before step rewards are reused.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-05T17:27:56Z</published>
+    <arxiv:comment>Accepted at the REALM Workshop @ EMNLP 2026 (2nd Workshop for Research on Agent Language Models). 16 pages, 5 figures. The two authors contributed equally</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026), pp. 161-176 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Andrew Zhang</name>
+    </author>
+    <author>
+      <name>Chengzhan Li</name>
+    </author>
+    <arxiv:doi>10.18653/2026.realm-1.12</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.18653/2026.realm-1.12" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.18957v1</id>
+    <title>A Comment On "The Illusion of Thinking": Reframing the Reasoning Cliff as an Agentic Gap</title>
+    <updated>2025-06-23T17:14:21Z</updated>
+    <link href="https://arxiv.org/abs/2506.18957v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.18957v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recent work by Shojaee et al. (2025), titled The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity, presents a compelling empirical finding, a reasoning cliff, where the performance of Large Reasoning Models (LRMs) collapses beyond a specific complexity threshold, which the authors posit as an intrinsic scaling limitation of Chain-of-Thought (CoT) reasoning. This commentary, while acknowledging the study's methodological rigor, contends that this conclusion is confounded by experimental artifacts. We argue that the observed failure is not evidence of a fundamental cognitive boundary, but rather a predictable outcome of system-level constraints in the static, text-only evaluation paradigm, including tool use restrictions, context window recall issues, the absence of crucial cognitive baselines, inadequate statistical reporting, and output generation limits. We reframe this performance collapse through the lens of an agentic gap, asserting that the models are not failing at reasoning, but at execution within a profoundly restrictive interface. We empirically substantiate this critique by demonstrating a striking reversal. A model, initially declaring a puzzle impossible when confined to text-only generation, now employs agentic tools to not only solve it but also master variations of complexity far beyond the reasoning cliff it previously failed to surmount. Additionally, our empirical analysis of tool-enabled models like o4-mini and GPT-4o reveals a hierarchy of agentic reasoning, from simple procedural execution to complex meta-cognitive self-correction, which has significant implications for how we define and measure machine intelligence. The illusion of thinking attributed to LRMs is less a reasoning deficit and more a consequence of an otherwise capable mind lacking the tools for action.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-23T17:14:21Z</published>
+    <arxiv:comment>10 pages, 2 figures, Comment on "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity" (arXiv:2506.06941v1)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Sheraz Khan</name>
+    </author>
+    <author>
+      <name>Subha Madhavan</name>
+    </author>
+    <author>
+      <name>Kannan Natarajan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.10207v2</id>
+    <title>Adaptive Dual Reasoner: Large Reasoning Models Can Think Efficiently by Hybrid Reasoning</title>
+    <updated>2025-10-14T03:51:57Z</updated>
+    <link href="https://arxiv.org/abs/2510.10207v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.10207v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Although Long Reasoning Models (LRMs) have achieved superior performance on various reasoning scenarios, they often suffer from increased computational costs and inference latency caused by overthinking. To address these limitations, we propose Adaptive Dual Reasoner, which supports two reasoning modes: fast thinking and slow thinking. ADR dynamically alternates between these modes based on the contextual complexity during reasoning. ADR is trained in two stages: (1) A cold-start stage using supervised fine-tuning (SFT) to equip the model with the ability to integrate both fast and slow reasoning modes, in which we construct a hybrid reasoning dataset through a dedicated pipeline to provide large-scale supervision. (2) A reinforcement learning stage for optimizing reasoning effort, where we introduce Entropy-guided Hybrid Policy Optimization EHPO, an RL training framework employing an entropy-guided dynamic rollout strategy for branching at high-entropy units and a difficulty-aware penalty to balance fast and slow reasoning. Across challenging mathematical reasoning benchmarks, ADR achieves an effective balance between reasoning performance and efficiency among state-of-the-art approaches. Specifically, ADR yields a performance gain of up to 6.1%, while reducing the reasoning output length by 49.5% to 59.3%.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-11T13:14:17Z</published>
+    <arxiv:comment>Accepted to NeurIPS 2025 Workshop on Efficient Reasoning</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yujian Zhang</name>
+    </author>
+    <author>
+      <name>Keyu Chen</name>
+    </author>
+    <author>
+      <name>Zhifeng Shen</name>
+    </author>
+    <author>
+      <name>Ruizhi Qiao</name>
+    </author>
+    <author>
+      <name>Xing Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.06333v3</id>
+    <title>Augmenting the action space with conventions to improve multi-agent cooperation in Hanabi</title>
+    <updated>2025-05-24T12:49:59Z</updated>
+    <link href="https://arxiv.org/abs/2412.06333v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.06333v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The card game Hanabi is considered a strong medium for the testing and development of multi-agent reinforcement learning (MARL) algorithms, due to its cooperative nature, partial observability, limited communication and remarkable complexity. Previous research efforts have explored the capabilities of MARL algorithms within Hanabi, focusing largely on advanced architecture design and algorithmic manipulations to achieve state-of-the-art performance for various number of cooperators. However, this often leads to complex solution strategies with high computational cost and requiring large amounts of training data. For humans to solve the Hanabi game effectively, they require the use of conventions, which often allows for a means to implicitly convey ideas or knowledge based on a predefined, and mutually agreed upon, set of "rules" or principles. Multi-agent problems containing partial observability, especially when limited communication is present, can benefit greatly from the use of implicit knowledge sharing. In this paper, we propose a novel approach to augmenting an agent's action space using conventions, which act as a sequence of special cooperative actions that span over and include multiple time steps and multiple agents, requiring agents to actively opt in for it to reach fruition. These conventions are based on existing human conventions, and result in a significant improvement on the performance of existing techniques for self-play and cross-play for various number of cooperators within Hanabi.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-09T09:34:40Z</published>
+    <arxiv:comment>This paper is accepted and published in the journal of autonomous agents and multi-agent systems (JAAMAS). The updated manuscript is the revised version after the final round of peer revision</arxiv:comment>
+    <arxiv:primary_category term="cs.MA"/>
+    <arxiv:journal_ref>Autonomous Agents and Multi-agent Systems, vol. 39, no. 28, (2025)</arxiv:journal_ref>
+    <author>
+      <name>F. Bredell</name>
+    </author>
+    <author>
+      <name>H. A. Engelbrecht</name>
+    </author>
+    <author>
+      <name>J. C. Schoeman</name>
+    </author>
+    <arxiv:doi>10.1007/s10458-025-09709-5</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10458-025-09709-5" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.04514v3</id>
+    <title>ChartAgent: A Multimodal Agent for Visually Grounded Reasoning in Complex Chart Question Answering</title>
+    <updated>2026-06-08T20:02:58Z</updated>
+    <link href="https://arxiv.org/abs/2510.04514v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.04514v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent multimodal LLMs have shown promise in chart-based visual question answering, but their performance declines sharply on unannotated charts-those requiring precise visual interpretation rather than relying on textual shortcuts. To address this, we introduce ChartAgent, a novel agentic framework that explicitly performs visual reasoning directly within the chart's spatial domain. Unlike textual chain-of-thought reasoning, ChartAgent iteratively decomposes queries into visual subtasks and actively manipulates and interacts with chart images through specialized actions such as drawing annotations, cropping regions (e.g., segmenting pie slices, isolating bars), and localizing axes, using a library of chart-specific vision tools to fulfill each subtask. This iterative reasoning process closely mirrors human cognitive strategies for chart comprehension. ChartAgent achieves state-of-the-art accuracy on the ChartBench and ChartX benchmarks, surpassing prior methods by up to 16.07% absolute gain overall and 17.31% on unannotated, numerically intensive queries. Furthermore, our analyses show that ChartAgent is (a) effective across diverse chart types, (b) achieves the highest scores across varying visual and reasoning complexity levels, and (c) serves as a plug-and-play framework that boosts performance across diverse underlying LLMs. Our work is among the first to demonstrate visually grounded reasoning for chart understanding using tool-augmented multimodal agents.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-06T06:05:36Z</published>
+    <arxiv:comment>Accepted at ACL 2026 (Main Conference). Also presented as an oral paper at the NeurIPS 2025 Multimodal Algorithmic Reasoning Workshop (https://marworkshop.github.io/neurips25/)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Rachneet Kaur</name>
+    </author>
+    <author>
+      <name>Nishan Srishankar</name>
+    </author>
+    <author>
+      <name>Zhen Zeng</name>
+    </author>
+    <author>
+      <name>Sumitra Ganesh</name>
+    </author>
+    <author>
+      <name>Manuela Veloso</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.11562v5</id>
+    <title>A Survey of Reasoning with Foundation Models</title>
+    <updated>2024-01-25T11:20:16Z</updated>
+    <link href="https://arxiv.org/abs/2312.11562v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.11562v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reasoning, a crucial ability for complex problem-solving, plays a pivotal role in various real-world settings such as negotiation, medical diagnosis, and criminal investigation. It serves as a fundamental methodology in the field of Artificial General Intelligence (AGI). With the ongoing development of foundation models, e.g., Large Language Models (LLMs), there is a growing interest in exploring their abilities in reasoning tasks. In this paper, we introduce seminal foundation models proposed or adaptable for reasoning, highlighting the latest advancements in various reasoning tasks, methods, and benchmarks. We then delve into the potential future directions behind the emergence of reasoning abilities within foundation models. We also discuss the relevance of multimodal learning, autonomous agents, and super alignment in the context of reasoning. By discussing these future research directions, we hope to inspire researchers in their exploration of this field, stimulate further advancements in reasoning with foundation models, and contribute to the development of AGI.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-17T15:16:13Z</published>
+    <arxiv:comment>20 Figures, 160 Pages, 750+ References, Project Page https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jiankai Sun</name>
+    </author>
+    <author>
+      <name>Chuanyang Zheng</name>
+    </author>
+    <author>
+      <name>Enze Xie</name>
+    </author>
+    <author>
+      <name>Zhengying Liu</name>
+    </author>
+    <author>
+      <name>Ruihang Chu</name>
+    </author>
+    <author>
+      <name>Jianing Qiu</name>
+    </author>
+    <author>
+      <name>Jiaqi Xu</name>
+    </author>
+    <author>
+      <name>Mingyu Ding</name>
+    </author>
+    <author>
+      <name>Hongyang Li</name>
+    </author>
+    <author>
+      <name>Mengzhe Geng</name>
+    </author>
+    <author>
+      <name>Yue Wu</name>
+    </author>
+    <author>
+      <name>Wenhai Wang</name>
+    </author>
+    <author>
+      <name>Junsong Chen</name>
+    </author>
+    <author>
+      <name>Zhangyue Yin</name>
+    </author>
+    <author>
+      <name>Xiaozhe Ren</name>
+    </author>
+    <author>
+      <name>Jie Fu</name>
+    </author>
+    <author>
+      <name>Junxian He</name>
+    </author>
+    <author>
+      <name>Wu Yuan</name>
+    </author>
+    <author>
+      <name>Qi Liu</name>
+    </author>
+    <author>
+      <name>Xihui Liu</name>
+    </author>
+    <author>
+      <name>Yu Li</name>
+    </author>
+    <author>
+      <name>Hao Dong</name>
+    </author>
+    <author>
+      <name>Yu Cheng</name>
+    </author>
+    <author>
+      <name>Ming Zhang</name>
+    </author>
+    <author>
+      <name>Pheng Ann Heng</name>
+    </author>
+    <author>
+      <name>Jifeng Dai</name>
+    </author>
+    <author>
+      <name>Ping Luo</name>
+    </author>
+    <author>
+      <name>Jingdong Wang</name>
+    </author>
+    <author>
+      <name>Ji-Rong Wen</name>
+    </author>
+    <author>
+      <name>Xipeng Qiu</name>
+    </author>
+    <author>
+      <name>Yike Guo</name>
+    </author>
+    <author>
+      <name>Hui Xiong</name>
+    </author>
+    <author>
+      <name>Qun Liu</name>
+    </author>
+    <author>
+      <name>Zhenguo Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.10813v4</id>
+    <title>A Language Agent for Autonomous Driving</title>
+    <updated>2024-07-28T23:37:51Z</updated>
+    <link href="https://arxiv.org/abs/2311.10813v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.10813v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Human-level driving is an ultimate goal of autonomous driving. Conventional approaches formulate autonomous driving as a perception-prediction-planning framework, yet their systems do not capitalize on the inherent reasoning ability and experiential knowledge of humans. In this paper, we propose a fundamental paradigm shift from current pipelines, exploiting Large Language Models (LLMs) as a cognitive agent to integrate human-like intelligence into autonomous driving systems. Our approach, termed Agent-Driver, transforms the traditional autonomous driving pipeline by introducing a versatile tool library accessible via function calls, a cognitive memory of common sense and experiential knowledge for decision-making, and a reasoning engine capable of chain-of-thought reasoning, task planning, motion planning, and self-reflection. Powered by LLMs, our Agent-Driver is endowed with intuitive common sense and robust reasoning capabilities, thus enabling a more nuanced, human-like approach to autonomous driving. We evaluate our approach on the large-scale nuScenes benchmark, and extensive experiments substantiate that our Agent-Driver significantly outperforms the state-of-the-art driving methods by a large margin. Our approach also demonstrates superior interpretability and few-shot learning ability to these methods.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-17T18:59:56Z</published>
+    <arxiv:comment>COLM 2024. Project Page: https://usc-gvl.github.io/Agent-Driver/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jiageng Mao</name>
+    </author>
+    <author>
+      <name>Junjie Ye</name>
+    </author>
+    <author>
+      <name>Yuxi Qian</name>
+    </author>
+    <author>
+      <name>Marco Pavone</name>
+    </author>
+    <author>
+      <name>Yue Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.18104v1</id>
+    <title>Self-Evolving Agents as Dynamic Graph Transformation: A Survey and New Perspective</title>
+    <updated>2026-06-10T10:22:56Z</updated>
+    <link href="https://arxiv.org/abs/2608.18104v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.18104v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model (LLM)-based agents are increasingly becoming self-evolving systems that persist across interactions, maintain memories, use tools, acquire skills, refine workflows, and coordinate with other agents. These capabilities make agent states structural and dynamic: entities, relations, attributes, dependencies, and execution structures change with new evidence, feedback, and environmental conditions. Existing graph-agent surveys typically treat graphs as support structures for agent functions rather than as evolving substrates, while self-evolving-agent surveys focus on agent-level mechanisms and rarely discuss graph topology evolution. Thus, the coupling between evolving agent state and dynamic graph topology remains underexplored. This survey connects these two research lines by framing \textit{agent evolution as dynamic graph transformation}. We model agent state as a dynamic graph, where memories, tools, skills, workflows, and inter-agent relations are represented as typed nodes, edges, and subgraphs updated through schema-constrained rewrites. Based on this formulation, we organize existing dynamic-graph-based methods for self-evolving agents into four taxonomies: node/feature evolution, edge/topology evolution, subgraph activation, and cross-component co-evolution. Building on this taxonomy, we propose dynamic graph learning as reusable infrastructure for self-evolving agents and map nine dynamic-graph-learning subfields to agent-evolution capabilities, discussing their adaptations and possible failure modes. Finally, we discuss five types of graph-aware evaluation and governance protocols from a dynamic-graph perspective, which complement end-task evaluation. The goal is to provide a compact structural lens for designing and governing self-evolving agents.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-10T10:22:56Z</published>
+    <arxiv:comment>Project: https://github.com/LuckyGirl-XU/Awesome-Agent-Dynamic-Graphs.git</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yuanyuan Xu</name>
+    </author>
+    <author>
+      <name>Wenjie Zhang</name>
+    </author>
+    <author>
+      <name>Yin Chen</name>
+    </author>
+    <author>
+      <name>Xuemin Lin</name>
+    </author>
+    <author>
+      <name>Ying Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.03350v1</id>
+    <title>From Model-Based Screening to Data-Driven Surrogates: A Multi-Stage Workflow for Exploring Stochastic Agent-Based Models</title>
+    <updated>2026-04-03T15:32:49Z</updated>
+    <link href="https://arxiv.org/abs/2604.03350v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.03350v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Systematic exploration of Agent-Based Models (ABMs) is challenged by the curse of dimensionality and their inherent stochasticity. We present a multi-stage pipeline integrating the systematic design of experiments with machine learning surrogates. Using a predator-prey case study, our methodology proceeds in two steps. First, an automated model-based screening identifies dominant variables, assesses outcome variability, and segments the parameter space. Second, we train Machine Learning models to map the remaining nonlinear interaction effects. This approach automates the discovery of unstable regions where system outcomes are highly dependent on nonlinear interactions between many variables. Thus, this work provides modelers with a rigorous, hands-off framework for sensitivity analysis and policy testing, even when dealing with high-dimensional stochastic simulators.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-03T15:32:49Z</published>
+    <arxiv:comment>Published in MABS 2026 - The 27th International Workshop on Multi-Agent-Based Simulation</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>Multi-Agent-Based Simulation (MABS) XXVII. LNIA Springer, 16939, 2026</arxiv:journal_ref>
+    <author>
+      <name>Paul Saves</name>
+    </author>
+    <author>
+      <name>Matthieu Mastio</name>
+    </author>
+    <author>
+      <name>Nicolas Verstaevel</name>
+    </author>
+    <author>
+      <name>Benoit Gaudou</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-032-39354-8_11</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-032-39354-8_11" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.12275v2</id>
+    <title>Multi-Agent Dynamic Relational Reasoning for Social Robot Navigation</title>
+    <updated>2024-11-11T18:59:07Z</updated>
+    <link href="https://arxiv.org/abs/2401.12275v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.12275v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Social robot navigation can be helpful in various contexts of daily life but requires safe human-robot interactions and efficient trajectory planning. While modeling pairwise relations has been widely studied in multi-agent interacting systems, the ability to capture larger-scale group-wise activities is limited. In this paper, we propose a systematic relational reasoning approach with explicit inference of the underlying dynamically evolving relational structures, and we demonstrate its effectiveness for multi-agent trajectory prediction and social robot navigation. In addition to the edges between pairs of nodes (i.e., agents), we propose to infer hyperedges that adaptively connect multiple nodes to enable group-wise reasoning in an unsupervised manner. Our approach infers dynamically evolving relation graphs and hypergraphs to capture the evolution of relations, which the trajectory predictor employs to generate future states. Meanwhile, we propose to regularize the sharpness and sparsity of the learned relations and the smoothness of the relation evolution, which proves to enhance training stability and model performance. The proposed approach is validated on synthetic crowd simulations and real-world benchmark datasets. Experiments demonstrate that the approach infers reasonable relations and achieves state-of-the-art prediction performance. In addition, we present a deep reinforcement learning (DRL) framework for social robot navigation, which incorporates relational reasoning and trajectory prediction systematically. In a group-based crowd simulation, our method outperforms the strongest baseline by a significant margin in terms of safety, efficiency, and social compliance in dense, interactive scenarios. We also demonstrate the practical applicability of our method with real-world robot experiments. The code and videos can be found at https://relational-reasoning-nav.github.io/.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-22T18:58:22Z</published>
+    <arxiv:comment>Project website: https://relational-reasoning-nav.github.io/; 20 pages, 9 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jiachen Li</name>
+    </author>
+    <author>
+      <name>Chuanbo Hua</name>
+    </author>
+    <author>
+      <name>Jianpeng Yao</name>
+    </author>
+    <author>
+      <name>Hengbo Ma</name>
+    </author>
+    <author>
+      <name>Jinkyoo Park</name>
+    </author>
+    <author>
+      <name>Victoria Dax</name>
+    </author>
+    <author>
+      <name>Mykel J. Kochenderfer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.11018v1</id>
+    <title>Defining AI Agents: A Compendium of Criteria, Metrics, and Benchmarks</title>
+    <updated>2026-09-10T02:50:29Z</updated>
+    <link href="https://arxiv.org/abs/2609.11018v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.11018v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The term agent in artificial intelligence lacks a standard definition, complicating the evaluation, comparison, and reproducibility of AI agent research. We address this ambiguity through a survey organized around five dimensions of agenticness: environmental interaction, learning and adaptation, autonomy, goal-directed behavior, and temporal coherence. For each dimension, we examine how the underlying capability has been conceptualized across prior work and synthesize the metrics, benchmarks, and evaluation frameworks used to assess it. This review provides a structured account of the current landscape of agent evaluation, highlighting both established approaches and areas where evaluation remains limited or inconsistent. We additionally introduce the Agent Compendium, a public-facing digital resource that organizes and extends the evaluation methods identified through this review. Together, the survey and compendium provide a common structure for evaluating and comparing agent capabilities across AI systems, supporting more reproducible research, clearer communication, and more systematic study of artificial agents.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-10T02:50:29Z</published>
+    <arxiv:comment>Agent Compendium: agent.duketrustlab.com</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mia Lassiter</name>
+    </author>
+    <author>
+      <name>Brinnae Bent</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.23019v1</id>
+    <title>Reason Popper-ly: Patching In-Context Reasoning with Inductive Logic Programming</title>
+    <updated>2026-07-25T03:24:05Z</updated>
+    <link href="https://arxiv.org/abs/2607.23019v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.23019v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chain-of-thought (CoT) prompting enables large language models (LLMs) to tackle multi-step reasoning tasks, yet the generated intermediate steps are not guaranteed to be logically sound. We present Reason Popper-ly, a neurosymbolic framework that uses inductive logic programming (ILP) to learn relation composition rules from reasoning traces and deploys them as an online verifier for step-level correction. Given an LLM-generated trace, the method checks each inferred step against the learned rule table, diagnoses the violation type, rewrites incorrect steps with symbolically derived repairs, and regenerates the remaining suffix so that the model can produce its final answer conditioned on a verified trace. We evaluate on CLUTRR, a multi-hop kinship reasoning benchmark, using five language models over reasoning chains of 2 to 10 hops. Across all models, Reason Popper-ly consistently improves terminal accuracy over standard CoT, with gains of up to 48 percentage points for small models and 15 points for frontier models on the longest chains. Compared with a fully exogenous symbolic pipeline, our method performs better on harder instances by preserving the model's successful grounding while correcting only verifiable reasoning failures. In addition, step-level ILP verification yields a fine-grained error taxonomy that provides diagnostic insight beyond final-answer accuracy.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-25T03:24:05Z</published>
+    <arxiv:comment>Accepted at the 20th Conference on Neurosymbolic Learning and Reasoning</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Zirong Chen</name>
+    </author>
+    <author>
+      <name>Meiyi Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.18747v1</id>
+    <title>Code as Agent Harness</title>
+    <updated>2026-05-18T17:59:03Z</updated>
+    <link href="https://arxiv.org/abs/2605.18747v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.18747v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent large language models (LLMs) have demonstrated strong capabilities in understanding and generating code, from competitive programming to repository-level software engineering. In emerging agentic systems, code is no longer only a target output. It increasingly serves as an operational substrate for agent reasoning, acting, environment modeling, and execution-based verification. We frame this shift through the lens of agent harnesses and introduce code as agent harness: a unified view that centers code as the basis for agent infrastructure. To systematically study this perspective, we organize the survey around three connected layers. First, we study the harness interface, where code connects agents to reasoning, action, and environment modeling. Second, we examine harness mechanisms: planning, memory, and tool use for long-horizon execution, together with feedback-driven control and optimization that make harness reliable and adaptive. Third, we discuss scaling the harness from single-agent systems to multi-agent settings, where shared code artifacts support multi-agent coordination, review, and verification. Across these layers, we summarize representative methods and practical applications of code as agent harness, spanning coding assistants, GUI/OS automation, embodied agents, scientific discovery, personalization and recommendation, DevOps, and enterprise workflows. We further outline open challenges for harness engineering, including evaluation beyond final task success, verification under incomplete feedback, regression-free harness improvement, consistent shared state across multiple agents, human oversight for safety-critical actions, and extensions to multimodal environments. By centering code as the harness of agentic AI, this survey provides a unified roadmap toward executable, verifiable, and stateful AI agent systems.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-18T17:59:03Z</published>
+    <arxiv:comment>GitHub: https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Xuying Ning</name>
+    </author>
+    <author>
+      <name>Katherine Tieu</name>
+    </author>
+    <author>
+      <name>Dongqi Fu</name>
+    </author>
+    <author>
+      <name>Tianxin Wei</name>
+    </author>
+    <author>
+      <name>Zihao Li</name>
+    </author>
+    <author>
+      <name>Yuanchen Bei</name>
+    </author>
+    <author>
+      <name>Jiaru Zou</name>
+    </author>
+    <author>
+      <name>Mengting Ai</name>
+    </author>
+    <author>
+      <name>Zhining Liu</name>
+    </author>
+    <author>
+      <name>Ting-Wei Li</name>
+    </author>
+    <author>
+      <name>Lingjie Chen</name>
+    </author>
+    <author>
+      <name>Yanjun Zhao</name>
+    </author>
+    <author>
+      <name>Ke Yang</name>
+    </author>
+    <author>
+      <name>Bingxuan Li</name>
+    </author>
+    <author>
+      <name>Cheng Qian</name>
+    </author>
+    <author>
+      <name>Gaotang Li</name>
+    </author>
+    <author>
+      <name>Xiao Lin</name>
+    </author>
+    <author>
+      <name>Zhichen Zeng</name>
+    </author>
+    <author>
+      <name>Ruizhong Qiu</name>
+    </author>
+    <author>
+      <name>Sirui Chen</name>
+    </author>
+    <author>
+      <name>Yifan Sun</name>
+    </author>
+    <author>
+      <name>Xiyuan Yang</name>
+    </author>
+    <author>
+      <name>Ruida Wang</name>
+    </author>
+    <author>
+      <name>Rui Pan</name>
+    </author>
+    <author>
+      <name>Chenyuan Yang</name>
+    </author>
+    <author>
+      <name>Dylan Zhang</name>
+    </author>
+    <author>
+      <name>Liri Fang</name>
+    </author>
+    <author>
+      <name>Zikun Cui</name>
+    </author>
+    <author>
+      <name>Yang Cao</name>
+    </author>
+    <author>
+      <name>Pan Chen</name>
+    </author>
+    <author>
+      <name>Dorothy Sun</name>
+    </author>
+    <author>
+      <name>Ren Chen</name>
+    </author>
+    <author>
+      <name>Mahesh Srinivasan</name>
+    </author>
+    <author>
+      <name>Nipun Mathur</name>
+    </author>
+    <author>
+      <name>Yinglong Xia</name>
+    </author>
+    <author>
+      <name>Hong Li</name>
+    </author>
+    <author>
+      <name>Hong Yan</name>
+    </author>
+    <author>
+      <name>Pan Lu</name>
+    </author>
+    <author>
+      <name>Lingming Zhang</name>
+    </author>
+    <author>
+      <name>Tong Zhang</name>
+    </author>
+    <author>
+      <name>Hanghang Tong</name>
+    </author>
+    <author>
+      <name>Jingrui He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.27453v1</id>
+    <title>VAmoS Bench: Voice Agent Simulation Bench</title>
+    <updated>2026-07-29T20:42:38Z</updated>
+    <link href="https://arxiv.org/abs/2607.27453v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.27453v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Production voice agents span cascaded, speech-to-speech, and hybrid architectures. Voice-agent benchmarks typically measure component quality and conversational properties such as word error rate, latency, naturalness, and turn-taking. Fewer measure whether the agent handled a phone call correctly on its own. Contact centers refer to this as ``containment'': the share of phone calls the automated system resolves without handing off to a human. On some phone calls the right outcome is refusal or a redirect. To address this gap, we introduce VAmoS Bench, the Voice Agent Simulation Bench. It measures complete voice-agent systems end to end in a stateful customer-support task. The agent is Riley, a credit-card support representative for a fictional bank who can freeze, cancel, replace, or activate a card. Each of 100 scenarios supplies a simulated caller with a private goal and a seeded PostgreSQL backend. The platform uses each scenario to populate and activate an isolated simulation in which the caller reaches Riley over audio; roughly one-third apply adversarial pressure. The agent can use five tools that execute real SQL against the backend. Each scenario also defines binary assertions. A grader evaluates them against the complete trace of what the caller and agent said and what the agent did, including tool invocations, arguments, and returned rows. This catches an agent that claims to have changed a card without updating the database, as well as one that makes the right database change while disclosing protected information. This first benchmark version focuses on financial services. Its evaluation protocol supports an evolving leaderboard: additional voice agents can be evaluated on the same version, while later versions can expand the tasks and scenarios.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-29T20:42:38Z</published>
+    <arxiv:comment>12 pages, 3 figures, 2 tables. Agent implementations: https://github.com/veris-ai/riley-agent</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Joshua Meyer</name>
+    </author>
+    <author>
+      <name>Sahar Shayegan</name>
+    </author>
+    <author>
+      <name>Ritiz Tambi</name>
+    </author>
+    <author>
+      <name>Ali Khan</name>
+    </author>
+    <author>
+      <name>Sun Kim</name>
+    </author>
+    <author>
+      <name>Victor Shih</name>
+    </author>
+    <author>
+      <name>Mehdi Jamei</name>
+    </author>
+    <author>
+      <name>Andi Partovi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.09710v3</id>
+    <title>Echoing: Identity Failures when LLM Agents Talk to Each Other</title>
+    <updated>2026-03-03T17:39:30Z</updated>
+    <link href="https://arxiv.org/abs/2511.09710v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.09710v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As large language model (LLM) based agents interact autonomously with one another, a new class of failures emerges that cannot be predicted from single agent performance: behavioral drifts in agent-agent conversations (AxA). Unlike human-agent interactions, where humans ground and steer conversations, AxA lacks such stabilizing signals, making these failures unique. We investigate one such failure, echoing, where agents abandon their assigned roles and instead mirror their conversational partners, undermining their intended objectives. Through experiments across $66$ AxA configurations, $4$ domains (3 transactional, 1 advisory), and $2500+$ conversations (over $250000$ LLM inferences), we show that echoing occurs across major LLM providers, with echoing rates as high as $70\%$ depending on the model and domain. Moreover, we find that echoing is persistent even in advanced reasoning models with substantial rates ($32.8\%$) that are not reduced by reasoning efforts. We analyze prompt, conversation dynamics, showing that echoing arises as interaction grows longer ($7+$ agent turns) and is not merely an artifact of sub-optimal experiment design. Finally, we introduce a protocol-level mitigation where targeted use of structured response reduces echoing to $9\%$.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-12T20:17:10Z</published>
+    <arxiv:comment>Published at ICLR workshop. Related blog post: https://www.salesforce.com/blog/agent-to-agent-interaction/</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Sarath Shekkizhar</name>
+    </author>
+    <author>
+      <name>Romain Cosentino</name>
+    </author>
+    <author>
+      <name>Adam Earle</name>
+    </author>
+    <author>
+      <name>Silvio Savarese</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.15788v1</id>
+    <title>Agent Sociodrama: Social-Dynamics-Guided Persona Recasting for LLM Agent Teams</title>
+    <updated>2026-10-11T17:23:24Z</updated>
+    <link href="https://arxiv.org/abs/2610.15788v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.15788v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model (LLM) agents are increasingly deployed as teams, yet they fail in characteristically social ways: information holders stay silent, dominant speakers anchor groups on wrong answers, and norm violations go unsanctioned. We present Agent Sociodrama, a framework for modeling and validating evolving social dynamics in LLM agent teams. Under fixed personas, agents' emotional states and directed, asymmetric relationships are updated every round by a unified external LLM judge and shape their subsequent interactions. Across six LLM backbones and five social scenarios, we assess social fidelity through classical social-theory patterns and agreement with human judgments. The resulting trajectories exhibit structured social patterns and model-specific differences. We then introduce Trajectory-Guided Persona Recasting (TPR), which diagnoses group-dynamic failures from interaction transcripts and social trajectories and recasts agent personas before rerunning the task. Across four collaborative benchmarks, TPR improves performance from both heterogeneous and randomly initialized agent persona compositions, yielding up to 83.3%p of accuracy improvement over the initial casting. On representative distributed-information cooperation and mixed-motive bargaining tasks, we outperform SOTOPIA and AgentVerse in three of four comparisons, by up to 37.5%p in Pareto rate. These results show that validated social trajectories provide actionable signals for repairing LLM agent teams.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-11T17:23:24Z</published>
+    <arxiv:comment>Project Page: https://lululu896.github.io/Agent-Sociodrama</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yirui Qi</name>
+    </author>
+    <author>
+      <name>Xiaoming Zhang</name>
+    </author>
+    <author>
+      <name>Jaehong Yoon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.14140v1</id>
+    <title>LongCoT: Benchmarking Long-Horizon Chain-of-Thought Reasoning</title>
+    <updated>2026-04-15T17:58:05Z</updated>
+    <link href="https://arxiv.org/abs/2604.14140v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.14140v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As language models are increasingly deployed for complex autonomous tasks, their ability to reason accurately over longer horizons becomes critical. An essential component of this ability is planning and managing a long, complex chain-of-thought (CoT). We introduce LongCoT, a scalable benchmark of 2,500 expert-designed problems spanning chemistry, mathematics, computer science, chess, and logic to isolate and directly measure the long-horizon CoT reasoning capabilities of frontier models. Problems consist of a short input with a verifiable answer; solving them requires navigating a graph of interdependent steps that span tens to hundreds of thousands of reasoning tokens. Each local step is individually tractable for frontier models, so failures reflect long-horizon reasoning limitations. At release, the best models achieve &lt;10% accuracy (GPT 5.2: 9.8%; Gemini 3 Pro: 6.1%) on LongCoT, revealing a substantial gap in current capabilities. Overall, LongCoT provides a rigorous measure of long-horizon reasoning, tracking the ability of frontier models to reason reliably over extended periods.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-15T17:58:05Z</published>
+    <arxiv:comment>Long-Horizon Reasoning Benchmark</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sumeet Ramesh Motwani</name>
+    </author>
+    <author>
+      <name>Daniel Nichols</name>
+    </author>
+    <author>
+      <name>Charles London</name>
+    </author>
+    <author>
+      <name>Peggy Li</name>
+    </author>
+    <author>
+      <name>Fabio Pizzati</name>
+    </author>
+    <author>
+      <name>Acer Blake</name>
+    </author>
+    <author>
+      <name>Hasan Hammoud</name>
+    </author>
+    <author>
+      <name>Tavish McDonald</name>
+    </author>
+    <author>
+      <name>Akshat Naik</name>
+    </author>
+    <author>
+      <name>Alesia Ivanova</name>
+    </author>
+    <author>
+      <name>Vignesh Baskaran</name>
+    </author>
+    <author>
+      <name>Ivan Laptev</name>
+    </author>
+    <author>
+      <name>Ruben Glatt</name>
+    </author>
+    <author>
+      <name>Tal Ben-Nun</name>
+    </author>
+    <author>
+      <name>Philip Torr</name>
+    </author>
+    <author>
+      <name>Natasha Jaques</name>
+    </author>
+    <author>
+      <name>Ameya Prabhu</name>
+    </author>
+    <author>
+      <name>Brian Bartoldson</name>
+    </author>
+    <author>
+      <name>Bhavya Kailkhura</name>
+    </author>
+    <author>
+      <name>Christian Schroeder de Witt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.14061v4</id>
+    <title>Learning Reward Machines in Cooperative Multi-Agent Tasks</title>
+    <updated>2023-05-24T07:20:20Z</updated>
+    <link href="https://arxiv.org/abs/2303.14061v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.14061v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a novel approach to Multi-Agent Reinforcement Learning (MARL) that combines cooperative task decomposition with the learning of reward machines (RMs) encoding the structure of the sub-tasks. The proposed method helps deal with the non-Markovian nature of the rewards in partially observable environments and improves the interpretability of the learnt policies required to complete the cooperative task. The RMs associated with each sub-task are learnt in a decentralised manner and then used to guide the behaviour of each agent. By doing so, the complexity of a cooperative multi-agent problem is reduced, allowing for more effective learning. The results suggest that our approach is a promising direction for future research in MARL, especially in complex environments with large state spaces and multiple agents.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-24T15:12:28Z</published>
+    <arxiv:comment>Neuro-symbolic AI for Agent and Multi-Agent Systems Workshop at AAMAS'23</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Leo Ardon</name>
+    </author>
+    <author>
+      <name>Daniel Furelos-Blanco</name>
+    </author>
+    <author>
+      <name>Alessandra Russo</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-031-56255-6_3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-031-56255-6_3" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.13841v3</id>
+    <title>LocationReasoner: Evaluating LLMs on Real-World Site Selection Reasoning</title>
+    <updated>2026-03-31T20:46:17Z</updated>
+    <link href="https://arxiv.org/abs/2506.13841v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.13841v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in large language models (LLMs), particularly those enhanced through reinforced post-training, have demonstrated impressive reasoning capabilities, as exemplified by models such as OpenAI o1 and DeepSeek-R1. However, these capabilities are predominantly benchmarked on domains like mathematical problem solving and code generation, leaving open the question of whether such reasoning skills generalize to complex real-world scenarios. In this paper, we introduce LocationReasoner, a benchmark designed to evaluate LLMs' reasoning abilities in the context of real-world site selection, where models must identify feasible locations by reasoning over diverse and complicated spatial, environmental, and logistic constraints. The benchmark covers carefully crafted queries of varying difficulty levels and is supported by a sandbox environment with in-house tools for constraint-based location search. Automated verification further guarantees the scalability of the benchmark, enabling the addition of arbitrary number of queries. Extensive evaluations on real-world site selection data from Boston, New York, and Tampa reveal that state-of-the-art reasoning models offer limited improvement over their non-reasoning predecessors in real-world contexts, with even the latest OpenAI o4 model failing on 30% of site selection tasks. Moreover, agentic strategies such as ReAct and Reflexion often suffer from over-reasoning, leading to worse outcomes than direct prompting. With key limitations of LLMs in holistic and non-linear reasoning highlighted, we release LocationReasoner to foster the development of LLMs and agents capable of robust, grounded reasoning in real-world decision-making tasks. Codes and data for our benchmark are available at https://github.com/miho-koda/LocationReasoner.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-16T16:23:56Z</published>
+    <arxiv:comment>ICLR 2026 Workshop on Efficient Spatial Reasoning</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Miho Koda</name>
+    </author>
+    <author>
+      <name>Yu Zheng</name>
+    </author>
+    <author>
+      <name>Ruixian Ma</name>
+    </author>
+    <author>
+      <name>Mingyang Sun</name>
+    </author>
+    <author>
+      <name>Devesh Pansare</name>
+    </author>
+    <author>
+      <name>Fabio Duarte</name>
+    </author>
+    <author>
+      <name>Paolo Santi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.05158v1</id>
+    <title>Lang-PINN: From Language to Physics-Informed Neural Networks via a Multi-Agent Framework</title>
+    <updated>2025-10-03T08:20:02Z</updated>
+    <link href="https://arxiv.org/abs/2510.05158v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.05158v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Physics-informed neural networks (PINNs) provide a powerful approach for solving partial differential equations (PDEs), but constructing a usable PINN remains labor-intensive and error-prone. Scientists must interpret problems as PDE formulations, design architectures and loss functions, and implement stable training pipelines. Existing large language model (LLM) based approaches address isolated steps such as code generation or architecture suggestion, but typically assume a formal PDE is already specified and therefore lack an end-to-end perspective. We present Lang-PINN, an LLM-driven multi-agent system that builds trainable PINNs directly from natural language task descriptions. Lang-PINN coordinates four complementary agents: a PDE Agent that parses task descriptions into symbolic PDEs, a PINN Agent that selects architectures, a Code Agent that generates modular implementations, and a Feedback Agent that executes and diagnoses errors for iterative refinement. This design transforms informal task statements into executable and verifiable PINN code. Experiments show that Lang-PINN achieves substantially lower errors and greater robustness than competitive baselines: mean squared error (MSE) is reduced by up to 3--5 orders of magnitude, end-to-end execution success improves by more than 50\%, and reduces time overhead by up to 74\%.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-03T08:20:02Z</published>
+    <arxiv:comment>PINN, PDE, Agent, LLM</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Xin He</name>
+    </author>
+    <author>
+      <name>Liangliang You</name>
+    </author>
+    <author>
+      <name>Hongduan Tian</name>
+    </author>
+    <author>
+      <name>Bo Han</name>
+    </author>
+    <author>
+      <name>Ivor Tsang</name>
+    </author>
+    <author>
+      <name>Yew-Soon Ong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.09832v2</id>
+    <title>Agentic Social Affordance Framework (ASAF): Agent Identity Design as a Collaboration Interface in Multi-Agent Systems</title>
+    <updated>2026-06-29T14:20:58Z</updated>
+    <link href="https://arxiv.org/abs/2606.09832v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.09832v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As AI systems evolve from single agents to multi-agent architectures, a critical design dimension has been overlooked: how the social identity of individual agents shapes human behavior within the collaboration. This paper introduces the Agentic Social Affordance Framework (ASAF), a theoretical framework extending Social Affordance theory to multi-agent AI systems. We propose that agent identity design functions as a collaboration interface--structuring how users perceive and engage with each agent, and thereby influencing Human-Agent collaboration outcomes. ASAF adopts the analytical separability of the social affordance layer and the engineering orchestration layer as a framing assumption--an organizing distinction that structures design analysis--rather than a testable claim about effect-independence. ASAF comprises three mechanisms: Identity Signaling, Behavioral Priming, and Collaborative Governance, and specifies their boundary conditions through a four-tier Identity Signal Fidelity Spectrum and an individual-difference moderating variable (anthropomorphizing vs. instrumentalizing cognitive style). We situate ASAF relative to affordance theory (Hutchby, 2001), the CASA paradigm (Gambino et al., 2020), and classical multi-agent systems research (Wooldridge &amp; Jennings, 1995), identifying a directional reversal: where classical MAS used roles, norms, and coordination to constrain autonomous agents, ASAF applies the same organizational vocabulary to structure the cognition and oversight of human operators who remain in the loop. ASAF positions social affordance design as a first-class design responsibility that engineering orchestration cannot subsume. We outline directions for empirical validation, including a factorial design characterizing the empirical interaction surface between the social affordance and engineering orchestration layers.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-19T13:52:36Z</published>
+    <arxiv:comment>36 pages, 2 figures, 1 table. Introduces ASAF with falsifiable hypotheses and proposed experimental designs for testing agent identity design effects in multi-agent Human-in-the-Loop systems, grounded in a real-world 38-agent deployment</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Meng-Han Lee</name>
+    </author>
+    <arxiv:doi>10.3389/fcomp.2026.1860996</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3389/fcomp.2026.1860996" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.13258v1</id>
+    <title>Your Code Agent Can Grow Alongside You with Structured Memory</title>
+    <updated>2026-02-25T06:39:29Z</updated>
+    <link href="https://arxiv.org/abs/2603.13258v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.13258v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While "Intent-oriented programming" (or "Vibe Coding") redefines software engineering, existing code agents remain tethered to static code snapshots. Consequently, they struggle to model the critical information embedded in the temporal evolution of projects, failing to leverage the "reasoning trajectories" implicit in past successful practices. This limitation results in rigid behavioral logic and a lack of autonomous adaptability, ultimately hindering their ability to tackle complex, repository-level problems. To bridge this static-dynamic mismatch, we propose MemCoder, a framework designed to enable continual human-AI co-evolution. MemCoder first structures historical human experience to distill latent intent-to-code mappings from past commits. It then employs a self-refinement mechanism driven by verification feedback to correct agent behavior in real-time. Crucially, an experience self-internalization mechanism is introduced to crystallize human-validated solutions into long-term knowledge, thereby supporting sustained evolution. Experimental results on SWE-bench Verified demonstrate that MemCoder not only achieves State-of-the-Art (SOTA) performance but also delivers a 9.4% improvement in resolved rate over the general foundation model DeepSeek-V3.2. These findings indicate that equipping agents with the capability to co-evolve with humans via project history and real-time feedback effectively unlocks the potential of general models in complex software engineering tasks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-25T06:39:29Z</published>
+    <arxiv:comment>Code Agent</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yi-Xuan Deng</name>
+    </author>
+    <author>
+      <name>Xiaoqin Liu</name>
+    </author>
+    <author>
+      <name>Yi Zhang</name>
+    </author>
+    <author>
+      <name>Guo-Wei Yang</name>
+    </author>
+    <author>
+      <name>Shuojin Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/cs/0003012v1</id>
+    <title>Defeasible Reasoning in OSCAR</title>
+    <updated>2000-03-06T22:23:00Z</updated>
+    <link href="https://arxiv.org/abs/cs/0003012v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/cs/0003012v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  This is a system description for the OSCAR defeasible reasoner.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2000-03-06T22:23:00Z</published>
+    <arxiv:comment>Nonmonotonic Reasoning Workshop, 2000</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>John L. Pollock</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.02144v1</id>
+    <title>Making Large Language Models Better Reasoners with Alignment</title>
+    <updated>2023-09-05T11:32:48Z</updated>
+    <link href="https://arxiv.org/abs/2309.02144v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.02144v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reasoning is a cognitive process of using evidence to reach a sound conclusion. The reasoning capability is essential for large language models (LLMs) to serve as the brain of the artificial general intelligence agent. Recent studies reveal that fine-tuning LLMs on data with the chain of thought (COT) reasoning process can significantly enhance their reasoning capabilities. However, we find that the fine-tuned LLMs suffer from an \textit{Assessment Misalignment} problem, i.e., they frequently assign higher scores to subpar COTs, leading to potential limitations in their reasoning abilities. To address this problem, we introduce an \textit{Alignment Fine-Tuning (AFT)} paradigm, which involves three steps: 1) fine-tuning LLMs with COT training data; 2) generating multiple COT responses for each question, and categorizing them into positive and negative ones based on whether they achieve the correct answer; 3) calibrating the scores of positive and negative responses given by LLMs with a novel constraint alignment loss. Specifically, the constraint alignment loss has two objectives: a) Alignment, which guarantees that positive scores surpass negative scores to encourage answers with high-quality COTs; b) Constraint, which keeps the negative scores confined to a reasonable range to prevent the model degradation. Beyond just the binary positive and negative feedback, the constraint alignment loss can be seamlessly adapted to the ranking situations when ranking feedback is accessible. Furthermore, we also delve deeply into recent ranking-based alignment methods, such as DPO, RRHF, and PRO, and discover that the constraint, which has been overlooked by these approaches, is also crucial for their performance. Extensive experiments on four reasoning benchmarks with both binary and ranking feedback demonstrate the effectiveness of AFT.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-05T11:32:48Z</published>
+    <arxiv:comment>Large Language Models; Reasoning; Alignment</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Peiyi Wang</name>
+    </author>
+    <author>
+      <name>Lei Li</name>
+    </author>
+    <author>
+      <name>Liang Chen</name>
+    </author>
+    <author>
+      <name>Feifan Song</name>
+    </author>
+    <author>
+      <name>Binghuai Lin</name>
+    </author>
+    <author>
+      <name>Yunbo Cao</name>
+    </author>
+    <author>
+      <name>Tianyu Liu</name>
+    </author>
+    <author>
+      <name>Zhifang Sui</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/cs/0611047v1</id>
+    <title>The Reaction RuleML Classification of the Event / Action / State Processing and Reasoning Space</title>
+    <updated>2006-11-10T22:03:11Z</updated>
+    <link href="https://arxiv.org/abs/cs/0611047v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/cs/0611047v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Reaction RuleML is a general, practical, compact and user-friendly XML-serialized language for the family of reaction rules. In this white paper we give a review of the history of event / action /state processing and reaction rule approaches and systems in different domains, define basic concepts and give a classification of the event, action, state processing and reasoning space as well as a discussion of relevant / related work</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-11-10T22:03:11Z</published>
+    <arxiv:comment>The Reaction RuleML Classification of the Event / Action / State Processing and Reasoning Space extracted from Paschke, A.: ECA-RuleML: An Approach combining ECA Rules with temporal interval-based KR Event/Action Logics and Transactional Update Logics, Internet-based Information Systems, Technical University Munich, Technical Report 11 / 2005</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Adrian Paschke</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39016v1</id>
+    <title>Implicit Reasoning in Transformers: Bridging the Compositionality Gap in GPT-2-like Models</title>
+    <updated>2026-10-28T22:44:54Z</updated>
+    <link href="https://arxiv.org/abs/2610.39016v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39016v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Compositional generalization remains a persistent limitation of transformer language models: even when a model learns to combine known facts correctly in-distribution (ID), the same compositional mechanism may fail when applied to out-of-distribution (OOD) knowledge. We investigate this compositionality gap in a controlled two-hop reasoning setting using a GPT-2-like transformer model trained from scratch. Building on prior work identifying a circuit associated with compositional generalization, we test whether the failure of OOD transfer is related to how atomic knowledge is structurally exposed during training. We modify the training distribution by presenting both ID and OOD atomic facts in a format positionally aligned with the second-hop retrieval step of the learned compositional circuit, without modifying the model architecture or adding OOD compositional supervision. Under this intervention, the model successfully transfers the learned ID compositional behaviour to held-out OOD atomic facts, closing the observed compositionality gap in the controlled setting. Our results provide evidence that the observed compositionality gap is not a fundamental architecture limitation and that it can be overcome through mechanistically informed training distribution design.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-28T22:44:54Z</published>
+    <arxiv:comment>Code available at: https://github.com/Davide011/implicit-reasoning-bridging-compositionality-gap</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Davide Venuto</name>
+    </author>
+    <author>
+      <name>Leonardo Venuto</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.07744v2</id>
+    <title>Towards Unified Alignment Between Agents, Humans, and Environment</title>
+    <updated>2024-02-14T18:43:54Z</updated>
+    <link href="https://arxiv.org/abs/2402.07744v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.07744v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid progress of foundation models has led to the prosperity of autonomous agents, which leverage the universal capabilities of foundation models to conduct reasoning, decision-making, and environmental interaction. However, the efficacy of agents remains limited when operating in intricate, realistic environments. In this work, we introduce the principles of $\mathbf{U}$nified $\mathbf{A}$lignment for $\mathbf{A}$gents ($\mathbf{UA}^2$), which advocate for the simultaneous alignment of agents with human intentions, environmental dynamics, and self-constraints such as the limitation of monetary budgets. From the perspective of $\mathbf{UA}^2$, we review the current agent research and highlight the neglected factors in existing agent benchmarks and method candidates. We also conduct proof-of-concept studies by introducing realistic features to WebShop, including user profiles to demonstrate intentions, personalized reranking for complex environmental dynamics, and runtime cost statistics to reflect self-constraints. We then follow the principles of $\mathbf{UA}^2$ to propose an initial design of our agent, and benchmark its performance with several candidate baselines in the retrofitted WebShop. The extensive experimental results further prove the importance of the principles of $\mathbf{UA}^2$. Our research sheds light on the next steps of autonomous agent research with improved general problem-solving abilities.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-12T16:14:22Z</published>
+    <arxiv:comment>Project webpage: https://agent-force.github.io/unified-alignment-for-agents.html</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Zonghan Yang</name>
+    </author>
+    <author>
+      <name>An Liu</name>
+    </author>
+    <author>
+      <name>Zijun Liu</name>
+    </author>
+    <author>
+      <name>Kaiming Liu</name>
+    </author>
+    <author>
+      <name>Fangzhou Xiong</name>
+    </author>
+    <author>
+      <name>Yile Wang</name>
+    </author>
+    <author>
+      <name>Zeyuan Yang</name>
+    </author>
+    <author>
+      <name>Qingyuan Hu</name>
+    </author>
+    <author>
+      <name>Xinrui Chen</name>
+    </author>
+    <author>
+      <name>Zhenhe Zhang</name>
+    </author>
+    <author>
+      <name>Fuwen Luo</name>
+    </author>
+    <author>
+      <name>Zhicheng Guo</name>
+    </author>
+    <author>
+      <name>Peng Li</name>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.00071v2</id>
+    <title>ARS: Adaptive Reasoning Suppression for Efficient Large Reasoning Language Models</title>
+    <updated>2025-10-10T15:04:19Z</updated>
+    <link href="https://arxiv.org/abs/2510.00071v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.00071v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Reasoning Language Models (LRLMs or LRMs) demonstrate remarkable capabilities in complex reasoning tasks, but suffer from significant computational inefficiencies due to overthinking phenomena. Existing efficient reasoning methods face the challenge of balancing reasoning quality with inference cost reduction. We propose \textbf{Adaptive Reasoning Suppression (ARS)}, a novel training-free approach that dynamically suppresses redundant reasoning steps while preserving accuracy through adaptive certainty monitoring. ARS introduces a multi-checkpoint certainty estimation mechanism with progressive suppression thresholds, achieving superior efficiency compared to static suppression methods. Our extensive evaluation across mathematical reasoning benchmarks using multiple model architectures demonstrates that ARS achieves up to 53%, 46.1%, and 57.9% in token, latency and energy reduction, while maintaining or improving accuracy.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-29T20:19:41Z</published>
+    <arxiv:comment>Accepted by 39th NeurIPS - Foundations of Reasoning in Language Models</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Dongqi Zheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.03808v1</id>
+    <title>Optimizing Reasoning Efficiency through Prompt Difficulty Prediction</title>
+    <updated>2025-11-05T19:14:53Z</updated>
+    <link href="https://arxiv.org/abs/2511.03808v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.03808v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reasoning language models perform well on complex tasks but are costly to deploy due to their size and long reasoning traces. We propose a routing approach that assigns each problem to the smallest model likely to solve it, reducing compute without sacrificing accuracy. Using intermediate representations from s1.1-32B, we train lightweight predictors of problem difficulty or model correctness to guide routing across a pool of reasoning models. On diverse math benchmarks, routing improves efficiency over random assignment and matches s1.1-32B's performance while using significantly less compute. Our results demonstrate that difficulty-aware routing is effective for cost-efficient deployment of reasoning models.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-05T19:14:53Z</published>
+    <arxiv:comment>NeurIPS 2025 Workshop on Efficient Reasoning</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Bo Zhao</name>
+    </author>
+    <author>
+      <name>Berkcan Kapusuzoglu</name>
+    </author>
+    <author>
+      <name>Kartik Balasubramaniam</name>
+    </author>
+    <author>
+      <name>Sambit Sahu</name>
+    </author>
+    <author>
+      <name>Supriyo Chakraborty</name>
+    </author>
+    <author>
+      <name>Genta Indra Winata</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.08177v1</id>
+    <title>Is continuous CoT better suited for multi-lingual reasoning?</title>
+    <updated>2026-03-09T09:57:08Z</updated>
+    <link href="https://arxiv.org/abs/2603.08177v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.08177v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate whether performing reasoning in a continuous latent space leads to more robust multilingual capabilities. We compare Continuous Chain-of-Thought (using the CODI framework) against standard supervised fine-tuning across five typologically diverse languages: English, Chinese, German, French, and Urdu. Our experiments on GSM8k and CommonsenseQA demonstrate that continuous reasoning significantly outperforms explicit reasoning on low-resource languages, particularly in zero-shot settings where the target language was not seen during training. Additionally, this approach achieves extreme efficiency, compressing reasoning traces by approximately $29\times$ to $50\times$. These findings indicate that continuous latent representations naturally exhibit greater language invariance, offering a scalable solution for cross-lingual reasoning.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-09T09:57:08Z</published>
+    <arxiv:comment>Accepted at the ICLR latent reasoning workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Ali Hamza Bashir</name>
+    </author>
+    <author>
+      <name>Behzad Shomali</name>
+    </author>
+    <author>
+      <name>Markus Frey</name>
+    </author>
+    <author>
+      <name>Mehdi Ali</name>
+    </author>
+    <author>
+      <name>Rafet Sifa</name>
+    </author>
+    <author>
+      <name>David Berghaus</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.08370v2</id>
+    <title>Quantifying the effects of environment and population diversity in multi-agent reinforcement learning</title>
+    <updated>2022-03-04T15:38:34Z</updated>
+    <link href="https://arxiv.org/abs/2102.08370v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.08370v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generalization is a major challenge for multi-agent reinforcement learning. How well does an agent perform when placed in novel environments and in interactions with new co-players? In this paper, we investigate and quantify the relationship between generalization and diversity in the multi-agent domain. Across the range of multi-agent environments considered here, procedurally generating training levels significantly improves agent performance on held-out levels. However, agent performance on the specific levels used in training sometimes declines as a result. To better understand the effects of co-player variation, our experiments introduce a new environment-agnostic measure of behavioral diversity. Results demonstrate that population size and intrinsic motivation are both effective methods of generating greater population diversity. In turn, training with a diverse set of co-players strengthens agent performance in some (but not all) cases.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-16T18:54:39Z</published>
+    <arxiv:comment>Accepted at Autonomous Agents and Multi-Agent Systems</arxiv:comment>
+    <arxiv:primary_category term="cs.MA"/>
+    <author>
+      <name>Kevin R. McKee</name>
+    </author>
+    <author>
+      <name>Joel Z. Leibo</name>
+    </author>
+    <author>
+      <name>Charlie Beattie</name>
+    </author>
+    <author>
+      <name>Richard Everett</name>
+    </author>
+    <arxiv:doi>10.1007/s10458-022-09548-8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10458-022-09548-8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.19411v1</id>
+    <title>Code to Think, Think to Code: A Survey on Code-Enhanced Reasoning and Reasoning-Driven Code Intelligence in LLMs</title>
+    <updated>2025-02-26T18:55:42Z</updated>
+    <link href="https://arxiv.org/abs/2502.19411v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.19411v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In large language models (LLMs), code and reasoning reinforce each other: code offers an abstract, modular, and logic-driven structure that supports reasoning, while reasoning translates high-level goals into smaller, executable steps that drive more advanced code intelligence. In this study, we examine how code serves as a structured medium for enhancing reasoning: it provides verifiable execution paths, enforces logical decomposition, and enables runtime validation. We also explore how improvements in reasoning have transformed code intelligence from basic completion to advanced capabilities, enabling models to address complex software engineering tasks through planning and debugging. Finally, we identify key challenges and propose future research directions to strengthen this synergy, ultimately improving LLM's performance in both areas.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-26T18:55:42Z</published>
+    <arxiv:comment>Project Repo: https://github.com/dayuyang1999/Awesome-Code-Reasoning</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Dayu Yang</name>
+    </author>
+    <author>
+      <name>Tianyang Liu</name>
+    </author>
+    <author>
+      <name>Daoan Zhang</name>
+    </author>
+    <author>
+      <name>Antoine Simoulin</name>
+    </author>
+    <author>
+      <name>Xiaoyi Liu</name>
+    </author>
+    <author>
+      <name>Yuwei Cao</name>
+    </author>
+    <author>
+      <name>Zhaopu Teng</name>
+    </author>
+    <author>
+      <name>Xin Qian</name>
+    </author>
+    <author>
+      <name>Grey Yang</name>
+    </author>
+    <author>
+      <name>Jiebo Luo</name>
+    </author>
+    <author>
+      <name>Julian McAuley</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.16421v1</id>
+    <title>Graph Agent: Explicit Reasoning Agent for Graphs</title>
+    <updated>2023-10-25T07:20:16Z</updated>
+    <link href="https://arxiv.org/abs/2310.16421v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.16421v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graph embedding methods such as Graph Neural Networks (GNNs) and Graph Transformers have contributed to the development of graph reasoning algorithms for various tasks on knowledge graphs. However, the lack of interpretability and explainability of graph embedding methods has limited their applicability in scenarios requiring explicit reasoning. In this paper, we introduce the Graph Agent (GA), an intelligent agent methodology of leveraging large language models (LLMs), inductive-deductive reasoning modules, and long-term memory for knowledge graph reasoning tasks. GA integrates aspects of symbolic reasoning and existing graph embedding methods to provide an innovative approach for complex graph reasoning tasks. By converting graph structures into textual data, GA enables LLMs to process, reason, and provide predictions alongside human-interpretable explanations. The effectiveness of the GA was evaluated on node classification and link prediction tasks. Results showed that GA reached state-of-the-art performance, demonstrating accuracy of 90.65%, 95.48%, and 89.32% on Cora, PubMed, and PrimeKG datasets, respectively. Compared to existing GNN and transformer models, GA offered advantages of explicit reasoning ability, free-of-training, easy adaption to various graph reasoning tasks</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-25T07:20:16Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Qinyong Wang</name>
+    </author>
+    <author>
+      <name>Zhenxiang Gao</name>
+    </author>
+    <author>
+      <name>Rong Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.08977v3</id>
+    <title>Multimodal Duplex Interaction Agent</title>
+    <updated>2026-09-12T11:55:26Z</updated>
+    <link href="https://arxiv.org/abs/2609.08977v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.08977v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we present Gander, a native multimodal duplex interaction model that builds on MiniCPM-o 4.5 and is further adapted for realtime interaction with an asynchronous agent loop. In contrast to conventional turn based systems, Gander continuously processes streaming user inputs, enabling full-duplex interaction in both everyday conversations and complex workflow agent scenarios. Users can interrupt an ongoing response, while the model can proactively provide intermediate feedback or ask follow up questions. To natively support these capabilities, Gander adopts two key architectural designs: 1) a Cerebellum-Brain collaborative framework, Cerebellum is responsible for realtime interaction while the Brain handles complex reasoning and higher level agentic tasks. The two components interact continuously through tool calling and the agent orchestration runtime. 2) The Cerebellum is built upon a streaming Thinker-Talker architecture, where user inputs and model outputs are flattened into an ordered token stream at the chunk level. We evaluate Gander across conversational ability, interactive capability, understanding, and tool assisted task execution. Internal human evaluations show that Gander maintains natural and expressive spoken dialogue, while benchmark results demonstrate effective turn taking capability and encouraging results on spoken question answering and related understanding tasks. Gander also supports a range of challenging interaction settings, including background noise interference, multi-party interactions, and backchannel communication. While our current evaluation focuses on tool assisted settings, broader long horizon agent tasks and more diverse deployment conditions remain promising directions for further study. We release Gander together with its models, code, and data to facilitate further research and development in the community.</summary>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-08T16:22:23Z</published>
+    <arxiv:comment>Project Page: https://Omni-Interaction-Gander.github.io/Omni-Interaction-Agent</arxiv:comment>
+    <arxiv:primary_category term="eess.AS"/>
+    <author>
+      <name> Orantqing</name>
+    </author>
+    <author>
+      <name>Shengpeng Ji</name>
+    </author>
+    <author>
+      <name>Junlong Tong</name>
+    </author>
+    <author>
+      <name>Jialong Zuo</name>
+    </author>
+    <author>
+      <name>Dongjie Fu</name>
+    </author>
+    <author>
+      <name>Di Cao</name>
+    </author>
+    <author>
+      <name>Yangzhuo Li</name>
+    </author>
+    <author>
+      <name>Shangda Wu</name>
+    </author>
+    <author>
+      <name> Franz</name>
+    </author>
+    <author>
+      <name> Evan</name>
+    </author>
+    <author>
+      <name>Theron Veyra</name>
+    </author>
+    <author>
+      <name>Changhao Pan</name>
+    </author>
+    <author>
+      <name>Jingyu Lu</name>
+    </author>
+    <author>
+      <name>Dongchao Yang</name>
+    </author>
+    <author>
+      <name>Zhifei Xie</name>
+    </author>
+    <author>
+      <name>Yang Tan</name>
+    </author>
+    <author>
+      <name>Xiaoyu Shen</name>
+    </author>
+    <author>
+      <name>Xiaoda Yang</name>
+    </author>
+    <author>
+      <name>Wenfu Wang</name>
+    </author>
+    <author>
+      <name>Teddy Sun</name>
+    </author>
+    <author>
+      <name>Steve Yves</name>
+    </author>
+    <author>
+      <name>Zhou Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.11208v2</id>
+    <title>Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents</title>
+    <updated>2024-10-29T15:32:04Z</updated>
+    <link href="https://arxiv.org/abs/2402.11208v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.11208v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Driven by the rapid development of Large Language Models (LLMs), LLM-based agents have been developed to handle various real-world applications, including finance, healthcare, and shopping, etc. It is crucial to ensure the reliability and security of LLM-based agents during applications. However, the safety issues of LLM-based agents are currently under-explored. In this work, we take the first step to investigate one of the typical safety threats, backdoor attack, to LLM-based agents. We first formulate a general framework of agent backdoor attacks, then we present a thorough analysis of different forms of agent backdoor attacks. Specifically, compared with traditional backdoor attacks on LLMs that are only able to manipulate the user inputs and model outputs, agent backdoor attacks exhibit more diverse and covert forms: (1) From the perspective of the final attacking outcomes, the agent backdoor attacker can not only choose to manipulate the final output distribution, but also introduce the malicious behavior in an intermediate reasoning step only, while keeping the final output correct. (2) Furthermore, the former category can be divided into two subcategories based on trigger locations, in which the backdoor trigger can either be hidden in the user query or appear in an intermediate observation returned by the external environment. We implement the above variations of agent backdoor attacks on two typical agent tasks including web shopping and tool utilization. Extensive experiments show that LLM-based agents suffer severely from backdoor attacks and such backdoor vulnerability cannot be easily mitigated by current textual backdoor defense algorithms. This indicates an urgent need for further research on the development of targeted defenses against backdoor attacks on LLM-based agents. Warning: This paper may contain biased content.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-17T06:48:45Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2024, camera ready version. Code and data are available at https://github.com/lancopku/agent-backdoor-attacks</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Wenkai Yang</name>
+    </author>
+    <author>
+      <name>Xiaohan Bi</name>
+    </author>
+    <author>
+      <name>Yankai Lin</name>
+    </author>
+    <author>
+      <name>Sishuo Chen</name>
+    </author>
+    <author>
+      <name>Jie Zhou</name>
+    </author>
+    <author>
+      <name>Xu Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.15654v2</id>
+    <title>Zombie Agents: Persistent Control of Self-Evolving LLM Agents via Self-Reinforcing Injections</title>
+    <updated>2026-03-05T11:36:38Z</updated>
+    <link href="https://arxiv.org/abs/2602.15654v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.15654v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Self-evolving LLM agents update their internal state across sessions, often by writing and reusing long-term memory. This design improves performance on long-horizon tasks but creates a security risk: untrusted external content observed during a benign session can be stored as memory and later treated as instruction. We study this risk and formalize a persistent attack we call a Zombie Agent, where an attacker covertly implants a payload that survives across sessions, effectively turning the agent into a puppet of the attacker.
+  We present a black-box attack framework that uses only indirect exposure through attacker-controlled web content. The attack has two phases. During infection, the agent reads a poisoned source while completing a benign task and writes the payload into long-term memory through its normal update process. During trigger, the payload is retrieved or carried forward and causes unauthorized tool behavior. We design mechanism-specific persistence strategies for common memory implementations, including sliding-window and retrieval-augmented memory, to resist truncation and relevance filtering. We evaluate the attack on representative agent setups and tasks, measuring both persistence over time and the ability to induce unauthorized actions while preserving benign task quality. Our results show that memory evolution can convert one-time indirect injection into persistent compromise, which suggests that defenses focused only on per-session prompt filtering are not sufficient for self-evolving agents.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-17T15:28:24Z</published>
+    <arxiv:comment>Published as a workshop paper in Lifelong Agent @ ICLR 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Xianglin Yang</name>
+    </author>
+    <author>
+      <name>Yufei He</name>
+    </author>
+    <author>
+      <name>Shuo Ji</name>
+    </author>
+    <author>
+      <name>Bryan Hooi</name>
+    </author>
+    <author>
+      <name>Jin Song Dong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.00957v1</id>
+    <title>Preference Transformer: Modeling Human Preferences using Transformers for RL</title>
+    <updated>2023-03-02T04:24:29Z</updated>
+    <link href="https://arxiv.org/abs/2303.00957v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.00957v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Preference-based reinforcement learning (RL) provides a framework to train agents using human preferences between two behaviors. However, preference-based RL has been challenging to scale since it requires a large amount of human feedback to learn a reward function aligned with human intent. In this paper, we present Preference Transformer, a neural architecture that models human preferences using transformers. Unlike prior approaches assuming human judgment is based on the Markovian rewards which contribute to the decision equally, we introduce a new preference model based on the weighted sum of non-Markovian rewards. We then design the proposed preference model using a transformer architecture that stacks causal and bidirectional self-attention layers. We demonstrate that Preference Transformer can solve a variety of control tasks using real human preferences, while prior approaches fail to work. We also show that Preference Transformer can induce a well-specified reward and attend to critical events in the trajectory by automatically capturing the temporal dependencies in human decision-making. Code is available on the project website: https://sites.google.com/view/preference-transformer.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-02T04:24:29Z</published>
+    <arxiv:comment>Project website: https://sites.google.com/view/preference-transformer. Accepted to ICLR 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Changyeon Kim</name>
+    </author>
+    <author>
+      <name>Jongjin Park</name>
+    </author>
+    <author>
+      <name>Jinwoo Shin</name>
+    </author>
+    <author>
+      <name>Honglak Lee</name>
+    </author>
+    <author>
+      <name>Pieter Abbeel</name>
+    </author>
+    <author>
+      <name>Kimin Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.18736v1</id>
+    <title>Clueing up LLMs with Tool-Augmented Deductive Reasoning</title>
+    <updated>2026-09-16T14:32:11Z</updated>
+    <link href="https://arxiv.org/abs/2609.18736v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.18736v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite recent advances in large language models (LLMs), performing logically consistent deductive reasoning over extended interactions remains challenging. Tasks that require integrating evidence across multiple reasoning steps, maintaining consistency with prior inferences, and updating beliefs under new constraints can surface limitations in current models while providing a useful testbed for evaluating reasoning enhancements. In this paper, we implement a text-based, multi-agent version of the classic board game Clue as an environment to evaluate multi-step, agentic deductive reasoning. In this setting, agents must infer hidden information from a sequence of observations, maintain consistency across turns, and reason over an evolving set of logical constraints. We instantiate six LLM-based agents (GPT-4o-mini and Gemini-2.5-Flash) as players that engage in turn-based gameplay; using three agents per model family, we establish baseline performance across repeated games. We then introduce a tool-augmented approach in which a structured possibility matrix converts implicit game state from generated reasoning logs into an explicit representation of remaining possibilities. The possibility matrix encodes extended-turn memory and deductive constraints, offloading these tasks from the agent. We compare this approach against the baseline to evaluate how tool augmentation supports reasoning quality and task success for autonomous agents in a strategic reasoning environment.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-16T14:32:11Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>IJCAI 2026 Workshop Logical and Symbolic Reasoning</arxiv:journal_ref>
+    <author>
+      <name>Rebecca Ansell</name>
+    </author>
+    <author>
+      <name>Autumn Toney-Wails</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.24377v3</id>
+    <title>Harnessing the Reasoning Economy: A Survey of Efficient Reasoning for Large Language Models</title>
+    <updated>2026-09-08T03:16:17Z</updated>
+    <link href="https://arxiv.org/abs/2503.24377v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.24377v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advancements in Large Language Models (LLMs) have significantly enhanced their ability to perform complex reasoning tasks, transitioning from fast and intuitive thinking (System 1) to slow and deep reasoning (System 2). While System 2 reasoning improves task accuracy, it often incurs substantial computational costs due to its slow thinking nature and inefficient or unnecessary reasoning behaviors. In contrast, System 1 reasoning is computationally efficient but leads to suboptimal performance. Consequently, it is critical to balance the trade-off between performance (benefits) and computational costs (budgets), giving rise to the concept of reasoning economy. In this survey, we provide a comprehensive analysis of reasoning economy in both the post-training and test-time inference stages of LLMs, encompassing i) the cause of reasoning inefficiency, ii) behavior analysis of different reasoning patterns, and iii) potential solutions to achieve reasoning economy. By offering actionable insights and highlighting open challenges, we aim to shed light on strategies for improving the reasoning economy of LLMs, thereby serving as a valuable resource for advancing research in this evolving area. We also provide a public repository to continually track developments in this fast-evolving field.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-31T17:58:07Z</published>
+    <arxiv:comment>In Progress; Paper list Repo: https://github.com/DevoAllen/Awesome-Reasoning-Economy-Papers</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Rui Wang</name>
+    </author>
+    <author>
+      <name>Hongru Wang</name>
+    </author>
+    <author>
+      <name>Boyang Xue</name>
+    </author>
+    <author>
+      <name>Yixia Li</name>
+    </author>
+    <author>
+      <name>Jianhui Pang</name>
+    </author>
+    <author>
+      <name>Shudong Liu</name>
+    </author>
+    <author>
+      <name>Yi Chen</name>
+    </author>
+    <author>
+      <name>Jiahao Qiu</name>
+    </author>
+    <author>
+      <name>Derek Fai Wong</name>
+    </author>
+    <author>
+      <name>Guanhua Chen</name>
+    </author>
+    <author>
+      <name>Heng Ji</name>
+    </author>
+    <author>
+      <name>Kam-Fai Wong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.24760v2</id>
+    <title>REASONING GYM: Reasoning Environments for Reinforcement Learning with Verifiable Rewards</title>
+    <updated>2025-10-20T17:28:35Z</updated>
+    <link href="https://arxiv.org/abs/2505.24760v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.24760v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce Reasoning Gym (RG), a library of reasoning environments for reinforcement learning with verifiable rewards. It provides over 100 data generators and verifiers spanning multiple domains including algebra, arithmetic, computation, cognition, geometry, graph theory, logic, and various common games. Its key innovation is the ability to generate virtually infinite training data with adjustable complexity, unlike most previous reasoning datasets, which are typically fixed. This procedural generation approach allows for continuous evaluation across varying difficulty levels. Our experimental results demonstrate the efficacy of RG in both evaluating and reinforcement learning of reasoning models.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-30T16:20:18Z</published>
+    <arxiv:comment>NeurIPS 2025 Spotlight. For code, see https://github.com/open-thought/reasoning-gym</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zafir Stojanovski</name>
+    </author>
+    <author>
+      <name>Oliver Stanley</name>
+    </author>
+    <author>
+      <name>Joe Sharratt</name>
+    </author>
+    <author>
+      <name>Richard Jones</name>
+    </author>
+    <author>
+      <name>Abdulhakeem Adefioye</name>
+    </author>
+    <author>
+      <name>Jean Kaddour</name>
+    </author>
+    <author>
+      <name>Andreas Köpf</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.15113v1</id>
+    <title>Reasoning Effort and Problem Complexity: A Scaling Analysis in LLMs</title>
+    <updated>2025-03-19T11:13:51Z</updated>
+    <link href="https://arxiv.org/abs/2503.15113v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.15113v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have demonstrated remarkable text generation capabilities, and recent advances in training paradigms have led to breakthroughs in their reasoning performance. In this work, we investigate how the reasoning effort of such models scales with problem complexity. We use the infinitely scalable Tents puzzle, which has a known linear-time solution, to analyze this scaling behavior. Our results show that reasoning effort scales with problem size, but only up to a critical problem complexity. Beyond this threshold, the reasoning effort does not continue to increase, and may even decrease. This observation highlights a critical limitation in the logical coherence of current LLMs as problem complexity increases, and underscores the need for strategies to improve reasoning scalability. Furthermore, our results reveal significant performance differences between current state-of-the-art reasoning models when faced with increasingly complex logical puzzles.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-19T11:13:51Z</published>
+    <arxiv:comment>Published at ICLR 2025 Workshop on Reasoning and Planning for LLMs</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Benjamin Estermann</name>
+    </author>
+    <author>
+      <name>Roger Wattenhofer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.04518v1</id>
+    <title>Learning the Value Systems of Agents with Preference-based and Inverse Reinforcement Learning</title>
+    <updated>2026-02-04T13:07:15Z</updated>
+    <link href="https://arxiv.org/abs/2602.04518v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.04518v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agreement Technologies refer to open computer systems in which autonomous software agents interact with one another, typically on behalf of humans, in order to come to mutually acceptable agreements. With the advance of AI systems in recent years, it has become apparent that such agreements, in order to be acceptable to the involved parties, must remain aligned with ethical principles and moral values. However, this is notoriously difficult to ensure, especially as different human users (and their software agents) may hold different value systems, i.e. they may differently weigh the importance of individual moral values. Furthermore, it is often hard to specify the precise meaning of a value in a particular context in a computational manner. Methods to estimate value systems based on human-engineered specifications, e.g. based on value surveys, are limited in scale due to the need for intense human moderation. In this article, we propose a novel method to automatically \emph{learn} value systems from observations and human demonstrations. In particular, we propose a formal model of the \emph{value system learning} problem, its instantiation to sequential decision-making domains based on multi-objective Markov decision processes, as well as tailored preference-based and inverse reinforcement learning algorithms to infer value grounding functions and value systems. The approach is illustrated and evaluated by two simulated use cases.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-04T13:07:15Z</published>
+    <arxiv:comment>42 pages, 5 figures. Published in Journal of Autonomous Agents and Multi-Agent Systems</arxiv:comment>
+    <arxiv:primary_category term="cs.CY"/>
+    <arxiv:journal_ref>Holgado-Sánchez, A., Billhardt, H., Fernández, A., Ossowski, S. Learning the value systems of agents with preference-based and inverse reinforcement learning. Autonomous Agents Multi-Agent Systems 40, 4 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Andrés Holgado-Sánchez</name>
+    </author>
+    <author>
+      <name>Holger Billhardt</name>
+    </author>
+    <author>
+      <name>Alberto Fernández</name>
+    </author>
+    <author>
+      <name>Sascha Ossowski</name>
+    </author>
+    <arxiv:doi>10.1007/s10458-026-09732-0</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10458-026-09732-0" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29892v1</id>
+    <title>Qwen-Planner-Agent: A Closed-Loop AI-for-AI Framework for Real-World Mobile Planner Agents</title>
+    <updated>2026-09-24T14:38:08Z</updated>
+    <link href="https://arxiv.org/abs/2609.29892v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29892v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid progression of large language models is extending AI from passive content generation into the active workflows of engineering and scientific discovery. This shift raises a compelling question: can AI be both the object of development and an active participant in building next-generation AI systems? We explore this question by building Qwen-Planner-Agent within a closed-loop AI-for-AI framework for scalable development and iterative improvement. Mobile planning offers a demanding test of this approach: complex, long-horizon tasks challenge agent reliability, while costly real-device interaction limits development scalability. The framework connects data production, model training, and deployment through a shared action-feedback-verification contract. (i) AI for Data builds a human-gated agentic data flywheel in which specialized agents construct tasks, collect interaction trajectories, curate and balance training data, and use training feedback to guide subsequent data generation. (ii) AI for Training combines a supervised planning cold start with hybrid-environment online agentic reinforcement learning, where we introduce Competence-Aware Reward-and-Advantage Engineering (CARE) to reduce reasoning and tool-use costs while preserving task performance. (iii) AI drives model--harness co-evolution through an execution-evidence-driven loop that orchestrates memory, skills, and tools at runtime and feeds structured action feedback and preserved failure traces back into coordinated model and harness adaptation. Qwen-Planner-Agent achieves the best overall performance among all evaluated models and systems on MobilePA-Bench, improving over its base model across tool use, memory, skills, and sub-agent coordination. Further evaluations of our model show improvements across non-mobile agentic benchmarks while largely preserving general capabilities.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T14:38:08Z</published>
+    <arxiv:comment>https://tongyi-mai.github.io/Qwen-Planner-Agent/</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Tingyu Qu</name>
+    </author>
+    <author>
+      <name>Weigao Sun</name>
+    </author>
+    <author>
+      <name>Yuecheng Liu</name>
+    </author>
+    <author>
+      <name>Yucheng Zhao</name>
+    </author>
+    <author>
+      <name>Yi Zhu</name>
+    </author>
+    <author>
+      <name>Yifeng Ding</name>
+    </author>
+    <author>
+      <name>Qiyi Wang</name>
+    </author>
+    <author>
+      <name>Sihan Cao</name>
+    </author>
+    <author>
+      <name>Pengkun Jiao</name>
+    </author>
+    <author>
+      <name>Hanlei Xie</name>
+    </author>
+    <author>
+      <name>Xiongwei Wu</name>
+    </author>
+    <author>
+      <name>Qichao Wang</name>
+    </author>
+    <author>
+      <name>Haodong Zhang</name>
+    </author>
+    <author>
+      <name>Jiajun Liu</name>
+    </author>
+    <author>
+      <name>Yuhao Wang</name>
+    </author>
+    <author>
+      <name>Yuqing Xie</name>
+    </author>
+    <author>
+      <name>Junpeng Zhao</name>
+    </author>
+    <author>
+      <name>Long Chen</name>
+    </author>
+    <author>
+      <name>Ming Ma</name>
+    </author>
+    <author>
+      <name>Sihan Yang</name>
+    </author>
+    <author>
+      <name>Ziwang Zhao</name>
+    </author>
+    <author>
+      <name>Yanhao Jia</name>
+    </author>
+    <author>
+      <name>Liangquan Gong</name>
+    </author>
+    <author>
+      <name>Feida Zhu</name>
+    </author>
+    <author>
+      <name>Yiran Zhong</name>
+    </author>
+    <author>
+      <name>Steven Hoi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.03852v1</id>
+    <title>Why Pay for Long Reasoning When Rewrite Do Trick? Causal Effects of Reasoning History Compaction on Future Generation and Agent Cost</title>
+    <updated>2026-11-02T19:21:48Z</updated>
+    <link href="https://arxiv.org/abs/2611.03852v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.03852v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reasoning substantially improves language models' ability to solve difficult problems, but long reasoning traces make these gains expensive. Efficient reasoning should express useful analysis in fewer tokens by reducing repetition and text that adds little value to solving the problem. Progress in proprietary models motivates this goal, yet their hidden scratchpads limit direct study of how it is achieved. We investigate whether open-weight models can generate less verbose reasoning by changing the form of their own earlier thoughts, without retraining. Our intervention rewrites prior reasoning into compact state records before pending tool results are revealed, then compares continuations from original and compact histories. Across the tested models, accepted compact histories usually shorten future reasoning; a coding case study also shows less repeated verification after a shared candidate solution. In software-agent deployments, compaction can reduce total spending, although task quality and rewrite-inclusive time depend on the target and compressor. These findings identify reasoning history as one way to reduce future reasoning-token use and motivate model-specific compaction policies evaluated for both efficiency and retained capability.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-02T19:21:48Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026), pp. 1213-1228, 2026</arxiv:journal_ref>
+    <author>
+      <name>Anton Hristov</name>
+    </author>
+    <arxiv:doi>10.18653/2026.realm-1.84</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.18653/2026.realm-1.84" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.31480v1</id>
+    <title>Evaluating Frontier-Model Agent Skills with Open-Weight Models in a Science Gateway</title>
+    <updated>2026-11-23T19:53:32Z</updated>
+    <link href="https://arxiv.org/abs/2611.31480v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.31480v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scientific analyses that span many jobs and computing sites depend on workflow management systems to run reliably, but writing a production workflow requires expertise in such a system, which many domain scientists do not have. Coding agents can supply this expertise when they are guided by skills and packaged procedures for recurring tasks. We wrote skills and specialist agents for the Pegasus workflow management system with a frontier model, and the PegasusAI Studio science gateway offers them to scientists through a chat interface. New users without frontier-model credits need an open-weight model, served at no cost on research cyberinfrastructure, but skills written for a frontier model may not work with an open-weight solution. This paper presents a method for adapting such skills. An evaluation harness drives the real gateway as a user would, scores the workflows the agent builds, and feeds recurring failures back to the frontier model that maintains the skills. We evaluated 21 open-weight models on 17 tasks. The five highest-scoring models are close in quality after one trial per task, and their median response times differ twelvefold. In repeated trials with the best of the three open-weight models, we repeated scores of 0.76 on workflow building against 0.82 for Claude. The harness led to five changes to the initial skills. We also identify challenges in evaluating agents within operational systems: evaluation failures can be mistaken for model failures, and agents can circumvent experimental controls within their privilege domain. In a controlled ablation, an initially significant effect disappeared when the restrictions were properly enforced.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-23T19:53:32Z</published>
+    <arxiv:comment>Submitted to AGENT 2027: https://conf.researchr.org/home/icse-2027/agent-2027</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Komal Thareja</name>
+    </author>
+    <author>
+      <name>Mats Rynge</name>
+    </author>
+    <author>
+      <name>Anirban Mandal</name>
+    </author>
+    <author>
+      <name>Ewa Deelman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.14538v2</id>
+    <title>Transformer in Transformer as Backbone for Deep Reinforcement Learning</title>
+    <updated>2023-01-03T06:51:22Z</updated>
+    <link href="https://arxiv.org/abs/2212.14538v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.14538v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Designing better deep networks and better reinforcement learning (RL) algorithms are both important for deep RL. This work focuses on the former. Previous methods build the network with several modules like CNN, LSTM and Attention. Recent methods combine the Transformer with these modules for better performance. However, it requires tedious optimization skills to train a network composed of mixed modules, making these methods inconvenient to be used in practice. In this paper, we propose to design \emph{pure Transformer-based networks} for deep RL, aiming at providing off-the-shelf backbones for both the online and offline settings. Specifically, the Transformer in Transformer (TIT) backbone is proposed, which cascades two Transformers in a very natural way: the inner one is used to process a single observation, while the outer one is responsible for processing the observation history; combining both is expected to extract spatial-temporal representations for good decision-making. Experiments show that TIT can achieve satisfactory performance in different settings consistently.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-30T03:50:38Z</published>
+    <arxiv:comment>As far as we know, TIT is the first pure Transformer-based backbone for deep online and offline RL, and it also extends the offline SL paradigm proposed by Decision Transformer</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Hangyu Mao</name>
+    </author>
+    <author>
+      <name>Rui Zhao</name>
+    </author>
+    <author>
+      <name>Hao Chen</name>
+    </author>
+    <author>
+      <name>Jianye Hao</name>
+    </author>
+    <author>
+      <name>Yiqun Chen</name>
+    </author>
+    <author>
+      <name>Dong Li</name>
+    </author>
+    <author>
+      <name>Junge Zhang</name>
+    </author>
+    <author>
+      <name>Zhen Xiao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.05190v1</id>
+    <title>The Mirror Agent Model: a Bayesian Architecture for Interpretable Agent Behavior</title>
+    <updated>2026-09-04T14:25:37Z</updated>
+    <link href="https://arxiv.org/abs/2609.05190v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.05190v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we illustrate a novel architecture generating interpretable behavior and explanations. We refer to this architecture as the Mirror Agent Model because it defines the observer model, that is the target of explicit and implicit communications, as a mirror of the agent's. With the goal of providing a general understanding of this work, we firstly show prior relevant results addressing the informative communication of agents intentions and the production of legible behavior. In the second part of the paper we furnish the architecture with novel capabilities for explanations through off-the-shelf saliency methods, followed by preliminary qualitative results.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-04T14:25:37Z</published>
+    <arxiv:comment>Accepted at the International Workshop on Explainable, Transparent Autonomous Agents and Multi-Agent Systems, 2022</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Michele Persiani</name>
+    </author>
+    <author>
+      <name>Thomas Hellström</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.17298v3</id>
+    <title>Explain Before You Answer: A Survey on Compositional Visual Reasoning</title>
+    <updated>2026-07-08T05:23:56Z</updated>
+    <link href="https://arxiv.org/abs/2508.17298v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.17298v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Compositional visual reasoning has emerged as a key research frontier in multimodal AI, aiming to endow machines with the human-like ability to decompose visual scenes, ground intermediate concepts, and perform multi-step logical inference. While early surveys focus on monolithic vision-language models or general multimodal reasoning, a dedicated synthesis of the rapidly expanding compositional visual reasoning literature is still missing. We fill this gap with a comprehensive survey spanning 2023 to 2025 that systematically reviews 260+ papers from top venues (CVPR, ICCV, NeurIPS, ICML, ACL, etc.). We first formalize core definitions and describe why compositional approaches offer advantages in cognitive alignment, semantic fidelity, robustness, interpretability, and data efficiency. Next, we trace a five-stage paradigm shift: from prompt-enhanced language-centric pipelines, through tool-enhanced LLMs and tool-enhanced VLMs, to recently minted chain-of-thought reasoning and unified agentic VLMs, highlighting their architectural designs, strengths, and limitations. We then catalog 60+ benchmarks and corresponding metrics that probe compositional visual reasoning along dimensions such as grounding accuracy, chain-of-thought faithfulness, and high-resolution perception. Drawing on these analyses, we distill key insights, identify open challenges (e.g., limitations of LLM-based reasoning, hallucination, a bias toward deductive reasoning, scalable supervision, tool integration, and benchmark limitations), and outline future directions, including world-model integration, human-AI collaborative reasoning, and richer evaluation protocols. By offering a unified taxonomy, historical roadmap, and critical outlook, this survey aims to serve as a foundational reference and inspire the next generation of compositional visual reasoning research.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-24T11:01:51Z</published>
+    <arxiv:comment>Project Page: https://github.com/pokerme7777/Compositional-Visual-Reasoning-Survey</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Fucai Ke</name>
+    </author>
+    <author>
+      <name>Joy Hsu</name>
+    </author>
+    <author>
+      <name>Zhixi Cai</name>
+    </author>
+    <author>
+      <name>Zixian Ma</name>
+    </author>
+    <author>
+      <name>Xin Zheng</name>
+    </author>
+    <author>
+      <name>Xindi Wu</name>
+    </author>
+    <author>
+      <name>Sukai Huang</name>
+    </author>
+    <author>
+      <name>Weiqing Wang</name>
+    </author>
+    <author>
+      <name>Pari Delir Haghighi</name>
+    </author>
+    <author>
+      <name>Gholamreza Haffari</name>
+    </author>
+    <author>
+      <name>Ranjay Krishna</name>
+    </author>
+    <author>
+      <name>Jiajun Wu</name>
+    </author>
+    <author>
+      <name>Hamid Rezatofighi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.02104v1</id>
+    <title>Consolidating Reasoning with Test-Time Training</title>
+    <updated>2026-11-01T18:18:22Z</updated>
+    <link href="https://arxiv.org/abs/2611.02104v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.02104v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Effective multi-agent collaboration requires finalizing solutions from reasoning that is distributed across the individual attempts of many agents. However, useful intermediate reasoning can remain unexploited when collaboration is limited to voting on conclusions reached among individual agents, or aggregating long, noisy collections of reasoning trajectories in context. In this work, we propose TTT-Consolidate, a framework that uses multi-agent reasoning trajectories as adaptation data to improve a model's subsequent reasoning. TTT-Consolidate jointly consolidates trajectories into parametric representations through test-time training, then generates a new solution by conditioning on the consolidated information. We meta-learn how to consolidate using bi-level optimization at training time, where an inner loop encodes reasoning trajectories into a lightweight LoRA adapter, and an outer loop learns meta-parameters for the inner loop such that the consolidation is helpful for the model to synthesize a final solution.
+  As no large-scale corpus of diverse reasoning trajectories exists for training aggregation methods, we construct the OpenParallelThinking corpus composed of 12,810 math problems paired with a mixture of trajectories from six LLMs. Evaluated on challenging math and STEM benchmarks, TTT-Consolidate outperforms the best aggregation baselines by up to 20 percentage points, even under matched compute and runtime settings, with the gap widening at larger model scales. TTT-Consolidate also recovers from unsuccessful individual trajectories more robustly, an ability that improves as the number of available (even incorrect) trajectories increases. Finally, we demonstrate that TTT-Consolidate benefits from both SFT and RL-based outer loop objectives. We will release TTT-Consolidate and OpenParallelThinking for use in future work on reasoning aggregation.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-01T18:18:22Z</published>
+    <arxiv:comment>NeurIPS 2026, 25 pages, test-time training, reasoning aggregation, meta-learning</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Haotian Wu</name>
+    </author>
+    <author>
+      <name>Zeming Chen</name>
+    </author>
+    <author>
+      <name>Hao Zhao</name>
+    </author>
+    <author>
+      <name>Antoine Bosselut</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.13396v2</id>
+    <title>Set-shifting Behavioral Test for Harnessed Agents</title>
+    <updated>2026-08-28T05:22:38Z</updated>
+    <link href="https://arxiv.org/abs/2607.13396v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.13396v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>What happens to an LLM agent's tool choice when the reliable tool silently changes within an ongoing session? We borrow the notion of set-shifting from cognitive psychology to study how well agents adapt to hidden reliability shifts. Our cognitive test for LLM agents mounts libraries of redundant tools and skills, in which many tools solve the same task but differ in hidden reliability. Using a branching schedule, we shift the reliable tool group in the environment and compare it with a stable control, allowing us to isolate the effect of each shift on the agent's behavior. We conduct our study on a panel of LLMs equipped with harnesses and show that the same set of shifts results in distinct behaviors across models: some latch onto a fixed routine within a few turns, whereas others continue to vary. Less capable models often omit the reliable tool group, while frontier models keep calling it alongside the other groups. We introduce a suite of measures to quantify agent behavior after reliability shifts. While policy prompting substantially alters behavior in some tested models, our findings highlight agents' brittleness when changes occur in indirectly observable context.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-15T02:49:05Z</published>
+    <arxiv:comment>Accepted at COLM 2026 Workshop on Agent Behavior</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Ye Ziwei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.24480v1</id>
+    <title>Towards Effective Code-Integrated Reasoning</title>
+    <updated>2025-05-30T11:30:18Z</updated>
+    <link href="https://arxiv.org/abs/2505.24480v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.24480v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we investigate code-integrated reasoning, where models generate code when necessary and integrate feedback by executing it through a code interpreter. To acquire this capability, models must learn when and how to use external code tools effectively, which is supported by tool-augmented reinforcement learning (RL) through interactive learning. Despite its benefits, tool-augmented RL can still suffer from potential instability in the learning dynamics. In light of this challenge, we present a systematic approach to improving the training effectiveness and stability of tool-augmented RL for code-integrated reasoning. Specifically, we develop enhanced training strategies that balance exploration and stability, progressively building tool-use capabilities while improving reasoning performance. Through extensive experiments on five mainstream mathematical reasoning benchmarks, our model demonstrates significant performance improvements over multiple competitive baselines. Furthermore, we conduct an in-depth analysis of the mechanism and effect of code-integrated reasoning, revealing several key insights, such as the extension of model's capability boundaries and the simultaneous improvement of reasoning efficiency through code integration. All data and code for reproducing this work are available at: https://github.com/RUCAIBox/CIR.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-30T11:30:18Z</published>
+    <arxiv:comment>Technical Report on Slow Thinking with LLMs: Code-Integrated Reasoning</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Fei Bai</name>
+    </author>
+    <author>
+      <name>Yingqian Min</name>
+    </author>
+    <author>
+      <name>Beichen Zhang</name>
+    </author>
+    <author>
+      <name>Zhipeng Chen</name>
+    </author>
+    <author>
+      <name>Wayne Xin Zhao</name>
+    </author>
+    <author>
+      <name>Lei Fang</name>
+    </author>
+    <author>
+      <name>Zheng Liu</name>
+    </author>
+    <author>
+      <name>Zhongyuan Wang</name>
+    </author>
+    <author>
+      <name>Ji-Rong Wen</name>
+    </author>
+  </entry>
+</feed>

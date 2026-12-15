@@ -1,0 +1,35 @@
+{
+  "title": "ETDock: A Novel Equivariant Transformer for Protein-Ligand Docking",
+  "title_overridden": true,
+  "authors": [
+    "Yiqiang Yi",
+    "Xu Wan",
+    "Yatao Bian",
+    "Le Ou-Yang",
+    "Peilin Zhao"
+  ],
+  "abstract": "Predicting the docking between proteins and ligands is a crucial and challenging task for drug discovery. However, traditional docking methods mainly rely on scoring functions, and deep learning-based docking approaches usually neglect the 3D spatial information of proteins and ligands, as well as the graph-level features of ligands, which limits their performance. To address these limitations, we propose an equivariant transformer neural network for protein-ligand docking pose prediction. Our approach involves the fusion of ligand graph-level features by feature processing, followed by the learning of ligand and protein representations using our proposed TAMformer module. Additionally, we employ an iterative optimization approach based on the predicted distance matrix to generate refined ligand poses. The experimental results on real datasets show that our model can achieve state-of-the-art performance.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-10-12",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2310.08061v2__ETDock_A_Novel_Equivariant_Transformer_for_Protein-Ligan.pdf",
+  "doi": null,
+  "arxiv_id": "2310.08061v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2310.08061v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.LG",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "1706f8ba8ae7104e4763b3fdf4d006703a78c949298f5290174a8ecc94341435",
+  "page_count": 11
+}

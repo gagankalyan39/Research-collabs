@@ -1,0 +1,33 @@
+{
+  "title": "Privacy Interpretation of Behavioural-based Anomaly Detection Approaches",
+  "title_overridden": true,
+  "authors": [
+    "Muhammad Imran Khan",
+    "Simon Foley",
+    "Barry O'Sullivan"
+  ],
+  "abstract": "This paper proposes the notion of 'Privacy-Anomaly Detection' and considers the question of whether behavioural-based anomaly detection approaches can have a privacy semantic interpretation and whether the detected anomalies can be related to the conventional (formal) definitions of privacy semantics such as k-anonymity. The idea is to learn the user's past querying behaviour in terms of privacy and then identifying deviations from past behaviour in order to detect privacy violations. Privacy attacks, violations of formal privacy definition, based on a sequence of SQL queries (query correlations) are also considered in the paper and it is shown that interactive querying settings are vulnerable to privacy attacks based on query sequences. Investigation on whether these types of privacy attacks can potentially manifest themselves as anomalies, specifically as privacy-anomalies was carried out. It is shown that in this paper that behavioural-based anomaly detection approaches have the potential to detect privacy attacks based on query sequences (violation of formal privacy definition) as privacy-anomalies.",
+  "venue": "arXiv",
+  "published_year": 2020,
+  "published_date": "2020-12-21",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2012.11541v1__Privacy_Interpretation_of_Behavioural-based_Anomaly_Dete.pdf",
+  "doi": null,
+  "arxiv_id": "2012.11541v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2012.11541v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus",
+    "zero-trust security"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "13c575828b7f7afb6b32b654bd96af0fc11f796e127be7b60cc6f42c895f3f78",
+  "page_count": 19
+}

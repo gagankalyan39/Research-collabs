@@ -1,0 +1,34 @@
+{
+  "title": "Protein-protein docking using a tensor train black-box optimization method",
+  "title_overridden": true,
+  "authors": [
+    "Dmitry Morozov",
+    "Artem Melnikov",
+    "Vishal Shete",
+    "Michael Perelshtein"
+  ],
+  "abstract": "Black-box optimization methods play an important role in many fields of computational simulation. In particular, such methods are often used in the design and modelling of biological systems, including proteins and their complexes with various ligands. This work is mainly focused on the protein-protein docking that plays a key role in modern drug-design workflows. We develop a black-box approach for such docking problems using a novel technique based on the tensor-train decomposition of high-dimensional interaction functions. Our method shows an advantage in terms of the discovered global minima and has a high potential for further implementation on a wide range of devices, including graphical processing units and quantum processing units.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-02-07",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2302.03410v1__Protein-protein_docking_using_a_tensor_train_black-box_o.pdf",
+  "doi": null,
+  "arxiv_id": "2302.03410v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2302.03410v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "physics.bio-ph",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "3f393f9502a7d5bd85f62f5421e596985d9445f3a3d214caa6d3ba8ac6922bb4",
+  "page_count": 6
+}

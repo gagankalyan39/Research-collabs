@@ -1,0 +1,2015 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/XODLMo/+39HKMkGvOmHlMUmJccw</id>
+  <title>arXiv Query: search_query=cat:q-bio.BM AND (all:protein OR all:molecular OR all:docking)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:01:18Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:q-bio.BM+AND+(all:protein+OR+(all:molecular+OR+all:docking))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>5057</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1605.09303v2</id>
+    <title>Highly flexible protein-peptide docking using CABS-dock</title>
+    <updated>2016-12-31T11:21:57Z</updated>
+    <link href="https://arxiv.org/abs/1605.09303v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1605.09303v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Protein-peptide molecular docking is a difficult modeling problem. It is even more challenging when significant conformational changes that may occur during the binding process need to be predicted. In this chapter, we demonstrate the capabilities and features of the CABS-dock server for flexible protein-peptide docking. CABS-dock allows highly efficient modeling of full peptide flexibility and significant flexibility of a protein receptor. During CABS-dock docking, the peptide folding and binding process is explicitly simulated and no information about the peptide binding site or its structure, is used. This chapter presents a successful CABS-dock use for docking a potentially therapeutic peptide to a protein target. Moreover, simulation contact maps, a new CABS-dock feature, are described and applied to the docking test case. Finally, a tutorial for running CABS-dock from the command line or command line scripts is provided. The CABS-dock web server is available from http://biocomp.chem.uw.edu.pl/CABSdock/</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-05-30T16:22:48Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <arxiv:journal_ref>Ora Schueler-Furman and Nir London (eds.), Modeling Peptide-Protein Interactions: Methods and Protocols, Methods in Molecular Biology, vol. 1561, 2017</arxiv:journal_ref>
+    <author>
+      <name>Maciej Pawel Ciemny</name>
+    </author>
+    <author>
+      <name>Mateusz Kurcinski</name>
+    </author>
+    <author>
+      <name>Konrad Jakub Kozak</name>
+    </author>
+    <author>
+      <name>Andrzej Kolinski</name>
+    </author>
+    <author>
+      <name>Sebastian Kmiecik</name>
+    </author>
+    <arxiv:doi>10.1007/978-1-4939-6798-8_6</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-1-4939-6798-8_6" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1607.04146v2</id>
+    <title>Molecular Mechanics of Chitin-Protein Interface</title>
+    <updated>2016-07-24T13:45:22Z</updated>
+    <link href="https://arxiv.org/abs/1607.04146v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1607.04146v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chitin and protein are two main building blocks for many natural biomaterials. The interaction between chitin and protein critically determines the properties of the composite biological materials. As living organisms usually encounter complex ambient conditions like water, pH and ions are critical factors towards the structural integrity of biomaterials. It is therefore essential to study the chitin-protein interface under different environmental conditions. Here, an atomistic model consisting of a chitin substrate and a protein filament is constructed, which is regarded as a representative of the chitin-protein interface existing in many chitin-based biomaterials. Based on this model, the mechanical properties of chitin-protein interface under different moisture and pH values are investigated through molecular dynamics simulations. The results reveal a weakening effect of water towards the chitin-protein interface, as well as acidity, i.e. the protonated protein forms a stronger adhesion to chitin than that in the alkaline environment. In addition, the effect from side-chain of protein is studied and it is found that certain kinds of amino acid can form hydrophobic connections to chitin surface, which means that these peptides partly dodge the weakening effect of water. Our observation indicates that terminuses and side-chains in protein are of importance in forming interfacial hydrogen bonds. From our full atomistic models, we can observe some molecular mechanisms about how protein interacts with chitin in different conditions, which may spotlight the engineering on biomaterials with similar interfaces.</summary>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-07-13T03:32:46Z</published>
+    <arxiv:comment>Conference proceeding for: Zechuan Yu and Denvid Lau (2014), "Molecular mechanics of chitin-protein interface", 7th World Congress of Biomechanics, 6-11 July, Boston, MA, USA</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.mtrl-sci"/>
+    <author>
+      <name>Zechuan Yu</name>
+    </author>
+    <author>
+      <name>Denvid Lau</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.07410v1</id>
+    <title>AlphaFold predicts the most complex protein knot and composite protein knots</title>
+    <updated>2022-07-15T11:38:45Z</updated>
+    <link href="https://arxiv.org/abs/2207.07410v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.07410v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The computer artificial intelligence system AlphaFold has recently predicted previously unknown three-dimensional structures of thousands of proteins. Focusing on the subset with high-confidence scores, we algorithmically analyze these predictions for cases where the protein backbone exhibits rare topological complexity, i.e. knotting. Amongst others, we discovered a $7_1$-knot, the most topologically complex knot ever found in a protein, as well several 6-crossing composite knots comprised of two methyltransferase or carbonic anhydrase domains, each containing a simple trefoil knot. These deeply embedded composite knots occur evidently by gene duplication and interconnection of knotted dimers. Finally, we report two new five-crossing knots including the first $5_1$-knot. Our list of analyzed structures forms the basis for future experimental studies to confirm these novel knotted topologies and to explore their complex folding mechanisms.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-15T11:38:45Z</published>
+    <arxiv:comment>This article appeared openly accessible in M. A. Brems et al., Protein Science. 2022; 31( 8):e4380 and may be found at https://doi.org/10.1002/pro.4380</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <arxiv:journal_ref>Protein Science. 2022; 31( 8):e4380</arxiv:journal_ref>
+    <author>
+      <name>Maarten A. Brems</name>
+    </author>
+    <author>
+      <name>Robert Runkel</name>
+    </author>
+    <author>
+      <name>Todd O. Yeates</name>
+    </author>
+    <author>
+      <name>Peter Virnau</name>
+    </author>
+    <arxiv:doi>10.1002/pro.4380</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/pro.4380" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1605.09266v1</id>
+    <title>Towards protein-protein docking with significant structural changes using CABS-dock</title>
+    <updated>2016-05-30T15:12:40Z</updated>
+    <link href="https://arxiv.org/abs/1605.09266v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1605.09266v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The protein-protein interactions (PPIs) are crucial for understanding the majority of cellular processes. PPIs play important role in gene transcription regulation, cellular signaling, molecular basis of immune response and more. Moreover, a disruption of hese mechanisms is frequently postulated as a possible cause of diseases such as Alzheimer's or cancer. For many of biologically relevant cases the structure of protein-protein complexes remain unknown. Therefore computational techniques, including molecular docking, have become a valuable part of drug discovery pipelines. Unfortunately, none of the widely used protein-protein docking tools is free from serious limitations. Typically, in docking simulations the protein flexibility is either completely neglected or very limited. Additionally, some knowledge of the approximate location and/or the shape of the active site is also required. Such limitations arise mostly from the enormous number of degrees of freedom of protein-protein systems. In this paper, an efficient computational method for protein-protein docking is proposed and initially tested on a single docking case. The proposed method is based on a two-step procedure. In the first step, CABS-dock web server for protein-peptide docking is used to dock a peptide, which is the appropriate protein fragment responsible for the protein-protein interaction, to the other protein partner. During peptide docking, no knowledge about the binding site, nor the peptide structure, is used and the peptide is allowed to be fully flexible. In the second step, the docked peptide is used in the structural adjustment of protein complex partners. The proposed method allowed us to obtain a high accuracy model, therefore it provides a promising framework for further advances.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-05-30T15:12:40Z</published>
+    <arxiv:comment>IWBBIO 2016 International work-conference on Bioinformatics and biomedical engineering. Proceedings Extended abstracts 20-22 April, 2016, Granada (SPAIN)</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Maciej Pawel Ciemny</name>
+    </author>
+    <author>
+      <name>Mateusz Kurcinski</name>
+    </author>
+    <author>
+      <name>Andrzej Kolinski</name>
+    </author>
+    <author>
+      <name>Sebastian Kmiecik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.01461v1</id>
+    <title>Docking-Aware Attention: Dynamic Protein Representations through Molecular Context Integration</title>
+    <updated>2025-02-03T15:52:38Z</updated>
+    <link href="https://arxiv.org/abs/2502.01461v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.01461v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Computational prediction of enzymatic reactions represents a crucial challenge in sustainable chemical synthesis across various scientific domains, ranging from drug discovery to materials science and green chemistry. These syntheses rely on proteins that selectively catalyze complex molecular transformations. These protein catalysts exhibit remarkable substrate adaptability, with the same protein often catalyzing different chemical transformations depending on its molecular partners. Current approaches to protein representation in reaction prediction either ignore protein structure entirely or rely on static embeddings, failing to capture how proteins dynamically adapt their behavior to different substrates. We present Docking-Aware Attention (DAA), a novel architecture that generates dynamic, context-dependent protein representations by incorporating molecular docking information into the attention mechanism. DAA combines physical interaction scores from docking predictions with learned attention patterns to focus on protein regions most relevant to specific molecular interactions. We evaluate our method on enzymatic reaction prediction, where it outperforms previous state-of-the-art methods, achieving 62.2\% accuracy versus 56.79\% on complex molecules and 55.54\% versus 49.45\% on innovative reactions. Through detailed ablation studies and visualizations, we demonstrate how DAA generates interpretable attention patterns that adapt to different molecular contexts. Our approach represents a general framework for context-aware protein representation in biocatalysis prediction, with potential applications across enzymatic synthesis planning. We open-source our implementation and pre-trained models to facilitate further research.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-03T15:52:38Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Amitay Sicherman</name>
+    </author>
+    <author>
+      <name>Kira Radinsky</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.15055v1</id>
+    <title>Group Ligands Docking to Protein Pockets</title>
+    <updated>2025-01-25T03:36:17Z</updated>
+    <link href="https://arxiv.org/abs/2501.15055v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.15055v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking is a key task in computational biology that has attracted increasing interest from the machine learning community. While existing methods have achieved success, they generally treat each protein-ligand pair in isolation. Inspired by the biochemical observation that ligands binding to the same target protein tend to adopt similar poses, we propose \textsc{GroupBind}, a novel molecular docking framework that simultaneously considers multiple ligands docking to a protein. This is achieved by introducing an interaction layer for the group of ligands and a triangle attention module for embedding protein-ligand and group-ligand pairs. By integrating our approach with diffusion-based docking model, we set a new S performance on the PDBBind blind docking benchmark, demonstrating the effectiveness of our proposed molecular docking paradigm.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-25T03:36:17Z</published>
+    <arxiv:comment>18 pages, published in ICLR 2025</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Jiaqi Guan</name>
+    </author>
+    <author>
+      <name>Jiahan Li</name>
+    </author>
+    <author>
+      <name>Xiangxin Zhou</name>
+    </author>
+    <author>
+      <name>Xingang Peng</name>
+    </author>
+    <author>
+      <name>Sheng Wang</name>
+    </author>
+    <author>
+      <name>Yunan Luo</name>
+    </author>
+    <author>
+      <name>Jian Peng</name>
+    </author>
+    <author>
+      <name>Jianzhu Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.12915v1</id>
+    <title>Synthetic Protein-Ligand Complex Generation for Deep Molecular Docking</title>
+    <updated>2025-09-16T10:09:09Z</updated>
+    <link href="https://arxiv.org/abs/2509.12915v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.12915v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The scarcity of experimental protein-ligand complexes poses a significant challenge for training robust deep learning models for molecular docking. Given the prohibitive cost and time constraints associated with experimental structure determination, scalable generation of realistic protein-ligand complexes is needed to expand available datasets for model development. In this study, we introduce a novel workflow for the procedural generation and validation of synthetic protein-ligand complexes, combining a diverse ensemble of generation techniques and rigorous quality control. We assessed the utility of these synthetic datasets by retraining established docking models, Smina and Gnina, and evaluating their performance on standard benchmarks including the PDBBind core set and the PoseBusters dataset. Our results demonstrate that models trained on synthetic data achieve performance comparable to models trained on experimental data, indicating that current synthetic complexes can effectively capture many salient features of protein-ligand interactions. However, we did not observe significant improvements in docking or scoring accuracy over conventional methods or experimental data augmentation. These findings highlight the promise as well as the current limitations of synthetic data for deep learning-based molecular docking and underscore the need for further refinement in generation methodologies and evaluation strategies to fully exploit the potential of synthetic datasets for this application.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-16T10:09:09Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Sofiene Khiari</name>
+    </author>
+    <author>
+      <name>Matthew R. Masters</name>
+    </author>
+    <author>
+      <name>Amr H. Mahmoud</name>
+    </author>
+    <author>
+      <name>Markus A. Lill</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1511.01388v1</id>
+    <title>The Computation of Cyclic Peptide with Prolin-Prolin Bond as Fusion Inhibitor of DENV Envelope Protein through Molecular Docking and Molecular Dynamics Simulation</title>
+    <updated>2015-10-27T05:30:29Z</updated>
+    <link href="https://arxiv.org/abs/1511.01388v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1511.01388v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A disease that caused by dengue virus (DENV) has become the major health problem of the world. Nowadays, no effective treatment is available to overcome the disease due to the level of dengue virus pathogeneses. A novel treatment method such as antiviral drug is highly necessary for coping with the dengue disease. Envelope protein is one of the non-structural proteins of DENV, which engaged in the viral fusion process. The fusion process is mediated by the conformational change in the protein structure from dimer to trimer state. The previous research showed the existing cavity on the dimer structure of the envelope protein. The existing ligand could get into cavity of the envelope protein, stabilize the dimer structure or hamper the transition of dimer protein into trimer. In this fashion, the fusion process can be prevented. The aim of this research is designing the cyclic peptide with prolin-prolin bond as fusion inhibitor of DENV envelope protein through molecular docking and molecular dynamics simulation. The screening of 3,883 cyclic peptides, each of them connected by prolin-prolin bond, through molecular docking resulted in five best ligands. The pharmacological and toxicity character of these five ligands were analised in silico. The result showed that PYRRP was the best ligand. PAWRP was also chosen as the best ligand because it showed good affinity with protein cavity. Stability of ligand-protein complex was analyzed by molecular dynamics simulation. The result showed that PYRRP ligand was able to support the stability of DENV envelope protein dimer structure at 310 K and 312 K. While PAWRP ligand actively formed complex with the DENV envelope protein at 310 K compared to 312 K. Thus the PYRRP ligand has a potential to be developed as DENV fusion inhibitor.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-10-27T05:30:29Z</published>
+    <arxiv:comment>15 pages, ICBS BIO-UGM, Yogyakarta, Indonesia, 20-21 September 2015</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Arli Aditya Parikesit</name>
+    </author>
+    <author>
+      <name>Hilyatuz zahroh</name>
+    </author>
+    <author>
+      <name>Andreas S Nugroho</name>
+    </author>
+    <author>
+      <name>Amalia Hapsari</name>
+    </author>
+    <author>
+      <name>Usman Sumo Friend Tambunan</name>
+    </author>
+    <arxiv:doi>10.13140/2.1.4133.3760</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.13140/2.1.4133.3760" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.03617v1</id>
+    <title>MEGADOCK-GUI: a GUI-based complete cross-docking tool for exploring protein-protein interactions</title>
+    <updated>2021-05-08T07:32:06Z</updated>
+    <link href="https://arxiv.org/abs/2105.03617v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.03617v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Information on protein-protein interactions (PPIs) not only advances our understanding of molecular biology but also provides important clues for target selection in drug discovery and the design of PPI inhibitors. One of the techniques used for computational prediction of PPIs is protein-protein docking calculations, and a variety of software has been developed. However, a friendly interface for users who are not sufficiently familiar with the command line interface has not been developed so far. In this study, we have developed a graphical user interface, MEGADOCK-GUI, which enables users to easily predict PPIs and protein complex structures. In addition to the original 3-D molecular viewer and input file preparation functions, MEGADOCK-GUI is software that can automatically perform complete cross-docking of $M$ vs. $N$ proteins. With MEGADOCK-GUI, various applications related to the prediction of PPIs, such as ensemble docking that handles multiple conformations of proteins and screening of binding partner proteins that bind to specific proteins, can now be easily performed.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.MN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-08T07:32:06Z</published>
+    <arxiv:comment>9 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Masahito Ohue</name>
+    </author>
+    <author>
+      <name>Yutaka Akiyama</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.07455v1</id>
+    <title>Advances to tackle backbone flexibility in protein docking</title>
+    <updated>2020-10-15T00:53:35Z</updated>
+    <link href="https://arxiv.org/abs/2010.07455v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.07455v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Computational docking methods can provide structural models of protein-protein complexes, but protein backbone flexibility upon association often thwarts accurate predictions. In recent blind challenges, medium or high accuracy models were submitted in less than 20% of the "difficult" targets (with significant backbone change or uncertainty). Here, we describe recent developments in protein-protein docking and highlight advances that tackle backbone flexibility. In molecular dynamics and Monte Carlo approaches, enhanced sampling techniques have reduced time-scale limitations. Internal coordinate formulations can now capture realistic motions of monomers and complexes using harmonic dynamics. And machine learning approaches adaptively guide docking trajectories or generate novel binding site predictions from deep neural networks trained on protein interfaces. These tools poise the field to break through the longstanding challenge of correctly predicting complex structures with significant conformational change.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-15T00:53:35Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Ameya Harmalkar</name>
+    </author>
+    <author>
+      <name>Jeffrey J. Gray</name>
+    </author>
+    <arxiv:doi>10.1016/j.sbi.2020.11.011</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.sbi.2020.11.011" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.13583v1</id>
+    <title>Evaluating and Scoring Ebolavirus Protein-protein Docking Models Using PIsToN</title>
+    <updated>2025-11-17T16:46:34Z</updated>
+    <link href="https://arxiv.org/abs/2511.13583v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.13583v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Protein-protein docking is crucial for understanding how proteins interact. Numerous docking tools have been developed to discover possible conformations of two interacting proteins. However, the reliability and success of these docking tools rely on their scoring function. Accurate and efficient scoring functions are necessary to distinguish between native and non-native docking models to ensure the accuracy of a docking tool. Like in other fields where deep learning methods have been successfully utilized, these methods have also introduced innovative scoring functions. An outstanding tool for scoring and differentiating native-like docking models from non-native or incorrect conformations is called Protein binding Interfaces with Transformer Networks (PIsToN). PIsToN significantly outperforms state-of-the-art scoring functions. Using models of complexes obtained from binding the Ebola Virus Protein VP40 to the host cell's Sec24c protein as an example, we show how to evaluate docking models using PIsToN.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-17T16:46:34Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Azam Shirali</name>
+    </author>
+    <author>
+      <name>Vitalii Stebliankin</name>
+    </author>
+    <author>
+      <name>Jimeng Shi</name>
+    </author>
+    <author>
+      <name>Prem Chapagain</name>
+    </author>
+    <author>
+      <name>Giri Narasimhan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.15201v3</id>
+    <title>DiffBindFR: An SE(3) Equivariant Network for Flexible Protein-Ligand Docking</title>
+    <updated>2023-12-19T06:54:06Z</updated>
+    <link href="https://arxiv.org/abs/2311.15201v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.15201v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking, a key technique in structure-based drug design, plays pivotal roles in protein-ligand interaction modeling, hit identification and optimization, in which accurate prediction of protein-ligand binding mode is essential. Conventional docking approaches perform well in redocking tasks with known protein binding pocket conformation in the complex state. However, in real-world docking scenario without knowing the protein binding conformation for a new ligand, accurately modeling the binding complex structure remains challenging as flexible docking is computationally expensive and inaccurate. Typical deep learning-based docking methods do not explicitly consider protein side chain conformations and fail to ensure the physical plausibility and detailed atomic interactions. In this study, we present DiffBindFR, a full-atom diffusion-based flexible docking model that operates over the product space of ligand overall movements and flexibility and pocket side chain torsion changes. We show that DiffBindFR has higher accuracy in producing native-like binding structures with physically plausible and detailed interactions than available docking methods. Furthermore, in the Apo and AlphaFold2 modeled structures, DiffBindFR demonstrates superior advantages in accurate ligand binding pose and protein binding conformation prediction, making it suitable for Apo and AlphaFold2 structure-based drug design. DiffBindFR provides a powerful flexible docking tool for modeling accurate protein-ligand binding structures.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-26T05:46:19Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Jintao Zhu</name>
+    </author>
+    <author>
+      <name>Zhonghui Gu</name>
+    </author>
+    <author>
+      <name>Jianfeng Pei</name>
+    </author>
+    <author>
+      <name>Luhua Lai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.07134v3</id>
+    <title>Do Deep Learning Models Really Outperform Traditional Approaches in Molecular Docking?</title>
+    <updated>2023-02-23T09:09:30Z</updated>
+    <link href="https://arxiv.org/abs/2302.07134v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.07134v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking, given a ligand molecule and a ligand binding site (called ``pocket'') on a protein, predicting the binding mode of the protein-ligand complex, is a widely used technique in drug design. Many deep learning models have been developed for molecular docking, while most existing deep learning models perform docking on the whole protein, rather than on a given pocket as the traditional molecular docking approaches, which does not match common needs. What's more, they claim to perform better than traditional molecular docking, but the approach of comparison is not fair, since traditional methods are not designed for docking on the whole protein without a given pocket. In this paper, we design a series of experiments to examine the actual performance of these deep learning models and traditional methods. For a fair comparison, we decompose the docking on the whole protein into two steps, pocket searching and docking on a given pocket, and build pipelines to evaluate traditional methods and deep learning methods respectively. We find that deep learning models are actually good at pocket searching, but traditional methods are better than deep learning models at docking on given pockets. Overall, our work explicitly reveals some potential problems in current deep learning models for molecular docking and provides several suggestions for future works.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-14T15:45:45Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Yuejiang Yu</name>
+    </author>
+    <author>
+      <name>Shuqi Lu</name>
+    </author>
+    <author>
+      <name>Zhifeng Gao</name>
+    </author>
+    <author>
+      <name>Hang Zheng</name>
+    </author>
+    <author>
+      <name>Guolin Ke</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.00004v1</id>
+    <title>RapidDock: Unlocking Proteome-scale Molecular Docking</title>
+    <updated>2024-10-16T09:28:59Z</updated>
+    <link href="https://arxiv.org/abs/2411.00004v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.00004v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accelerating molecular docking -- the process of predicting how molecules bind to protein targets -- could boost small-molecule drug discovery and revolutionize medicine. Unfortunately, current molecular docking tools are too slow to screen potential drugs against all relevant proteins, which often results in missed drug candidates or unexpected side effects occurring in clinical trials. To address this gap, we introduce RapidDock, an efficient transformer-based model for blind molecular docking. RapidDock achieves at least a $100 \times$ speed advantage over existing methods without compromising accuracy. On the Posebusters and DockGen benchmarks, our method achieves $52.1\%$ and $44.0\%$ success rates ($\text{RMSD}&lt;2$Å), respectively. The average inference time is $0.04$ seconds on a single GPU, highlighting RapidDock's potential for large-scale docking studies. We examine the key features of RapidDock that enable leveraging the transformer architecture for molecular docking, including the use of relative distance embeddings of $3$D structures in attention matrices, pre-training on protein folding, and a custom loss function invariant to molecular symmetries.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-16T09:28:59Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Rafał Powalski</name>
+    </author>
+    <author>
+      <name>Bazyli Klockiewicz</name>
+    </author>
+    <author>
+      <name>Maciej Jaśkowski</name>
+    </author>
+    <author>
+      <name>Bartosz Topolski</name>
+    </author>
+    <author>
+      <name>Paweł Dąbrowski-Tumański</name>
+    </author>
+    <author>
+      <name>Maciej Wiśniewski</name>
+    </author>
+    <author>
+      <name>Łukasz Kuciński</name>
+    </author>
+    <author>
+      <name>Piotr Miłoś</name>
+    </author>
+    <author>
+      <name>Dariusz Plewczynski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.12476v1</id>
+    <title>Energy-based Graph Convolutional Networks for Scoring Protein Docking Models</title>
+    <updated>2019-12-28T15:57:17Z</updated>
+    <link href="https://arxiv.org/abs/1912.12476v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.12476v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Structural information about protein-protein interactions, often missing at the interactome scale, is important for mechanistic understanding of cells and rational discovery of therapeutics. Protein docking provides a computational alternative to predict such information. However, ranking near-native docked models high among a large number of candidates, often known as the scoring problem, remains a critical challenge. Moreover, estimating model quality, also known as the quality assessment problem, is rarely addressed in protein docking.
+  In this study the two challenging problems in protein docking are regarded as relative and absolute scoring, respectively, and addressed in one physics-inspired deep learning framework. We represent proteins' and encounter complexes' 3D structures as intra- and inter-molecular residue contact graphs with atom-resolution node and edge features. And we propose a novel graph convolutional kernel that pool interacting nodes' features through edge features so that generalized interaction energies can be learned directly from graph data. The resulting energy-based graph convolutional networks (EGCN) with multi-head attention are trained to predict intra- and inter-molecular energies, binding affinities, and quality measures (interface RMSD) for encounter complexes. Compared to a state-of-the-art scoring function for model ranking, EGCN has significantly improved ranking for a CAPRI test set involving homology docking; and is comparable for Score_set, a CAPRI benchmark set generated by diverse community-wide docking protocols not known to training data. For Score_set quality assessment, EGCN shows about 27% improvement to our previous efforts. Directly learning from 3D structure data in graph representation, EGCN represents the first successful development of graph convolutional networks for protein docking.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-28T15:57:17Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <arxiv:journal_ref>Proteins: Structure, Function, and Bioinformatics 88, no. 8 (2020): 1091-1099</arxiv:journal_ref>
+    <author>
+      <name>Yue Cao</name>
+    </author>
+    <author>
+      <name>Yang Shen</name>
+    </author>
+    <arxiv:doi>10.1002/prot.25888</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/prot.25888" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.08986v1</id>
+    <title>Rigid Protein-Protein Docking via Equivariant Elliptic-Paraboloid Interface Prediction</title>
+    <updated>2024-01-17T05:39:03Z</updated>
+    <link href="https://arxiv.org/abs/2401.08986v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.08986v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The study of rigid protein-protein docking plays an essential role in a variety of tasks such as drug design and protein engineering. Recently, several learning-based methods have been proposed for the task, exhibiting much faster docking speed than those computational methods. In this paper, we propose a novel learning-based method called ElliDock, which predicts an elliptic paraboloid to represent the protein-protein docking interface. To be specific, our model estimates elliptic paraboloid interfaces for the two input proteins respectively, and obtains the roto-translation transformation for docking by making two interfaces coincide. By its design, ElliDock is independently equivariant with respect to arbitrary rotations/translations of the proteins, which is an indispensable property to ensure the generalization of the docking process. Experimental evaluations show that ElliDock achieves the fastest inference time among all compared methods and is strongly competitive with current state-of-the-art learning-based models such as DiffDock-PP and Multimer particularly for antibody-antigen docking.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-17T05:39:03Z</published>
+    <arxiv:comment>ICLR 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ziyang Yu</name>
+    </author>
+    <author>
+      <name>Wenbing Huang</name>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.11046v1</id>
+    <title>Conformational variability in proteins bound to single-stranded DNA: a new benchmark for new docking perspectives</title>
+    <updated>2022-10-20T06:41:24Z</updated>
+    <link href="https://arxiv.org/abs/2210.11046v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.11046v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We explored the Protein DataBank (PDB) to collect protein-ssDNA structures and create a multiconformational docking benchmark including both bound and unbound protein structures. Due to ssDNA high flexibility when not bound, no ssDNA unbound structure is included in the benchmark. For the 91 sequence-identity groups identified as bound-unbound structures of the same protein, we studied the conformational changes in the protein induced by the ssDNA binding. Moreover, based on several bound or unbound protein structures in some groups, we also assessed the intrinsic conformational variability in either bound or unbound conditions, and compared it to the supposedly binding-induced modifications. To illustrate a use case of this benchmark, we performed docking experiments using ATTRACT docking software. This benchmark is, to our knowledge, the first one made to peruse available structures of ssDNA-protein interactions to such an extent, aiming to improve computational docking tools dedicated to this kind of molecular interactions.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-20T06:41:24Z</published>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <arxiv:journal_ref>Proteins - Structure, Function and Bioinformatics, Wiley, 2022</arxiv:journal_ref>
+    <author>
+      <name>Dominique Mias-Lucquin</name>
+      <arxiv:affiliation>LORIA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Isaure Chauvot de Beauchene</name>
+      <arxiv:affiliation>LORIA</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.08095v3</id>
+    <title>Searching inhibitors for three important proteins of COVID-19 through molecular docking studies</title>
+    <updated>2020-07-29T07:35:30Z</updated>
+    <link href="https://arxiv.org/abs/2004.08095v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.08095v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The lack of recommended drugs or vaccines to deal with the COVID-19 is the main concern of this pandemic. The approved drugs for similar health problems, drugs under clinical trials, and molecules from medicinal plants extracts are investigated randomly to deal with the COVID-19 infection. Molecular docking, one of the best approach to search therapeutically potent drugs/molecules in real time with possible hope to apply on COVID-19. In this communication, molecular docking studies of 18 ligands were carried out with the three therapeutic target proteins of SARS-CoV-2, i.e., RNA-dependent RNA polymerase (RdRp), angiotensin-converting enzyme 2 (ACE2) and spike glycoprotein (SGp). The obtained results revealed that the phytochemicals showed better dock score in compared to the drugs paracetmol and hydroxychloroquine. Combining the dock score and medicinal properties, we believe the terpenoids based phytochemicals limonin and scopadulcic acid B can be further explored for potential use against COVID-19.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-17T07:42:24Z</published>
+    <arxiv:comment>13 pages, 4 figures, 1 table</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Seshu Vardhan</name>
+    </author>
+    <author>
+      <name>Suban K Sahoo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.12597v1</id>
+    <title>GNNAS-Dock: Budget Aware Algorithm Selection with Graph Neural Networks for Molecular Docking</title>
+    <updated>2024-11-19T16:01:54Z</updated>
+    <link href="https://arxiv.org/abs/2411.12597v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.12597v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking is a major element in drug discovery and design. It enables the prediction of ligand-protein interactions by simulating the binding of small molecules to proteins. Despite the availability of numerous docking algorithms, there is no single algorithm consistently outperforms the others across a diverse set of docking scenarios. This paper introduces GNNAS-Dock, a novel Graph Neural Network (GNN)-based automated algorithm selection system for molecular docking in blind docking situations. GNNs are accommodated to process the complex structural data of both ligands and proteins. They benefit from the inherent graph-like properties to predict the performance of various docking algorithms under different conditions. The present study pursues two main objectives: 1) predict the performance of each candidate docking algorithm, in terms of Root Mean Square Deviation (RMSD), thereby identifying the most accurate method for specific scenarios; and 2) choose the best computationally efficient docking algorithm for each docking case, aiming to reduce the time required for docking while maintaining high accuracy. We validate our approach on PDBBind 2020 refined set, which contains about 5,300 pairs of protein-ligand complexes.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-19T16:01:54Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Yiliang Yuan</name>
+    </author>
+    <author>
+      <name>Mustafa Misir</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.14108v7</id>
+    <title>Assessing the potential of deep learning for protein-ligand docking</title>
+    <updated>2026-03-20T22:50:05Z</updated>
+    <link href="https://arxiv.org/abs/2405.14108v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.14108v7" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The effects of ligand binding on protein structures and their in vivo functions carry numerous implications for modern biomedical research and biotechnology development efforts such as drug discovery. Although several deep learning (DL) methods and benchmarks designed for protein-ligand docking have recently been introduced, to date no prior works have systematically studied the behavior of the latest docking and structure prediction methods within the broadly applicable context of (1) using predicted (apo) protein structures for docking (e.g., for applicability to new proteins); (2) binding multiple (cofactor) ligands concurrently to a given target protein (e.g., for enzyme design); and (3) having no prior knowledge of binding pockets (e.g., for generalization to unknown pockets). To enable a deeper understanding of docking methods' real-world utility, we introduce PoseBench, the first comprehensive benchmark for broadly applicable protein-ligand docking. PoseBench enables researchers to rigorously and systematically evaluate DL methods for apo-to-holo protein-ligand docking and protein-ligand structure prediction using both primary ligand and multi-ligand benchmark datasets, the latter of which we introduce for the first time to the DL community. Empirically, using PoseBench, we find that (1) DL co-folding methods generally outperform comparable conventional and DL docking baseline algorithms, yet popular methods such as AlphaFold 3 are still challenged by prediction targets with novel binding poses; (2) certain DL co-folding methods are highly sensitive to their input multiple sequence alignments, while others are not; and (3) DL methods struggle to strike a balance between structural accuracy and chemical specificity when predicting novel or multi-ligand protein targets. Code, data, tutorials, and benchmark results are available at https://github.com/BioinfoMachineLearning/PoseBench.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-23T02:27:39Z</published>
+    <arxiv:comment>55 pages, 2 tables, 37 figures. Results updated (in v1.1.0) after addressing primary-ligand scoring bug (in v1.0.0). Code, data, tutorials, and benchmark results are available at https://github.com/BioinfoMachineLearning/PoseBench</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Alex Morehead</name>
+    </author>
+    <author>
+      <name>Nabin Giri</name>
+    </author>
+    <author>
+      <name>Jian Liu</name>
+    </author>
+    <author>
+      <name>Pawan Neupane</name>
+    </author>
+    <author>
+      <name>Jianlin Cheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1505.01138v2</id>
+    <title>Modeling of protein-peptide interactions using the CABS-dock web server for binding site search and flexible docking</title>
+    <updated>2015-07-28T14:27:05Z</updated>
+    <link href="https://arxiv.org/abs/1505.01138v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1505.01138v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Protein-peptide interactions play essential functional roles in living organisms and their structural characterization is a hot subject of current experimental and theoretical research. Computational modeling of the structure of protein-peptide interactions is usually divided into two stages: prediction of the binding site at a protein receptor surface, and then docking (and modeling) the peptide structure into the known binding site. This paper presents a comprehensive CABS-dock method for the simultaneous search of binding sites and flexible protein-peptide docking, available as a users friendly web server. We present example CABS-dock results obtained in the default CABS-dock mode and using its advanced options that enable the user to increase the range of flexibility for chosen receptor fragments or to exclude user-selected binding modes from docking search. Furthermore, we demonstrate a strategy to improve CABS-dock performance by assessing the quality of models with classical molecular dynamics. Finally, we discuss the promising extensions and applications of the CABS-dock method and provide a tutorial appendix for the convenient analysis and visualization of CABS-dock results. The CABS-dock web server is freely available at http://biocomp.chem.uw.edu.pl/CABSdock/</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-05-05T19:34:52Z</published>
+    <arxiv:comment>Published in Methods journal, available online 10 July 2015</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <arxiv:journal_ref>Methods, 93:72-83, 2016</arxiv:journal_ref>
+    <author>
+      <name>Maciej Blaszczyk</name>
+    </author>
+    <author>
+      <name>Mateusz Kurcinski</name>
+    </author>
+    <author>
+      <name>Maksim Kouza</name>
+    </author>
+    <author>
+      <name>Lukasz Wieteska</name>
+    </author>
+    <author>
+      <name>Aleksander Debinski</name>
+    </author>
+    <author>
+      <name>Andrzej Kolinski</name>
+    </author>
+    <author>
+      <name>Sebastian Kmiecik</name>
+    </author>
+    <arxiv:doi>10.1016/j.ymeth.2015.07.004</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ymeth.2015.07.004" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.00067v1</id>
+    <title>Bayesian active learning for optimization and uncertainty quantification in protein docking</title>
+    <updated>2019-01-31T20:52:06Z</updated>
+    <link href="https://arxiv.org/abs/1902.00067v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.00067v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivation: Ab initio protein docking represents a major challenge for optimizing a noisy and costly "black box"-like function in a high-dimensional space. Despite progress in this field, there is no docking method available for rigorous uncertainty quantification (UQ) of its solution quality (e.g. interface RMSD or iRMSD).
+  Results: We introduce a novel algorithm, Bayesian Active Learning (BAL), for optimization and UQ of such black-box functions and flexible protein docking. BAL directly models the posterior distribution of the global optimum (or native structures for protein docking) with active sampling and posterior estimation iteratively feeding each other. Furthermore, we use complex normal modes to represent a homogeneous Euclidean conformation space suitable for high-dimension optimization and construct funnel-like energy models for encounter complexes. Over a protein docking benchmark set and a CAPRI set including homology docking, we establish that BAL significantly improve against both starting points by rigid docking and refinements by particle swarm optimization, providing for one third targets a top-3 near-native prediction. BAL also generates tight confidence intervals with half range around 25% of iRMSD and confidence level at 85%. Its estimated probability of a prediction being native or not achieves binary classification AUROC at 0.93 and AUPRC over 0.60 (compared to 0.14 by chance); and also found to help ranking predictions. To the best of our knowledge, this study represents the first uncertainty quantification solution for protein docking, with theoretical rigor and comprehensive assessment.
+  Source codes are available at https://github.com/Shen-Lab/BAL.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-01-31T20:52:06Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Yue Cao</name>
+    </author>
+    <author>
+      <name>Yang Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.20366v2</id>
+    <title>Harmonic Torsional Diffusion for Protein-Ligand Flexible Docking</title>
+    <updated>2026-10-18T11:45:18Z</updated>
+    <link href="https://arxiv.org/abs/2608.20366v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.20366v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking requires reasoning jointly about ligand pose and protein flexibility. Most diffusion-based docking models predict torsional updates with generic Euclidean heads that ignore the periodic geometry of angular variables. This mismatch is especially limiting in flexible docking, where ligand conformations and pocket side chains co-adapt to form the bound complex. Here, we introduce Harmony, a harmonic torsional diffusion framework for flexible protein-ligand docking. Harmony parameterizes ligand and side-chain torsional score fields as derivatives of learned harmonic potentials on the circle, which are noised mode by mode in the Fourier basis owing to the properties of variance-exploding diffusion on the torus. This construction makes periodicity explicit and gives the model a frequency-aware inductive bias over rotameric motion. On the PDBBind benchmark, Harmony improves ligand pose accuracy and pocket all-atom reconstruction over recent flexible docking methods. On PoseBusters, it improves the physical validity of generated complexes. Case studies on EBNA1 and KRAS G12D illustrate the method's behavior on a polar and a shallow binding site, respectively. Together, these results indicate that aligning the score parameterization with the geometry of the diffusion process is a simple and effective lever for improving flexible docking.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-18T21:18:28Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2026</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Maksim Zhdanov</name>
+    </author>
+    <author>
+      <name>Pavel Strashnov</name>
+    </author>
+    <author>
+      <name>Vladislav Kurenkov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.08061v2</id>
+    <title>ETDock: A Novel Equivariant Transformer for Protein-Ligand Docking</title>
+    <updated>2026-01-03T02:40:21Z</updated>
+    <link href="https://arxiv.org/abs/2310.08061v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.08061v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Predicting the docking between proteins and ligands is a crucial and challenging task for drug discovery. However, traditional docking methods mainly rely on scoring functions, and deep learning-based docking approaches usually neglect the 3D spatial information of proteins and ligands, as well as the graph-level features of ligands, which limits their performance. To address these limitations, we propose an equivariant transformer neural network for protein-ligand docking pose prediction. Our approach involves the fusion of ligand graph-level features by feature processing, followed by the learning of ligand and protein representations using our proposed TAMformer module. Additionally, we employ an iterative optimization approach based on the predicted distance matrix to generate refined ligand poses. The experimental results on real datasets show that our model can achieve state-of-the-art performance.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-12T06:23:12Z</published>
+    <arxiv:comment>The article has been accepted by Frontiers of Computer Science (FCS), with the DOI: {10.1007/s11704-026-51026-x}</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Yiqiang Yi</name>
+    </author>
+    <author>
+      <name>Xu Wan</name>
+    </author>
+    <author>
+      <name>Yatao Bian</name>
+    </author>
+    <author>
+      <name>Le Ou-Yang</name>
+    </author>
+    <author>
+      <name>Peilin Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1503.02032v1</id>
+    <title>CABS-dock web server for the flexible docking of peptides to proteins without prior knowledge of the binding site</title>
+    <updated>2015-03-06T18:40:11Z</updated>
+    <link href="https://arxiv.org/abs/1503.02032v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1503.02032v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Protein-peptide interactions play a key role in cell functions. Their structural characterization, though challenging, is important for the discovery of new drugs. The CABS-dock web server provides an interface for modeling protein-peptide interactions using a highly efficient protocol for the flexible docking of peptides to proteins. While other docking algorithms require pre-defined localization of the binding site, CABS-dock doesn't require such knowledge. Given a protein receptor structure and a peptide sequence (and starting from random conformations and positions of the peptide), CABS-dock performs simulation search for the binding site allowing for full flexibility of the peptide and small fluctuations of the receptor backbone. This protocol was extensively tested over the largest dataset of non-redundant protein-peptide interactions available to date (including bound and unbound docking cases). For over 80% of bound and unbound data set cases, we obtained models with high or medium accuracy (sufficient for practical applications). Additionally, as optional features, CABS-dock can exclude user-selected binding modes from docking search or to increase the level of flexibility for chosen receptor fragments. CABS-dock is freely available as a web server at http://biocomp.chem.uw.edu.pl/CABSdock</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-03-06T18:40:11Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <arxiv:journal_ref>Nucleic Acids Research, 43 (W1): W419-W424, 2015</arxiv:journal_ref>
+    <author>
+      <name>Mateusz Kurcinski</name>
+    </author>
+    <author>
+      <name>Michal Jamroz</name>
+    </author>
+    <author>
+      <name>Maciej Blaszczyk</name>
+    </author>
+    <author>
+      <name>Andrzej Kolinski</name>
+    </author>
+    <author>
+      <name>Sebastian Kmiecik</name>
+    </author>
+    <arxiv:doi>10.1093/nar/gkv456</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/nar/gkv456" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.05738v1</id>
+    <title>Smiles2Dock: an open large-scale multi-task dataset for ML-based molecular docking</title>
+    <updated>2024-06-09T11:13:03Z</updated>
+    <link href="https://arxiv.org/abs/2406.05738v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.05738v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Docking is a crucial component in drug discovery aimed at predicting the binding conformation and affinity between small molecules and target proteins. ML-based docking has recently emerged as a prominent approach, outpacing traditional methods like DOCK and AutoDock Vina in handling the growing scale and complexity of molecular libraries. However, the availability of comprehensive and user-friendly datasets for training and benchmarking ML-based docking algorithms remains limited. We introduce Smiles2Dock, an open large-scale multi-task dataset for molecular docking. We created a framework combining P2Rank and AutoDock Vina to dock 1.7 million ligands from the ChEMBL database against 15 AlphaFold proteins, giving us more than 25 million protein-ligand binding scores. The dataset leverages a wide range of high-accuracy AlphaFold protein models, encompasses a diverse set of biologically relevant compounds and enables researchers to benchmark all major approaches for ML-based docking such as Graph, Transformer and CNN-based methods. We also introduce a novel Transformer-based architecture for docking scores prediction and set it as an initial benchmark for our dataset. Our dataset and code are publicly available to support the development of novel ML-based methods for molecular docking to advance scientific research in this field.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-09T11:13:03Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Thomas Le Menestrel</name>
+    </author>
+    <author>
+      <name>Manuel Rivas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.10253v1</id>
+    <title>Quantified uncertainty of flexible protein-protein docking algorithms</title>
+    <updated>2019-06-24T22:24:29Z</updated>
+    <link href="https://arxiv.org/abs/1906.10253v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.10253v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The strength or weakness of an algorithm is ultimately governed by the confidence of its result. When the domain of the problem is large (e.g. traversal of a high-dimensional space), a perfect solution cannot be obtained, so approximations must be made. These approximations often lead to a reported quantity of interest (QOI) which varies between runs, decreasing the confidence of any single run. When the algorithm further computes this final QOI based on uncertain or noisy data, the variability (or lack of confidence) of the final QOI increases. Unbounded, these two sources of uncertainty (algorithmic approximations and uncertainty in input data) can result in a reported statistic that has low correlation with ground truth.
+  In biological applications, this is especially applicable, as the search space is generally approximated at least to some degree (e.g. a high percentage of protein structures are invalid or energetically unfavorable) and the explicit conversion from continuous to discrete space for protein representation implies some uncertainty in the input data. This research applies uncertainty quantification techniques to the difficult protein-protein docking problem, first showing the variability that exists in existing software, and then providing a method for computing probabilistic certificates in the form of Chernoff-like bounds. Finally, this paper leverages these probabilistic certificates to accurately bound the uncertainty in docking from two docking algorithms, providing a QOI that is both robust and statistically meaningful.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-24T22:24:29Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Nathan Clement</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.11459v2</id>
+    <title>Re-Dock: Towards Flexible and Realistic Molecular Docking with Diffusion Bridge</title>
+    <updated>2024-02-21T07:46:07Z</updated>
+    <link href="https://arxiv.org/abs/2402.11459v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.11459v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurate prediction of protein-ligand binding structures, a task known as molecular docking is crucial for drug design but remains challenging. While deep learning has shown promise, existing methods often depend on holo-protein structures (docked, and not accessible in realistic tasks) or neglect pocket sidechain conformations, leading to limited practical utility and unrealistic conformation predictions. To fill these gaps, we introduce an under-explored task, named flexible docking to predict poses of ligand and pocket sidechains simultaneously and introduce Re-Dock, a novel diffusion bridge generative model extended to geometric manifolds. Specifically, we propose energy-to-geometry mapping inspired by the Newton-Euler equation to co-model the binding energy and conformations for reflecting the energy-constrained docking generative process. Comprehensive experiments on designed benchmark datasets including apo-dock and cross-dock demonstrate our model's superior effectiveness and efficiency over current methods.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-18T05:04:50Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Yufei Huang</name>
+    </author>
+    <author>
+      <name>Odin Zhang</name>
+    </author>
+    <author>
+      <name>Lirong Wu</name>
+    </author>
+    <author>
+      <name>Cheng Tan</name>
+    </author>
+    <author>
+      <name>Haitao Lin</name>
+    </author>
+    <author>
+      <name>Zhangyang Gao</name>
+    </author>
+    <author>
+      <name>Siyuan Li</name>
+    </author>
+    <author>
+      <name>Stan. Z. Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.18574v1</id>
+    <title>Multi-scale Iterative Refinement towards Robust and Versatile Molecular Docking</title>
+    <updated>2023-11-30T14:09:20Z</updated>
+    <link href="https://arxiv.org/abs/2311.18574v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.18574v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking is a key computational tool utilized to predict the binding conformations of small molecules to protein targets, which is fundamental in the design of novel drugs. Despite recent advancements in geometric deep learning-based approaches leading to improvements in blind docking efficiency, these methods have encountered notable challenges, such as limited generalization performance on unseen proteins, the inability to concurrently address the settings of blind docking and site-specific docking, and the frequent occurrence of physical implausibilities such as inter-molecular steric clash. In this study, we introduce DeltaDock, a robust and versatile framework designed for efficient molecular docking to overcome these challenges. DeltaDock operates in a two-step process: rapid initial complex structures sampling followed by multi-scale iterative refinement of the initial structures. In the initial stage, to sample accurate structures with high efficiency, we develop a ligand-dependent binding site prediction model founded on large protein models and graph neural networks. This model is then paired with GPU-accelerated sampling algorithms. The sampled structures are updated using a multi-scale iterative refinement module that captures both protein-ligand atom-atom interactions and residue-atom interactions in the following stage. Distinct from previous geometric deep learning methods that are conditioned on the blind docking setting, DeltaDock demonstrates superior performance in both blind docking and site-specific docking settings. Comprehensive experimental results reveal that DeltaDock consistently surpasses baseline methods in terms of docking accuracy. Furthermore, it displays remarkable generalization capabilities and proficiency for predicting physically valid structures, thereby attesting to its robustness and reliability in various scenarios.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-30T14:09:20Z</published>
+    <arxiv:comment>13 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Jiaxian Yan</name>
+    </author>
+    <author>
+      <name>Zaixi Zhang</name>
+    </author>
+    <author>
+      <name>Kai Zhang</name>
+    </author>
+    <author>
+      <name>Qi Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.07395v2</id>
+    <title>Interactive molecular dynamics in virtual reality for accurate flexible protein-ligand docking</title>
+    <updated>2020-02-04T18:51:51Z</updated>
+    <link href="https://arxiv.org/abs/1908.07395v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.07395v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Simulating drug binding and unbinding is a challenge, as the rugged energy landscapes that separate bound and unbound states require extensive sampling that consumes significant computational resources. Here, we describe the use of interactive molecular dynamics in virtual reality (iMD-VR) as an accurate low-cost strategy for flexible protein-ligand docking. We outline an experimental protocol which enables expert iMD-VR users to guide ligands into and out of the binding pockets of trypsin, neuraminidase, and HIV-1 protease, and recreate their respective crystallographic protein-ligand binding poses within 5 - 10 minutes. Following a brief training phase, our studies shown that iMD-VR novices were able to generate unbinding and rebinding pathways on similar timescales as iMD-VR experts, with the majority able to recover binding poses within 2.15 Angstrom RMSD of the crystallographic binding pose. These results indicate that iMD-VR affords sufficient control for users to carry out the detailed atomic manipulations required to dock flexible ligands into dynamic enzyme active sites and recover crystallographic poses, offering an interesting new approach for simulating drug docking and generating binding hypotheses.</summary>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-20T14:26:08Z</published>
+    <arxiv:comment>PLOS ONE</arxiv:comment>
+    <arxiv:primary_category term="physics.bio-ph"/>
+    <author>
+      <name>Helen M. Deeks</name>
+    </author>
+    <author>
+      <name>Rebecca K. Walters</name>
+    </author>
+    <author>
+      <name>Stephanie R. Hare</name>
+    </author>
+    <author>
+      <name>Michael B. O'Connor</name>
+    </author>
+    <author>
+      <name>Adrian J. Mulholland</name>
+    </author>
+    <author>
+      <name>David R. Glowacki</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pone.0228461</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pone.0228461" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.04098v2</id>
+    <title>Molecular docking via quantum approximate optimization algorithm</title>
+    <updated>2024-05-16T02:58:13Z</updated>
+    <link href="https://arxiv.org/abs/2308.04098v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.04098v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking plays a pivotal role in drug discovery and precision medicine, enabling us to understand protein functions and advance novel therapeutics. Here, we introduce a potential alternative solution to this problem, the digitized-counterdiabatic quantum approximate optimization algorithm (DC-QAOA), which utilizes counterdiabatic driving and QAOA on a quantum computer. Our method was applied to analyze diverse biological systems, including the SARS-CoV-2 Mpro complex with PM-2-020B, the DPP-4 complex with piperidine fused imidazopyridine 34, and the HIV-1 gp120 complex with JP-III-048. The DC-QAOA exhibits superior performance, providing more accurate and biologically relevant docking results, especially for larger molecular docking problems. Moreover, QAOA-based algorithms demonstrate enhanced hardware compatibility in the noisy intermediate-scale quantum era, indicating their potential for efficient implementation under practical docking scenarios. Our findings underscore quantum computing's potential in drug discovery and offer valuable insights for optimizing protein-ligand docking processes.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-08T07:25:34Z</published>
+    <arxiv:comment>23 pages, 17 figures, All comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. Applied 21, 034036 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Qi-Ming Ding</name>
+    </author>
+    <author>
+      <name>Yi-Ming Huang</name>
+    </author>
+    <author>
+      <name>Xiao Yuan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.15156v2</id>
+    <title>SyNDock: N Rigid Protein Docking via Learnable Group Synchronization</title>
+    <updated>2023-05-25T01:27:47Z</updated>
+    <link href="https://arxiv.org/abs/2305.15156v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.15156v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The regulation of various cellular processes heavily relies on the protein complexes within a living cell, necessitating a comprehensive understanding of their three-dimensional structures to elucidate the underlying mechanisms. While neural docking techniques have exhibited promising outcomes in binary protein docking, the application of advanced neural architectures to multimeric protein docking remains uncertain. This study introduces SyNDock, an automated framework that swiftly assembles precise multimeric complexes within seconds, showcasing performance that can potentially surpass or be on par with recent advanced approaches. SyNDock possesses several appealing advantages not present in previous approaches. Firstly, SyNDock formulates multimeric protein docking as a problem of learning global transformations to holistically depict the placement of chain units of a complex, enabling a learning-centric solution. Secondly, SyNDock proposes a trainable two-step SE(3) algorithm, involving initial pairwise transformation and confidence estimation, followed by global transformation synchronization. This enables effective learning for assembling the complex in a globally consistent manner. Lastly, extensive experiments conducted on our proposed benchmark dataset demonstrate that SyNDock outperforms existing docking software in crucial performance metrics, including accuracy and runtime. For instance, it achieves a 4.5% improvement in performance and a remarkable millionfold acceleration in speed.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-23T08:57:18Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Yuanfeng Ji</name>
+    </author>
+    <author>
+      <name>Yatao Bian</name>
+    </author>
+    <author>
+      <name>Guoji Fu</name>
+    </author>
+    <author>
+      <name>Peilin Zhao</name>
+    </author>
+    <author>
+      <name>Ping Luo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2304.03889v1</id>
+    <title>DiffDock-PP: Rigid Protein-Protein Docking with Diffusion Models</title>
+    <updated>2023-04-08T02:10:44Z</updated>
+    <link href="https://arxiv.org/abs/2304.03889v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.03889v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Understanding how proteins structurally interact is crucial to modern biology, with applications in drug discovery and protein design. Recent machine learning methods have formulated protein-small molecule docking as a generative problem with significant performance boosts over both traditional and deep learning baselines. In this work, we propose a similar approach for rigid protein-protein docking: DiffDock-PP is a diffusion generative model that learns to translate and rotate unbound protein structures into their bound conformations. We achieve state-of-the-art performance on DIPS with a median C-RMSD of 4.85, outperforming all considered baselines. Additionally, DiffDock-PP is faster than all search-based methods and generates reliable confidence estimates for its predictions. Our code is publicly available at $\texttt{https://github.com/ketatam/DiffDock-PP}$</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-08T02:10:44Z</published>
+    <arxiv:comment>ICLR Machine Learning for Drug Discovery (MLDD) Workshop 2023</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Mohamed Amine Ketata</name>
+    </author>
+    <author>
+      <name>Cedrik Laue</name>
+    </author>
+    <author>
+      <name>Ruslan Mammadov</name>
+    </author>
+    <author>
+      <name>Hannes Stärk</name>
+    </author>
+    <author>
+      <name>Menghua Wu</name>
+    </author>
+    <author>
+      <name>Gabriele Corso</name>
+    </author>
+    <author>
+      <name>Céline Marquet</name>
+    </author>
+    <author>
+      <name>Regina Barzilay</name>
+    </author>
+    <author>
+      <name>Tommi S. Jaakkola</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.00191v1</id>
+    <title>Enhancing Ligand Pose Sampling for Molecular Docking</title>
+    <updated>2023-11-30T21:02:37Z</updated>
+    <link href="https://arxiv.org/abs/2312.00191v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.00191v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep learning promises to dramatically improve scoring functions for molecular docking, leading to substantial advances in binding pose prediction and virtual screening. To train scoring functions-and to perform molecular docking-one must generate a set of candidate ligand binding poses. Unfortunately, the sampling protocols currently used to generate candidate poses frequently fail to produce any poses close to the correct, experimentally determined pose, unless information about the correct pose is provided. This limits the accuracy of learned scoring functions and molecular docking. Here, we describe two improved protocols for pose sampling: GLOW (auGmented sampLing with sOftened vdW potential) and a novel technique named IVES (IteratiVe Ensemble Sampling). Our benchmarking results demonstrate the effectiveness of our methods in improving the likelihood of sampling accurate poses, especially for binding pockets whose shape changes substantially when different ligands bind. This improvement is observed across both experimentally determined and AlphaFold-generated protein structures. Additionally, we present datasets of candidate ligand poses generated using our methods for each of around 5,000 protein-ligand cross-docking pairs, for training and testing scoring functions. To benefit the research community, we provide these cross-docking datasets and an open-source Python implementation of GLOW and IVES at https://github.com/drorlab/GLOW_IVES .</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-30T21:02:37Z</published>
+    <arxiv:comment>Published at the Machine Learning for Structural Biology Workshop, NeurIPS 2023</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Patricia Suriana</name>
+    </author>
+    <author>
+      <name>Ron O. Dror</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1705.09868v1</id>
+    <title>Energy flow in biological system: Bioenergy transduction of V1-ATPase molecular rotary motor from E. hirae</title>
+    <updated>2017-05-27T21:31:53Z</updated>
+    <link href="https://arxiv.org/abs/1705.09868v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1705.09868v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We classify research fields in biology into those on flows of materials, energy, and information. As a representative energy transducing machinery in biology, our research target, V1-ATPase from a bacterium Enterococcus hirae, a typical molecular rotary motor is introduced. Structures of several intermediates of the rotary motor are described and the molecular mechanism of the motor converting chemical energy into mechanical energy is discussed. Comments and considerations on the information flow in biology, especially on the thermodynamic entropy in quantum physical and biological systems, are added in a separate section containing the biologist friendly presentation of this complicated question.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-05-27T21:31:53Z</published>
+    <arxiv:comment>Progress in Biophysics and Molecular Biology, 2017</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <arxiv:journal_ref>Progress in Biophysics and Molecular Biology 130, Part A, 33-38 (2017)</arxiv:journal_ref>
+    <author>
+      <name>Ichiro Yamato</name>
+    </author>
+    <author>
+      <name>Takeshi Murata</name>
+    </author>
+    <author>
+      <name>Andrei Khrennikov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.01776v2</id>
+    <title>DiffDock: Diffusion Steps, Twists, and Turns for Molecular Docking</title>
+    <updated>2023-02-11T17:58:30Z</updated>
+    <link href="https://arxiv.org/abs/2210.01776v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.01776v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Predicting the binding structure of a small molecule ligand to a protein -- a task known as molecular docking -- is critical to drug design. Recent deep learning methods that treat docking as a regression problem have decreased runtime compared to traditional search-based methods but have yet to offer substantial improvements in accuracy. We instead frame molecular docking as a generative modeling problem and develop DiffDock, a diffusion generative model over the non-Euclidean manifold of ligand poses. To do so, we map this manifold to the product space of the degrees of freedom (translational, rotational, and torsional) involved in docking and develop an efficient diffusion process on this space. Empirically, DiffDock obtains a 38% top-1 success rate (RMSD&lt;2A) on PDBBind, significantly outperforming the previous state-of-the-art of traditional docking (23%) and deep learning (20%) methods. Moreover, while previous methods are not able to dock on computationally folded structures (maximum accuracy 10.4%), DiffDock maintains significantly higher precision (21.7%). Finally, DiffDock has fast inference times and provides confidence estimates with high selective accuracy.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-04T17:38:14Z</published>
+    <arxiv:comment>International Conference on Learning Representations (ICLR 2023)</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Gabriele Corso</name>
+    </author>
+    <author>
+      <name>Hannes Stärk</name>
+    </author>
+    <author>
+      <name>Bowen Jing</name>
+    </author>
+    <author>
+      <name>Regina Barzilay</name>
+    </author>
+    <author>
+      <name>Tommi Jaakkola</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/q-bio/0605018v1</id>
+    <title>PIPER: An FFT-based Protein Docking Program with Pairwise Potentials</title>
+    <updated>2006-05-11T19:59:18Z</updated>
+    <link href="https://arxiv.org/abs/q-bio/0605018v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/q-bio/0605018v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The Fast Fourier Transform (FFT) correlation approach to protein-protein docking can evaluate the energies of billions of docked conformations on a grid if the energy is described in the form of a correlation function. Here, this restriction is removed, and the approach is efficiently used with pairwise interactions potentials that substantially improve the docking results. The basic idea is approximating the interaction matrix by its eigenvectors corresponding to the few dominant eigenvalues, resulting in an energy expression written as the sum of a few correlation functions, and solving the problem by repeated FFT calculations. In addition to describing how the method is implemented, we present a novel class of structure based pairwise intermolecular potentials. The DARS (Decoys As the Reference State) potentials are extracted from structures of protein-protein complexes and use large sets of docked conformations as decoys to derive atom pair distributions in the reference state. The current version of the DARS potential works well for enzyme-inhibitor complexes. With the new FFT-based program, DARS provides much better docking results than the earlier approaches, in many cases generating 50\% more near-native docked conformations. Although the potential is far from optimal for antibody-antigen pairs, the results are still slightly better than those given by an earlier FFT method. The docking program PIPER is freely available for non-commercial applications.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-05-11T19:59:18Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>D. Kozakov</name>
+    </author>
+    <author>
+      <name>R. Brenke</name>
+    </author>
+    <author>
+      <name>S. Comeau</name>
+    </author>
+    <author>
+      <name>S. Vajda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.06657v2</id>
+    <title>Molecular Docking via Weighted Subgraph Isomorphism on Quantum Annealers</title>
+    <updated>2025-02-21T18:17:51Z</updated>
+    <link href="https://arxiv.org/abs/2405.06657v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.06657v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking is an essential step in the drug discovery process involving the detection of three-dimensional poses of a ligand inside the active site of the protein. In this paper, we address the Molecular Docking search phase by formulating the problem in QUBO terms, suitable for an annealing approach. We propose a problem formulation as a weighted subgraph isomorphism between the ligand graph and the grid of the target protein pocket. In particular, we applied a graph representation to the ligand embedding all the geometrical properties of the molecule including its flexibility, and we created a weighted spatial grid to the 3D space region inside the pocket. Results and performance obtained with quantum annealers are compared with classical simulated annealing solvers.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-19T12:50:04Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <arxiv:journal_ref>2025</arxiv:journal_ref>
+    <author>
+      <name>Emanuele Triuzzi</name>
+    </author>
+    <author>
+      <name>Riccardo Mengoni</name>
+    </author>
+    <author>
+      <name>Francesco Micucci</name>
+    </author>
+    <author>
+      <name>Domenico Bonanni</name>
+    </author>
+    <author>
+      <name>Daniele Ottaviani</name>
+    </author>
+    <author>
+      <name>Andrea Beccari</name>
+    </author>
+    <author>
+      <name>Gianluca Palermo</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/ae0890</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/ae0890" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.11224v2</id>
+    <title>DeltaDock: A Unified Framework for Accurate, Efficient, and Physically Reliable Molecular Docking</title>
+    <updated>2024-10-16T11:56:57Z</updated>
+    <link href="https://arxiv.org/abs/2410.11224v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.11224v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking, a technique for predicting ligand binding poses, is crucial in structure-based drug design for understanding protein-ligand interactions. Recent advancements in docking methods, particularly those leveraging geometric deep learning (GDL), have demonstrated significant efficiency and accuracy advantages over traditional sampling methods. Despite these advancements, current methods are often tailored for specific docking settings, and limitations such as the neglect of protein side-chain structures, difficulties in handling large binding pockets, and challenges in predicting physically valid structures exist. To accommodate various docking settings and achieve accurate, efficient, and physically reliable docking, we propose a novel two-stage docking framework, DeltaDock, consisting of pocket prediction and site-specific docking. We innovatively reframe the pocket prediction task as a pocket-ligand alignment problem rather than direct prediction in the first stage. Then we follow a bi-level coarse-to-fine iterative refinement process to perform site-specific docking. Comprehensive experiments demonstrate the superior performance of DeltaDock. Notably, in the blind docking setting, DeltaDock achieves a 31\% relative improvement over the docking success rate compared with the previous state-of-the-art GDL model. With the consideration of physical validity, this improvement increases to about 300\%.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-15T03:09:06Z</published>
+    <arxiv:comment>Accepted by NeurIPS'24</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Jiaxian Yan</name>
+    </author>
+    <author>
+      <name>Zaixi Zhang</name>
+    </author>
+    <author>
+      <name>Jintao Zhu</name>
+    </author>
+    <author>
+      <name>Kai Zhang</name>
+    </author>
+    <author>
+      <name>Jianfeng Pei</name>
+    </author>
+    <author>
+      <name>Qi Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.02767v1</id>
+    <title>Markov State Models of protein-protein encounters</title>
+    <updated>2021-05-06T15:41:04Z</updated>
+    <link href="https://arxiv.org/abs/2105.02767v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.02767v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This chapter reviews how molecular dynamics simulations, experimental data, and Markov state models can synergize to map-out the mechanism of protein-protein association and dissociation.</summary>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-06T15:41:04Z</published>
+    <arxiv:comment>Contribution to "Protein Interaction. The Molecular Basis of Interactomics." Wiley (2022) Editors: Volkhard Helms, Prof. Dr., Olga Kalinina, Prof. Dr. -- Pre-print deposited with permission from publisher</arxiv:comment>
+    <arxiv:primary_category term="physics.bio-ph"/>
+    <author>
+      <name>Simon Olsson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1606.04247v1</id>
+    <title>Characterization of protein complexes using chemical cross-linking coupled electrospray mass spectrometry</title>
+    <updated>2016-06-14T08:34:04Z</updated>
+    <link href="https://arxiv.org/abs/1606.04247v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1606.04247v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Identification and characterization of large protein complexes is a mainstay of biochemical toolboxes. Utilization of cross-linking chemicals can facilitate the capture and identification of transient or weak interactions of a transient nature. Here we describe a detailed methodology for cell culture based proteomic approach. We describe the generation of cells stably expressing green fluorescent protein (GFP)- tagged proteins under the tetracycline-inducible promoter and subsequent proteomic analysis of GFP-interacting proteins. We include a list of proteins that were identified as interactors of GFP.</summary>
+    <category term="q-bio.MN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-06-14T08:34:04Z</published>
+    <arxiv:comment>This is a useful methodology for studying protein networks using mass spectrometry. Included are a list of GFP non-specific interactions and detailed methods for protein-protein interaction studies</arxiv:comment>
+    <arxiv:primary_category term="q-bio.MN"/>
+    <author>
+      <name>Timothy D. Cummins</name>
+    </author>
+    <author>
+      <name>Gopal P. Sapkota</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.11401v1</id>
+    <title>Multibody molecular docking on a quantum annealer</title>
+    <updated>2022-10-20T16:47:36Z</updated>
+    <link href="https://arxiv.org/abs/2210.11401v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.11401v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking, which aims to find the most stable interacting configuration of a set of molecules, is of critical importance to drug discovery. Although a considerable number of classical algorithms have been developed to carry out molecular docking, most focus on the limiting case of docking two molecules. Since the number of possible configurations of N molecules is exponential in N, those exceptions which permit docking of more than two molecules scale poorly, requiring exponential resources to find high-quality solutions. Here, we introduce a one-hot encoded quadratic unconstrained binary optimization formulation (QUBO) of the multibody molecular docking problem, which is suitable for solution by quantum annealer. Our approach involves a classical pre-computation of pairwise interactions, which scales only quadratically in the number of bodies while permitting well-vetted scoring functions like the Rosetta REF2015 energy function to be used. In a second step, we use the quantum annealer to sample low-energy docked configurations efficiently, considering all possible docked configurations simultaneously through quantum superposition. We show that we are able to minimize the time needed to find diverse low-energy docked configurations by tuning the strength of the penalty used to enforce the one-hot encoding, demonstrating a 3-4 fold improvement in solution quality and diversity over performance achieved with conventional penalty strengths. By mapping the configurational search to a form compatible with current- and future-generation quantum annealers, this work provides an alternative means of solving multibody docking problems that may prove to have performance advantages for large problems, potentially circumventing the exponential scaling of classical approaches and permitting a much more efficient solution to a problem central to drug discovery and validation pipelines.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-20T16:47:36Z</published>
+    <arxiv:comment>16 pages, 5 figures, 3 appendices (20 pages with appendices)</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Mohit Pandey</name>
+    </author>
+    <author>
+      <name>Tristan Zaborniak</name>
+    </author>
+    <author>
+      <name>Hans Melo</name>
+    </author>
+    <author>
+      <name>Alexey Galda</name>
+    </author>
+    <author>
+      <name>Vikram K. Mulligan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.24487v1</id>
+    <title>CABS-flex standalone 3: an open command-line platform for protein flexibility simulation, peptide structure modeling, and protein-peptide docking</title>
+    <updated>2026-06-23T12:20:09Z</updated>
+    <link href="https://arxiv.org/abs/2606.24487v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.24487v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Summary: CABS-flex standalone 3 is an open command-line platform for fast CABS-based coarse-grained modeling of protein flexibility, peptide structures, and global or information-guided protein-peptide docking, coupled with all-atom reconstruction and analysis. The package builds on the established CABS-flex and CABS-dock ecosystem, widely used in structural bioinformatics for protein flexibility simulations and flexible protein-peptide docking. It provides a Python 3 implementation that brings together previous standalone functionality with recent developments in protein flexibility simulation, linear and cyclic peptide modeling, extended reporting and visualization, and deep-learning-based all-atom reconstruction with cg2all.
+  Availability and Implementation: CABS-flex standalone 3 is implemented in Python 3 and is freely available as an open-source command-line package. Documentation is available at https://cabsflex.lcbio.pl. Source code is available at https://github.com/LCBio/CABSflex_standalone.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-23T12:20:09Z</published>
+    <arxiv:comment>8 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Chandran Nithin</name>
+    </author>
+    <author>
+      <name>Karol Wroblewski</name>
+    </author>
+    <author>
+      <name>Piotr Szukalo</name>
+    </author>
+    <author>
+      <name>Ayomide Fasemire</name>
+    </author>
+    <author>
+      <name>Aleksander Kuriata</name>
+    </author>
+    <author>
+      <name>Mateusz Kurcinski</name>
+    </author>
+    <author>
+      <name>Andrzej Kolinski</name>
+    </author>
+    <author>
+      <name>Sebastian Kmiecik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.15226v1</id>
+    <title>Network Pharmacology, Molecular Docking, and MR Analysis: Targets and Mechanisms of Gegen Qinlian Decoction for Helicobacter pylori</title>
+    <updated>2023-09-26T19:43:53Z</updated>
+    <link href="https://arxiv.org/abs/2309.15226v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.15226v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Objective: The study explored therapeutic targets and mechanisms of Gegen Qinlian Decoction for Helicobacter pylori infection and related gastric cancer using network pharmacology, molecular docking, and Mendelian randomization.
+  Methods: Medicinal components of Gegen Qinlian Decoction were extracted from TCMSP and HERB databases. Disease treatment targets were sourced from DisGeNET and PubChem. Interaction networks were constructed via the STRING database and visualized using Cytoscape 3.9.1. Enrichment analysis of intersected targets was performed using DAVID and Metascapes. Molecular docking employed Autodock Tools 1.5.6 and PyMOL 2.5.2. Mendelian randomization was based on the ukb-b-531 sample from UK Biobank.
+  Results: 146 active components and 248 targets from Gegen Qinlian Decoction were identified. 66 targets overlapped with Helicobacter pylori infection genes. Molecular docking highlighted interactions between primary drug components like quercetin, wogonin, kaempferol, and target genes PTGS1, PTGS2, MAPK14. Mendelian randomization pinpointed genes like IGF2, PIK3CG, GJA1, and PLAU associated with Helicobacter pylori infection.
+  Conclusion: Gegen Qinlian Decoction's active components target Helicobacter pylori infection through diverse targets and pathways, presenting potential research avenues.</summary>
+    <category term="q-bio.MN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-26T19:43:53Z</published>
+    <arxiv:comment>16pages</arxiv:comment>
+    <arxiv:primary_category term="q-bio.MN"/>
+    <author>
+      <name>Ruotong. Lu</name>
+    </author>
+    <author>
+      <name>Xiaozhe. Huang</name>
+    </author>
+    <author>
+      <name>Sihuan. Deng</name>
+    </author>
+    <author>
+      <name>Haikun. Du</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.05682v1</id>
+    <title>Long Short-Term Memory to predict 3D Amino acids Positions in GPCR Molecular Dynamics</title>
+    <updated>2022-06-02T16:40:10Z</updated>
+    <link href="https://arxiv.org/abs/2207.05682v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.05682v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>G-Protein Coupled Receptors (GPCRs) are a big family of eukaryotic cell transmembrane proteins, responsible for numerous biological processes. From a practical viewpoint around 34\% of the drugs approved by the US Food and Drug Administration target these receptors. They can be analyzed from their simulated molecular dynamics, including the prediction of their behavior in the presence of drugs. In this paper, the capability of Long Short-Term Memory Networks (LSTMs) are evaluated to learn and predict the molecular dynamic trajectories of a receptor. Several models were trained with the 3D position of the amino acids of the receptor considering different transformations on the position of the amino acid, such as their centers of mass, the geometric centers and the position of the $α$--carbon for each amino acid. The error of the prediction of the position was evaluated by the mean average error (MAE) and root-mean-square deviation (RMSD). The LSTM models show a robust performance, with results comparable to the state-of-the-art in non-dynamic 3D predictions. The best MAE and RMSD values were found for the mass center of the amino acids with 0.078 Å and 0.156 Å respectively. This work shows the potential of LSTM to predict the molecular dynamics of GPRCs.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-02T16:40:10Z</published>
+    <arxiv:comment>G-Protein Coupled Receptors, LSTM, Molecular Dynamics</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Juan Manuel López-Correa</name>
+    </author>
+    <author>
+      <name>Caroline König</name>
+    </author>
+    <author>
+      <name>Alfredo Vellido</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/q-bio/0406025v2</id>
+    <title>Unbound Protein-Protein Docking Selections by the DFIRE-based Statistical Pair Potential</title>
+    <updated>2004-10-14T17:38:18Z</updated>
+    <link href="https://arxiv.org/abs/q-bio/0406025v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/q-bio/0406025v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  A newly developed statistical pair potential based on Distance-scaled Finite Ideal-gas REference (DFIRE) state is applied to unbound protein-protein docking structure selections. The performance of the DFIRE energy function is compared to those of the well-established ZDOCK energy scores and RosettaDock energy function using the comprehensive decoy sets generated by ZDOCK and RosettaDock. Despite significant difference in the functional forms and complexities of the three energy scores, the differences in overall performance for docking structure selections are small between DFIRE and ZDOCK2.3 and between DFIRE and RosettaDock. This result is remarkable considering that a single-term DFIRE energy function was originally designed for monomer proteins while multiple-term energy functions of ZDOCK and RosettaDock were specifically optimized for docking. This provides hope that the accuracy of the existing energy functions for docking can be improved.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-06-12T21:00:35Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Song Liu</name>
+    </author>
+    <author>
+      <name>Chi Zhang</name>
+    </author>
+    <author>
+      <name>Yaoqi Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1812.05965v1</id>
+    <title>Localization of Energetic Frustration in Proteins</title>
+    <updated>2018-12-14T14:47:03Z</updated>
+    <link href="https://arxiv.org/abs/1812.05965v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1812.05965v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a detailed heuristic method to quantify the degree of local energetic frustration manifested by protein molecules. Current applications are realized in computational experiments where a protein structure is visualized highlighting the energetic conflicts or the concordance of the local interactions in that structure. Minimally frustrated linkages highlight the stable folding core of the molecule. Sites of high local frustration, in contrast, often indicate functionally relevant regions such as binding, active or allosteric sites.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-12-14T14:47:03Z</published>
+    <arxiv:comment>17 pages, 3 figures. Part of a Methods in Molecular Biology book on Protein Folding and Stability</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>A. Brenda Guzovsky</name>
+    </author>
+    <author>
+      <name>Nicholas P. Schafer</name>
+    </author>
+    <author>
+      <name>Peter G. Wolynes</name>
+    </author>
+    <author>
+      <name>Diego U. Ferreiro</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.19868v1</id>
+    <title>Resource-Efficient Bio-Molecular Docking on a NISQ-era Digital Quantum Computer</title>
+    <updated>2026-08-20T10:27:47Z</updated>
+    <link href="https://arxiv.org/abs/2608.19868v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.19868v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking is a vital computational task in drug discovery, wherein the objective is to efficiently identify optimal binding poses between a ligand and a target receptor protein. Due to the combinatorial explosion of possible binding configurations, docking of large and flexible molecules remains a computationally intensive problem, especially at scale. Early studies have revealed that the molecular docking can be re-cast as a maximum vertex-weighted clique problem (MVWCP) problem on a compatibility graph to be solved classically. In this work, we proposed a hybrid quantum-classical approach for molecular docking leveraging the MVWCP formalism with a variational full-basis encoding (FBE) strategy, which enables efficient encoding of classical binary variables with Bloch sphere vectors. We further prove that a global minimizer of the FBE objective can always be chosen to be a pure product state, thereby providing a rigorous justification for its optimization using a unitary variational circuit. The molecular docking problem is first mapped to a cost Hamiltonian that is minimized within a variational framework, optimized via a randomized imaginary time evolution (ITE)-inspired warm start, and gradient-based techniques. Finally, we also executed the circuit on an IBM quantum computer, underlying the feasibility and of quantum-assisted optimization for structure-based drug design and point towards the broader utility of advanced encoding techniques in quantum optimization for computational biology.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-20T10:27:47Z</published>
+    <arxiv:comment>22 pages, 8 figures; Comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Tianqi Chen</name>
+    </author>
+    <author>
+      <name>Adrian M. Mak</name>
+    </author>
+    <author>
+      <name>Jianguo Li</name>
+    </author>
+    <author>
+      <name>Jian Feng Kong</name>
+    </author>
+    <author>
+      <name>Chandra Verma</name>
+    </author>
+    <author>
+      <name>Sebastian Maurer-Stroh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.09486v2</id>
+    <title>Graph neural networks and attention-based CNN-LSTM for protein classification</title>
+    <updated>2023-02-22T05:40:04Z</updated>
+    <link href="https://arxiv.org/abs/2204.09486v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.09486v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper focuses on three critical problems on protein classification. Firstly, Carbohydrate-active enzyme (CAZyme) classification can help people to understand the properties of enzymes. However, one CAZyme may belong to several classes. This leads to Multi-label CAZyme classification. Secondly, to capture information from the secondary structure of protein, protein classification is modeled as graph classification problem. Thirdly, compound-protein interactions prediction employs graph learning for compound with sequential embedding for protein. This can be seen as classification task for compound-protein pairs. This paper proposes three models for protein classification. Firstly, this paper proposes a Multi-label CAZyme classification model using CNN-LSTM with Attention mechanism. Secondly, this paper proposes a variational graph autoencoder based subspace learning model for protein graph classification. Thirdly, this paper proposes graph isomorphism networks (GIN) and Attention-based CNN-LSTM for compound-protein interactions prediction, as well as comparing GIN with graph convolution networks (GCN) and graph attention networks (GAT) in this task. The proposed models are effective for protein classification. Source code and data are available at https://github.com/zshicode/GNN-AttCL-protein. Besides, this repository collects and collates the benchmark datasets with respect to above problems, including CAZyme classification, enzyme protein graph classification, compound-protein interactions prediction, drug-target affinities prediction and drug-drug interactions prediction. Hence, the usage for evaluation by benchmark datasets can be more conveniently.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-20T14:34:29Z</published>
+    <arxiv:comment>Briefings of project outcomes about deep learning on protein classification</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Zhuangwei Shi</name>
+    </author>
+    <author>
+      <name>Bo Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1407.3752v1</id>
+    <title>An Introduction to Biomolecular Simulations and Docking</title>
+    <updated>2014-07-14T18:01:40Z</updated>
+    <link href="https://arxiv.org/abs/1407.3752v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1407.3752v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The biomolecules in and around a living cell -- proteins, nucleic acids, lipids, carbohydrates -- continuously sample myriad conformational states that are thermally accessible at physiological temperatures. Simultaneously, a given biomolecule also samples (and is sampled by) a rapidly fluctuating local environment comprised of other biopolymers, small molecules, water, ions, etc. that diffuse to within a few nanometers, leading to inter-molecular contacts that stitch together large supramolecular assemblies. Indeed, all biological systems can be viewed as dynamic networks of molecular interactions. As a complement to experimentation, molecular simulation offers a uniquely powerful approach to analyze biomolecular structure, mechanism, and dynamics; this is possible because the molecular contacts that define a complicated biomolecular system are governed by the same physical principles (forces, energetics) that characterize individual small molecules, and these simpler systems are relatively well-understood. With modern algorithms and computing capabilities, simulations are now an indispensable tool for examining biomolecular assemblies in atomic detail, from the conformational motion in an individual protein to the diffusional dynamics and inter-molecular collisions in the early stages of formation of cellular-scale assemblies such as the ribosome. This text introduces the physicochemical foundations of molecular simulations and docking, largely from the perspective of biomolecular interactions.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-07-14T18:01:40Z</published>
+    <arxiv:comment>The text is accompanied by 6 figures and 5 boxes. The text is in press at Molecular Simulation (2014), as part of a special issue on simulations in molecular biology</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Cameron Mura</name>
+    </author>
+    <author>
+      <name>Charles E. McAnany</name>
+    </author>
+    <arxiv:doi>10.1080/08927022.2014.935372</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/08927022.2014.935372" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.02845v1</id>
+    <title>Combining docking pose rank and structure with deep learning improves protein-ligand binding mode prediction</title>
+    <updated>2019-10-07T15:12:32Z</updated>
+    <link href="https://arxiv.org/abs/1910.02845v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.02845v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a simple, modular graph-based convolutional neural network that takes structural information from protein-ligand complexes as input to generate models for activity and binding mode prediction. Complex structures are generated by a standard docking procedure and fed into a dual-graph architecture that includes separate sub-networks for the ligand bonded topology and the ligand-protein contact map. This network division allows contributions from ligand identity to be distinguished from effects of protein-ligand interactions on classification. We show, in agreement with recent literature, that dataset bias drives many of the promising results on virtual screening that have previously been reported. However, we also show that our neural network is capable of learning from protein structural information when, as in the case of binding mode prediction, an unbiased dataset is constructed. We develop a deep learning model for binding mode prediction that uses docking ranking as input in combination with docking structures. This strategy mirrors past consensus models and outperforms the baseline docking program in a variety of tests, including on cross-docking datasets that mimic real-world docking use cases. Furthermore, the magnitudes of network predictions serve as reliable measures of model confidence</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-07T15:12:32Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Joseph A. Morrone</name>
+    </author>
+    <author>
+      <name>Jeffrey K. Weber</name>
+    </author>
+    <author>
+      <name>Tien Huynh</name>
+    </author>
+    <author>
+      <name>Heng Luo</name>
+    </author>
+    <author>
+      <name>Wendy D. Cornell</name>
+    </author>
+    <arxiv:doi>10.1021/acs.jcim.9b00927</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1021/acs.jcim.9b00927" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1605.09269v1</id>
+    <title>Flexible protein-peptide docking using CABS-dock with knowledge about the binding site</title>
+    <updated>2016-05-30T15:17:00Z</updated>
+    <link href="https://arxiv.org/abs/1605.09269v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1605.09269v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite considerable efforts, structural prediction of protein-peptide complexes is still a very challenging task, mainly due to two reasons: high flexibility of the peptides and transient character of their interactions with proteins. Recently we have developed an automated web server CABS-dock (http://biocomp.chem.uw.edu.pl/CABSdock), which conducts flexible protein-peptide docking without any knowledge about the binding site. Our method allows for full flexibility of the peptide, whereas the flexibility of the receptor is restricted to near native conformations considering the main chain, and full flexibility of the side chains. Performance of the CABS-dock server was thoroughly tested on a benchmark of 171 test cases, both bound and unbound. Evaluation of the obtained results showed overall good performance of the method, especially that no information of the binding site was used. From unsuccessful experiments we learned that the accuracy of docking might be significantly improved, if only little information of the binding site was considered. In fact, in real-life applications user typically has access to some data indicating the location and/or structure of the binding site. In the current work, we test and demonstrate the performance of the CABS-dock server with two new features. The first one allows to utilize the knowledge about receptor residue(s) constituting the binding site, and the second one allows to enforce the desired secondary structure on the peptide structure. Based on the given example, we observe significant improvement of the docking accuracy in comparison to the default CABS-dock mode.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-05-30T15:17:00Z</published>
+    <arxiv:comment>IWBBIO 2016 International work-conference on Bioinformatics and biomedical engineering. Proceedings Extended abstracts 20-22 April, 2016, Granada (SPAIN)</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Mateusz Kurcinski</name>
+    </author>
+    <author>
+      <name>Maciej Pawel Ciemny</name>
+    </author>
+    <author>
+      <name>Maciej Blaszczyk</name>
+    </author>
+    <author>
+      <name>Andrzej Kolinski</name>
+    </author>
+    <author>
+      <name>Sebastian Kmiecik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1801.09442v3</id>
+    <title>Preface to Introduction to Protein Structural Bioinformatics</title>
+    <updated>2023-07-06T18:06:54Z</updated>
+    <link href="https://arxiv.org/abs/1801.09442v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1801.09442v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While many good textbooks are available on Protein Structure, Molecular Simulations, Thermodynamics and Bioinformatics methods in general, there is no good introductory level book for the field of Structural Bioinformatics. This book aims to give an introduction into Structural Bioinformatics, which is where the previous topics meet to explore three dimensional protein structures through computational analysis. We provide an overview of existing computational techniques, to validate, simulate, predict and analyse protein structures. More importantly, it will aim to provide practical knowledge about how and when to use such techniques. We will consider proteins from three major vantage points: Protein structure quantification, Protein structure prediction, and Protein simulation &amp; dynamics.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-01-29T10:54:27Z</published>
+    <arxiv:comment>This is the preface to the book "Introduction to Protein Structural Bioinformatics", and it contains links to all the (published) chapters on arxiv. The update contains small textual revisions and adding available arxiv hyperlinks for the chapters</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>K. Anton Feenstra</name>
+    </author>
+    <author>
+      <name>Sanne Abeln</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.02169v2</id>
+    <title>Introduction to Protein Structure</title>
+    <updated>2023-07-06T18:07:01Z</updated>
+    <link href="https://arxiv.org/abs/2307.02169v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.02169v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While many good textbooks are available on Protein Structure, Molecular Simulations, Thermodynamics and Bioinformatics methods in general, there is no good introductory level book for the field of Structural Bioinformatics. This book aims to give an introduction into Structural Bioinformatics, which is where the previous topics meet to explore three dimensional protein structures through computational analysis. We provide an overview of existing computational techniques, to validate, simulate, predict and analyse protein structures. More importantly, it will aim to provide practical knowledge about how and when to use such techniques. We will consider proteins from three major vantage points: Protein structure quantification, Protein structure prediction, and Protein simulation &amp; dynamics.
+  Within the living cell, protein molecules perform specific functions, typically by interacting with other proteins, DNA, RNA or small molecules. They take on a specific three dimensional structure, encoded by its amino acid sequence, which allows them to function within the cell. Hence, the understanding of a protein's function is tightly coupled to its sequence and its three dimensional structure. Before going into protein structure analysis and prediction, and protein folding and dynamics, here, we give a short and concise introduction into the basics of protein structures.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-05T10:12:55Z</published>
+    <arxiv:comment>editorial responsability: Laura Hoekstra, K. Anton Feenstra, Sanne Abeln. This chapter is part of the book "Introduction to Protein Structural Bioinformatics". The Preface arXiv:1801.09442 contains links to all the (published) chapters. The update adds available arxiv hyperlinks for the chapters</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Annika Jacobsen</name>
+    </author>
+    <author>
+      <name>Erik van Dijk</name>
+    </author>
+    <author>
+      <name>Halima Mouhib</name>
+    </author>
+    <author>
+      <name>Bas Stringer</name>
+    </author>
+    <author>
+      <name>Olga Ivanova</name>
+    </author>
+    <author>
+      <name>Jose Gavaldá-Garciá</name>
+    </author>
+    <author>
+      <name>Laura Hoekstra</name>
+    </author>
+    <author>
+      <name>K. Anton Feenstra</name>
+    </author>
+    <author>
+      <name>Sanne Abeln</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.04323v2</id>
+    <title>Equivariant Scalar Fields for Molecular Docking with Fast Fourier Transforms</title>
+    <updated>2024-09-01T17:30:48Z</updated>
+    <link href="https://arxiv.org/abs/2312.04323v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.04323v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking is critical to structure-based virtual screening, yet the throughput of such workflows is limited by the expensive optimization of scoring functions involved in most docking algorithms. We explore how machine learning can accelerate this process by learning a scoring function with a functional form that allows for more rapid optimization. Specifically, we define the scoring function to be the cross-correlation of multi-channel ligand and protein scalar fields parameterized by equivariant graph neural networks, enabling rapid optimization over rigid-body degrees of freedom with fast Fourier transforms. The runtime of our approach can be amortized at several levels of abstraction, and is particularly favorable for virtual screening settings with a common binding pocket. We benchmark our scoring functions on two simplified docking-related tasks: decoy pose scoring and rigid conformer docking. Our method attains similar but faster performance on crystal structures compared to the widely-used Vina and Gnina scoring functions, and is more robust on computationally predicted structures. Code is available at https://github.com/bjing2016/scalar-fields.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-07T14:32:32Z</published>
+    <arxiv:comment>ICLR 2024</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Bowen Jing</name>
+    </author>
+    <author>
+      <name>Tommi Jaakkola</name>
+    </author>
+    <author>
+      <name>Bonnie Berger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.16375v1</id>
+    <title>Ranking protein-protein models with large language models and graph neural networks</title>
+    <updated>2024-07-23T10:51:35Z</updated>
+    <link href="https://arxiv.org/abs/2407.16375v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.16375v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Protein-protein interactions (PPIs) are associated with various diseases, including cancer, infections, and neurodegenerative disorders. Obtaining three-dimensional structural information on these PPIs serves as a foundation to interfere with those or to guide drug design. Various strategies can be followed to model those complexes, all typically resulting in a large number of models. A challenging step in this process is the identification of good models (near-native PPI conformations) from the large pool of generated models. To address this challenge, we previously developed DeepRank-GNN-esm, a graph-based deep learning algorithm for ranking modelled PPI structures harnessing the power of protein language models. Here, we detail the use of our software with examples. DeepRank-GNN-esm is freely available at https://github.com/haddocking/DeepRank-GNN-esm</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-23T10:51:35Z</published>
+    <arxiv:comment>14 pages. Detailed protocol to use our DeepRank-GNN-esm software to analyse models of protein-protein complexes</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Xiaotong Xu</name>
+    </author>
+    <author>
+      <name>Alexandre M. J. J. Bonvin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.02174v2</id>
+    <title>Introduction to Protein Folding</title>
+    <updated>2023-07-06T18:08:23Z</updated>
+    <link href="https://arxiv.org/abs/2307.02174v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.02174v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While many good textbooks are available on Protein Structure, Molecular Simulations, Thermodynamics and Bioinformatics methods in general, there is no good introductory level book for the field of Structural Bioinformatics. This book aims to give an introduction into Structural Bioinformatics, which is where the previous topics meet to explore three dimensional protein structures through computational analysis. We provide an overview of existing computational techniques, to validate, simulate, predict and analyse protein structures. More importantly, it will aim to provide practical knowledge about how and when to use such techniques. We will consider proteins from three major vantage points: Protein structure quantification, Protein structure prediction, and Protein simulation &amp; dynamics.
+  In this chapter we explore basic physical and chemical concepts required to understand protein folding. We introduce major (de)stabilising factors of folded protein structures such as the hydrophobic effect and backbone entropy. In addition, we consider different states along the folding pathway, as well as natively disordered proteins and aggregated protein states. In this chapter, an intuitive understanding is provided about the protein folding process, to prepare for the next chapter on the thermodynamics of protein folding. In particular, it is emphasized that protein folding is a stochastic process and that proteins unfold and refold in a dynamic equilibrium. The effect of temperature on the stability of the folded and unfolded states is also explained.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-05T10:13:08Z</published>
+    <arxiv:comment>editorial responsability: Juami H. M. van Gils, K. Anton Feenstra, Sanne Abeln. This chapter is part of the book "Introduction to Protein Structural Bioinformatics". The Preface arXiv:1801.09442 contains links to all the (published) chapters. The update adds available arxiv hyperlinks for the chapters</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Juami H. M. van Gils</name>
+    </author>
+    <author>
+      <name>Erik van Dijk</name>
+    </author>
+    <author>
+      <name>Ali May</name>
+    </author>
+    <author>
+      <name>Halima Mouhib</name>
+    </author>
+    <author>
+      <name>Jochem Bijlard</name>
+    </author>
+    <author>
+      <name>Annika Jacobsen</name>
+    </author>
+    <author>
+      <name>Isabel Houtkamp</name>
+    </author>
+    <author>
+      <name>K. Anton Feenstra</name>
+    </author>
+    <author>
+      <name>Sanne Abeln</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1803.04479v1</id>
+    <title>Machine Learning Harnesses Molecular Dynamics to Discover New $μ$ Opioid Chemotypes</title>
+    <updated>2018-03-12T19:32:21Z</updated>
+    <link href="https://arxiv.org/abs/1803.04479v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1803.04479v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Computational chemists typically assay drug candidates by virtually screening compounds against crystal structures of a protein despite the fact that some targets, like the $μ$ Opioid Receptor and other members of the GPCR family, traverse many non-crystallographic states. We discover new conformational states of $μOR$ with molecular dynamics simulation and then machine learn ligand-structure relationships to predict opioid ligand function. These artificial intelligence models identified a novel $μ$ opioid chemotype.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-03-12T19:32:21Z</published>
+    <arxiv:comment>28 pages, machine learning, computational biology, GPCRs, molecular dynamics, molecular docking, molecular simulation</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Evan N. Feinberg</name>
+    </author>
+    <author>
+      <name>Amir Barati Farimani</name>
+    </author>
+    <author>
+      <name>Rajendra Uprety</name>
+    </author>
+    <author>
+      <name>Amanda Hunkele</name>
+    </author>
+    <author>
+      <name>Gavril W. Pasternak</name>
+    </author>
+    <author>
+      <name>Susruta Majumdar</name>
+    </author>
+    <author>
+      <name>Vijay S. Pande</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.12055v1</id>
+    <title>Prediction of Novel CXCR7 Inhibitors Using QSAR Modeling and Validation via Molecular Docking</title>
+    <updated>2025-05-17T15:38:55Z</updated>
+    <link href="https://arxiv.org/abs/2505.12055v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.12055v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>CXCR7, a G-protein-coupled chemokine receptor, has recently emerged as a key player in cancer progression, particularly in driving angiogenesis and metastasis. Despite its significance, currently, few effective inhibitors exist for targeting this receptor. In this study aimed to address this gap by developing a QSAR model to predict potential CXCR7 inhibitors, followed by validation through molecular docking. Using the Extra Trees classifier for QSAR modeling and employing a combination of physicochemical descriptors and molecular fingerprints, compounds were classified as active or inactive with a high accuracy of 0.85. The model could efficiently screen a large dataset, identifying several promising CXCR7 inhibitors. The predicted inhibitors were further validated through molecular docking studies, revealing strong binding affinities, with the best docking score of -12.24 +- 0.49 kcal/mol. Visualization of the docked structures in both 2D and 3D confirmed the interactions between the inhibitors and the CXCR7 receptor, reinforcing their potential efficacy.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-17T15:38:55Z</published>
+    <arxiv:comment>Copyright IEEE 2025. Permission from IEEE must be obtained for all other uses, including reprinting/republishing for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work. DOI: https://doi.org/10.1109/InCoWoCo64194.2024.10863533</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <arxiv:journal_ref>2024 First International Conference for Women in Computing (InCoWoCo), Pune, India, 2024, pp. 1-5</arxiv:journal_ref>
+    <author>
+      <name>Belaguppa Manjunath Ashwin Desai</name>
+    </author>
+    <author>
+      <name>Merla Sudha</name>
+    </author>
+    <author>
+      <name>Suvarna Ghosh</name>
+    </author>
+    <author>
+      <name>Pronama Biswas</name>
+    </author>
+    <arxiv:doi>10.1109/InCoWoCo64194.2024.10863533</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/InCoWoCo64194.2024.10863533" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.03410v1</id>
+    <title>Protein-protein docking using a tensor train black-box optimization method</title>
+    <updated>2023-02-07T11:35:13Z</updated>
+    <link href="https://arxiv.org/abs/2302.03410v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.03410v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Black-box optimization methods play an important role in many fields of computational simulation. In particular, such methods are often used in the design and modelling of biological systems, including proteins and their complexes with various ligands. This work is mainly focused on the protein-protein docking that plays a key role in modern drug-design workflows. We develop a black-box approach for such docking problems using a novel technique based on the tensor-train decomposition of high-dimensional interaction functions. Our method shows an advantage in terms of the discovered global minima and has a high potential for further implementation on a wide range of devices, including graphical processing units and quantum processing units.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-07T11:35:13Z</published>
+    <arxiv:comment>6 pages, 3 figures, 1 table</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Dmitry Morozov</name>
+    </author>
+    <author>
+      <name>Artem Melnikov</name>
+    </author>
+    <author>
+      <name>Vishal Shete</name>
+    </author>
+    <author>
+      <name>Michael Perelshtein</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1511.08097v2</id>
+    <title>One-Dimensional Structural Properties of Proteins in the Coarse-Grained CABS Model</title>
+    <updated>2016-10-29T12:51:39Z</updated>
+    <link href="https://arxiv.org/abs/1511.08097v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1511.08097v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the significant increase in computational power, molecular modeling of protein structure using classical all-atom approaches remains inefficient, at least for most of the protein targets in the focus of biomedical research. Perhaps the most successful strategy to overcome the inefficiency problem is multiscale modeling to merge all-atom and coarse-grained models. This chapter describes a well-established CABS coarse-grained protein model. The CABS (C-Alpha, C-Beta and Side chains) model assumes a 2-4 united-atom representation of amino acids, knowledge-based force field (derived from the statistical regularities seen in known protein sequences and structures) and efficient Monte Carlo sampling schemes (MC dynamics, MC replica-exchange, and combinations). A particular emphasis is given to the unique design of the CABS force-field, which is largely defined using one-dimensional structural properties of proteins, including protein secondary structure. This chapter also presents CABS-based modeling methods, including multiscale tools for de novo structure prediction, modeling of protein dynamics and prediction of protein-peptide complexes. CABS-based tools are freely available at http://biocomp.chem.uw.edu.pl/tools</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-11-25T15:46:58Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <arxiv:journal_ref>Prediction of Protein Secondary Structure, Methods in Molecular Biology, vol 1484, pp 83-113, 2017</arxiv:journal_ref>
+    <author>
+      <name>Sebastian Kmiecik</name>
+    </author>
+    <author>
+      <name>Andrzej Kolinski</name>
+    </author>
+    <arxiv:doi>10.1007/978-1-4939-6406-2_8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-1-4939-6406-2_8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1206.3509v1</id>
+    <title>A Novel Approach for Protein Structure Prediction</title>
+    <updated>2012-06-15T16:31:45Z</updated>
+    <link href="https://arxiv.org/abs/1206.3509v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1206.3509v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The idea of this project is to study the protein structure and sequence relationship using the hidden markov model and artificial neural network. In this context we have assumed two hidden markov models. In first model we have taken protein secondary structures as hidden and protein sequences as observed. In second model we have taken protein sequences as hidden and protein structures as observed. The efficiencies for both the hidden markov models have been calculated. The results show that the efficiencies of first model is greater that the second one .These efficiencies are cross validated using artificial neural network. This signifies the importance of protein secondary structures as the main hidden controlling factors due to which we observe a particular amino acid sequence. This also signifies that protein secondary structure is more conserved in comparison to amino acid sequence.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-06-15T16:31:45Z</published>
+    <arxiv:comment>Protein structure prediction is one of the most important goals pursued by bioinformatics. An undergraduate project report containing 107 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Saurabh Sarkar</name>
+    </author>
+    <author>
+      <name>Prateek Malhotra</name>
+    </author>
+    <author>
+      <name>Virender Guman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.06069v2</id>
+    <title>E3Bind: An End-to-End Equivariant Network for Protein-Ligand Docking</title>
+    <updated>2023-06-01T10:05:06Z</updated>
+    <link href="https://arxiv.org/abs/2210.06069v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.06069v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In silico prediction of the ligand binding pose to a given protein target is a crucial but challenging task in drug discovery. This work focuses on blind flexible selfdocking, where we aim to predict the positions, orientations and conformations of docked molecules. Traditional physics-based methods usually suffer from inaccurate scoring functions and high inference cost. Recently, data-driven methods based on deep learning techniques are attracting growing interest thanks to their efficiency during inference and promising performance. These methods usually either adopt a two-stage approach by first predicting the distances between proteins and ligands and then generating the final coordinates based on the predicted distances, or directly predicting the global roto-translation of ligands. In this paper, we take a different route. Inspired by the resounding success of AlphaFold2 for protein structure prediction, we propose E3Bind, an end-to-end equivariant network that iteratively updates the ligand pose. E3Bind models the protein-ligand interaction through careful consideration of the geometric constraints in docking and the local context of the binding site. Experiments on standard benchmark datasets demonstrate the superior performance of our end-to-end trainable model compared to traditional and recently-proposed deep learning methods.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-12T10:25:54Z</published>
+    <arxiv:comment>International Conference on Learning Representations (ICLR 2023)</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Yangtian Zhang</name>
+    </author>
+    <author>
+      <name>Huiyu Cai</name>
+    </author>
+    <author>
+      <name>Chence Shi</name>
+    </author>
+    <author>
+      <name>Bozitao Zhong</name>
+    </author>
+    <author>
+      <name>Jian Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.02175v2</id>
+    <title>Thermodynamics of Protein Folding</title>
+    <updated>2023-07-06T18:08:27Z</updated>
+    <link href="https://arxiv.org/abs/2307.02175v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.02175v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While many good textbooks are available on Protein Structure, Molecular Simulations, Thermodynamics and Bioinformatics methods in general, there is no good introductory level book for the field of Structural Bioinformatics. This book aims to give an introduction into Structural Bioinformatics, which is where the previous topics meet to explore three dimensional protein structures through computational analysis. We provide an overview of existing computational techniques, to validate, simulate, predict and analyse protein structures. More importantly, it will aim to provide practical knowledge about how and when to use such techniques. We will consider proteins from three major vantage points: Protein structure quantification, Protein structure prediction, and Protein simulation &amp; dynamics.
+  In the previous chapter, "Introduction to Protein Folding", we introduced the concept of free energy and the protein folding landscape. Here, we provide a deeper, more formal underpinning of free energy in terms of the entropy and enthalpy; to this end, we will first need to better define the meaning of equilibrium, entropy and enthalpy. When we understand these concepts, we will come back for a more quantitative explanation of protein folding and dynamics. We will discuss the influence of temperature on the free energy landscape, and the difference between microstates and macrostates.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-05T10:13:10Z</published>
+    <arxiv:comment>editorial responsability: Juami H. M. van Gils, K. Anton Feenstra, Sanne Abeln. This chapter is part of the book "Introduction to Protein Structural Bioinformatics". The Preface arXiv:1801.09442 contains links to all the (published) chapters. The update adds available arxiv hyperlinks for the chapters</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Juami H. M. van Gils</name>
+    </author>
+    <author>
+      <name>Halima Mouhib</name>
+    </author>
+    <author>
+      <name>Erik van Dijk</name>
+    </author>
+    <author>
+      <name>Maurits Dijkstra</name>
+    </author>
+    <author>
+      <name>Isabel Houtkamp</name>
+    </author>
+    <author>
+      <name>Arthur Goetzee</name>
+    </author>
+    <author>
+      <name>Sanne Abeln</name>
+    </author>
+    <author>
+      <name>K. Anton Feenstra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.06447v1</id>
+    <title>Molecular docking and binding mode analysis of selected FDA approved drugs against COVID-19 selected key protein targets: An effort towards drug repurposing to identify the combination therapy to combat COVID-19</title>
+    <updated>2020-04-14T12:31:13Z</updated>
+    <link href="https://arxiv.org/abs/2004.06447v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.06447v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The emergence of COVID-19 has severely compromised the arsenal of antiviral and antibiotic drugs. Drug discovery is a multistep process with a high failure rate, high cost and it takes approximately 10-12 years for the development of new molecules into the clinical candidate. On the other side, drug repurposing also called old drugs for new uses, is an attractive alternative approach for a new application of marketed FDA approved or investigational drugs. In the current pandemic situation raised due to COVID-19, repurposing of existing FDA approved drugs are emerging as the first line of the treatment. The causative viral agent of this highly contagious disease and acute respiratory syndrome coronavirus (SARS-CoV) shares high nucleotide similarity. Therefore, many existing viral targets are structurally expected to be similar to SARS-CoV and likely to be inhibited by the same compounds. Here, we selected three viral key proteins based on their vital role in viral life cycle: ACE2 (helps in entry into the human host), viral nonstructural proteins RNA-dependent RNA polymerase (RdRp) NSP12, and NSP16 which helps in replication, and viral latency (invasion from immunity). The FDA approved drugs chloroquine (CQ), hydroxychloroquine (HCQ), remdesivir (RDV) and arbidol (ABD) are emerging as promising agents to combat COVID-19. Our hypothesis behind the docking studies is to determine the binding affinities of these drugs and identify the key amino acid residues playing a key role in their mechanism of action. The docking studies were carried out through Autodock and online COVID-19 docking server. Further studies on a broad range of FDA approved drugs including few more protein targets, molecular dynamics studies, in-vitro and in-vivo biological evaluation are required to identify the combination therapy targeting various stages of the viral life cycle.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-14T12:31:13Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Atanu Barik</name>
+    </author>
+    <author>
+      <name>Geeta Rai</name>
+    </author>
+    <author>
+      <name>Gyan Modi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.11494v1</id>
+    <title>FlexVDW: A machine learning approach to account for protein flexibility in ligand docking</title>
+    <updated>2023-03-20T23:19:05Z</updated>
+    <link href="https://arxiv.org/abs/2303.11494v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.11494v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Most widely used ligand docking methods assume a rigid protein structure. This leads to problems when the structure of the target protein deforms upon ligand binding. In particular, the ligand's true binding pose is often scored very unfavorably due to apparent clashes between ligand and protein atoms, which lead to extremely high values of the calculated van der Waals energy term. Traditionally, this problem has been addressed by explicitly searching for receptor conformations to account for the flexibility of the receptor in ligand binding. Here we present a deep learning model trained to take receptor flexibility into account implicitly when predicting van der Waals energy. We show that incorporating this machine-learned energy term into a state-of-the-art physics-based scoring function improves small molecule ligand pose prediction results in cases with substantial protein deformation, without degrading performance in cases with minimal protein deformation. This work demonstrates the feasibility of learning effects of protein flexibility on ligand binding without explicitly modeling changes in protein structure.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-20T23:19:05Z</published>
+    <arxiv:comment>Published at the MLDD workshop, International Conference on Learning Representations (ICLR) 2023</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Patricia Suriana</name>
+    </author>
+    <author>
+      <name>Joseph M. Paggi</name>
+    </author>
+    <author>
+      <name>Ron O. Dror</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.14504v1</id>
+    <title>Docking study for Protein Nsp-12 of SARS-CoV with Betalains and Alfa-Bisabolol</title>
+    <updated>2020-12-28T22:07:20Z</updated>
+    <link href="https://arxiv.org/abs/2012.14504v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.14504v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The present Health Crisis tests the response of modern science and medicine to finding treatment for a new COVID-19 disease. The presentation on the world stage of antivirals such as remdesivir, obeys to the continuous investigation of biologically active molecules with multiple theoretical, computational and experimental tools. Diseases such as COVID:19 remind us that research into active ingredients for therapeutic purposes should cover all available sources, such as plants. In the present work, in silico tools, specifically docking study, were used to evaluate the binding and inhibition capacity of an antiviral such as remdesivir on the NSP-12 protein of SARS-CoV, a polymerase that is key in the replication of the SARS-COV virus. The results are then compared with a docking analysis of two natural products (Alpha-Bisabolol and betalain) with SARS-CoV protein, in order to find more candidates for COVID-19 virus replication inhibitors. in addition to increasing studies that help explain the specific mechanisms of the SARs-CoV-2 virus, remembering that we will have to live with the virus for an indefinite time from now on. Finally, natural products such as betalains may have inhibitory effects of a small order but in conjunction with other synergistic active ingredients they may increase their inhibition effect on NSP-12 protein of SARS-CoV.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-28T22:07:20Z</published>
+    <arxiv:comment>18 pages and 11 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Isaac Lucas-Gómez</name>
+    </author>
+    <author>
+      <name>Abelardo López-Fernández</name>
+    </author>
+    <author>
+      <name>Brenda Karen González-Pérez</name>
+    </author>
+    <author>
+      <name>M. Rivas-Castillo Andrea</name>
+    </author>
+    <author>
+      <name>A. Valdez Calderón</name>
+    </author>
+    <author>
+      <name>Manuel A. Gayosso-Morales</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.09540v2</id>
+    <title>A Co-Design Approach to Physically-Informed Molecular Docking for Quantum Annealers</title>
+    <updated>2026-10-28T10:04:17Z</updated>
+    <link href="https://arxiv.org/abs/2604.09540v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.09540v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking is a crucial step in computer- aided drug design, involving the identification of ligand poses that are physically plausible within a protein pocket. Recent studies have shown that this problem can be formulated as a geometric weighted subgraph isomorphism, which can then be encoded as a QUBO and thus solved on D-Wave quantum annealers. In this work, we adopt a co-design approach, addressing molecular docking at the formulation and encoding levels, and examining how hardware topology affects solution quality on current quantum annealers. We propose new QUBO formulations that extend the state-of-the-art ones by including van der Waals, Coulomb, hydrogen bonding, and hydrophobic interactions. Experimental results show that incorporating physicochemical terms improves the average docking quality by more than 18% compared to the purely geometric baseline on D-Wave quantum annealers with the Pegasus topology, and by up to 29% on those with the Zephyr topology. The choice of topology, along with an improved encoding design, yields significant gains in embedding efficiency and the number of valid solutions. Our designs reduce the number of physical qubits required by up to 14.5% and decrease the chain break fraction by an order of magnitude, thereby enhancing confidence in the resulting solutions.</summary>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-10T17:57:39Z</published>
+    <arxiv:comment>7 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.ET"/>
+    <author>
+      <name>Francesco Micucci</name>
+    </author>
+    <author>
+      <name>Matteo Barbieri</name>
+    </author>
+    <author>
+      <name>Gabriella Bettonte</name>
+    </author>
+    <author>
+      <name>Domenico Bonanni</name>
+    </author>
+    <author>
+      <name>Anita Camillini</name>
+    </author>
+    <author>
+      <name>Anna Fava</name>
+    </author>
+    <author>
+      <name>Daniele Gregori</name>
+    </author>
+    <author>
+      <name>Andrea R. Beccari</name>
+    </author>
+    <author>
+      <name>Gianluca Palermo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2001.01161v1</id>
+    <title>Using physical features of protein core packing to distinguish real proteins from decoys</title>
+    <updated>2020-01-05T03:32:15Z</updated>
+    <link href="https://arxiv.org/abs/2001.01161v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2001.01161v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The ability to consistently distinguish real protein structures from computationally generated model decoys is not yet a solved problem. One route to distinguish real protein structures from decoys is to delineate the important physical features that specify a real protein. For example, it has long been appreciated that the hydrophobic cores of proteins contribute significantly to their stability. As a dataset of decoys to compare with real protein structures, we studied submissions to the bi-annual CASP competition (specifically CASP11, 12, and 13), in which researchers attempt to predict the structure of a protein only knowing its amino acid sequence. Our analysis reveals that many of the submissions possess cores that do not recapitulate the features that define real proteins. In particular, the model structures appear more densely packed (because of energetically unfavorable atomic overlaps), contain too few residues in the core, and have improper distributions of hydrophobic residues throughout the structure. Based on these observations, we developed a deep learning method, which incorporates key physical features of protein cores, to predict how well a computational model recapitulates the real protein structure without knowledge of the structure of the target sequence. By identifying the important features of protein structure, our method is able to rank decoys from the CASP competitions equally well, if not better than, state-of-the-art methods that incorporate many additional features.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-01-05T03:32:15Z</published>
+    <arxiv:comment>7 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <arxiv:journal_ref>Protein Science 29 (2020) 1931</arxiv:journal_ref>
+    <author>
+      <name>Alex T. Grigas</name>
+    </author>
+    <author>
+      <name>Zhe Mei</name>
+    </author>
+    <author>
+      <name>John D. Treado</name>
+    </author>
+    <author>
+      <name>Zachary A. Levine</name>
+    </author>
+    <author>
+      <name>Lynne Regan</name>
+    </author>
+    <author>
+      <name>Corey S. O'Hern</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.15486v1</id>
+    <title>DOCKSTRING: easy molecular docking yields better benchmarks for ligand design</title>
+    <updated>2021-10-29T01:37:13Z</updated>
+    <link href="https://arxiv.org/abs/2110.15486v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.15486v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The field of machine learning for drug discovery is witnessing an explosion of novel methods. These methods are often benchmarked on simple physicochemical properties such as solubility or general druglikeness, which can be readily computed. However, these properties are poor representatives of objective functions in drug design, mainly because they do not depend on the candidate's interaction with the target. By contrast, molecular docking is a widely successful method in drug discovery to estimate binding affinities. However, docking simulations require a significant amount of domain knowledge to set up correctly which hampers adoption. To this end, we present DOCKSTRING, a bundle for meaningful and robust comparison of ML models consisting of three components: (1) an open-source Python package for straightforward computation of docking scores; (2) an extensive dataset of docking scores and poses of more than 260K ligands for 58 medically-relevant targets; and (3) a set of pharmaceutically-relevant benchmark tasks including regression, virtual screening, and de novo design. The Python package implements a robust ligand and target preparation protocol that allows non-experts to obtain meaningful docking scores. Our dataset is the first to include docking poses, as well as the first of its size that is a full matrix, thus facilitating experiments in multiobjective optimization and transfer learning. Overall, our results indicate that docking scores are a more appropriate evaluation objective than simple physicochemical properties, yielding more realistic benchmark tasks and molecular candidates.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-29T01:37:13Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Miguel García-Ortegón</name>
+    </author>
+    <author>
+      <name>Gregor N. C. Simm</name>
+    </author>
+    <author>
+      <name>Austin J. Tripp</name>
+    </author>
+    <author>
+      <name>José Miguel Hernández-Lobato</name>
+    </author>
+    <author>
+      <name>Andreas Bender</name>
+    </author>
+    <author>
+      <name>Sergio Bacallado</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.02177v2</id>
+    <title>Monte Carlo for Protein Structures</title>
+    <updated>2023-07-06T18:08:41Z</updated>
+    <link href="https://arxiv.org/abs/2307.02177v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.02177v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While many good textbooks are available on Protein Structure, Molecular Simulations, Thermodynamics and Bioinformatics methods in general, there is no good introductory level book for the field of Structural Bioinformatics. This book aims to give an introduction into Structural Bioinformatics, which is where the previous topics meet to explore three dimensional protein structures through computational analysis. We provide an overview of existing computational techniques, to validate, simulate, predict and analyse protein structures. More importantly, it will aim to provide practical knowledge about how and when to use such techniques. We will consider proteins from three major vantage points: Protein structure quantification, Protein structure prediction, and Protein simulation &amp; dynamics.
+  In the previous chapter "Molecular Dynamics" we have considered protein simulations from a dynamical point of view, using Newton's laws. In the current Chapter, we first take a step back and return to the bare minimum needed to simulate proteins, and show that proteins may be simulated in a more simple fashion, using the partition function directly. This means we do not have to calculate explicit forces, velocities, moments and do not even consider time explicitly. Instead, we will rely on the fact that for most systems we will want to simulate, the system is in a dynamic equilibrium; and that we want to find the most stable states in such systems by determining the relative stabilities between those states.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-05T10:13:15Z</published>
+    <arxiv:comment>editorial responsability: Juami H. M. van Gils, K. Anton Feenstra, Sanne Abeln. This chapter is part of the book "Introduction to Protein Structural Bioinformatics". The Preface arXiv:1801.09442 contains links to all the (published) chapters. The update adds available arxiv hyperlinks for the chapters</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Juami H. M. van Gils</name>
+    </author>
+    <author>
+      <name>Maurits Dijkstra</name>
+    </author>
+    <author>
+      <name>Halima Mouhib</name>
+    </author>
+    <author>
+      <name>Arriën Symon Rauh</name>
+    </author>
+    <author>
+      <name>Jocelyne Vreede</name>
+    </author>
+    <author>
+      <name>K. Anton Feenstra</name>
+    </author>
+    <author>
+      <name>Sanne Abeln</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.20261v4</id>
+    <title>FABind+: Enhancing Molecular Docking through Improved Pocket Prediction and Pose Generation</title>
+    <updated>2025-02-24T15:39:15Z</updated>
+    <link href="https://arxiv.org/abs/2403.20261v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.20261v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Molecular docking is a pivotal process in drug discovery. While traditional techniques rely on extensive sampling and simulation governed by physical principles, these methods are often slow and costly. The advent of deep learning-based approaches has shown significant promise, offering increases in both accuracy and efficiency. Building upon the foundational work of FABind, a model designed with a focus on speed and accuracy, we present FABind+, an enhanced iteration that largely boosts the performance of its predecessor. We identify pocket prediction as a critical bottleneck in molecular docking and propose a novel methodology that significantly refines pocket prediction, thereby streamlining the docking process. Furthermore, we introduce modifications to the docking module to enhance its pose generation capabilities. In an effort to bridge the gap with conventional sampling/generative methods, we incorporate a simple yet effective sampling technique coupled with a confidence model, requiring only minor adjustments to the regression framework of FABind. Experimental results and analysis reveal that FABind+ remarkably outperforms the original FABind, achieves competitive state-of-the-art performance, and delivers insightful modeling strategies. This demonstrates FABind+ represents a substantial step forward in molecular docking and drug discovery. Our code is in https://github.com/QizhiPei/FABind.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-29T16:10:34Z</published>
+    <arxiv:comment>Accepted for presentation at KDD 2025</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Kaiyuan Gao</name>
+    </author>
+    <author>
+      <name>Qizhi Pei</name>
+    </author>
+    <author>
+      <name>Gongbo Zhang</name>
+    </author>
+    <author>
+      <name>Jinhua Zhu</name>
+    </author>
+    <author>
+      <name>Kun He</name>
+    </author>
+    <author>
+      <name>Lijun Wu</name>
+    </author>
+    <arxiv:doi>10.1145/3690624.3709253</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3690624.3709253" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.17251v1</id>
+    <title>Integrative modelling of protein-glycan interactions with HADDOCK3</title>
+    <updated>2026-03-18T01:11:36Z</updated>
+    <link href="https://arxiv.org/abs/2603.17251v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.17251v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Glycans are structurally diverse and flexible biomolecules that play key roles in many biological processes. Their conformational variability makes the modeling of their interactions with proteins particularly challenging.
+  This chapter presents a step-by-step protocol for modeling protein-glycan interactions using HADDOCK3, an integrative modeling platform that supports the inclusion of experimental or predicted interaction restraints and allows for flexible refinement of the solutions. The workflow is illustrated using the interaction between a linear homopolymer glycan, 4-beta-glucopyranose, and the catalytic domain of the Humicola grisea Cel12A enzyme, for which an experimental X-ray structure is available as a reference. Detailed instructions are provided for input structure preparation, restraint definition, docking setup, execution, and result analysis.
+  Application of the protocol starting from unbound structures yields models of acceptable to medium quality, with interface-ligand RMSD values below 3 angstroms. Although illustrated on a specific system, the protocol has been optimized and benchmarked on multiple protein-glycan complexes and is broadly applicable to similar systems, providing a framework for integrative modeling of protein-glycan interactions.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-18T01:11:36Z</published>
+    <arxiv:comment>26 pages, 3 figures, modelling protocol for protein-glycan complexes</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Victor Reys</name>
+    </author>
+    <author>
+      <name>Marco Giulini</name>
+    </author>
+    <author>
+      <name>Alexandre M. J. J. Bonvin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1609.06743v1</id>
+    <title>Protein-protein docking by generalized Fourier transforms on 5D rotational manifolds</title>
+    <updated>2016-09-21T20:42:11Z</updated>
+    <link href="https://arxiv.org/abs/1609.06743v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1609.06743v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Energy evaluation using fast Fourier transforms enables sampling billions of putative complex structures and hence revolutionized rigid protein-protein docking. However, in current methods efficient acceleration is achieved only in either the translational or the rotational subspace. Developing an efficient and accurate docking method that expands FFT based sampling to 5 rotational coordinates is an extensively studied but still unsolved problem. The algorithm presented here retains the accuracy of earlier methods but yields at least tenfold speedup. The improvement is due to two innovations. First, the search space is treated as the product manifold $\mathbf{SO(3)x(SO(3)\setminus S^1)}$, where $\mathbf{SO(3)}$ is the rotation group representing the space of the rotating ligand, and $\mathbf{(SO(3)\setminus S^1)}$ is the space spanned by the two Euler angles that define the orientation of the vector from the center of the fixed receptor toward the center of the ligand. This representation enables the use of efficient FFT methods developed for $\mathbf{SO(3)}$. Second, we select the centers of highly populated clusters of docked structures, rather than the lowest energy conformations, as predictions of the complex, and hence there is no need for very high accuracy in energy evaluation. Therefore it is sufficient to use a limited number of spherical basis functions in the Fourier space, which increases the efficiency of sampling while retaining the accuracy of docking results. A major advantage of the method is that, in contrast to classical approaches, increasing the number of correlation function terms is computationally inexpensive, which enables using complex energy functions for scoring.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-09-21T20:42:11Z</published>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <arxiv:journal_ref>Proc Natl Acad Sci U S A. 2016 Jul 26;113(30):E4286-93</arxiv:journal_ref>
+    <author>
+      <name>Dmitry Padhorny</name>
+    </author>
+    <author>
+      <name>Andrey Kazennov</name>
+    </author>
+    <author>
+      <name>Brandon S. Zerbe</name>
+    </author>
+    <author>
+      <name>Kathryn Porter</name>
+    </author>
+    <author>
+      <name>Bing Xia</name>
+    </author>
+    <author>
+      <name>Scott E. Mortadella</name>
+    </author>
+    <author>
+      <name>Yaroslav Kholodov</name>
+    </author>
+    <author>
+      <name>David W. Ritchie</name>
+    </author>
+    <author>
+      <name>Sandor Vajda</name>
+    </author>
+    <author>
+      <name>Dima Kozakov</name>
+    </author>
+    <arxiv:doi>10.1073/pnas.1603929113</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1073/pnas.1603929113" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1208.2680v2</id>
+    <title>Atomic-accuracy prediction of protein loop structures through an RNA-inspired ansatz</title>
+    <updated>2013-05-24T15:34:44Z</updated>
+    <link href="https://arxiv.org/abs/1208.2680v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1208.2680v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consistently predicting biopolymer structure at atomic resolution from sequence alone remains a difficult problem, even for small sub-segments of large proteins. Such loop prediction challenges, which arise frequently in comparative modeling and protein design, can become intractable as loop lengths exceed 10 residues and if surrounding side-chain conformations are erased. This article introduces a modeling strategy based on a 'stepwise ansatz', recently developed for RNA modeling, which posits that any realistic all-atom molecular conformation can be built up by residue-by-residue stepwise enumeration. When harnessed to a dynamic-programming-like recursion in the Rosetta framework, the resulting stepwise assembly (SWA) protocol enables enumerative sampling of a 12 residue loop at a significant but achievable cost of thousands of CPU-hours. In a previously established benchmark, SWA recovers crystallographic conformations with sub-Angstrom accuracy for 19 of 20 loops, compared to 14 of 20 by KIC modeling with a comparable expenditure of computational power. Furthermore, SWA gives high accuracy results on an additional set of 15 loops highlighted in the biological literature for their irregularity or unusual length. Successes include cis-Pro touch turns, loops that pass through tunnels of other side-chains, and loops of lengths up to 24 residues. Remaining problem cases are traced to inaccuracies in the Rosetta all-atom energy function. In five additional blind tests, SWA achieves sub-Angstrom accuracy models, including the first such success in a protein/RNA binding interface, the YbxF/kink-turn interaction in the fourth RNA-puzzle competition. These results establish all-atom enumeration as a systematic approach to protein structure that can leverage high performance computing and physically realistic energy functions to more consistently achieve atomic resolution.</summary>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-08-02T19:06:33Z</published>
+    <arxiv:comment>Identity of four-loop blind test protein and parts of figures 5 have been omitted in this preprint to ensure confidentiality of the protein structure prior to its public release</arxiv:comment>
+    <arxiv:primary_category term="q-bio.BM"/>
+    <author>
+      <name>Rhiju Das</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pone.0074830</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pone.0074830" title="doi"/>
+  </entry>
+</feed>

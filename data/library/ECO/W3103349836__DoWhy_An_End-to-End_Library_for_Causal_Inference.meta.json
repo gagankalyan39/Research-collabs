@@ -1,0 +1,40 @@
+{
+  "title": "DoWhy: An End-to-End Library for Causal Inference",
+  "title_overridden": true,
+  "authors": [
+    "Amit Kumar Sharma",
+    "Emre Kıcıman"
+  ],
+  "abstract": "In addition to efficient statistical estimators of a treatment's effect, successful application of causal inference requires specifying assumptions about the mechanisms underlying observed data and testing whether they are valid, and to what extent. However, most libraries for causal inference focus only on the task of providing powerful statistical estimators. We describe DoWhy, an open-source Python library that is built with causal assumptions as its first-class citizens, based on the formal framework of causal graphs to specify and test causal assumptions. DoWhy presents an API for the four steps common to any causal analysis---1) modeling the data using a causal graph and structural assumptions, 2) identifying whether the desired effect is estimable under the causal model, 3) estimating the effect using statistical estimators, and finally 4) refuting the obtained estimate through robustness checks and sensitivity analyses. In particular, DoWhy implements a number of robustness checks including placebo tests, bootstrap tests, and tests for unoberved confounding. DoWhy is an extensible library that supports interoperability with other implementations, such as EconML and CausalML for the the estimation step. The library is available at https://github.com/microsoft/dowhy",
+  "venue": "RePEc: Research Papers in Economics",
+  "published_year": 2020,
+  "published_date": "2020-11-09",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W3103349836__DoWhy_An_End-to-End_Library_for_Causal_Inference.pdf",
+  "doi": "10.48550/arxiv.2011.04216",
+  "arxiv_id": "2011.04216",
+  "openalex_id": "W3103349836",
+  "source_url": "https://arxiv.org/pdf/2011.04216.pdf",
+  "department": "ECO",
+  "topics": [
+    "Advanced Causal Inference Techniques",
+    "Bayesian Modeling and Causal Inference",
+    "Philosophy of Biology and Scientific Explanation",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting"
+  ],
+  "cited_by_count": 448,
+  "referenced_works": [
+    "W2143891888",
+    "W2263423262",
+    "W2402144811",
+    "W2467288387",
+    "W2583860259",
+    "W2970971581",
+    "W3008689546"
+  ],
+  "sha256": "0afcdbb95056a20f08cf3a05e02b826e901f8ac61150cf7959dd1f74299ac77e",
+  "page_count": 5
+}

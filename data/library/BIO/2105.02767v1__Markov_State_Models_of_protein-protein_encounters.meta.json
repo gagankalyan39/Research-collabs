@@ -1,0 +1,31 @@
+{
+  "title": "Markov State Models of protein-protein encounters",
+  "title_overridden": true,
+  "authors": [
+    "Simon Olsson"
+  ],
+  "abstract": "This chapter reviews how molecular dynamics simulations, experimental data, and Markov state models can synergize to map-out the mechanism of protein-protein association and dissociation.",
+  "venue": "arXiv",
+  "published_year": 2021,
+  "published_date": "2021-05-06",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2105.02767v1__Markov_State_Models_of_protein-protein_encounters.pdf",
+  "doi": null,
+  "arxiv_id": "2105.02767v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2105.02767v1",
+  "department": "BIO",
+  "topics": [
+    "physics.bio-ph",
+    "physics.chem-ph",
+    "physics.comp-ph",
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "bf943c52f54d9eb647233526e649024f5b219a2253652cdb3c428eb673c419cf",
+  "page_count": 22
+}

@@ -1,0 +1,2211 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/6x2n57GPladNiifiSjo2r+eiyBw</id>
+  <title>arXiv Query: search_query=cat:q-bio.QM AND (all:genomics OR all:single OR all:cell OR all:pathway)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:01:21Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:q-bio.QM+AND+(all:genomics+OR+(all:single+OR+(all:cell+OR+all:pathway)))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>5100</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1510.03964v5</id>
+    <title>Pathway Tools version 28.0: Integrated Software for Pathway/Genome Informatics and Systems Biology</title>
+    <updated>2024-09-18T19:14:33Z</updated>
+    <link href="https://arxiv.org/abs/1510.03964v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1510.03964v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pathway Tools is a bioinformatics software environment with a broad set of capabilities. The software provides genome-informatics tools such as a genome browser, sequence alignments, a genome-variant analyzer, and comparative-genomics operations. It offers metabolic-informatics tools, such as metabolic reconstruction, quantitative metabolic modeling, prediction of reaction atom mappings, and metabolic route search. Pathway Tools also provides regulatory-informatics tools, such as the ability to represent and visualize a wide range of regulatory interactions. The software creates and manages a type of organism-specific database called a Pathway/Genome Database (PGDB), which the software enables database curators to interactively edit. It supports web publishing of PGDBs and provides a large number of query, visualization, and omics-data analysis tools. Scientists around the world have created more than 45,000 PGDBs by using Pathway Tools, many of which are curated databases for important model organisms. Those PGDBs can be exchanged using a peer-to-peer database-sharing system called the PGDB Registry.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-10-14T05:08:27Z</published>
+    <arxiv:comment>Reflects Pathway Tools version 28.0 in September 2024; new information since the previous version is in blue text. 107 pages, 28 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Peter D. Karp</name>
+    </author>
+    <author>
+      <name>Suzanne M. Paley</name>
+    </author>
+    <author>
+      <name>Markus Krummenacker</name>
+    </author>
+    <author>
+      <name>Anamika Kothari</name>
+    </author>
+    <author>
+      <name>Peter E. Midford</name>
+    </author>
+    <author>
+      <name>Pallavi Subhraveti</name>
+    </author>
+    <author>
+      <name>Austin Swart</name>
+    </author>
+    <author>
+      <name>Lisa Moore</name>
+    </author>
+    <author>
+      <name>Ron Caspi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.04567v2</id>
+    <title>CellPhoneDB v5: inferring cell-cell communication from single-cell multiomics data</title>
+    <updated>2023-11-13T13:41:51Z</updated>
+    <link href="https://arxiv.org/abs/2311.04567v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.04567v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cell-cell communication is essential for tissue development, regeneration and function, and its disruption can lead to diseases and developmental abnormalities. The revolution of single-cell genomics technologies offers unprecedented insights into cellular identities, opening new avenues to resolve the intricate cellular interactions present in tissue niches. CellPhoneDB is a bioinformatics toolkit designed to infer cell-cell communication by combining a curated repository of bona fide ligand-receptor interactions with a set of computational and statistical methods to integrate them with single-cell genomics data. Importantly, CellPhoneDB captures the multimeric nature of molecular complexes, thus representing cell-cell communication biology faithfully. Here we present CellPhoneDB v5, an updated version of the tool, which offers several new features. Firstly, the repository has been expanded by one-third with the addition of new interactions. These encompass interactions mediated by non-protein ligands such as endocrine hormones and GPCR ligands. Secondly, it includes a differentially expression-based methodology for more tailored interaction queries. Thirdly, it incorporates novel computational methods to prioritise specific cell-cell interactions, leveraging other single-cell modalities, such as spatial information or TF activities (i.e. CellSign module). Finally, we provide CellPhoneDBViz, a module to interactively visualise and share results amongst users. Altogether, CellPhoneDB v5 elevates the precision of cell-cell communication inference, ushering in new perspectives to comprehend tissue biology in both healthy and pathological states.</summary>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-08T09:59:03Z</published>
+    <arxiv:comment>30 pages, 3 figures and 2 tables. Added previously missing figures and tables; Updated the reference for 'An integrated single-cell reference atlas of the human endometrium' paper</arxiv:comment>
+    <arxiv:primary_category term="q-bio.CB"/>
+    <author>
+      <name>Kevin Troulé</name>
+    </author>
+    <author>
+      <name>Robert Petryszak</name>
+    </author>
+    <author>
+      <name>Martin Prete</name>
+    </author>
+    <author>
+      <name>James Cranley</name>
+    </author>
+    <author>
+      <name>Alicia Harasty</name>
+    </author>
+    <author>
+      <name>Zewen Kelvin Tuong</name>
+    </author>
+    <author>
+      <name>Sarah A Teichmann</name>
+    </author>
+    <author>
+      <name>Luz Garcia-Alonso</name>
+    </author>
+    <author>
+      <name>Roser Vento-Tormo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.02069v3</id>
+    <title>Single-cell protein analysis by mass-spectrometry</title>
+    <updated>2020-06-20T19:51:36Z</updated>
+    <link href="https://arxiv.org/abs/2004.02069v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.02069v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Human physiology and pathology arise from the coordinated interactions of diverse single cells. However, analyzing single cells has been limited by the low sensitivity and throughput of analytical methods. DNA sequencing has recently made such analysis feasible for nucleic acids, but single-cell protein analysis remains limited. Mass-spectrometry is the most powerful method for protein analysis, but its application to single cells faces three major challenges: Efficiently delivering proteins/peptides to MS detectors, identifying their sequences, and scaling the analysis to many thousands of single cells. These challenges have motivated corresponding solutions, including SCoPE-design multiplexing and clean, automated, and miniaturized sample preparation. Synergistically applied, these solutions enable quantifying thousands of proteins across many single cells and establish a solid foundation for further advances. Building upon this foundation, the SCoPE concept will enable analyzing subcellular organelles and post-translational modifications while increases in multiplexing capabilities will increase the throughput and decrease cost.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-05T02:05:20Z</published>
+    <arxiv:comment>keywords: single-cell analysis; single-cell proteomics; mass-spectrometry; isobaric carrier; sample preparation; systems biology</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <arxiv:journal_ref>Current Opinion in Chemical Biology (2020)</arxiv:journal_ref>
+    <author>
+      <name>Nikolai Slavov</name>
+    </author>
+    <arxiv:doi>10.1016/j.cbpa.2020.04.018</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cbpa.2020.04.018" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.12385v2</id>
+    <title>Deep Learning in Single-Cell Analysis</title>
+    <updated>2022-11-05T18:40:04Z</updated>
+    <link href="https://arxiv.org/abs/2210.12385v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.12385v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Single-cell technologies are revolutionizing the entire field of biology. The large volumes of data generated by single-cell technologies are high-dimensional, sparse, heterogeneous, and have complicated dependency structures, making analyses using conventional machine learning approaches challenging and impractical. In tackling these challenges, deep learning often demonstrates superior performance compared to traditional machine learning methods. In this work, we give a comprehensive survey on deep learning in single-cell analysis. We first introduce background on single-cell technologies and their development, as well as fundamental concepts of deep learning including the most popular deep architectures. We present an overview of the single-cell analytic pipeline pursued in research applications while noting divergences due to data sources or specific applications. We then review seven popular tasks spanning through different stages of the single-cell analysis pipeline, including multimodal integration, imputation, clustering, spatial domain identification, cell-type deconvolution, cell segmentation, and cell-type annotation. Under each task, we describe the most recent developments in classical and deep learning methods and discuss their advantages and disadvantages. Deep learning tools and benchmark datasets are also summarized for each task. Finally, we discuss the future directions and the most recent challenges. This survey will serve as a reference for biologists and computer scientists, encouraging collaborations.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-22T08:26:41Z</published>
+    <arxiv:comment>77 pages, 11 figures, 15 tables, deep learning, single-cell analysis</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Dylan Molho</name>
+    </author>
+    <author>
+      <name>Jiayuan Ding</name>
+    </author>
+    <author>
+      <name>Zhaoheng Li</name>
+    </author>
+    <author>
+      <name>Hongzhi Wen</name>
+    </author>
+    <author>
+      <name>Wenzhuo Tang</name>
+    </author>
+    <author>
+      <name>Yixin Wang</name>
+    </author>
+    <author>
+      <name>Julian Venegas</name>
+    </author>
+    <author>
+      <name>Wei Jin</name>
+    </author>
+    <author>
+      <name>Renming Liu</name>
+    </author>
+    <author>
+      <name>Runze Su</name>
+    </author>
+    <author>
+      <name>Patrick Danaher</name>
+    </author>
+    <author>
+      <name>Robert Yang</name>
+    </author>
+    <author>
+      <name>Yu Leo Lei</name>
+    </author>
+    <author>
+      <name>Yuying Xie</name>
+    </author>
+    <author>
+      <name>Jiliang Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.02061v3</id>
+    <title>A Bayesian approach to model uncertainty in single-cell genomic data</title>
+    <updated>2026-11-10T16:50:56Z</updated>
+    <link href="https://arxiv.org/abs/2508.02061v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.02061v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Network models provide a powerful framework for analysing single-cell count data, facilitating the characterisation of cellular identities, disease mechanisms, and developmental trajectories. However, uncertainty modeling in unsupervised learning with genomic data remains insufficiently explored. Conventional clustering methods assign a singular identity to each cell, potentially obscuring transitional states during differentiation or mutation. This study introduces a variational Bayesian framework for clustering and analysing single-cell genomic data, employing a Bayesian Gaussian mixture model with Dirichlet priors to estimate the probabilistic association of cells with distinct clusters. This approach captures cellular transitions, yielding biologically coherent insights into neurogenesis and breast cancer progression. The inferred clustering probabilities enable further analyses, including Differential Expression Analysis and pseudotime analysis. We propose the Area Under the Curve as a novel way of quantifying clustering performance in relation to cell-type specific marker genes, as it better captures the clustering characteristics of interest and aligns closely with visual assessments in the scRNA-seq data. To summarise, this methodological advancement enhances the resolution of single-cell data analysis, enabling a more nuanced characterisation of dynamic cellular identities in development and disease.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-04T05:00:15Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Shanshan Ren</name>
+    </author>
+    <author>
+      <name>Thomas E. Bartlett</name>
+    </author>
+    <author>
+      <name>Lina Gerontogianni</name>
+    </author>
+    <author>
+      <name>Swati Chandna</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1411.1993v1</id>
+    <title>Network Methods for Pathway Analysis of Genomic Data</title>
+    <updated>2014-11-07T17:33:53Z</updated>
+    <link href="https://arxiv.org/abs/1411.1993v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1411.1993v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Rapid advances in high-throughput technologies have led to considerable interest in analyzing genome-scale data in the context of biological pathways, with the goal of identifying functional systems that are involved in a given phenotype. In the most common approaches, biological pathways are modeled as simple sets of genes, neglecting the network of interactions comprising the pathway and treating all genes as equally important to the pathway's function. Recently, a number of new methods have been proposed to integrate pathway topology in the analyses, harnessing existing knowledge and enabling more nuanced models of complex biological systems. However, there is little guidance available to researches choosing between these methods. In this review, we discuss eight topology-based methods, comparing their methodological approaches and appropriate use cases. In addition, we present the results of the application of these methods to a curated set of ten gene expression profiling studies using a common set of pathway annotations. We report the computational efficiency of the methods and the consistency of the results across methods and studies to help guide users in choosing a method. We also discuss the challenges and future outlook for improved network analysis methodologies.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.MN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-11-07T17:33:53Z</published>
+    <arxiv:comment>Review article</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Rosemary Braun</name>
+    </author>
+    <author>
+      <name>Sahil Shah</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.02383v1</id>
+    <title>Deep Biological Pathway Informed Pathology-Genomic Multimodal Survival Prediction</title>
+    <updated>2023-01-06T05:24:41Z</updated>
+    <link href="https://arxiv.org/abs/2301.02383v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.02383v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The integration of multi-modal data, such as pathological images and genomic data, is essential for understanding cancer heterogeneity and complexity for personalized treatments, as well as for enhancing survival predictions. Despite the progress made in integrating pathology and genomic data, most existing methods cannot mine the complex inter-modality relations thoroughly. Additionally, identifying explainable features from these models that govern preclinical discovery and clinical prediction is crucial for cancer diagnosis, prognosis, and therapeutic response studies. We propose PONET- a novel biological pathway-informed pathology-genomic deep model that integrates pathological images and genomic data not only to improve survival prediction but also to identify genes and pathways that cause different survival rates in patients. Empirical results on six of The Cancer Genome Atlas (TCGA) datasets show that our proposed method achieves superior predictive performance and reveals meaningful biological interpretations. The proposed method establishes insight into how to train biologically informed deep networks on multimodal biomedical data which will have general applicability for understanding diseases and predicting response and resistance to treatment.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-06T05:24:41Z</published>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Lin Qiu</name>
+    </author>
+    <author>
+      <name>Aminollah Khormali</name>
+    </author>
+    <author>
+      <name>Kai Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.01455v1</id>
+    <title>Enrichment of gut microbiome strains for cultivation-free genome sequencing using droplet microfluidics</title>
+    <updated>2021-06-02T20:24:10Z</updated>
+    <link href="https://arxiv.org/abs/2106.01455v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.01455v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We report a droplet microfluidic method to target and sort individual cells directly from complex microbiome samples, and to prepare these cells for bulk whole genome sequencing without cultivation. We characterize this approach by recovering bacteria spiked into human stool samples at a ratio as low as 1:250 and by successfully enriching endogenous Bacteroides vulgatus to the level required for de-novo assembly of high-quality genomes. While microbiome strains are increasingly demanded for biomedical applications, the vast majority of species and strains are uncultivated and without reference genomes. We address this shortcoming by encapsulating complex microbiome samples directly into microfluidic droplets and amplify a target-specific genomic fragment using a custom molecular TaqMan probe. We separate those positive droplets by droplet sorting, selectively enriching single target strain cells. Finally, we present a protocol to purify the genomic DNA while specifically removing amplicons and cell debris for high-quality genome sequencing.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-02T20:24:10Z</published>
+    <arxiv:comment>18 pages incl. references, 4 main figures and one supplementary figure</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <arxiv:journal_ref>Cell Reports Methods 12/2021</arxiv:journal_ref>
+    <author>
+      <name>Anna Pryszlak</name>
+    </author>
+    <author>
+      <name>Tobias Wenzel</name>
+    </author>
+    <author>
+      <name>Kiley West Seitz</name>
+    </author>
+    <author>
+      <name>Falk Hildebrand</name>
+    </author>
+    <author>
+      <name>Ece Kartal</name>
+    </author>
+    <author>
+      <name>Marco Raffaele Cosenza</name>
+    </author>
+    <author>
+      <name>Vladimir Benes</name>
+    </author>
+    <author>
+      <name>Peer Bork</name>
+    </author>
+    <author>
+      <name>Christoph Merten</name>
+    </author>
+    <arxiv:doi>10.1016/j.crmeth.2021.100137</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.crmeth.2021.100137" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.01002v2</id>
+    <title>RRScell method for automated single-cell profiling of multiplexed immunofluorescence cancer tissue</title>
+    <updated>2021-03-18T08:08:04Z</updated>
+    <link href="https://arxiv.org/abs/2011.01002v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.01002v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multiplexed immuno-fluorescence tissue imaging, allowing simultaneous detection of molecular properties of cells, is an essential tool for characterizing the complex cellular mechanisms in translational research and clinical practice. New image analysis approaches are needed because tissue section stained with a mixture of protein, DNA and RNA biomarkers are introducing various complexities, including spurious edges due to fluorescent staining artifacts between touching or overlapping cells. We have developed the RRScell method harnessing the stochastic random-reaction-seed (RRS) algorithm and deep neural learning U-net to extract single-cell resolution profiling-map of gene expression over a million cells tissue section accurately and automatically. Furthermore, with the use of manifold learning technique UMAP for cell phenotype cluster analysis, the AI-driven RRScell has equipped with a marker-based image cytometry analysis tool (markerUMAP) in quantifying spatial distribution of cell phenotypes from tissue images with a mixture of biomarkers. The results achieved in this study suggest that RRScell provides a robust enough way for extracting cytometric single cell morphology as well as biomarker content in various tissue types, while the build-in markerUMAP tool secures the efficiency of dimension reduction, making it viable as a general tool in the spatial analysis of high dimensional tissue image.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.TO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-30T06:41:19Z</published>
+    <arxiv:comment>8 pages, 6 figures, markerUMAP cell clustering</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Alvason Zhenhua Li</name>
+    </author>
+    <author>
+      <name>Karsten Eichholz</name>
+    </author>
+    <author>
+      <name>Anton Sholukh</name>
+    </author>
+    <author>
+      <name>Daniel Stone</name>
+    </author>
+    <author>
+      <name>Michelle A. Loprieno</name>
+    </author>
+    <author>
+      <name>Keith R. Jerome</name>
+    </author>
+    <author>
+      <name>Khamsone Phasouk</name>
+    </author>
+    <author>
+      <name>Kurt Diem</name>
+    </author>
+    <author>
+      <name>Jia Zhu</name>
+    </author>
+    <author>
+      <name>Lawrence Corey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.09093v1</id>
+    <title>Modelling cellular signalling variability based on single-cell data: the TGFb/SMAD signaling pathway</title>
+    <updated>2020-07-17T16:18:40Z</updated>
+    <link href="https://arxiv.org/abs/2007.09093v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.09093v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Non-genetic heterogeneity is key to cellular decisions, as even genetically identical cells respond in very different ways to the same external stimulus, e.g., during cell differentiation or therapeutic treatment of disease. Strong heterogeneity is typically already observed at the level of signaling pathways that are the first sensors of external inputs and transmit information to the nucleus where decisions are made. Since heterogeneity arises from random fluctuations of cellular components, mathematical models are required to fully describe the phenomenon and to understand the dynamics of heterogeneous cell populations. Here, we review the experimental and theoretical literature on cellular signaling heterogeneity, with special focus on the TGFb/SMAD signaling pathway.</summary>
+    <category term="q-bio.MN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-17T16:18:40Z</published>
+    <arxiv:primary_category term="q-bio.MN"/>
+    <author>
+      <name>Uddipan Sarma</name>
+    </author>
+    <author>
+      <name>Lorenz Hexemer</name>
+    </author>
+    <author>
+      <name>Uchenna Alex Anyaegbunam</name>
+    </author>
+    <author>
+      <name>Stefan Legewie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1211.2756v1</id>
+    <title>BayesHammer: Bayesian clustering for error correction in single-cell sequencing</title>
+    <updated>2012-11-12T19:52:34Z</updated>
+    <link href="https://arxiv.org/abs/1211.2756v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1211.2756v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Error correction of sequenced reads remains a difficult task, especially in single-cell sequencing projects with extremely non-uniform coverage. While existing error correction tools designed for standard (multi-cell) sequencing data usually come up short in single-cell sequencing projects, algorithms actually used for single-cell error correction have been so far very simplistic.
+  We introduce several novel algorithms based on Hamming graphs and Bayesian subclustering in our new error correction tool BayesHammer. While BayesHammer was designed for single-cell sequencing, we demonstrate that it also improves on existing error correction tools for multi-cell sequencing data while working much faster on real-life datasets. We benchmark BayesHammer on both $k$-mer counts and actual assembly results with the SPAdes genome assembler.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-11-12T19:52:34Z</published>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <arxiv:journal_ref>BMC Genomics 14(Suppl 1) (2013), pp. S7</arxiv:journal_ref>
+    <author>
+      <name>Sergey I. Nikolenko</name>
+    </author>
+    <author>
+      <name>Anton I. Korobeynikov</name>
+    </author>
+    <author>
+      <name>Max A. Alekseyev</name>
+    </author>
+    <arxiv:doi>10.1186/1471-2164-14-S1-S7</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1186/1471-2164-14-S1-S7" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1208.4400v1</id>
+    <title>Integrated analysis of variants and pathways in genome-wide association studies using polygenic models of disease</title>
+    <updated>2012-08-21T23:03:03Z</updated>
+    <link href="https://arxiv.org/abs/1208.4400v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1208.4400v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many common diseases are highly polygenic, modulated by a large number genetic factors with small effects on susceptibility to disease. These small effects are difficult to map reliably in genetic association studies. To address this problem, researchers have developed methods that aggregate information over sets of related genes, such as biological pathways, to identify gene sets that are enriched for genetic variants associated with disease. However, these methods fail to answer a key question: which genes and genetic variants are associated with disease risk? We develop a method based on sparse multiple regression that simultaneously identifies enriched pathways, and prioritizes the variants within these pathways, to locate additional variants associated with disease susceptibility. A central feature of our approach is an estimate of the strength of enrichment, which yields a coherent way to prioritize variants in enriched pathways. We illustrate the benefits of our approach in a genome-wide association study of Crohn's disease with ~440,000 genetic variants genotyped for ~4700 study subjects. We obtain strong support for enrichment of IL-12, IL-23 and other cytokine signaling pathways. Furthermore, prioritizing variants in these enriched pathways yields support for additional disease-association variants, all of which have been independently reported in other case-control studies for Crohn's disease.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-08-21T23:03:03Z</published>
+    <arxiv:comment>Summitted to PLoS Genetics</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Peter Carbonetto</name>
+    </author>
+    <author>
+      <name>Matthew Stephens</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2211.08157v3</id>
+    <title>Genome-on-Diet: Taming Large-Scale Genomic Analyses via Sparsified Genomics</title>
+    <updated>2024-07-09T21:42:27Z</updated>
+    <link href="https://arxiv.org/abs/2211.08157v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2211.08157v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Searching for similar genomic sequences is an essential and fundamental step in biomedical research and an overwhelming majority of genomic analyses. State-of-the-art computational methods performing such comparisons fail to cope with the exponential growth of genomic sequencing data. We introduce the concept of sparsified genomics where we systematically exclude a large number of bases from genomic sequences and enable much faster and more memory-efficient processing of the sparsified, shorter genomic sequences, while providing similar or even higher accuracy compared to processing non-sparsified sequences. Sparsified genomics provides significant benefits to many genomic analyses and has broad applicability. We show that sparsifying genomic sequences greatly accelerates the state-of-the-art read mapper (minimap2) by 2.57-5.38x, 1.13-2.78x, and 3.52-6.28x using real Illumina, HiFi, and ONT reads, respectively, while providing up to 2.1x smaller memory footprint, 2x smaller index size, and more truly detected small and structural variations compared to minimap2. Sparsifying genomic sequences makes containment search through very large genomes and large databases 72.7-75.88x faster and 723.3x more storage-efficient than searching through non-sparsified genomic sequences (with CMash and KMC3). Sparsifying genomic sequences enables robust microbiome discovery by providing 54.15-61.88x faster and 720x more storage-efficient taxonomic profiling of metagenomic samples over the state-of-the-art tool (Metalign). We design and open-source a framework called Genome-on-Diet as an example tool for sparsified genomics, which can be freely downloaded from https://github.com/CMU-SAFARI/Genome-on-Diet.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-11-15T14:09:39Z</published>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Mohammed Alser</name>
+    </author>
+    <author>
+      <name>Julien Eudine</name>
+    </author>
+    <author>
+      <name>Onur Mutlu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1803.03910v1</id>
+    <title>A pathway-based kernel boosting method for sample classification using genomic data</title>
+    <updated>2018-03-11T05:50:35Z</updated>
+    <link href="https://arxiv.org/abs/1803.03910v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1803.03910v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The analysis of cancer genomic data has long suffered "the curse of dimensionality". Sample sizes for most cancer genomic studies are a few hundreds at most while there are tens of thousands of genomic features studied. Various methods have been proposed to leverage prior biological knowledge, such as pathways, to more effectively analyze cancer genomic data. Most of the methods focus on testing marginal significance of the associations between pathways and clinical phenotypes. They can identify relevant pathways, but do not involve predictive modeling. In this article, we propose a Pathway-based Kernel Boosting (PKB) method for integrating gene pathway information for sample classification, where we use kernel functions calculated from each pathway as base learners and learn the weights through iterative optimization of the classification loss function. We apply PKB and several competing methods to three cancer studies with pathological and clinical information, including tumor grade, stage, tumor sites, and metastasis status. Our results show that PKB outperforms other methods, and identifies pathways relevant to the outcome variables.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-03-11T05:50:35Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Li Zeng</name>
+    </author>
+    <author>
+      <name>Zhaolong Yu</name>
+    </author>
+    <author>
+      <name>Hongyu Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.13268v8</id>
+    <title>Revolutionizing Genomics with Reinforcement Learning Techniques</title>
+    <updated>2026-09-22T00:31:02Z</updated>
+    <link href="https://arxiv.org/abs/2302.13268v8" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.13268v8" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, Reinforcement Learning (RL) has emerged as a powerful tool for solving a wide range of problems, including decision-making and genomics. The exponential growth of raw genomic data over the past two decades has exceeded the capacity of manual analysis, leading to a growing interest in automatic data analysis and processing. RL algorithms are capable of learning from experience with minimal human supervision, making them well-suited for genomic data analysis and interpretation. One of the key benefits of using RL is the reduced cost associated with collecting labeled training data, which is required for supervised learning. While there have been numerous studies examining the applications of Machine Learning (ML) in genomics, this survey focuses exclusively on the use of RL in various genomics research fields, including gene regulatory networks (GRNs), genome assembly, and sequence alignment. We present a comprehensive technical overview of existing studies on the application of RL in genomics, highlighting the strengths and limitations of these approaches. We then discuss potential research directions that are worthy of future exploration, including the development of more sophisticated reward functions as RL heavily depends on the accuracy of the reward function, the integration of RL with other machine learning techniques, and the application of RL to new and emerging areas in genomics research. Finally, we present our findings and conclude by summarizing the current state of the field and the future outlook for RL in genomics.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-26T08:43:08Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Mohsen Karami</name>
+    </author>
+    <author>
+      <name>Khadijeh Jahanian</name>
+    </author>
+    <author>
+      <name>Roohallah Alizadehsani</name>
+    </author>
+    <author>
+      <name>Iman Dehzangi</name>
+    </author>
+    <author>
+      <name>Juan M Gorriz</name>
+    </author>
+    <author>
+      <name>Yudong Zhang</name>
+    </author>
+    <author>
+      <name>Jia Wang</name>
+    </author>
+    <author>
+      <name>Farshid Hajati</name>
+    </author>
+    <author>
+      <name>Min Yang</name>
+    </author>
+    <author>
+      <name>Thantrira Porntaveetus</name>
+    </author>
+    <author>
+      <name>Hamid Alinejad-Rokny</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.06566v1</id>
+    <title>Techniques of Model Reductions in Biochemical Cell Signaling Pathways</title>
+    <updated>2021-09-14T10:24:00Z</updated>
+    <link href="https://arxiv.org/abs/2109.06566v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.06566v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>There are many mathematical models of biochemical cell signaling pathways that contain a large number of elements (species and reactions). This is sometimes a big issue for identifying critical model elements and describing the model dynamics. Thus, techniques of model reduction can be used as a mathematical tool in order to minimize the number of variables and parameters. In this thesis, we review some well-known methods of model reduction for cell signaling pathways. We have also developed some approaches that provide us a great step forward in model reduction. The techniques are quasi steady state approximation (QSSA), quasi equilibrium approximation (QEA), lumping of species and entropy production analysis. They are applied on protein translation pathways with microRNA mechanisms, chemical reaction networks, extracellular signal regulated kinase (ERK) pathways, NFkB signal transduction pathways, elongation factors EFTu and EFTs signaling pathways and Dihydrofolate reductase (DHFR) pathways. The main aim of this thesis is to reduce the complex cell signaling pathway models. This provides one a better understanding of the dynamics of such models and gives an accurate approximate solution. Results show that there is a good agreement between the original models and the simplified models.</summary>
+    <category term="q-bio.MN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-14T10:24:00Z</published>
+    <arxiv:comment>140 pages, 98 pages</arxiv:comment>
+    <arxiv:primary_category term="q-bio.MN"/>
+    <author>
+      <name>Hemn Mohammed Rasool</name>
+    </author>
+    <author>
+      <name>Sarbaz H. A. Khoshnaw</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.13282v2</id>
+    <title>The Cell Physiome: What do we need in a computational physiology framework for predicting single cell biology?</title>
+    <updated>2022-03-05T05:02:27Z</updated>
+    <link href="https://arxiv.org/abs/2202.13282v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.13282v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern biology and biomedicine are undergoing a big-data explosion needing advanced computational algorithms to extract mechanistic insights on the physiological state of living cells. We present the motivation for the Cell Physiome: a framework and approach for creating, sharing, and using biophysics-based computational models of single cell physiology. Using examples in calcium signaling, bioenergetics, and endosomal trafficking, we highlight the need for spatially detailed, biophysics-based computational models to uncover new mechanisms underlying cell biology. We review progress and challenges to date towards creating cell physiome models. We then introduce bond graphs as an efficient way to create cell physiome models that integrate chemical, mechanical, electromagnetic, and thermal processes while maintaining mass and energy balance. Bond graphs enhance modularization and re-usability of computational models of cells at scale. We conclude with a look forward into steps that will help fully realize this exciting new field of mechanistic biomedical data science.</summary>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.SC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-27T03:36:45Z</published>
+    <arxiv:comment>Minor text edits to fix minor grammatical errors and figure reference</arxiv:comment>
+    <arxiv:primary_category term="q-bio.CB"/>
+    <author>
+      <name>Vijay Rajagopal</name>
+    </author>
+    <author>
+      <name>Senthil Arumugam</name>
+    </author>
+    <author>
+      <name>Peter Hunter</name>
+    </author>
+    <author>
+      <name>Afshin Khadangi</name>
+    </author>
+    <author>
+      <name>Joshua Chung</name>
+    </author>
+    <author>
+      <name>Michael Pan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.05864v2</id>
+    <title>The Multi-modality Cell Segmentation Challenge: Towards Universal Solutions</title>
+    <updated>2024-04-01T16:11:58Z</updated>
+    <link href="https://arxiv.org/abs/2308.05864v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.05864v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cell segmentation is a critical step for quantitative single-cell analysis in microscopy images. Existing cell segmentation methods are often tailored to specific modalities or require manual interventions to specify hyper-parameters in different experimental settings. Here, we present a multi-modality cell segmentation benchmark, comprising over 1500 labeled images derived from more than 50 diverse biological experiments. The top participants developed a Transformer-based deep-learning algorithm that not only exceeds existing methods but can also be applied to diverse microscopy images across imaging platforms and tissue types without manual parameter adjustments. This benchmark and the improved algorithm offer promising avenues for more accurate and versatile cell analysis in microscopy imaging.</summary>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-10T21:59:23Z</published>
+    <arxiv:comment>NeurIPS22 Cell Segmentation Challenge: https://neurips22-cellseg.grand-challenge.org/ . Nature Methods (2024)</arxiv:comment>
+    <arxiv:primary_category term="eess.IV"/>
+    <author>
+      <name>Jun Ma</name>
+    </author>
+    <author>
+      <name>Ronald Xie</name>
+    </author>
+    <author>
+      <name>Shamini Ayyadhury</name>
+    </author>
+    <author>
+      <name>Cheng Ge</name>
+    </author>
+    <author>
+      <name>Anubha Gupta</name>
+    </author>
+    <author>
+      <name>Ritu Gupta</name>
+    </author>
+    <author>
+      <name>Song Gu</name>
+    </author>
+    <author>
+      <name>Yao Zhang</name>
+    </author>
+    <author>
+      <name>Gihun Lee</name>
+    </author>
+    <author>
+      <name>Joonkee Kim</name>
+    </author>
+    <author>
+      <name>Wei Lou</name>
+    </author>
+    <author>
+      <name>Haofeng Li</name>
+    </author>
+    <author>
+      <name>Eric Upschulte</name>
+    </author>
+    <author>
+      <name>Timo Dickscheid</name>
+    </author>
+    <author>
+      <name>José Guilherme de Almeida</name>
+    </author>
+    <author>
+      <name>Yixin Wang</name>
+    </author>
+    <author>
+      <name>Lin Han</name>
+    </author>
+    <author>
+      <name>Xin Yang</name>
+    </author>
+    <author>
+      <name>Marco Labagnara</name>
+    </author>
+    <author>
+      <name>Vojislav Gligorovski</name>
+    </author>
+    <author>
+      <name>Maxime Scheder</name>
+    </author>
+    <author>
+      <name>Sahand Jamal Rahi</name>
+    </author>
+    <author>
+      <name>Carly Kempster</name>
+    </author>
+    <author>
+      <name>Alice Pollitt</name>
+    </author>
+    <author>
+      <name>Leon Espinosa</name>
+    </author>
+    <author>
+      <name>Tâm Mignot</name>
+    </author>
+    <author>
+      <name>Jan Moritz Middeke</name>
+    </author>
+    <author>
+      <name>Jan-Niklas Eckardt</name>
+    </author>
+    <author>
+      <name>Wangkai Li</name>
+    </author>
+    <author>
+      <name>Zhaoyang Li</name>
+    </author>
+    <author>
+      <name>Xiaochen Cai</name>
+    </author>
+    <author>
+      <name>Bizhe Bai</name>
+    </author>
+    <author>
+      <name>Noah F. Greenwald</name>
+    </author>
+    <author>
+      <name>David Van Valen</name>
+    </author>
+    <author>
+      <name>Erin Weisbart</name>
+    </author>
+    <author>
+      <name>Beth A. Cimini</name>
+    </author>
+    <author>
+      <name>Trevor Cheung</name>
+    </author>
+    <author>
+      <name>Oscar Brück</name>
+    </author>
+    <author>
+      <name>Gary D. Bader</name>
+    </author>
+    <author>
+      <name>Bo Wang</name>
+    </author>
+    <arxiv:doi>10.1038/s41592-024-02233-6</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1038/s41592-024-02233-6" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.01708v1</id>
+    <title>Statistical and mathematical modeling of spatiotemporal dynamics of stem cells</title>
+    <updated>2018-09-05T19:44:12Z</updated>
+    <link href="https://arxiv.org/abs/1809.01708v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.01708v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Statistical and mathematical modeling are crucial to describe, interpret, compare and predict the behavior of complex biological systems including the organization of hematopoietic stem and progenitor cells in the bone marrow environment. The current prominence of high-resolution and live-cell imaging data provides an unprecedented opportunity to study the spatiotemporal dynamics of these cells within their stem cell niche and learn more about aberrant, but also unperturbed, normal hematopoiesis. However, this requires careful quantitative statistical analysis of the spatial and temporal behavior of cells and the interaction with their microenvironment. Moreover, such quantification is a prerequisite for the construction of hypothesis-driven mathematical models that can provide mechanistic explanations by generating spatiotemporal dynamics that can be directly compared to experimental observations. Here, we provide a brief overview of statistical methods in analyzing spatial distribution of cells, cell motility, cell shapes and cellular genealogies. We also describe cell- based modeling formalisms that allow researchers to simulate emergent behavior in a multicellular system based on a set of hypothesized mechanisms. Together, these methods provide a quantitative workflow for the analytic and synthetic study of the spatiotemporal behavior of hematopoietic stem and progenitor cells.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-09-05T19:44:12Z</published>
+    <arxiv:comment>To appear in "Methods in Molecular Biology": Stem Cell Mobilization. Eds: Gerd Klein and Patrick Wuchter</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Walter de Back</name>
+    </author>
+    <author>
+      <name>Thomas Zerjatke</name>
+    </author>
+    <author>
+      <name>Ingo Roeder</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.10873v1</id>
+    <title>Bridging from single to collective cell migration: A review of models and links to experiments</title>
+    <updated>2020-11-21T21:35:48Z</updated>
+    <link href="https://arxiv.org/abs/2011.10873v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.10873v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mathematical and computational models can assist in gaining an understanding of cell behavior at many levels of organization. Here, we review models in the literature that focus on eukaryotic cell motility at 3 size scales: intracellular signaling that regulates cell shape and movement, single cell motility, and collective cell behavior from a few cells to tissues. We survey recent literature to summarize distinct computational methods (phase-field, polygonal, Cellular Potts, and spherical cells). We discuss models that bridge between levels of organization, and describe levels of detail, both biochemical and geometric, included in the models. We also highlight links between models and experiments. We find that models that span the 3 levels are still in the minority.</summary>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.MN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.TO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-21T21:35:48Z</published>
+    <arxiv:comment>39 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.CB"/>
+    <author>
+      <name>Andreas Buttenschön</name>
+    </author>
+    <author>
+      <name>Leah Edelstein-Keshet</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pcbi.1008411</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pcbi.1008411" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.09813v1</id>
+    <title>Genome-wide nucleotide-resolution model of single-strand break site reveals species evolutionary hierarchy</title>
+    <updated>2022-08-21T06:07:19Z</updated>
+    <link href="https://arxiv.org/abs/2208.09813v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.09813v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Single-strand breaks (SSBs) are the major DNA damage in the genome arising spontaneously as the outcome of genotoxins and intermediates of DNA transactions. SSBs play a crucial role in various biological processes and show a non-random distribution in the genome. Several SSB detection approaches such as S1 END-seq and SSiNGLe-ILM emerged to characterize the genomic landscape of SSB with nucleotide resolution. However, these sequencing-based methods are costly and unfeasible for large-scale analysis of diverse species. Thus, we proposed the first computational approach, SSBlazer, which is an explainable and scalable deep learning framework for genome-wide nucleotide-resolution SSB site prediction. We demonstrated that SSBlazer can accurately predict SSB sites and sufficiently alleviate false positives by constructing an imbalanced dataset to simulate the realistic SSB distribution. The model interpretation analysis reveals that SSBlazer captures the pattern of individual CpG in genomic context and the motif of TGCC in the center region as critical features. Besides, SSBlazer is a lightweight model with robust cross-species generalization ability in the cross-species evaluation, which enables the large-scale genome-wide application in diverse species. Strikingly, the putative SSB genomic landscapes of 216 vertebrates reveal a negative correlation between SSB frequency and evolutionary hierarchy, suggesting that the genome tends to be integrity during evolution.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-21T06:07:19Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Sheng Xu</name>
+    </author>
+    <author>
+      <name>Junkang Wei</name>
+    </author>
+    <author>
+      <name>Yu Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/q-bio/0612046v1</id>
+    <title>An introduction to reconstructing ancestral genomes</title>
+    <updated>2006-12-25T21:20:34Z</updated>
+    <link href="https://arxiv.org/abs/q-bio/0612046v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/q-bio/0612046v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Recent advances in high-throughput genomics technologies have resulted in the sequencing of large numbers of (near) complete genomes. These genome sequences are being mined for important functional elements, such as genes. They are also being compared and contrasted in order to identify other functional sequences, such as those involved in the regulation of genes. In cases where DNA sequences from different organisms can be determined to have originated from a common ancestor, it is natural to try to infer the an- cestral sequences. The reconstruction of ancestral genomes can lead to insights about genome evolution, and the origins and diversity of function. There are a number of interesting foundational questions associated with reconstructing ancestral genomes: Which statistical models for evolution should be used for making inferences about ancestral sequences? How should extant genomes be compared in order to facilitate ancestral reconstruction? Which portions of ancestral genomes can be reconstructed reliably, and what are the limits of ancestral reconstruction? We discuss recent progress on some of these questions, offer some of our own opinions, and highlight interesting mathematics, statistics, and computer science problems.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-12-25T21:20:34Z</published>
+    <arxiv:comment>Expanded lecture notes from the AMS short course on modeling and simulation of biological networks held in San Antonio, TX January 2006. To appear in the Proceedings of Symposia in Applied Mathematics, AMS Short Course Subseries</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Lior Pachter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1804.01721v1</id>
+    <title>Refractive index measurements of single, spherical cells using digital holographic microscopy</title>
+    <updated>2018-04-05T08:15:12Z</updated>
+    <link href="https://arxiv.org/abs/1804.01721v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1804.01721v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this chapter, we introduce digital holographic microscopy (DHM) as a marker-free method to determine the refractive index of single, spherical cells in suspension. The refractive index is a conclusive measure in a biological context. Cell conditions, such as differentiation or infection, are known to yield significant changes in the refractive index. Furthermore, the refractive index of biological tissue determines the way it interacts with light. Besides the biological relevance of this interaction in the retina, a lot of methods used in biology, including microscopy, rely on light-tissue or light-cell interactions. Hence, determining the refractive index of cells using DHM is valuable in many biological applications. This chapter covers the main topics which are important for the implementation of DHM: setup, sample preparation and analysis. First, the optical setup is described in detail including notes and suggestions for the implementation. Following that, a protocol for the sample and measurement preparation is explained. In the analysis section, an algorithm for the determination of the quantitative phase map is described. Subsequently, all intermediate steps for the calculation of the refractive index of suspended cells are presented, exploiting their spherical shape. In the last section, a discussion of possible extensions to the setup, further measurement configurations and additional analysis methods are given. Throughout this chapter, we describe a simple, robust, and thus easily reproducible implementation of DHM. The different possibilities for extensions show the diverse fields of application for this technique.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-04-05T08:15:12Z</published>
+    <arxiv:comment>15 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <arxiv:journal_ref>Methods in Cell Biology, Volume 125, Chapter 9, Pages 143-159 (2015)</arxiv:journal_ref>
+    <author>
+      <name>Mirjam Schürmann</name>
+    </author>
+    <author>
+      <name>Jana Scholze</name>
+    </author>
+    <author>
+      <name>Paul Müller</name>
+    </author>
+    <author>
+      <name>Chii J. Chan</name>
+    </author>
+    <author>
+      <name>Andrew E. Ekpenyong</name>
+    </author>
+    <author>
+      <name>Kevin J. Chalut</name>
+    </author>
+    <author>
+      <name>Jochen Guck</name>
+    </author>
+    <arxiv:doi>10.1016/bs.mcb.2014.10.016</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/bs.mcb.2014.10.016" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1508.00459v1</id>
+    <title>Unsupervised Learning in Genome Informatics</title>
+    <updated>2015-08-03T15:52:38Z</updated>
+    <link href="https://arxiv.org/abs/1508.00459v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1508.00459v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With different genomes available, unsupervised learning algorithms are essential in learning genome-wide biological insights. Especially, the functional characterization of different genomes is essential for us to understand lives. In this book chapter, we review the state-of-the-art unsupervised learning algorithms for genome informatics from DNA to MicroRNA.
+  DNA (DeoxyriboNucleic Acid) is the basic component of genomes. A significant fraction of DNA regions (transcription factor binding sites) are bound by proteins (transcription factors) to regulate gene expression at different development stages in different tissues. To fully understand genetics, it is necessary of us to apply unsupervised learning algorithms to learn and infer those DNA regions. Here we review several unsupervised learning methods for deciphering the genome-wide patterns of those DNA regions.
+  MicroRNA (miRNA), a class of small endogenous non-coding RNA (RiboNucleic acid) species, regulate gene expression post-transcriptionally by forming imperfect base-pair with the target sites primarily at the 3$'$ untranslated regions of the messenger RNAs. Since the 1993 discovery of the first miRNA \emph{let-7} in worms, a vast amount of studies have been dedicated to functionally characterizing the functional impacts of miRNA in a network context to understand complex diseases such as cancer. Here we review several representative unsupervised learning frameworks on inferring miRNA regulatory network by exploiting the static sequence-based information pertinent to the prior knowledge of miRNA targeting and the dynamic information of miRNA activities implicated by the recently available large data compendia, which interrogate genome-wide expression profiles of miRNAs and/or mRNAs across various cell conditions.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-08-03T15:52:38Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Ka-Chun Wong</name>
+    </author>
+    <author>
+      <name>Yue Li</name>
+    </author>
+    <author>
+      <name>Zhaolei Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/q-bio/0512008v1</id>
+    <title>Parametric Alignment of Drosophila Genomes</title>
+    <updated>2005-12-02T21:24:37Z</updated>
+    <link href="https://arxiv.org/abs/q-bio/0512008v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/q-bio/0512008v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The classic algorithms of Needleman--Wunsch and Smith--Waterman find a maximum a posteriori probability alignment for a pair hidden Markov model (PHMM). In order to process large genomes that have undergone complex genome rearrangements, almost all existing whole genome alignment methods apply fast heuristics to divide genomes into small pieces which are suitable for Needleman--Wunsch alignment. In these alignment methods, it is standard practice to fix the parameters and to produce a single alignment for subsequent analysis by biologists.
+  Our main result is the construction of a whole genome parametric alignment of Drosophila melanogaster and Drosophila pseudoobscura. Parametric alignment resolves the issue of robustness to changes in parameters by finding all optimal alignments for all possible parameters in a PHMM. Our alignment draws on existing heuristics for dividing whole genomes into small pieces for alignment, and it relies on advances we have made in computing convex polytopes that allow us to parametrically align non-coding regions using biologically realistic models. We demonstrate the utility of our parametric alignment for biological inference by showing that cis-regulatory elements are more conserved between Drosophila melanogaster and Drosophila pseudoobscura than previously thought. We also show how whole genome parametric alignment can be used to quantitatively assess the dependence of branch length estimates on alignment parameters.
+  The alignment polytopes, software, and supplementary material can be downloaded at http://bio.math.berkeley.edu/parametric/.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-12-02T21:24:37Z</published>
+    <arxiv:comment>19 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Colin Dewey</name>
+    </author>
+    <author>
+      <name>Peter Huggins</name>
+    </author>
+    <author>
+      <name>Kevin Woods</name>
+    </author>
+    <author>
+      <name>Bernd Sturmfels</name>
+    </author>
+    <author>
+      <name>Lior Pachter</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pcbi.0020073</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pcbi.0020073" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.14048v2</id>
+    <title>Topological Data Analysis in Time Series: Temporal Filtration and Application to Single-Cell Genomics</title>
+    <updated>2022-09-28T12:55:26Z</updated>
+    <link href="https://arxiv.org/abs/2204.14048v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.14048v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The absence of a conventional association between the cell-cell cohabitation and its emergent dynamics into cliques during development has hindered our understanding of how cell populations proliferate, differentiate, and compete, i.e. the cell ecology. With the recent advancement of the single-cell RNA-sequencing (RNA-seq), we can potentially describe such a link by constructing network graphs that characterize the similarity of the gene expression profiles of the cell-specific transcriptional programs, and analyzing these graphs systematically using the summary statistics informed by the algebraic topology. We propose the single-cell topological simplicial analysis (scTSA). Applying this approach to the single-cell gene expression profiles from local networks of cells in different developmental stages with different outcomes reveals a previously unseen topology of cellular ecology. These networks contain an abundance of cliques of single-cell profiles bound into cavities that guide the emergence of more complicated habitation forms. We visualize these ecological patterns with topological simplicial architectures of these networks, compared with the null models. Benchmarked on the single-cell RNA-seq data of zebrafish embryogenesis spanning 38,731 cells, 25 cell types and 12 time steps, our approach highlights the gastrulation as the most critical stage, consistent with consensus in developmental biology. As a nonlinear, model-independent, and unsupervised framework, our approach can also be applied to tracing multi-scale cell lineage, identifying critical stages, or creating pseudo-time series.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-29T12:46:14Z</published>
+    <arxiv:comment>Accepted and to appear in Algorithms. Codes at https://github.com/doerlbh/scTSA</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>Algorithms. 2022; 15(10):371</arxiv:journal_ref>
+    <author>
+      <name>Baihan Lin</name>
+    </author>
+    <arxiv:doi>10.3390/a15100371</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3390/a15100371" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1610.07426v2</id>
+    <title>Dynamics of single human embryonic stem cells and their pairs: a quantitative analysis</title>
+    <updated>2017-03-01T19:08:50Z</updated>
+    <link href="https://arxiv.org/abs/1610.07426v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1610.07426v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Numerous biological approaches are available to characterise the mechanisms which govern the formation of human embryonic stem cell (hESC) colonies. To understand how the kinematics of single and pairs of hESCs impact colony formation, we study their mobility characteristics using time-lapse imaging. We perform a detailed statistical analysis of their speed, survival, directionality, distance travelled and diffusivity. We confirm that single and pairs of cells migrate as a diffusive random walk. Moreover, we show that the presence of Cell Tracer significantly reduces hESC mobility. Our results open the path to employ the theoretical framework of the diffusive random walk for the prognostic modelling and optimisation of the growth of hESC colonies. Indeed, we employ this random walk model to estimate the seeding density required to minimise the occurrence of hESC colonies arising from more than one founder cell and the minimal cell number needed for successful colony formation. We believe that our prognostic model can be extended to investigate the kinematic behaviour of somatic cells emerging from hESC differentiation and to enable its wide application in phenotyping of pluripotent stem cells for large scale stem cell culture expansion and differentiation platforms.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-10-24T14:26:06Z</published>
+    <arxiv:comment>29 pages, including 9 pages of Supplemental Information</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <arxiv:journal_ref>Scientific Reports 7, 570 (2017)</arxiv:journal_ref>
+    <author>
+      <name>L. E. Wadkin</name>
+    </author>
+    <author>
+      <name>L. F. Elliot</name>
+    </author>
+    <author>
+      <name>I. Neganova</name>
+    </author>
+    <author>
+      <name>N. G. Parker</name>
+    </author>
+    <author>
+      <name>V. Chichagova</name>
+    </author>
+    <author>
+      <name>G. Swan</name>
+    </author>
+    <author>
+      <name>A. Laude</name>
+    </author>
+    <author>
+      <name>M. Lako</name>
+    </author>
+    <author>
+      <name>A. Shukurov</name>
+    </author>
+    <arxiv:doi>10.1038/s41598-017-00648-0</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1038/s41598-017-00648-0" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.18611v1</id>
+    <title>HemaGraph: Breaking Barriers in Hematologic Single Cell Classification with Graph Attention</title>
+    <updated>2024-02-28T15:15:38Z</updated>
+    <link href="https://arxiv.org/abs/2402.18611v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.18611v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the realm of hematologic cell populations classification, the intricate patterns within flow cytometry data necessitate advanced analytical tools. This paper presents 'HemaGraph', a novel framework based on Graph Attention Networks (GATs) for single-cell multi-class classification of hematological cells from flow cytometry data. Harnessing the power of GATs, our method captures subtle cell relationships, offering highly accurate patient profiling. Based on evaluation of data from 30 patients, HemaGraph demonstrates classification performance across five different cell classes, outperforming traditional methodologies and state-of-the-art methods. Moreover, the uniqueness of this framework lies in the training and testing phase of HemaGraph, where it has been applied for extremely large graphs, containing up to hundreds of thousands of nodes and two million edges, to detect low frequency cell populations (e.g. 0.01% for one population), with accuracies reaching 98%. Our findings underscore the potential of HemaGraph in improving hematoligic multi-class classification, paving the way for patient-personalized interventions. To the best of our knowledge, this is the first effort to use GATs, and Graph Neural Networks (GNNs) in general, to classify cell populations from single-cell flow cytometry data. We envision applying this method to single-cell data from larger cohort of patients and on other hematologic diseases.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-28T15:15:38Z</published>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Lorenzo Bini</name>
+    </author>
+    <author>
+      <name>Fatemeh Nassajian Mojarrad</name>
+    </author>
+    <author>
+      <name>Thomas Matthes</name>
+    </author>
+    <author>
+      <name>Stéphane Marchand-Maillet</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.02853v1</id>
+    <title>Tasks, Techniques, and Tools for Genomic Data Visualization</title>
+    <updated>2019-05-08T00:53:22Z</updated>
+    <link href="https://arxiv.org/abs/1905.02853v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.02853v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Genomic data visualization is essential for interpretation and hypothesis generation as well as a valuable aid in communicating discoveries. Visual tools bridge the gap between algorithmic approaches and the cognitive skills of investigators. Addressing this need has become crucial in genomics, as biomedical research is increasingly data-driven and many studies lack well-defined hypotheses. A key challenge in data-driven research is to discover unexpected patterns and to formulate hypotheses in an unbiased manner in vast amounts of genomic and other associated data. Over the past two decades, this has driven the development of numerous data visualization techniques and tools for visualizing genomic data. Based on a comprehensive literature survey, we propose taxonomies for data, visualization, and tasks involved in genomic data visualization. Furthermore, we provide a comprehensive review of published genomic visualization tools in the context of the proposed taxonomies.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-08T00:53:22Z</published>
+    <arxiv:comment>25 pages, 21 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Sabrina Nusrat</name>
+    </author>
+    <author>
+      <name>Theresa Harbig</name>
+    </author>
+    <author>
+      <name>Nils Gehlenborg</name>
+    </author>
+    <arxiv:doi>10.1111/cgf.13727</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1111/cgf.13727" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1703.09822v1</id>
+    <title>Family-specific scaling laws in bacterial genomes</title>
+    <updated>2017-03-28T21:57:38Z</updated>
+    <link href="https://arxiv.org/abs/1703.09822v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1703.09822v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Among several quantitative invariants found in evolutionary genomics, one of the most striking is the scaling of the overall abundance of proteins, or protein domains, sharing a specific functional annotation across genomes of given size. The size of these functional categories change, on average, as power-laws in the total number of protein-coding genes. Here, we show that such regularities are not restricted to the overall behavior of high-level functional categories, but also exist systematically at the level of single evolutionary families of protein domains. Specifically, the number of proteins within each family follows family-specific scaling laws with genome size. Functionally similar sets of families tend to follow similar scaling laws, but this is not always the case. To understand this systematically, we provide a comprehensive classification of families based on their scaling properties. Additionally, we develop a quantitative score for the heterogeneity of the scaling of families belonging to a given category or predefined group. Under the common reasonable assumption that selection is driven solely or mainly by biological function, these findings point to fine-tuned and interdependent functional roles of specific protein domains, beyond our current functional annotations. This analysis provides a deeper view on the links between evolutionary expansion of protein families and the functional constraints shaping the gene repertoire of bacterial genomes.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-03-28T21:57:38Z</published>
+    <arxiv:comment>41 pages, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Eleonora de Lazzari</name>
+    </author>
+    <author>
+      <name>Jacopo Grilli</name>
+    </author>
+    <author>
+      <name>Sergei Maslov</name>
+    </author>
+    <author>
+      <name>Marco Cosentino Lagomarsino</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.07957v1</id>
+    <title>Going From Molecules to Genomic Variations to Scientific Discovery: Intelligent Algorithms and Architectures for Intelligent Genome Analysis</title>
+    <updated>2022-05-16T19:43:13Z</updated>
+    <link href="https://arxiv.org/abs/2205.07957v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.07957v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We now need more than ever to make genome analysis more intelligent. We need to read, analyze, and interpret our genomes not only quickly, but also accurately and efficiently enough to scale the analysis to population level. There currently exist major computational bottlenecks and inefficiencies throughout the entire genome analysis pipeline, because state-of-the-art genome sequencing technologies are still not able to read a genome in its entirety. We describe the ongoing journey in significantly improving the performance, accuracy, and efficiency of genome analysis using intelligent algorithms and hardware architectures. We explain state-of-the-art algorithmic methods and hardware-based acceleration approaches for each step of the genome analysis pipeline and provide experimental evaluations. Algorithmic approaches exploit the structure of the genome as well as the structure of the underlying hardware. Hardware-based acceleration approaches exploit specialized microarchitectures or various execution paradigms (e.g., processing inside or near memory) along with algorithmic changes, leading to new hardware/software co-designed systems. We conclude with a foreshadowing of future challenges, benefits, and research directions triggered by the development of both very low cost yet highly error prone new sequencing technologies and specialized hardware chips for genomics. We hope that these efforts and the challenges we discuss provide a foundation for future work in making genome analysis more intelligent. The analysis script and data used in our experimental evaluation are available at: https://github.com/CMU-SAFARI/Molecules2Variations</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-16T19:43:13Z</published>
+    <arxiv:comment>arXiv admin note: text overlap with arXiv:2008.00961</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Mohammed Alser</name>
+    </author>
+    <author>
+      <name>Joel Lindegger</name>
+    </author>
+    <author>
+      <name>Can Firtina</name>
+    </author>
+    <author>
+      <name>Nour Almadhoun</name>
+    </author>
+    <author>
+      <name>Haiyu Mao</name>
+    </author>
+    <author>
+      <name>Gagandeep Singh</name>
+    </author>
+    <author>
+      <name>Juan Gomez-Luna</name>
+    </author>
+    <author>
+      <name>Onur Mutlu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1611.05149v3</id>
+    <title>Bridging the time scales of single-cell and population dynamics</title>
+    <updated>2018-01-20T21:19:13Z</updated>
+    <link href="https://arxiv.org/abs/1611.05149v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.05149v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>How are granular details of stochastic growth and division of individual cells reflected in smooth deterministic growth of population numbers? We provide an integrated, multiscale perspective of microbial growth dynamics by formulating a data-validated theoretical framework that accounts for observables at both single-cell and population scales. We derive exact analytical complete time-dependent solutions to cell-age distributions and population growth rates as functionals of the underlying interdivision time distributions, for symmetric and asymmetric cell division. These results provide insights into the surprising implications of stochastic single-cell dynamics for population growth. Using our results for asymmetric division, we deduce the time to transition from the reproductively quiescent (swarmer) to replication-competent (stalked) stage of the {\em Caulobacter crescentus} lifecycle. Remarkably, population numbers can spontaneously oscillate with time. We elucidate the physics leading to these population oscillations. For {\em C. crescentus} cells, we show that a simple measurement of the population growth rate, for a given growth condition, is sufficient to characterize the condition-specific cellular unit of time, and thus yields the mean (single-cell) growth and division timescales, fluctuations in cell division times, the cell age distribution, and the quiescence timescale.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-16T05:24:11Z</published>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <arxiv:journal_ref>Phys. Rev. X 8, 021007 (2018)</arxiv:journal_ref>
+    <author>
+      <name>Farshid Jafarpour</name>
+    </author>
+    <author>
+      <name>Charles S. Wright</name>
+    </author>
+    <author>
+      <name>Herman Gudjonson</name>
+    </author>
+    <author>
+      <name>Jedidiah Riebling</name>
+    </author>
+    <author>
+      <name>Emma Dawson</name>
+    </author>
+    <author>
+      <name>Klevin Lo</name>
+    </author>
+    <author>
+      <name>Aretha Fiebig</name>
+    </author>
+    <author>
+      <name>Sean Crosson</name>
+    </author>
+    <author>
+      <name>Aaron R. Dinner</name>
+    </author>
+    <author>
+      <name>Srividya Iyer-Biswas</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevX.8.021007</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevX.8.021007" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0912.3954v1</id>
+    <title>Nucleosome positioning and energetics: Recent advances in genomic and computational studies</title>
+    <updated>2009-12-20T02:04:02Z</updated>
+    <link href="https://arxiv.org/abs/0912.3954v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0912.3954v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Chromatin is a complex of DNA, RNA and proteins whose primary function is to package genomic DNA into the tight confines of a cell nucleus. A fundamental repeating unit of chromatin is the nucleosome, an octamer of histone proteins around which 147 base pairs of DNA are wound in almost two turns of a left-handed superhelix. Chromatin is a dynamic structure which exerts profound influence on regulation of gene expression and other cellular functions. These chromatin-directed processes are facilitated by optimizing nucleosome positions throughout the genome and by remodeling nucleosomes in response to various external and internal signals such as environmental perturbations. Here we discuss large-scale maps of nucleosome positions made available through recent advances in parallel high-throughput sequencing and microarray technologies. We show that these maps reveal common features of nucleosome organization in eukaryotic genomes. We also survey computational models designed to predict nucleosome formation scores or energies, and demonstrate how these predictions can be used to position multiple nucleosome on the genome without steric overlap.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-12-20T02:04:02Z</published>
+    <arxiv:comment>41 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <arxiv:journal_ref>Advances in Protein Chemistry and Structural Biology, Volume 79 (2010) Pages 1-57</arxiv:journal_ref>
+    <author>
+      <name>Denis Tolkunov</name>
+    </author>
+    <author>
+      <name>Alexandre V. Morozov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1506.06159v1</id>
+    <title>Evaluation of the Number of Different Genomes on Medium and Identification of Known Genomes Using Composition Spectra Approach</title>
+    <updated>2015-06-19T21:12:34Z</updated>
+    <link href="https://arxiv.org/abs/1506.06159v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1506.06159v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The article presents the theoretical foundations of the algorithm for calculating the number of different genomes in the medium under study and of two algorithms for determining the presence of a particular (known) genome in this medium. The approach is based on the analysis of the compositional spectra of subsequently sequenced samples of the medium. The theoretical estimations required for the implementation of the algorithms are obtained.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-06-19T21:12:34Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Valery Kirzhner</name>
+    </author>
+    <author>
+      <name>Zeev Volkovich</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.11612v2</id>
+    <title>Cell cycle and protein complex dynamics in discovering signaling pathways</title>
+    <updated>2020-04-06T17:07:05Z</updated>
+    <link href="https://arxiv.org/abs/2002.11612v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.11612v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Signaling pathways are responsible for the regulation of cell processes, such as monitoring the external environment, transmitting information across membranes, and making cell fate decisions. Given the increasing amount of biological data available and the recent discoveries showing that many diseases are related to the disruption of cellular signal transduction cascades, in silico discovery of signaling pathways in cell biology has become an active research topic in past years. However, reconstruction of signaling pathways remains a challenge mainly because of the need for systematic approaches for predicting causal relationships, like edge direction and activation/inhibition among interacting proteins in the signal flow. We propose an approach for predicting signaling pathways that integrates protein interactions, gene expression, phenotypes, and protein complex information. Our method first finds candidate pathways using a directed-edge-based algorithm and then defines a graph model to include causal activation relationships among proteins, in candidate pathways using cell cycle gene expression and phenotypes to infer consistent pathways in yeast. Then, we incorporate protein complex coverage information for deciding on the final predicted signaling pathways. We show that our approach improves the predictive results of the state of the art using different ranking metrics.</summary>
+    <category term="q-bio.MN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-26T16:55:24Z</published>
+    <arxiv:primary_category term="q-bio.MN"/>
+    <arxiv:journal_ref>Journal of Bioinformatics and Computational Biology 2019</arxiv:journal_ref>
+    <author>
+      <name>Daniel Inostroza</name>
+    </author>
+    <author>
+      <name>Cecilia Hernández</name>
+    </author>
+    <author>
+      <name>Diego Seco</name>
+    </author>
+    <author>
+      <name>Gonzalo Navarro</name>
+    </author>
+    <author>
+      <name>Alvaro Olivera-Nappa</name>
+    </author>
+    <arxiv:doi>10.1142/S0219720019500112</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S0219720019500112" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.11734v2</id>
+    <title>Multi-Modal and Multi-Attribute Generation of Single Cells with CFGen</title>
+    <updated>2025-03-03T14:24:06Z</updated>
+    <link href="https://arxiv.org/abs/2407.11734v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.11734v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative modeling of single-cell RNA-seq data is crucial for tasks like trajectory inference, batch effect removal, and simulation of realistic cellular data. However, recent deep generative models simulating synthetic single cells from noise operate on pre-processed continuous gene expression approximations, overlooking the discrete nature of single-cell data, which limits their effectiveness and hinders the incorporation of robust noise models. Additionally, aspects like controllable multi-modal and multi-label generation of cellular data remain underexplored. This work introduces CellFlow for Generation (CFGen), a flow-based conditional generative model that preserves the inherent discreteness of single-cell data. CFGen generates whole-genome multi-modal single-cell data reliably, improving the recovery of crucial biological data characteristics while tackling relevant generative tasks such as rare cell type augmentation and batch correction. We also introduce a novel framework for compositional data generation using Flow Matching. By showcasing CFGen on a diverse set of biological datasets and settings, we provide evidence of its value to the fields of computational biology and deep generative models.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-16T14:05:03Z</published>
+    <arxiv:comment>41 pages, 22 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <arxiv:journal_ref>The Thirteenth International Conference on Learning Representations (2025)</arxiv:journal_ref>
+    <author>
+      <name>Alessandro Palma</name>
+    </author>
+    <author>
+      <name>Till Richter</name>
+    </author>
+    <author>
+      <name>Hanyi Zhang</name>
+    </author>
+    <author>
+      <name>Manuel Lubetzki</name>
+    </author>
+    <author>
+      <name>Alexander Tong</name>
+    </author>
+    <author>
+      <name>Andrea Dittadi</name>
+    </author>
+    <author>
+      <name>Fabian Theis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.01171v1</id>
+    <title>Machine Learning Applications for Therapeutic Tasks with Genomics Data</title>
+    <updated>2021-05-03T21:20:20Z</updated>
+    <link href="https://arxiv.org/abs/2105.01171v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.01171v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Thanks to the increasing availability of genomics and other biomedical data, many machine learning approaches have been proposed for a wide range of therapeutic discovery and development tasks. In this survey, we review the literature on machine learning applications for genomics through the lens of therapeutic development. We investigate the interplay among genomics, compounds, proteins, electronic health records (EHR), cellular images, and clinical texts. We identify twenty-two machine learning in genomics applications across the entire therapeutics pipeline, from discovering novel targets, personalized medicine, developing gene-editing tools all the way to clinical trials and post-market studies. We also pinpoint seven important challenges in this field with opportunities for expansion and impact. This survey overviews recent research at the intersection of machine learning, genomics, and therapeutic development.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-03T21:20:20Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Kexin Huang</name>
+    </author>
+    <author>
+      <name>Cao Xiao</name>
+    </author>
+    <author>
+      <name>Lucas M. Glass</name>
+    </author>
+    <author>
+      <name>Cathy W. Critchlow</name>
+    </author>
+    <author>
+      <name>Greg Gibson</name>
+    </author>
+    <author>
+      <name>Jimeng Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1505.04846v1</id>
+    <title>An evaluation of DNA-damage response and cell-cycle pathways for breast cancer classification</title>
+    <updated>2015-05-19T01:17:31Z</updated>
+    <link href="https://arxiv.org/abs/1505.04846v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1505.04846v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurate subtyping or classification of breast cancer is important for ensuring proper treatment of patients and also for understanding the molecular mechanisms driving this disease. While there have been several gene signatures proposed in the literature to classify breast tumours, these signatures show very low overlaps, different classification performance, and not much relevance to the underlying biology of these tumours. Here we evaluate DNA-damage response (DDR) and cell cycle pathways, which are critical pathways implicated in a considerable proportion of breast tumours, for their usefulness and ability in breast tumour subtyping. We think that subtyping breast tumours based on these two pathways could lead to vital insights into molecular mechanisms driving these tumours. Here, we performed a systematic evaluation of DDR and cell-cycle pathways for subtyping of breast tumours into the five known intrinsic subtypes. Homologous Recombination (HR) pathway showed the best performance in subtyping breast tumours, indicating that HR genes are strongly involved in all breast tumours. Comparisons of pathway based signatures and two standard gene signatures supported the use of known pathways for breast tumour subtyping. Further, the evaluation of these standard gene signatures showed that breast tumour subtyping, prognosis and survival estimation are all closely related. Finally, we constructed an all-inclusive super-signature by combining (union of) all genes and performing a stringent feature selection, and found it to be reasonably accurate and robust in classification as well as prognostic value. Adopting DDR and cell cycle pathways for breast tumour subtyping achieved robust and accurate breast tumour subtyping, and constructing a super-signature which contains feature selected mix of genes from these molecular pathways as well as clinical aspects is valuable in clinical practice.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-05-19T01:17:31Z</published>
+    <arxiv:comment>28 pages, 7 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Atefeh Taherian Fard</name>
+    </author>
+    <author>
+      <name>Sriganesh Srihari</name>
+    </author>
+    <author>
+      <name>Mark A. Ragan</name>
+    </author>
+    <arxiv:doi>10.1093/bib/bbu020</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/bib/bbu020" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.14748v1</id>
+    <title>Spatial and temporal dynamics of RhoA activities of single breast tumor cells in a 3D environment revealed by a machine learning-assisted FRET technique</title>
+    <updated>2021-09-29T22:43:33Z</updated>
+    <link href="https://arxiv.org/abs/2109.14748v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.14748v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One of the hallmarks of cancer cells is their exceptional ability to migrate within the extracellular matrix (ECM) for gaining access to the circulatory system, a critical step of cancer metastasis. RhoA, a small GTPase, is known to be a key molecular switch that toggles between actomyosin contractility and lamellipodial protrusion during cell migration. Current understanding of RhoA activity in cell migration has been largely derived from studies of cells plated on a two-dimensional (2D) substrate using a FRET biosensor. There has been increasing evidence that cells behave differently in a more physiologically relevant three-dimensional (3D) environment, however, studies of RhoA activities in 3D have been hindered by low signal-to-noise ratio in fluorescence imaging. In this paper, we present a machine learning-assisted FRET technique to follow the spatiotemporal dynamics of RhoA activities of single breast tumor cells (MDA-MB-231) migrating in a 3D as well as a 2D environment using a RhoA biosensor. We found that RhoA activity is more polarized along the long axis of the cell for single cells migrating on 2D fibronectin-coated glass versus those embedded in 3D collagen matrices. In particular, RhoA activities of cells in 2D exhibit a distinct front-to-back and back-to-front movement during migration in contrast to those in 3D. Finally, regardless of dimensionality, RhoA polarization is found to be correlated with cell shape.</summary>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.SC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-29T22:43:33Z</published>
+    <arxiv:comment>10 pages, 5 figures, 7 supplementary figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.CB"/>
+    <author>
+      <name>Brian CH Cheung</name>
+      <arxiv:affiliation>Department of Biological and Environmental Engineering, Cornell University, USA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Louis Hodgson</name>
+      <arxiv:affiliation>Department of Anatomy and Structural Biology, Albert Einstein College of Medicine, USA</arxiv:affiliation>
+      <arxiv:affiliation>Gruss-Lipper Biophotonics Center, Albert Einstein College of Medicine, USA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jeffrey E Segall</name>
+      <arxiv:affiliation>Department of Anatomy and Structural Biology, Albert Einstein College of Medicine, USA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mingming Wu</name>
+      <arxiv:affiliation>Department of Biological and Environmental Engineering, Cornell University, USA</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1016/j.yexcr.2021.112939</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.yexcr.2021.112939" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.05241v1</id>
+    <title>MultistageOT: Multistage optimal transport infers trajectories from a snapshot of single-cell data</title>
+    <updated>2025-02-07T12:28:25Z</updated>
+    <link href="https://arxiv.org/abs/2502.05241v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.05241v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Single-cell RNA-sequencing captures a temporal slice, or a snapshot, of a cell differentiation process. A major bioinformatical challenge is the inference of differentiation trajectories from a single snapshot, and methods that account for outlier cells that are unrelated to the differentiation process have yet to be established. We present MultistageOT: a Multistage Optimal Transport-based framework for trajectory inference in a snapshot (https://github.com/dahlinlab/MultistageOT). Application of optimal transport has proven successful for many single-cell tasks, but classical bimarginal optimal transport for trajectory inference fails to model temporal progression in a snapshot. Representing a novel generalization of optimal transport, MultistageOT addresses this major limitation by introducing a temporal dimension, allowing for high resolution modeling of intermediate differentiation stages. We challenge MultistageOT with snapshot data of cell differentiation, demonstrating effectiveness in pseudotime ordering, detection of outliers, and significantly improved fate prediction accuracy over state-of-the-art.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-07T12:28:25Z</published>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Magnus Tronstad</name>
+    </author>
+    <author>
+      <name>Johan Karlsson</name>
+    </author>
+    <author>
+      <name>Joakim S. Dahlin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1205.6512v1</id>
+    <title>Genome Sizes and the Benford Distribution</title>
+    <updated>2012-05-29T22:39:47Z</updated>
+    <link href="https://arxiv.org/abs/1205.6512v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1205.6512v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data on the number of Open Reading Frames (ORFs) coded by genomes from the 3 domains of Life show some notable general features including essential differences between the Prokaryotes and Eukaryotes, with the number of ORFs growing linearly with total genome size for the former, but only logarithmically for the latter. Assuming that the (protein) coding and non-coding fractions of the genome must have different dynamics and that the non-coding fraction must be controlled by a variety of (unspecified) probability distribution functions, we are able to predict that the number of ORFs for Eukaryotes follows a Benford distribution and has a specific logarithmic form. Using the data for 1000+ genomes available to us in early 2010, we find excellent fits to the data over several orders of magnitude, in the linear regime for the Prokaryote data, and the full non-linear form for the Eukaryote data. In their region of overlap the salient features are statistically congruent, which allows us to: interpret the difference between Prokaryotes and Eukaryotes as the manifestation of the increased demand in the biological functions required for the larger Eukaryotes, estimate some minimal genome sizes, and predict a maximal Prokaryote genome size on the order of 8-12 megabasepairs. These results naturally allow a mathematical interpretation in terms of maximal entropy and, therefore, most efficient information transmission.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.data-an" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-05-29T22:39:47Z</published>
+    <arxiv:comment>23 pages, 1 figure (eps)</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <arxiv:journal_ref>PLoS ONE 7(5) (2012) e36624</arxiv:journal_ref>
+    <author>
+      <name>James L. Friar</name>
+    </author>
+    <author>
+      <name>Terrance Goldman</name>
+    </author>
+    <author>
+      <name>Juan Pérez-Mercader</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pone.0036624</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pone.0036624" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1012.4726v2</id>
+    <title>Pathways of Distinction Analysis: a new technique for multi-SNP analysis of GWAS data</title>
+    <updated>2011-03-17T22:09:54Z</updated>
+    <link href="https://arxiv.org/abs/1012.4726v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1012.4726v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Genome-wide association studies have become increasingly common due to advances in technology and have permitted the identification of differences in single nucleotide polymorphism (SNP) alleles that are associated with diseases. However, while typical GWAS analysis techniques treat markers individually, complex diseases are unlikely to have a single causative gene. There is thus a pressing need for multi-SNP analysis methods that can reveal system-level differences in cases and controls. Here, we present a novel multi-SNP GWAS analysis method called Pathways of Distinction Analysis (PoDA). The method uses GWAS data and known pathway-gene and gene-SNP associations to identify pathways that permit, ideally, the distinction of cases from controls. The technique is based upon the hypothesis that if a pathway is related to disease risk, cases will appear more similar to other cases than to controls for the SNPs associated with that pathway. By systematically applying the method to all pathways of potential interest, we can identify those for which the hypothesis holds true, i.e., pathways containing SNPs for which the samples exhibit greater within-class similarity than across classes. Importantly, PoDA improves on existing single-SNP and SNP-set enrichment analyses in that it does not require the SNPs in a pathway to exhibit independent main effects. This permits PoDA to reveal pathways in which epistatic interactions drives risk. In this paper, we detail the PoDA method and apply it to two GWA studies: one of breast cancer, and the other of liver cancer. The results obtained strongly suggest that there exist pathway-wide genomic differences that contribute to disease susceptibility. PoDA thus provides an analytical tool that is complementary to existing techniques and has the power to enrich our understanding of disease genomics at the systems-level.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.MN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-12-21T16:50:59Z</published>
+    <arxiv:comment>Revision</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Rosemary Braun</name>
+    </author>
+    <author>
+      <name>Kenneth Buetow</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1806.00897v1</id>
+    <title>Connecting the dots between mechanosensitive channel abundance, osmotic shock, and survival at single-cell resolution</title>
+    <updated>2018-06-03T23:40:52Z</updated>
+    <link href="https://arxiv.org/abs/1806.00897v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1806.00897v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Rapid changes in extracellular osmolarity are one of many insults microbial cells face on a daily basis. To protect against such shocks, Escherichia coli and other microbes express several types of transmembrane channels which open and close in response to changes in membrane tension. In E. coli, one of the most abundant channels is the mechanosensitive channel of large conductance (MscL). While this channel has been heavily characterized through structural methods, electrophysiology, and theoretical modeling, our understanding of its physiological role in preventing cell death by alleviating high membrane tension remains tenuous. In this work, we examine the contribution of MscL alone to cell survival after osmotic shock at single cell resolution using quantitative fluorescence microscopy. We conduct these experiments in an E. coli strain which is lacking all mechanosensitive channel genes save for MscL whose expression is tuned across three orders of magnitude through modifications of the Shine-Dalgarno sequence. While theoretical models suggest that only a few MscL channels would be needed to alleviate even large changes in osmotic pressure, we find that between 500 and 700 channels per cell are needed to convey upwards of 80% survival. This number agrees with the average MscL copy number measured in wild-type E. coli cells through proteomic studies and quantitative Western blotting. Furthermore, we observe zero survival events in cells with less than 100 channels per cell. This work opens new questions concerning the contribution of other mechanosensitive channels to survival as well as regulation of their activity.</summary>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-06-03T23:40:52Z</published>
+    <arxiv:primary_category term="q-bio.CB"/>
+    <author>
+      <name>Griffin Chure</name>
+    </author>
+    <author>
+      <name>Heun Jin Lee</name>
+    </author>
+    <author>
+      <name>Rob Phillips</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.06325v3</id>
+    <title>Single-cell Bayesian deconvolution</title>
+    <updated>2023-06-11T08:50:03Z</updated>
+    <link href="https://arxiv.org/abs/2202.06325v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.06325v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Individual cells exhibit substantial heterogeneity in protein abundance and activity, which is frequently reflected in broad distributions of fluorescently labeled reporters. Since all cellular components are intrinsically fluorescent to some extent, the observed distributions contain background noise that masks the natural heterogeneity of cellular populations. This limits our ability to characterize cell-fate decision processes that are key for development, immune response, tissue homeostasis, and many other biological functions. It is therefore important to separate the contributions from signal and noise in single-cell measurements. Addressing this issue rigorously requires deconvolving the noise distribution from the signal, but approaches in that direction are still limited. Here we present a non-parametric Bayesian formalism that performs such a deconvolution efficiently on multidimensional measurements, in a way that allows estimating confidence intervals precisely. We use the approach to study the expression of the mesodermal transcription factor Brachyury in mouse embryonic stem cells undergoing differentiation.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.AO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.data-an" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-13T14:21:39Z</published>
+    <arxiv:comment>10 pages, 5 figures, supplementary material included. Fully revised version, including multichannel results. The software has been fully rewritten in Julia for increased efficiency</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Gabriel Torregrosa</name>
+    </author>
+    <author>
+      <name>David Oriola</name>
+    </author>
+    <author>
+      <name>Vikas Trivedi</name>
+    </author>
+    <author>
+      <name>Jordi Garcia-Ojalvo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1607.07503v1</id>
+    <title>Genomic data analysis in tree spaces</title>
+    <updated>2016-07-25T23:09:59Z</updated>
+    <link href="https://arxiv.org/abs/1607.07503v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1607.07503v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, an elegant approach in phylogenetics was introduced by Billera-Holmes-Vogtmann that allows a systematic comparison of different evolutionary histories using the metric geometry of tree spaces. In many problem settings one encounters heavily populated phylogenetic trees, where the large number of leaves encumbers visualization and analysis in the relevant evolutionary moduli spaces. To address this issue, we introduce tree dimensionality reduction, a structured approach to reducing large phylogenetic trees to a distribution of smaller trees. We prove a stability theorem ensuring that small perturbations of the large trees are taken to small perturbations of the resulting distributions.
+  We then present a series of four biologically motivated applications to the analysis of genomic data, spanning cancer and infectious disease. The first quantifies how chemotherapy can disrupt the evolution of common leukemias. The second examines a link between geometric information and the histologic grade in relapsed gliomas, where longer relapse branches were specific to high grade glioma. The third concerns genetic stability of xenograft models of cancer, where heterogeneity at the single cell level increased with later mouse passages. The last studies genetic diversity in seasonal influenza A virus. We apply tree dimensionality reduction to 24 years of longitudinally collected H3N2 hemagglutinin sequences, generating distributions of smaller trees spanning between three and five seasons. A negative correlation is observed between the influenza vaccine effectiveness during a season and the variance of the distributions produced using preceding seasons' sequence data. We also show how tree distributions relate to antigenic clusters and choice of influenza vaccine. Our formalism exposes links between viral genomic data and clinical observables such as vaccine selection and efficacy.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-07-25T23:09:59Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Sakellarios Zairis</name>
+    </author>
+    <author>
+      <name>Hossein Khiabanian</name>
+    </author>
+    <author>
+      <name>Andrew J. Blumberg</name>
+    </author>
+    <author>
+      <name>Raul Rabadan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1211.1607v1</id>
+    <title>CGB: A UNIX shell program to create custom instances of the UCSC Genome Browser</title>
+    <updated>2012-11-07T17:10:14Z</updated>
+    <link href="https://arxiv.org/abs/1211.1607v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1211.1607v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The UCSC Genome Browser is a popular tool for the exploration and analysis of reference genomes. Mirrors of the UCSC Genome Browser and its contents exist at multiple geographic locations, and this mirror procedure has been modified to support genome sequences not maintained by UCSC and generated by individual researchers. While straightforward, this procedure is lengthy and tedious and would benefit from automation, especially when processing many genome sequences. We present a Unix shell program that facilitates the creation of custom instances of the UCSC Genome Browser for genome sequences not being maintained by UCSC. It automates many steps of the browser creation process, provides password protection for each browser instance, and automates the creation of basic annotation tracks. As an example we generate a custom UCSC Genome Browser for a bacterial genome obtained from a massively parallel sequencing platform.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-11-07T17:10:14Z</published>
+    <arxiv:comment>8 pages, 1 figure and 1 table</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Vincenzo Forgetta</name>
+    </author>
+    <author>
+      <name>Ken Dewar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1405.2548v1</id>
+    <title>Quantifying evolutionary dynamics of the basic genome of E. coli</title>
+    <updated>2014-05-11T16:43:44Z</updated>
+    <link href="https://arxiv.org/abs/1405.2548v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1405.2548v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The ~4-Mbp basic genome shared by 32 independent isolates of E. coli representing considerable population diversity has been approximated by whole-genome multiple-alignment and computational filtering designed to remove mobile elements and highly variable regions. Single nucleotide polymorphisms (SNPs) in the 496 basic-genome pairs are identified and clonally inherited stretches are distinguished from those acquired by horizontal transfer (HT) by sharp discontinuities in SNP density. The six least diverged genome-pairs each have only one or two HT stretches, each occupying 42-115-kbp of basic genome and containing at least one gene cluster known to confer selective advantage. At higher divergences, the typical mosaic pattern of interspersed clonal and HT stretches across the entire basic genome are observed, including likely fragmented integrations across a restriction barrier. A simple model suggests that individual HT events are of the order of 10-kbp and are the chief contributor to genome divergence, bringing in almost 12 times more SNPs than point mutations. As a result of continuing horizontal transfer of such large segments, 400 out of the 496 strain-pairs beyond genomic divergence of share virtually no genomic material with their common ancestor. We conclude that the active and continuing horizontal transfer of moderately large genomic fragments is likely to be mediated primarily by a co evolving population of phages that distribute random genome fragments throughout the population by generalized transduction, allowing efficient adaptation to environmental changes.</summary>
+    <category term="q-bio.PE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-05-11T16:43:44Z</published>
+    <arxiv:comment>21 pages, 5 figures, 1 table</arxiv:comment>
+    <arxiv:primary_category term="q-bio.PE"/>
+    <author>
+      <name>Purushottam Dixit</name>
+    </author>
+    <author>
+      <name>Tin Yau Pang</name>
+    </author>
+    <author>
+      <name>F. William Studier</name>
+    </author>
+    <author>
+      <name>Sergei Maslov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2108.05039v1</id>
+    <title>Predicting Molecular Phenotypes with Single Cell RNA Sequencing Data: an Assessment of Unsupervised Machine Learning Models</title>
+    <updated>2021-08-11T05:30:37Z</updated>
+    <link href="https://arxiv.org/abs/2108.05039v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.05039v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>According to the National Cancer Institute, there were 9.5 million cancer-related deaths in 2018. A challenge in improving treatment is resistance in genetically unstable cells. The purpose of this study is to evaluate unsupervised machine learning on classifying treatment-resistant phenotypes in heterogeneous tumors through analysis of single cell RNA sequencing(scRNAseq) data with a pipeline and evaluation metrics. scRNAseq quantifies mRNA in cells and characterizes cell phenotypes. One scRNAseq dataset was analyzed (tumor/non-tumor cells of different molecular subtypes and patient identifications). The pipeline consisted of data filtering, dimensionality reduction with Principal Component Analysis, projection with Uniform Manifold Approximation and Projection, clustering with nine approaches (Ward, BIRCH, Gaussian Mixture Model, DBSCAN, Spectral, Affinity Propagation, Agglomerative Clustering, Mean Shift, and K-Means), and evaluation. Seven models divided tumor versus non-tumor cells and molecular subtype while six models classified different patient identification (13 of which were presented in the dataset); K-Means, Ward, and BIRCH often ranked highest with ~80% accuracy on the tumor versus non-tumor task and ~60% for molecular subtype and patient ID. An optimized classification pipeline using K-Means, Ward, and BIRCH models was evaluated to be most effective for further analysis. In clinical research where there is currently no standard protocol for scRNAseq analysis, clusters generated from this pipeline can be used to understand cancer cell behavior and malignant growth, directly affecting the success of treatment.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-08-11T05:30:37Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Anastasia Dunca</name>
+    </author>
+    <author>
+      <name>Frederick R. Adler</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.03829v1</id>
+    <title>CIBRA identifies genomic alterations with a system-wide impact on tumor biology</title>
+    <updated>2024-03-06T16:19:11Z</updated>
+    <link href="https://arxiv.org/abs/2403.03829v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.03829v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Background: Genomic instability is a hallmark of cancer, leading to many somatic alterations. Identifying which alterations have a system-wide impact is a challenging task. Nevertheless, this is an essential first step for prioritizing potential biomarkers. We developed CIBRA (Computational Identification of Biologically Relevant Alterations), a method that determines the system-wide impact of genomic alterations on tumor biology by integrating two distinct omics data types: one indicating genomic alterations (e.g., genomics), and another defining a system-wide expression response (e.g., transcriptomics). CIBRA was evaluated with genome-wide screens in 33 cancer types using primary and metastatic cancer data from the Cancer Genome Atlas and Hartwig Medical Foundation. Results: We demonstrate the capability of CIBRA by successfully confirming the impact of point mutations in experimentally validated oncogenes and tumor suppressor genes. Surprisingly, many genes affected by structural variants were identified to have a strong system-wide impact (30.3%), suggesting that their role in cancer development has thus far been largely underreported. Additionally, CIBRA can identify impact with only ten cases and controls, providing a novel way to prioritize genomic alterations with a prominent role in cancer biology. Conclusions: Our findings demonstrate that CIBRA can identify cancer drivers by combining genomics and transcriptomics data. Moreover, our work shows an unexpected substantial system-wide impact of structural variants in cancer. Hence, CIBRA has the potential to preselect and refine current definitions of genomic alterations to derive more nuanced biomarkers for diagnostics, disease progression, and treatment response. CIBRA is available at https://github.com/AIT4LIFE-UU/CIBRA</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-06T16:19:11Z</published>
+    <arxiv:comment>22 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <arxiv:journal_ref>Bioinformatics, Volume 40, Issue Supplement 2, September 2024, Pages ii37-ii44</arxiv:journal_ref>
+    <author>
+      <name>Soufyan Lakbir</name>
+      <arxiv:affiliation>Bioinformatics group Vrije Universiteit Amsterdam</arxiv:affiliation>
+      <arxiv:affiliation>Translational Gastrointestinal Oncology group Netherlands Cancer Institute</arxiv:affiliation>
+      <arxiv:affiliation>AI Technology for Life group Utrecht University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Caterina Buranelli</name>
+      <arxiv:affiliation>Bioinformatics group Vrije Universiteit Amsterdam</arxiv:affiliation>
+      <arxiv:affiliation>Translational Gastrointestinal Oncology group Netherlands Cancer Institute</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Gerrit A. Meijer</name>
+      <arxiv:affiliation>Translational Gastrointestinal Oncology group Netherlands Cancer Institute</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jaap Heringa</name>
+      <arxiv:affiliation>Bioinformatics group Vrije Universiteit Amsterdam</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Remond J. A. Fijneman</name>
+      <arxiv:affiliation>Translational Gastrointestinal Oncology group Netherlands Cancer Institute</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sanne Abeln</name>
+      <arxiv:affiliation>Bioinformatics group Vrije Universiteit Amsterdam</arxiv:affiliation>
+      <arxiv:affiliation>AI Technology for Life group Utrecht University</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1093/bioinformatics/btae384</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/bioinformatics/btae384" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.14781v1</id>
+    <title>Genomic prediction: progress and perspectives for rice improvement</title>
+    <updated>2021-09-30T01:11:21Z</updated>
+    <link href="https://arxiv.org/abs/2109.14781v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.14781v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Genomic prediction can be a powerful tool to achieve greater rates of genetic gain for quantitative traits if thoroughly integrated into a breeding strategy. In rice as in other crops, the interest in genomic prediction is very strong with a number of studies addressing multiple aspects of its use, ranging from the more conceptual to the more practical. In this chapter, we review the literature on rice (Oryza sativa) and summarize important considerations for the integration of genomic prediction in breeding programs. The irrigated breeding program at the International Rice Research Institute is used as a concrete example on which we provide data and R scripts to reproduce the analysis but also to highlight practical challenges regarding the use of predictions. The adage: "To someone with a hammer, everything looks like a nail" describes a common psychological pitfall that sometimes plagues the integration and application of new technologies to a discipline. We have designed this chapter to help rice breeders avoid that pitfall and appreciate the benefits and limitations of applying genomic prediction, as it is not always the best approach nor the first step to increasing the rate of genetic gain in every context.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-30T01:11:21Z</published>
+    <arxiv:comment>Book Chapter, 63 pages, 5 figures, 1 table</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Jérôme Bartholomé</name>
+    </author>
+    <author>
+      <name>Parthiban Thathapalli Prakash</name>
+    </author>
+    <author>
+      <name>Joshua N. Cobb</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1904.01637v1</id>
+    <title>Learning Clinical Outcomes from Heterogeneous Genomic Data Sources</title>
+    <updated>2019-04-02T19:36:51Z</updated>
+    <link href="https://arxiv.org/abs/1904.01637v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1904.01637v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Translating the vast data generated by genomic platforms into reliable predictions of clinical outcomes remains a critical challenge in realizing the promise of genomic medicine largely due to small number of independent samples. In this paper, we show that neural networks can be trained to predict clinical outcomes using heterogeneous genomic data sources via multi-task learning and adversarial representation learning, allowing one to combine multiple cohorts and outcomes in training. We compare our proposed method to two baselines and demonstrate that it can be used to help mitigate the data scarcity and clinical outcome censorship in cancer genomics learning problems.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-04-02T19:36:51Z</published>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Safoora Yousefi</name>
+    </author>
+    <author>
+      <name>Amirreza Shaban</name>
+    </author>
+    <author>
+      <name>Mohamed Amgad</name>
+    </author>
+    <author>
+      <name>Ramraj Chandradevan</name>
+    </author>
+    <author>
+      <name>Lee A. D. Cooper</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1212.0661v2</id>
+    <title>GWAPP: A Web Application for Genome-wide Association Mapping in A. thaliana</title>
+    <updated>2012-12-10T15:31:27Z</updated>
+    <link href="https://arxiv.org/abs/1212.0661v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1212.0661v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Arabidopsis thaliana is an important model organism for understanding the genetics and molecular biology of plants. Its highly selfing nature, together with other important features, such as small size, short generation time, small genome size, and wide geographic distribution, make it an ideal model organism for understanding natural variation. Genome-wide association studies (GWAS) have proven a useful technique for identifying genetic loci responsible for natural variation in A. thaliana. Previously genotyped accessions (natural inbred lines) can be grown in replicate under different conditions, and phenotyped for different traits. These important features greatly simplify association mapping of traits and allow for systematic dissection of the genetics of natural variation by the entire Arabidopsis community. To facilitate this, we present GWAPP, an interactive web-based application for conducting GWAS in A. thaliana. Using an efficient Python implementation of a linear mixed model, traits measured for a subset of 1386 publicly available ecotypes can be uploaded and mapped with an efficient mixed model and other methods in just a couple of minutes. GWAPP features an extensive, interactive, and a user-friendly interface that includes interactive manhattan plots and interactive local and genome-wide LD plots. It facilitates exploratory data analysis by implementing features such as the inclusion of candidate SNPs in the model as cofactors.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-12-04T10:06:56Z</published>
+    <arxiv:comment>Submitted to The Plant Cell (http://www.plantcell.org/) 42 pages with 15 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Ümit Seren</name>
+      <arxiv:affiliation>Gregor Mendel, Institute Austrian Academy of Sciences</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bjarni J. Vilhjálmsson</name>
+      <arxiv:affiliation>Gregor Mendel, Institute Austrian Academy of Sciences</arxiv:affiliation>
+      <arxiv:affiliation>Molecular and Computational Biology, University of Southern California</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Matthew W. Horton</name>
+      <arxiv:affiliation>Gregor Mendel, Institute Austrian Academy of Sciences</arxiv:affiliation>
+      <arxiv:affiliation>Department of Ecology and Evolution, University of Chicago</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Dazhe Meng</name>
+      <arxiv:affiliation>Center for Neurobehavioral Genetics, Semel Institute, University of California Los Angeles</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Petar Forai</name>
+      <arxiv:affiliation>Gregor Mendel, Institute Austrian Academy of Sciences</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yu S. Huang</name>
+      <arxiv:affiliation>Center for Neurobehavioral Genetics, Semel Institute, University of California Los Angeles</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Quan Long</name>
+      <arxiv:affiliation>Gregor Mendel, Institute Austrian Academy of Sciences</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Vincent Segura</name>
+      <arxiv:affiliation>INRA, France</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Magnus Nordborg</name>
+      <arxiv:affiliation>Gregor Mendel, Institute Austrian Academy of Sciences</arxiv:affiliation>
+      <arxiv:affiliation>Molecular and Computational Biology, University of Southern California</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1510.03400v23</id>
+    <title>Certain amplified genomic-DNA fragments (AGFs) may be involved in cell cycle progression and chloroquine is found to induce the production of cell-cycle-associated AGFs (CAGFs) in Plasmodium falciparum</title>
+    <updated>2025-06-09T08:41:24Z</updated>
+    <link href="https://arxiv.org/abs/1510.03400v23" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1510.03400v23" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is well known that cyclins are a family of proteins that control cell-cycle progression by activating cyclin-dependent kinase. Based on our experimental results, we propose here a novel hypothesis that certain amplified genomic-DNA fragments (AGFs) may also be required for the cell cycle progression of eukaryotic cells and thus can be named as cell-cycle-associated AGFs (CAGFs). Like fluctuation in cyclin levels during cell cycle progression, these CAGFs are amplified and degraded at different points of the cell cycle. The functions of CAGFs are unknown, but we speculate that CAGFs might be involved in regulation of gene expression, genome protection, and formation of certain macromolecular complexes required for the dynamic genome architecture during cell cycle progression. Our experimental results also show that chloroquine induces the production of CAGFs in Plasmodium falciparum, suggesting that targeting cell cycle progression can be the primary mechanism of chloroquine's antimalarial, anticancer, and immunomodulatory actions.</summary>
+    <category term="q-bio.SC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-10-12T19:20:43Z</published>
+    <arxiv:comment>7 pages, 1 figure, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="q-bio.SC"/>
+    <author>
+      <name>Gao-De Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1305.3347v2</id>
+    <title>featureCounts: An efficient general-purpose program for assigning sequence reads to genomic features</title>
+    <updated>2013-11-14T21:58:27Z</updated>
+    <link href="https://arxiv.org/abs/1305.3347v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1305.3347v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Next-generation sequencing technologies generate millions of short sequence reads, which are usually aligned to a reference genome. In many applications, the key information required for downstream analysis is the number of reads mapping to each genomic feature, for example to each exon or each gene. The process of counting reads is called read summarization. Read summarization is required for a great variety of genomic analyses but has so far received relatively little attention in the literature. We present featureCounts, a read summarization program suitable for counting reads generated from either RNA or genomic DNA sequencing experiments. featureCounts implements highly efficient chromosome hashing and feature blocking techniques. It is considerably faster than existing methods (by an order of magnitude for gene-level summarization) and requires far less computer memory. It works with either single or paired-end reads and provides a wide range of options appropriate for different sequencing applications. featureCounts is available under GNU General Public License as part of the Subread (http://subread.sourceforge.net) or Rsubread (http://www.bioconductor.org) software packages.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-05-15T03:00:48Z</published>
+    <arxiv:comment>This manuscript has now been published on Bioinformatics Yang Liao, Gordon K Smyth and Wei Shi. featureCounts: an efficient general-purpose program for assigning sequence reads to genomic features. Bioinformatics 2013</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <arxiv:journal_ref>Bioinformatics 30 (2014), 923-930</arxiv:journal_ref>
+    <author>
+      <name>Yang Liao</name>
+    </author>
+    <author>
+      <name>Gordon K Smyth</name>
+    </author>
+    <author>
+      <name>Wei Shi</name>
+    </author>
+    <arxiv:doi>10.1093/bioinformatics/btt656</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/bioinformatics/btt656" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.12270v1</id>
+    <title>Graph Neural Networks for Microbial Genome Recovery</title>
+    <updated>2022-04-26T12:49:51Z</updated>
+    <link href="https://arxiv.org/abs/2204.12270v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.12270v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Microbes have a profound impact on our health and environment, but our understanding of the diversity and function of microbial communities is severely limited. Through DNA sequencing of microbial communities (metagenomics), DNA fragments (reads) of the individual microbes can be obtained, which through assembly graphs can be combined into long contiguous DNA sequences (contigs). Given the complexity of microbial communities, single contig microbial genomes are rarely obtained. Instead, contigs are eventually clustered into bins, with each bin ideally making up a full genome. This process is referred to as metagenomic binning.
+  Current state-of-the-art techniques for metagenomic binning rely only on the local features for the individual contigs. These techniques therefore fail to exploit the similarities between contigs as encoded by the assembly graph, in which the contigs are organized. In this paper, we propose to use Graph Neural Networks (GNNs) to leverage the assembly graph when learning contig representations for metagenomic binning. Our method, VaeG-Bin, combines variational autoencoders for learning latent representations of the individual contigs, with GNNs for refining these representations by taking into account the neighborhood structure of the contigs in the assembly graph. We explore several types of GNNs and demonstrate that VaeG-Bin recovers more high-quality genomes than other state-of-the-art binners on both simulated and real-world datasets.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-26T12:49:51Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Andre Lamurias</name>
+    </author>
+    <author>
+      <name>Alessandro Tibo</name>
+    </author>
+    <author>
+      <name>Katja Hose</name>
+    </author>
+    <author>
+      <name>Mads Albertsen</name>
+    </author>
+    <author>
+      <name>Thomas Dyhre Nielsen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1310.8420v2</id>
+    <title>SMaSH: A Benchmarking Toolkit for Human Genome Variant Calling</title>
+    <updated>2014-01-05T07:36:34Z</updated>
+    <link href="https://arxiv.org/abs/1310.8420v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1310.8420v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivation: Computational methods are essential to extract actionable information from raw sequencing data, and to thus fulfill the promise of next-generation sequencing technology. Unfortunately, computational tools developed to call variants from human sequencing data disagree on many of their predictions, and current methods to evaluate accuracy and computational performance are ad-hoc and incomplete. Agreement on benchmarking variant calling methods would stimulate development of genomic processing tools and facilitate communication among researchers.
+  Results: We propose SMaSH, a benchmarking methodology for evaluating human genome variant calling algorithms. We generate synthetic datasets, organize and interpret a wide range of existing benchmarking data for real genomes, and propose a set of accuracy and computational performance metrics for evaluating variant calling methods on this benchmarking data. Moreover, we illustrate the utility of SMaSH to evaluate the performance of some leading single nucleotide polymorphism (SNP), indel, and structural variant calling algorithms.
+  Availability: We provide free and open access online to the SMaSH toolkit, along with detailed documentation, at smash.cs.berkeley.edu.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-10-31T08:09:16Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Ameet Talwalkar</name>
+    </author>
+    <author>
+      <name>Jesse Liptrap</name>
+    </author>
+    <author>
+      <name>Julie Newcomb</name>
+    </author>
+    <author>
+      <name>Christopher Hartl</name>
+    </author>
+    <author>
+      <name>Jonathan Terhorst</name>
+    </author>
+    <author>
+      <name>Kristal Curtis</name>
+    </author>
+    <author>
+      <name>Ma'ayan Bresler</name>
+    </author>
+    <author>
+      <name>Yun S. Song</name>
+    </author>
+    <author>
+      <name>Michael I. Jordan</name>
+    </author>
+    <author>
+      <name>David Patterson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0904.0631v2</id>
+    <title>Centralized Modularity of N-Linked Glycosylation Pathways in Mammalian Cells</title>
+    <updated>2009-10-02T13:26:10Z</updated>
+    <link href="https://arxiv.org/abs/0904.0631v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0904.0631v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Glycosylation is a highly complex process to produce a diverse repertoire of cellular glycans that are attached to proteins and lipids. Glycans are involved in fundamental biological processes, including protein folding and clearance, cell proliferation and apoptosis, development, immune responses, and pathogenesis. One of the major types of glycans, N-linked glycans, is formed by sequential attachments of monosaccharides to proteins by a limited number of enzymes. Many of these enzymes can accept multiple N-linked glycans as substrates, thereby generating a large number of glycan intermediates and their intermingled pathways. Motivated by the quantitative methods developed in complex network research, we investigated the large-scale organization of such N-linked glycosylation pathways in mammalian cells. The N-linked glycosylation pathways are extremely modular, and are composed of cohesive topological modules that directly branch from a common upstream pathway of glycan synthesis. This unique structural property allows the glycan production between modules to be controlled by the upstream region. Although the enzymes act on multiple glycan substrates, indicating cross-talk between modules, the impact of the cross-talk on the module-specific enhancement of glycan synthesis may be confined within a moderate range by transcription-level control. The findings of the present study provide experimentally-testable predictions for glycosylation processes, and may be applicable to therapeutic glycoprotein engineering.</summary>
+    <category term="q-bio.MN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-04-03T18:37:55Z</published>
+    <arxiv:primary_category term="q-bio.MN"/>
+    <arxiv:journal_ref>PLoS ONE 4, e7317 (2009)</arxiv:journal_ref>
+    <author>
+      <name>Pan-Jun Kim</name>
+    </author>
+    <author>
+      <name>Dong-Yup Lee</name>
+    </author>
+    <author>
+      <name>Hawoong Jeong</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pone.0007317</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pone.0007317" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/q-bio/0410006v1</id>
+    <title>Inverted Repeats in Viral Genomes</title>
+    <updated>2004-10-05T13:32:54Z</updated>
+    <link href="https://arxiv.org/abs/q-bio/0410006v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/q-bio/0410006v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We investigate 738 complete genomes of viruses to detect the presence of short inverted repeats. The number of inverted repeats found is compared with the prediction obtained for a Bernoullian and for a Markovian control model. We find as a statistical regularity that the number of observed inverted repeats is often greater than the one expected in terms of a Bernoullian or Markovian model in several of the viruses and in almost all those with a genome longer than 30,000 bp.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-10-05T13:32:54Z</published>
+    <arxiv:comment>8 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <arxiv:journal_ref>Fluctuation and Noise Letters 5(2), L193-L200, (2005)</arxiv:journal_ref>
+    <author>
+      <name>M. Spano</name>
+    </author>
+    <author>
+      <name>F. Lillo</name>
+    </author>
+    <author>
+      <name>S. Micciche</name>
+    </author>
+    <author>
+      <name>R. N. Mantegna</name>
+    </author>
+    <arxiv:doi>10.1142/S0219477505002550</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S0219477505002550" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1101.5814v3</id>
+    <title>Joint scaling laws in functional and evolutionary categories in prokaryotic genomes</title>
+    <updated>2011-08-09T19:11:58Z</updated>
+    <link href="https://arxiv.org/abs/1101.5814v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1101.5814v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose and study a class-expansion/innovation/loss model of genome evolution taking into account biological roles of genes and their constituent domains. In our model numbers of genes in different functional categories are coupled to each other. For example, an increase in the number of metabolic enzymes in a genome is usually accompanied by addition of new transcription factors regulating these enzymes. Such coupling can be thought of as a proportional "recipe" for genome composition of the type "a spoonful of sugar for each egg yolk". The model jointly reproduces two known empirical laws: the distribution of family sizes and the nonlinear scaling of the number of genes in certain functional categories (e.g. transcription factors) with genome size. In addition, it allows us to derive a novel relation between the exponents characterising these two scaling laws, establishing a direct quantitative connection between evolutionary and functional categories. It predicts that functional categories that grow faster-than-linearly with genome size to be characterised by flatter-than-average family size distributions. This relation is confirmed by our bioinformatics analysis of prokaryotic genomes. This proves that the joint quantitative trends of functional and evolutionary classes can be understood in terms of evolutionary growth with proportional recipes.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.MN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-01-30T20:23:10Z</published>
+    <arxiv:comment>39 pages, 21 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <arxiv:journal_ref>Nucleic Acids Research (2012) 40 (2): 530-540</arxiv:journal_ref>
+    <author>
+      <name>Jacopo Grilli</name>
+    </author>
+    <author>
+      <name>Bruno Bassetti</name>
+    </author>
+    <author>
+      <name>Sergei Maslov</name>
+    </author>
+    <author>
+      <name>Marco Cosentino Lagomarsino</name>
+    </author>
+    <arxiv:doi>10.1093/nar/gkr711</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/nar/gkr711" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0807.1898v1</id>
+    <title>Universal Features in the Genome-level Evolution of Protein Domains</title>
+    <updated>2008-07-11T17:36:26Z</updated>
+    <link href="https://arxiv.org/abs/0807.1898v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0807.1898v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Protein domains are found on genomes with notable statistical distributions, which bear a high degree of similarity. Previous work has shown how these distributions can be accounted for by simple models, where the main ingredients are probabilities of duplication, innovation, and loss of domains. However, no one so far has addressed the issue that these distributions follow definite trends depending on protein-coding genome size only. We present a stochastic duplication/innovation model, falling in the class of so-called Chinese Restaurant Processes, able to explain this feature of the data. Using only two universal parameters, related to a minimal number of domains and to the relative weight of innovation to duplication, the model reproduces two important aspects: (a) the populations of domain classes (the sets, related to homology classes, containing realizations of the same domain in different proteins) follow common power-laws whose cutoff is dictated by genome size, and (b) the number of domain families is universal and markedly sublinear in genome size. An important ingredient of the model is that the innovation probability decreases with genome size. We propose the possibility to interpret this as a global constraint given by the cost of expanding an increasingly complex interactome.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-07-11T17:36:26Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>M. Cosentino Lagomarsino</name>
+    </author>
+    <author>
+      <name>A. L. Sellerio</name>
+    </author>
+    <author>
+      <name>P. D. Heijning</name>
+    </author>
+    <author>
+      <name>B. Bassetti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.16680v1</id>
+    <title>Learning Genomic Structure from $k$-mers</title>
+    <updated>2025-05-22T13:46:18Z</updated>
+    <link href="https://arxiv.org/abs/2505.16680v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.16680v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sequencing a genome to determine an individual's DNA produces an enormous number of short nucleotide subsequences known as reads, which must be reassembled to reconstruct the full genome. We present a method for analyzing this type of data using contrastive learning, in which an encoder model is trained to produce embeddings that cluster together sequences from the same genomic region. The sequential nature of genomic regions is preserved in the form of trajectories through this embedding space. Trained solely to reflect the structure of the genome, the resulting model provides a general representation of $k$-mer sequences, suitable for a range of downstream tasks involving read data. We apply our framework to learn the structure of the $E.\ coli$ genome, and demonstrate its use in simulated ancient DNA (aDNA) read mapping and identification of structural variations. Furthermore, we illustrate the potential of using this type of model for metagenomic species identification. We show how incorporating a domain-specific noise model can enhance embedding robustness, and how a supervised contrastive learning setting can be adopted when a linear reference genome is available, by introducing a distance thresholding parameter $Γ$. The model can also be trained fully self-supervised on read data, enabling analysis without the need to construct a full genome assembly using specialized algorithms. Small prediction heads based on a pre-trained embedding are shown to perform on par with BWA-aln, the current gold standard approach for aDNA mapping, in terms of accuracy and runtime for short genomes. Given the method's favorable scaling properties with respect to total genome size, inference using our approach is highly promising for metagenomic applications and for mapping to genomes comparable in size to the human genome.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-22T13:46:18Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Filip Thor</name>
+    </author>
+    <author>
+      <name>Carl Nettelblad</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1409.7068v2</id>
+    <title>Scaling laws governing stochastic growth and division of single bacterial cells</title>
+    <updated>2014-09-29T19:52:57Z</updated>
+    <link href="https://arxiv.org/abs/1409.7068v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1409.7068v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Uncovering the quantitative laws that govern the growth and division of single cells remains a major challenge. Using a unique combination of technologies that yields unprecedented statistical precision, we find that the sizes of individual Caulobacter crescentus cells increase exponentially in time. We also establish that they divide upon reaching a critical multiple ($\approx$1.8) of their initial sizes, rather than an absolute size. We show that when the temperature is varied, the growth and division timescales scale proportionally with each other over the physiological temperature range. Strikingly, the cell-size and division-time distributions can both be rescaled by their mean values such that the condition-specific distributions collapse to universal curves. We account for these observations with a minimal stochastic model that is based on an autocatalytic cycle. It predicts the scalings, as well as specific functional forms for the universal curves. Our experimental and theoretical analysis reveals a simple physical principle governing these complex biological processes: a single temperature-dependent scale of cellular time governs the stochastic dynamics of growth and division in balanced growth conditions.</summary>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-09-24T20:00:10Z</published>
+    <arxiv:comment>Text+Supplementary</arxiv:comment>
+    <arxiv:primary_category term="physics.bio-ph"/>
+    <author>
+      <name>Srividya Iyer-Biswas</name>
+    </author>
+    <author>
+      <name>Charles S. Wright</name>
+    </author>
+    <author>
+      <name>Jonathan T. Henry</name>
+    </author>
+    <author>
+      <name>Klevin Lo</name>
+    </author>
+    <author>
+      <name>Stanislav Burov</name>
+    </author>
+    <author>
+      <name>Yihan Lin</name>
+    </author>
+    <author>
+      <name>Gavin E. Crooks</name>
+    </author>
+    <author>
+      <name>Sean Crosson</name>
+    </author>
+    <author>
+      <name>Aaron R. Dinner</name>
+    </author>
+    <author>
+      <name>Norbert F. Scherer</name>
+    </author>
+    <arxiv:doi>10.1073/pnas.1403232111</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1073/pnas.1403232111" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1403.7481v1</id>
+    <title>Indexing large genome collections on a PC</title>
+    <updated>2014-03-28T18:41:39Z</updated>
+    <link href="https://arxiv.org/abs/1403.7481v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1403.7481v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivation: The availability of thousands of invidual genomes of one species should boost rapid progress in personalized medicine or understanding of the interaction between genotype and phenotype, to name a few applications. A key operation useful in such analyses is aligning sequencing reads against a collection of genomes, which is costly with the use of existing algorithms due to their large memory requirements.
+  Results: We present MuGI, Multiple Genome Index, which reports all occurrences of a given pattern, in exact and approximate matching model, against a collection of thousand(s) genomes. Its unique feature is the small index size fitting in a standard computer with 16--32\,GB, or even 8\,GB, of RAM, for the 1000GP collection of 1092 diploid human genomes. The solution is also fast. For example, the exact matching queries are handled in average time of 39\,$μ$s and with up to 3 mismatches in 373\,$μ$s on the test PC with the index size of 13.4\,GB. For a smaller index, occupying 7.4\,GB in memory, the respective times grow to 76\,$μ$s and 917\,$μ$s.
+  Availability: Software and Suuplementary material: \url{http://sun.aei.polsl.pl/mugi}.</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-03-28T18:41:39Z</published>
+    <arxiv:primary_category term="cs.CE"/>
+    <arxiv:journal_ref>PLOS ONE, Article no.0109384 (2014)</arxiv:journal_ref>
+    <author>
+      <name>Agnieszka Danek</name>
+    </author>
+    <author>
+      <name>Sebastian Deorowicz</name>
+    </author>
+    <author>
+      <name>Szymon Grabowski</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pone.0109384</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pone.0109384" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.16642v4</id>
+    <title>Directional coherence and effect magnitude in single-cell CRISPR perturbation responses</title>
+    <updated>2026-08-27T01:33:32Z</updated>
+    <link href="https://arxiv.org/abs/2604.16642v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.16642v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Single-cell CRISPR screens summarize each perturbation by how far cells move from their unperturbed state, averaging over cell-to-cell variation. Whether the cells moved together is not captured: two perturbations with identical effect magnitude can differ qualitatively, one driving cells along a shared trajectory, the other scattering them around the same mean. We define Shesha\textsubscript{P} coherence ($S_p$), the mean cosine similarity between individual cell displacement vectors and their mean, and ask what it adds across six Perturb-seq datasets (2,285 perturbations; CRISPRa, CRISPRi, Cas9 knockout). Coherence and effect magnitude are closely coupled (Spearman $ρ=0.84$--$0.98$), and the coupling persists in a foundation-model embedding, under alternative effect-size definitions, and when analysis is restricted to responding cells. Associations reported without conditioning on effect size largely recover it, shown here for two comparisons that vanish under conditioning. Effect size accounts for 89--96\% of coherence variance; within the remainder, coherence is negatively associated with apoptosis and p53 signalling in the two largest screens. Two standard responder classifiers agree on only 68\% of cells. Directional coherence is largely a restatement of effect magnitude, and heterogeneity measures should report their redundancy with effect size as a matter of course. $S_p$ is implemented in the open-source shesha-geometry Python package.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-17T19:01:05Z</published>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Prashant C. Raju</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.12073v3</id>
+    <title>CEP-IP: An Explainable Framework for Cell Subpopulation Identification in Single-cell Transcriptomics</title>
+    <updated>2026-04-01T21:06:28Z</updated>
+    <link href="https://arxiv.org/abs/2509.12073v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.12073v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Single-cell RNA sequencing (scRNA-seq) frameworks lack explainable approaches for identifying cell subpopulations harboring strong pairwise monotonic gene-module relationships between a gene of interest (GOI) and its co-expressed genes. CEP-IP is introduced as a novel explainable machine learning framework to address this gap. In the primary dataset, TRPM4 served as the GOI and its co-expressed ribosomal genes (Ribo) were identified via Spearman-Kendall dual-filter (i.e., dual-filtered gene, DFG). Generalized additive modeling quantified TRPM4-Ribo relationship strength via deviance explained (DE), which was then mapped to individual cells via CEP classification to identify top-ranked explanatory power (TREP) cells. TRPM4-Ribo transcriptional space was then stratified into pre-IP and post-IP regions using inflection point (IP) analysis, producing four subpopulations per patient for pathway analysis. TRPM4-Ribo modeling outperformed alternative gene set modules (FDR&lt;0.05). In each prostate cancer (PCa) patient, CEP-IP yielded four cell subpopulations, where pre-IP TREP cells showed enrichment of immune-related processes, and post-IP TREP cells were enriched for ribosomal, translation, and cell adhesion pathways. Validation was performed in the Allen middle temporal gyrus (MTG) and Neftel glioblastoma (GBM) datasets. In the MTG dataset (CARM1P1-DFG module), post-IP TREP cells showed enrichment of neuron projection ontologies. In the GBM dataset, FOXM1 was the sole GOI yielding mesenchymal-state DFGs, with FOXM1-DFG post-IP TREP cells enriched for cell division and microtubule pathways; 3D trajectory analysis demonstrated continuous trajectories of TREP cells that were obscured in 2D embeddings. CEP-IP identifies biologically distinct cell subpopulations in three independent scRNA-seq datasets, and it may be applicable to other pairwise GOI-DFG modules in single-cell transcriptomics.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-15T15:58:35Z</published>
+    <arxiv:comment>80 pages, 17 figures, 17 supplementary tables, 10 supplementary figures, 103 references</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <arxiv:journal_ref>Comput Methods Programs Biomed 282 (2026) 109372</arxiv:journal_ref>
+    <author>
+      <name>Kah Keng Wong</name>
+    </author>
+    <arxiv:doi>10.1016/j.cmpb.2026.109372</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cmpb.2026.109372" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/q-bio/0504013v2</id>
+    <title>PCA and K-Means decipher genome</title>
+    <updated>2008-01-05T00:56:38Z</updated>
+    <link href="https://arxiv.org/abs/q-bio/0504013v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/q-bio/0504013v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this paper, we aim to give a tutorial for undergraduate students studying statistical methods and/or bioinformatics. The students will learn how data visualization can help in genomic sequence analysis. Students start with a fragment of genetic text of a bacterial genome and analyze its structure. By means of principal component analysis they ``discover'' that the information in the genome is encoded by non-overlapping triplets. Next, they learn how to find gene positions. This exercise on PCA and K-Means clustering enables active study of the basic bioinformatics notions. Appendix 1 contains program listings that go along with this exercise. Appendix 2 includes 2D PCA plots of triplet usage in moving frame for a series of bacterial genomes from GC-poor to GC-rich ones. Animated 3D PCA plots are attached as separate gif files. Topology (cluster structure) and geometry (mutual positions of clusters) of these plots depends clearly on GC-content.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-04-08T16:51:53Z</published>
+    <arxiv:comment>18 pages, with program listings for MatLab, PCA analysis of genomes and additional animated 3D PCA plots</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <arxiv:journal_ref>A.N. Gorban, B. Kegl, D.C. Wunsch, A. Zinovyev (eds.) Principal Manifolds for Data Visualization and Dimension Reduction, Lecture Notes in Computational Science and Engineering 58, Springer, Berlin - Heidelberg, 2008, 307-323</arxiv:journal_ref>
+    <author>
+      <name>A. N. Gorban</name>
+    </author>
+    <author>
+      <name>A. Y. Zinovyev</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-540-73750-6_14</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-540-73750-6_14" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1802.09381v1</id>
+    <title>DropLasso: A robust variant of Lasso for single cell RNA-seq data</title>
+    <updated>2018-02-26T15:10:44Z</updated>
+    <link href="https://arxiv.org/abs/1802.09381v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1802.09381v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Single-cell RNA sequencing (scRNA-seq) is a fast growing approach to measure the genome-wide transcriptome of many individual cells in parallel, but results in noisy data with many dropout events. Existing methods to learn molecular signatures from bulk transcriptomic data may therefore not be adapted to scRNA-seq data, in order to automatically classify individual cells into predefined classes. We propose a new method called DropLasso to learn a molecular signature from scRNA-seq data. DropLasso extends the dropout regularisation technique, popular in neural network training, to esti- mate sparse linear models. It is well adapted to data corrupted by dropout noise, such as scRNA-seq data, and we clarify how it relates to elastic net regularisation. We provide promising results on simulated and real scRNA-seq data, suggesting that DropLasso may be better adapted than standard regularisa- tions to infer molecular signatures from scRNA-seq data.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-02-26T15:10:44Z</published>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Beyrem Khalfaoui</name>
+      <arxiv:affiliation>CBIO</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jean-Philippe Vert</name>
+      <arxiv:affiliation>CBIO, DMA</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1301.2610v1</id>
+    <title>Detecting Breakage Fusion Bridge cycles in tumor genomes -- an algorithmic approach</title>
+    <updated>2013-01-11T21:28:33Z</updated>
+    <link href="https://arxiv.org/abs/1301.2610v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1301.2610v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Breakage-Fusion-Bridge (BFB) is a mechanism of genomic instability characterized by the joining and subsequent tearing apart of sister chromatids. When this process is repeated during multiple rounds of cell division, it leads to patterns of copy number increases of chromosomal segments as well as fold-back inversions where duplicated segments are arranged head-to-head. These structural variations can then drive tumorigenesis.
+  BFB can be observed in progress using cytogenetic techniques, but generally BFB must be inferred from data like microarrays or sequencing collected after BFB has ceased. Making correct inferences from this data is not straightforward, particularly given the complexity of some cancer genomes and BFB's ability to generate a wide range of rearrangement patterns.
+  Here we present algorithms to aid the interpretation of evidence for BFB. We first pose the BFB count vector problem: given a chromosome segmentation and segment copy numbers, decide whether BFB can yield a chromosome with the given segment counts. We present the first linear-time algorithm for the problem, improving a previous exponential-time algorithm. We then combine this algorithm with fold-back inversions to develop tests for BFB. We show that, contingent on assumptions about cancer genome evolution, count vectors and fold-back inversions are sufficient evidence for detecting BFB. We apply the presented techniques to paired-end sequencing data from pancreatic tumors and confirm a previous finding of BFB as well as identify a new chromosomal region likely rearranged by BFB cycles, demonstrating the practicality of our approach.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-01-11T21:28:33Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Shay Zakov</name>
+    </author>
+    <author>
+      <name>Marcus Kinsella</name>
+    </author>
+    <author>
+      <name>Vineet Bafna</name>
+    </author>
+    <arxiv:doi>10.1073/pnas.1220977110</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1073/pnas.1220977110" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.07006v4</id>
+    <title>Combining detection and reconstruction of correlational and quasi-periodic motifs in viral genomic sequences with transitional genome mapping: Application to COVID-19</title>
+    <updated>2021-05-30T11:09:17Z</updated>
+    <link href="https://arxiv.org/abs/2010.07006v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.07006v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A method of Transitional Automorphic Mapping of the Genome on Itself (TAMGI) is aimed at combining detection and reconstruction of correlational and quasi-periodic motifs in the viral genomic RNA/DNA sequences. The motifs reconstructed by TAMGI are robust with respect to indels and point mutations and can be tried as putative therapeutic targets. We developed and tested the relevant theory and statistical criteria for TAMGI applications. The applications of TAMGI are illustrated by the study of motifs in the genomes of the severe acute respiratory syndrome coronaviruses SARS-CoV and SARS-CoV-2 (the latter coronavirus SARS-CoV-2 being responsible for the COVID-19 pandemic) packaged within filament-like helical capsid. Such ribonucleocapsid is transported into spherical membrane envelope with incorporated spike glycoproteins. Two other examples concern the genomes of viruses with icosahedral capsids, satellite tobacco mosaic virus (STMV) and bacteriophage PHIX174. A part of the quasi-periodic motifs in these viral genomes was evolved due to weakly specific cooperative interaction between genomic ssRNA/ssDNA and nucleocapsid proteins. The symmetry of the capsids leads to the natural selection of specific quasi-periodic motifs in the related genomic sequences. Generally, TAMGI provides a convenient tool for the study of numerous molecular mechanisms with participation of both quasi-periodic motifs and complete repeats, the genome organization, contextual analysis of cis/trans regulatory elements, data mining, and correlations in the genomic sequences.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-14T12:30:50Z</published>
+    <arxiv:comment>22 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <arxiv:journal_ref>Journal of Integrated OMICS, 2021, v.11(1) p.5-11</arxiv:journal_ref>
+    <author>
+      <name>Vladimr R. Chechetkin</name>
+    </author>
+    <author>
+      <name>Vasily V. Lobzin</name>
+    </author>
+    <arxiv:doi>10.5584/jiomics.v11i1.197</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5584/jiomics.v11i1.197" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/q-bio/0512042v1</id>
+    <title>Abelian Finite Group of DNA Genomic Sequences</title>
+    <updated>2005-12-23T21:07:49Z</updated>
+    <link href="https://arxiv.org/abs/q-bio/0512042v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/q-bio/0512042v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The Z_64-algebra of the genetic code and DNA sequences of length N was recently stated. In order to beat the limits of this structure such as the impossibility of non-coding region analysis in genomes and the impossibility of the insertions and deletions analysis (indel mutations), we have develop a cycle group structure over the of extended base triplets of DNA X_1X_2X_3, X_i belong to {O, A, C, G, U}, where the letter O denote the base omission (deletion) in the codon. The obtained group is isomorphic to the abelian 5-group Z_125 of integer module 125. Next, it is defined the abelian finite group S over a set of DNA alignment sequences of length N. The group S could be represented as the direct sum of homocyclic groups: 2-group and 5-group. In particular, DNA subsequences without indel mutation could be considered building block of genes represented by homocyclic 2-groups (described in the previous Z_64-algebra). While those DNA subsequences affected by indel mutations are described by means of homocyclic 5-groups. This representation suggests identify genome block structures by way of a regular grammar capable of recognize it. In addition, this novel structure allows us a general analysis of the mutational pathways follow by genes and isofunctional genome regions by means of the automorphism group on S.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-12-23T21:07:49Z</published>
+    <arxiv:comment>6 pages 1 figure. This paper was presented in the "IX Congreso Nacional de Matematica y Computacion", of the La Sociedad Cubana de Matematica y Computacion</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Robersy Sanchez</name>
+    </author>
+    <author>
+      <name>Jesus Barreto</name>
+    </author>
+    <author>
+      <name>Eberto Morgado</name>
+    </author>
+    <author>
+      <name>Ricardo Grau</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1907.04965v2</id>
+    <title>FindeR: Accelerating FM-Index-based Exact Pattern Matching in Genomic Sequences through ReRAM technology</title>
+    <updated>2019-10-01T19:18:11Z</updated>
+    <link href="https://arxiv.org/abs/1907.04965v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1907.04965v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Genomics is the critical key to enabling precision medicine, ensuring global food security and enforcing wildlife conservation. The massive genomic data produced by various genome sequencing technologies presents a significant challenge for genome analysis. Because of errors from sequencing machines and genetic variations, approximate pattern matching (APM) is a must for practical genome analysis. Recent work proposes FPGA, ASIC and even process-in-memory-based accelerators to boost the APM throughput by accelerating dynamic-programming-based algorithms (e.g., Smith-Waterman). However, existing accelerators lack the efficient hardware acceleration for the exact pattern matching (EPM) that is an even more critical and essential function widely used in almost every step of genome analysis including assembly, alignment, annotation and compression.
+  State-of-the-art genome analysis adopts the FM-Index that augments the space-efficient BWT with additional data structures permitting fast EPM operations. But the FM-Index is notorious for poor spatial locality and massive random memory accesses. In this paper, we propose a ReRAM-based process-in-memory architecture, FindeR, to enhance the FM-Index EPM search throughput in genomic sequences. We build a reliable and energy-efficient Hamming distance unit to accelerate the computing kernel of FM-Index search using commodity ReRAM chips without introducing extra CMOS logic. We further architect a full-fledged FM-Index search pipeline and improve its search throughput by lightweight scheduling on the NVDIMM. We also create a system library for programmers to invoke FindeR to perform EPMs in genome analysis. Compared to state-of-the-art accelerators, FindeR improves the FM-Index search throughput by $83\%\sim 30K\times$ and throughput per Watt by $3.5\times\sim 42.5K\times$.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-07-11T00:50:11Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Farzaneh Zokaee</name>
+    </author>
+    <author>
+      <name>Mingzhe Zhang</name>
+    </author>
+    <author>
+      <name>Lei Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2211.03793v1</id>
+    <title>Uncertainty Quantification for Atlas-Level Cell Type Transfer</title>
+    <updated>2022-11-07T16:08:28Z</updated>
+    <link href="https://arxiv.org/abs/2211.03793v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2211.03793v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Single-cell reference atlases are large-scale, cell-level maps that capture cellular heterogeneity within an organ using single cell genomics. Given their size and cellular diversity, these atlases serve as high-quality training data for the transfer of cell type labels to new datasets. Such label transfer, however, must be robust to domain shifts in gene expression due to measurement technique, lab specifics and more general batch effects. This requires methods that provide uncertainty estimates on the cell type predictions to ensure correct interpretation. Here, for the first time, we introduce uncertainty quantification methods for cell type classification on single-cell reference atlases. We benchmark four model classes and show that currently used models lack calibration, robustness, and actionable uncertainty scores. Furthermore, we demonstrate how models that quantify uncertainty are better suited to detect unseen cell types in the setting of atlas-level cell type transfer.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-11-07T16:08:28Z</published>
+    <arxiv:comment>Workshop paper at the 2022 ICML Workshop on Computational Biology</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Jan Engelmann</name>
+    </author>
+    <author>
+      <name>Leon Hetzel</name>
+    </author>
+    <author>
+      <name>Giovanni Palla</name>
+    </author>
+    <author>
+      <name>Lisa Sikkema</name>
+    </author>
+    <author>
+      <name>Malte Luecken</name>
+    </author>
+    <author>
+      <name>Fabian Theis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.32962v2</id>
+    <title>Shared clones make random cell halves look reproducible in pooled screens</title>
+    <updated>2026-10-26T15:27:25Z</updated>
+    <link href="https://arxiv.org/abs/2610.32962v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.32962v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Single-cell perturbation screens are used to train and evaluate models of perturbation effects, and model scores are judged against the reproducibility of the measured effects. Reproducibility is usually judged by splitting each perturbation's cells into two random halves, assumed to be independent replicates. In pooled screens such as Perturb-seq, the cells carrying a guide RNA descend from a limited number of transduced cells, so two random halves contain the same clones: pseudoreplication whose unit is not marked in the data. Using null perturbations (no expected effect) as controls, we compared random halves with independent replicates from separate transductions, and tested directly with halves that differ only in their clones. In a genome-scale screen of primary T cells, null perturbations agreed between random halves almost always and between independent replicates only half the time, the rate expected from noise alone; more cells did not remove it. With halves that share no clone, split by the T-cell receptor constant region or by a clone barcode, the excess agreement largely disappeared. Under a simple model, consistent with a screen that recorded clones, its size equals the share of expression differences set by clones divided by the effective number of clones per perturbation; in cell lines an upper bound on it was small. In the T-cell screen, shared clones inflated benchmark ceilings and reliability labels, the more so in donors with fewer effective clones, and when a model's input and scoring answer come from one transduction, published models that predict effects in a new cell state scored well even on perturbations with no expected effect; for the model tested (STATE), the gain vanished with the same guide from another transduction as answer. Reproducibility is better judged across separate transductions than between random halves.</summary>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-23T17:53:14Z</published>
+    <arxiv:comment>57 pages, 7 figures. v2 adds scGen and four-donor analyses and corrects v1: clone strengths outside CD4 and organoids are upper bounds; no model comparison with a baseline sharing control cells with the answers; three-part split corrected for sgRNA cell shares; K_eff is an estimate; organoid relation is a consistency check. Code: https://github.com/xuanruihuang/random-halves-not-replicates</arxiv:comment>
+    <arxiv:primary_category term="q-bio.QM"/>
+    <author>
+      <name>Xuanrui Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1806.10889v1</id>
+    <title>Orchestral: a lightweight framework for parallel simulations of cell-cell communication</title>
+    <updated>2018-06-28T11:30:52Z</updated>
+    <link href="https://arxiv.org/abs/1806.10889v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1806.10889v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a modeling and simulation framework capable of massively parallel simulation of multicellular systems with spatially resolved stochastic kinetics in individual cells. By the use of operator-splitting we decouple the simulation of reaction-diffusion kinetics inside the cells from the simulation of molecular cell-cell interactions occurring on the boundaries between cells. This decoupling leverages the inherent scale separation in the underlying model to enable highly horizontally scalable parallel simulation, suitable for simulation on heterogeneous, distributed computing infrastructures such as public and private clouds. Thanks to its modular structure, our frameworks makes it possible to couple just any existing single-cell simulation software together with any cell signaling simulator. We exemplify the flexibility and scalability of the framework by using the popular single-cell simulation software eGFRD to construct and simulate a multicellular model of Notch-Delta signaling over OpenStack cloud infrastructure provided by the SNIC Science Cloud.</summary>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-06-28T11:30:52Z</published>
+    <arxiv:comment>preprint, 9 pages, 9 figures, submitted to IEEE eScience 2018</arxiv:comment>
+    <arxiv:primary_category term="q-bio.CB"/>
+    <author>
+      <name>Adrien Coulier</name>
+    </author>
+    <author>
+      <name>Andreas Hellander</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1808.00598v1</id>
+    <title>Mass-spectrometry of single mammalian cells quantifies proteome heterogeneity during cell differentiation</title>
+    <updated>2018-08-01T23:50:47Z</updated>
+    <link href="https://arxiv.org/abs/1808.00598v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1808.00598v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cellular heterogeneity is important to biological processes, including cancer and development. However, proteome heterogeneity is largely unexplored because of the limitations of existing methods for quantifying protein levels in single cells. To alleviate these limitations, we developed Single Cell ProtEomics by Mass Spectrometry (SCoPE-MS), and validated its ability to identify distinct human cancer cell types based on their proteomes. We used SCoPE-MS to quantify over a thousand proteins in differentiating mouse embryonic stem (ES) cells. The single-cell proteomes enabled us to deconstruct cell populations and infer protein abundance relationships. Comparison between single-cell proteomes and transcriptomes indicated coordinated mRNA and protein covariation. Yet many genes exhibited functionally concerted and distinct regulatory patterns at the mRNA and the protein levels, suggesting that post-transcriptional regulatory mechanisms contribute to proteome remodeling during lineage specification, especially for developmental genes. SCoPE-MS is broadly applicable to measuring proteome configurations of single cells and linking them to functional phenotypes, such as cell type and differentiation potentials.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-01T23:50:47Z</published>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <arxiv:journal_ref>Genome Biology, 2018</arxiv:journal_ref>
+    <author>
+      <name>Bogdan Budnik</name>
+    </author>
+    <author>
+      <name>Ezra Levy</name>
+    </author>
+    <author>
+      <name>Guillaume Harmange</name>
+    </author>
+    <author>
+      <name>Nikolai Slavov</name>
+    </author>
+    <arxiv:doi>10.1186/s13059-018-1547-5</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1186/s13059-018-1547-5" title="doi"/>
+  </entry>
+</feed>

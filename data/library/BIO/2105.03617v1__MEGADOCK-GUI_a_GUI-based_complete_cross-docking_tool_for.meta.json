@@ -1,0 +1,32 @@
+{
+  "title": "MEGADOCK-GUI: a GUI-based complete cross-docking tool for exploring protein-protein interactions",
+  "title_overridden": true,
+  "authors": [
+    "Masahito Ohue",
+    "Yutaka Akiyama"
+  ],
+  "abstract": "Information on protein-protein interactions (PPIs) not only advances our understanding of molecular biology but also provides important clues for target selection in drug discovery and the design of PPI inhibitors. One of the techniques used for computational prediction of PPIs is protein-protein docking calculations, and a variety of software has been developed. However, a friendly interface for users who are not sufficiently familiar with the command line interface has not been developed so far. In this study, we have developed a graphical user interface, MEGADOCK-GUI, which enables users to easily predict PPIs and protein complex structures. In addition to the original 3-D molecular viewer and input file preparation functions, MEGADOCK-GUI is software that can automatically perform complete cross-docking of $M$ vs. $N$ proteins. With MEGADOCK-GUI, various applications related to the prediction of PPIs, such as ensemble docking that handles multiple conformations of proteins and screening of binding partner proteins that bind to specific proteins, can now be easily performed.",
+  "venue": "arXiv",
+  "published_year": 2021,
+  "published_date": "2021-05-08",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2105.03617v1__MEGADOCK-GUI_a_GUI-based_complete_cross-docking_tool_for.pdf",
+  "doi": null,
+  "arxiv_id": "2105.03617v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2105.03617v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.DC",
+    "q-bio.MN",
+    "q-bio.QM",
+    "protein folding",
+    "single-cell genomics"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "46683bffac904df677a576d6666bd5c1673e469634f1b8d964e0ca6c2fecccfa",
+  "page_count": 9
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Governance, Risk, and Regulation: A Framework for Improving Efficiency in Kenyan Pension Funds",
+  "title_overridden": true,
+  "authors": [
+    "Sylvester Willys Namagwa"
+  ],
+  "abstract": "As life expectancy in Kenya increases, so does the need for efficient pension schemes that can secure a dignified retirement and protect members from old age poverty. Limited research, however, has explored the efficiency of these schemes under existing governance structures. This study addresses that gap by examining the combined effects of corporate governance, risk management, and industry regulation on pension scheme efficiency in Kenya. Using a quantitative design, we conducted a panel regression analysis on a seven-year secondary dataset of 128 Kenyan pension schemes, totaling 896 observations. Our results reveal significant insights That the presence of employee representatives on the board and effective risk management have a significant positive effect on efficiency. Conversely, independent board members exhibit a significant negative effect. Other factors, including top management representation, female board members, and industry regulation, showed no significant effect on efficiency in the joint model. These findings suggest that the impact of governance and risk management on efficiency is nuanced, with specific factors like employee representation playing a more prominent role. We propose that the electoral process for employee board members may introduce a Self Cleaning Mechanism that progressively enhances scheme efficiency. This mechanism offers a novel theoretical extension of Agency Theory, explaining the convergence of interests between elected trustees and scheme members.",
+  "venue": "Journal of Financial Risk Management, 2025, 14(4), 428-455",
+  "published_year": 2025,
+  "published_date": "2025-11-14",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2511.10999v1__Governance_Risk_and_Regulation_A_Framework_for_Improving.pdf",
+  "doi": "10.4236/jfrm.2025.144023",
+  "arxiv_id": "2511.10999v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2511.10999v1",
+  "department": "ECO",
+  "topics": [
+    "q-fin.RM",
+    "cs.CY",
+    "q-fin.GN",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "a9f5da9aaec3aa6ae62e8ae580f6ec6ba87dda9948190f85649b39a9d4d1dc31",
+  "page_count": 28
+}

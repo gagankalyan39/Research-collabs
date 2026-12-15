@@ -1,0 +1,31 @@
+{
+  "title": "Teaching Digital Signal Processing by Partial Flipping, Active Learning and Visualization",
+  "title_overridden": true,
+  "authors": [
+    "Keshab K. Parhi"
+  ],
+  "abstract": "Effectiveness of teaching digital signal processing can be enhanced by reducing lecture time devoted to theory, and increasing emphasis on applications, programming aspects, visualization and intuitive understanding. An integrated approach to teaching requires instructors to simultaneously teach theory and its applications in storage and processing of audio, speech and biomedical signals. Student engagement can be enhanced by engaging students to work in groups during the class where students can solve short problems and short programming assignments or take quizzes. These approaches will increase student interest in learning the subject and student engagement.",
+  "venue": "IEEE Signal Processing Magazine, 38(3), pp. 20-29, May 2021",
+  "published_year": 2021,
+  "published_date": "2021-01-31",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2102.00561v1__Teaching_Digital_Signal_Processing_by_Partial_Flipping_A.pdf",
+  "doi": "10.1109/MSP.2021.3052487",
+  "arxiv_id": "2102.00561v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2102.00561v1",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks",
+    "biomedical signals",
+    "wireless communications"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "a9101320868a12042c84d520e207e90e571bc188698dcc32904314baa3eecbf6",
+  "page_count": 21
+}

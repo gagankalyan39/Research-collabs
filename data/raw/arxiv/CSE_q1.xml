@@ -1,0 +1,2117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/dcQXb7rseukQ/vdx/FPrbwVA6vY</id>
+  <title>arXiv Query: search_query=cat:cs.CL AND (all:retrieval OR all:augmented OR all:generation OR all:language OR all:model)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:00:46Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.CL+AND+(all:retrieval+OR+(all:augmented+OR+(all:generation+OR+(all:language+OR+all:model))))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>126426</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2411.18583v1</id>
+    <title>Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation</title>
+    <updated>2024-11-27T18:27:07Z</updated>
+    <link href="https://arxiv.org/abs/2411.18583v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.18583v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This research presents and compares multiple approaches to automate the generation of literature reviews using several Natural Language Processing (NLP) techniques and retrieval-augmented generation (RAG) with a Large Language Model (LLM). The ever-increasing number of research articles provides a huge challenge for manual literature review. It has resulted in an increased demand for automation. Developing a system capable of automatically generating the literature reviews from only the PDF files as input is the primary objective of this research work. The effectiveness of several Natural Language Processing (NLP) strategies, such as the frequency-based method (spaCy), the transformer model (Simple T5), and retrieval-augmented generation (RAG) with Large Language Model (GPT-3.5-turbo), is evaluated to meet the primary objective. The SciTLDR dataset is chosen for this research experiment and three distinct techniques are utilized to implement three different systems for auto-generating the literature reviews. The ROUGE scores are used for the evaluation of all three systems. Based on the evaluation, the Large Language Model GPT-3.5-turbo achieved the highest ROUGE-1 score, 0.364. The transformer model comes in second place and spaCy is at the last position. Finally, a graphical user interface is created for the best system based on the large language model.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-27T18:27:07Z</published>
+    <arxiv:comment>Key Words : T5, SpaCy, Large Language Model, GPT, ROUGE, Literature Review, Natural Language Processing, Retrieval-augmented generation</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Nurshat Fateh Ali</name>
+    </author>
+    <author>
+      <name>Md. Mahdi Mohtasim</name>
+    </author>
+    <author>
+      <name>Shakil Mosharrof</name>
+    </author>
+    <author>
+      <name>T. Gopi Krishna</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.16581v1</id>
+    <title>Investigating Retrieval-Augmented Generation in Quranic Studies: A Study of 13 Open-Source Large Language Models</title>
+    <updated>2025-03-20T13:26:30Z</updated>
+    <link href="https://arxiv.org/abs/2503.16581v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.16581v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurate and contextually faithful responses are critical when applying large language models (LLMs) to sensitive and domain-specific tasks, such as answering queries related to quranic studies. General-purpose LLMs often struggle with hallucinations, where generated responses deviate from authoritative sources, raising concerns about their reliability in religious contexts. This challenge highlights the need for systems that can integrate domain-specific knowledge while maintaining response accuracy, relevance, and faithfulness. In this study, we investigate 13 open-source LLMs categorized into large (e.g., Llama3:70b, Gemma2:27b, QwQ:32b), medium (e.g., Gemma2:9b, Llama3:8b), and small (e.g., Llama3.2:3b, Phi3:3.8b). A Retrieval-Augmented Generation (RAG) is used to make up for the problems that come with using separate models. This research utilizes a descriptive dataset of Quranic surahs including the meanings, historical context, and qualities of the 114 surahs, allowing the model to gather relevant knowledge before responding. The models are evaluated using three key metrics set by human evaluators: context relevance, answer faithfulness, and answer relevance. The findings reveal that large models consistently outperform smaller models in capturing query semantics and producing accurate, contextually grounded responses. The Llama3.2:3b model, even though it is considered small, does very well on faithfulness (4.619) and relevance (4.857), showing the promise of smaller architectures that have been well optimized. This article examines the trade-offs between model size, computational efficiency, and response quality while using LLMs in domain-specific applications.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-20T13:26:30Z</published>
+    <arxiv:comment>11 pages, keywords: Large-language-models; retrieval-augmented generation; question answering; Quranic studies; Islamic teachings</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>International Journal of Advanced Computer Science and Applications(IJACSA), 16(2), 2025</arxiv:journal_ref>
+    <author>
+      <name>Zahra Khalila</name>
+    </author>
+    <author>
+      <name>Arbi Haza Nasution</name>
+    </author>
+    <author>
+      <name>Winda Monika</name>
+    </author>
+    <author>
+      <name>Aytug Onan</name>
+    </author>
+    <author>
+      <name>Yohei Murakami</name>
+    </author>
+    <author>
+      <name>Yasir Bin Ismail Radi</name>
+    </author>
+    <author>
+      <name>Noor Mohammad Osmani</name>
+    </author>
+    <arxiv:doi>10.14569/IJACSA.2025.01602134</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.14569/IJACSA.2025.01602134" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.12317v2</id>
+    <title>EVOR: Evolving Retrieval for Code Generation</title>
+    <updated>2024-12-03T15:56:26Z</updated>
+    <link href="https://arxiv.org/abs/2402.12317v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.12317v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently the retrieval-augmented generation (RAG) has been successfully applied in code generation. However, existing pipelines for retrieval-augmented code generation (RACG) employ static knowledge bases with a single source, limiting the adaptation capabilities of Large Language Models (LLMs) to domains they have insufficient knowledge of. In this work, we develop a novel pipeline, EVOR, that employs the synchronous evolution of both queries and diverse knowledge bases. On two realistic settings where the external knowledge is required to solve code generation tasks, we compile four new datasets associated with frequently updated libraries and long-tail programming languages, named EVOR-BENCH. Extensive experiments demonstrate that EVOR achieves two to four times of execution accuracy compared to other methods such as Reflexion (Shinn et al., 2024), DocPrompting (Zhou et al., 2023), etc. We demonstrate that EVOR is flexible and can be easily combined with them to achieve further improvement. Further analysis reveals that EVOR benefits from the synchronous evolution of queries and documents and the diverse information sources in the knowledge base. We hope that our studies will inspire more insights into the design of advanced RACG pipelines in future research. Our model, code, and data are available at https://arks-codegen.github.io.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-19T17:37:28Z</published>
+    <arxiv:comment>Retrieval-augmented code generation</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hongjin Su</name>
+    </author>
+    <author>
+      <name>Shuyang Jiang</name>
+    </author>
+    <author>
+      <name>Yuhang Lai</name>
+    </author>
+    <author>
+      <name>Haoyuan Wu</name>
+    </author>
+    <author>
+      <name>Boao Shi</name>
+    </author>
+    <author>
+      <name>Che Liu</name>
+    </author>
+    <author>
+      <name>Qian Liu</name>
+    </author>
+    <author>
+      <name>Tao Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.00306v2</id>
+    <title>Riddle Me This! Stealthy Membership Inference for Retrieval-Augmented Generation</title>
+    <updated>2025-06-30T16:37:59Z</updated>
+    <link href="https://arxiv.org/abs/2502.00306v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.00306v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) enables Large Language Models (LLMs) to generate grounded responses by leveraging external knowledge databases without altering model parameters. Although the absence of weight tuning prevents leakage via model parameters, it introduces the risk of inference adversaries exploiting retrieved documents in the model's context. Existing methods for membership inference and data extraction often rely on jailbreaking or carefully crafted unnatural queries, which can be easily detected or thwarted with query rewriting techniques common in RAG systems. In this work, we present Interrogation Attack (IA), a membership inference technique targeting documents in the RAG datastore. By crafting natural-text queries that are answerable only with the target document's presence, our approach demonstrates successful inference with just 30 queries while remaining stealthy; straightforward detectors identify adversarial prompts from existing methods up to ~76x more frequently than those generated by our attack. We observe a 2x improvement in TPR@1%FPR over prior inference attacks across diverse RAG configurations, all while costing less than $0.02 per document inference.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-01T04:01:18Z</published>
+    <arxiv:comment>This is the full version (27 pages) of the paper 'Riddle Me This! Stealthy Membership Inference for Retrieval-Augmented Generation' published at CCS 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Ali Naseh</name>
+    </author>
+    <author>
+      <name>Yuefeng Peng</name>
+    </author>
+    <author>
+      <name>Anshuman Suri</name>
+    </author>
+    <author>
+      <name>Harsh Chaudhari</name>
+    </author>
+    <author>
+      <name>Alina Oprea</name>
+    </author>
+    <author>
+      <name>Amir Houmansadr</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.22344v1</id>
+    <title>FAIR-RAG: Faithful Adaptive Iterative Refinement for Retrieval-Augmented Generation</title>
+    <updated>2025-10-25T15:59:33Z</updated>
+    <link href="https://arxiv.org/abs/2510.22344v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.22344v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While Retrieval-Augmented Generation (RAG) mitigates hallucination and knowledge staleness in Large Language Models (LLMs), existing frameworks often falter on complex, multi-hop queries that require synthesizing information from disparate sources. Current advanced RAG methods, employing iterative or adaptive strategies, lack a robust mechanism to systematically identify and fill evidence gaps, often propagating noise or failing to gather a comprehensive context. We introduce FAIR-RAG, a novel agentic framework that transforms the standard RAG pipeline into a dynamic, evidence-driven reasoning process. At its core is an Iterative Refinement Cycle governed by a module we term Structured Evidence Assessment (SEA). The SEA acts as an analytical gating mechanism: it deconstructs the initial query into a checklist of required findings and audits the aggregated evidence to identify confirmed facts and, critically, explicit informational gaps. These gaps provide a precise signal to an Adaptive Query Refinement agent, which generates new, targeted sub-queries to retrieve missing information. This cycle repeats until the evidence is verified as sufficient, ensuring a comprehensive context for a final, strictly faithful generation. We conducted experiments on challenging multi-hop QA benchmarks, including HotpotQA, 2WikiMultiHopQA, and MusiQue. In a unified experimental setup, FAIR-RAG significantly outperforms strong baselines. On HotpotQA, it achieves an F1-score of 0.453 -- an absolute improvement of 8.3 points over the strongest iterative baseline -- establishing a new state-of-the-art for this class of methods on these benchmarks. Our work demonstrates that a structured, evidence-driven refinement process with explicit gap analysis is crucial for unlocking reliable and accurate reasoning in advanced RAG systems for complex, knowledge-intensive tasks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-25T15:59:33Z</published>
+    <arxiv:comment>30 pages, 5 figures, 5 tables. Keywords: Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Agentic AI, Multi-hop Question Answering, Faithfulness</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Mohammad Aghajani Asl</name>
+    </author>
+    <author>
+      <name>Majid Asgari-Bidhendi</name>
+    </author>
+    <author>
+      <name>Behrooz Minaei-Bidgoli</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.15217v2</id>
+    <title>Ragas: Automated Evaluation of Retrieval Augmented Generation</title>
+    <updated>2025-04-28T05:09:12Z</updated>
+    <link href="https://arxiv.org/abs/2309.15217v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.15217v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce Ragas (Retrieval Augmented Generation Assessment), a framework for reference-free evaluation of Retrieval Augmented Generation (RAG) pipelines. RAG systems are composed of a retrieval and an LLM based generation module, and provide LLMs with knowledge from a reference textual database, which enables them to act as a natural language layer between a user and textual databases, reducing the risk of hallucinations. Evaluating RAG architectures is, however, challenging because there are several dimensions to consider: the ability of the retrieval system to identify relevant and focused context passages, the ability of the LLM to exploit such passages in a faithful way, or the quality of the generation itself. With Ragas, we put forward a suite of metrics which can be used to evaluate these different dimensions \textit{without having to rely on ground truth human annotations}. We posit that such a framework can crucially contribute to faster evaluation cycles of RAG architectures, which is especially important given the fast adoption of LLMs.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-26T19:23:54Z</published>
+    <arxiv:comment>Reference-free (not tied to having ground truth available) evaluation framework for retrieval agumented generation</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Shahul Es</name>
+    </author>
+    <author>
+      <name>Jithin James</name>
+    </author>
+    <author>
+      <name>Luis Espinosa-Anke</name>
+    </author>
+    <author>
+      <name>Steven Schockaert</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.23334v2</id>
+    <title>MUST-RAG: MUSical Text Question Answering with Retrieval Augmented Generation</title>
+    <updated>2025-12-08T08:08:34Z</updated>
+    <link href="https://arxiv.org/abs/2507.23334v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.23334v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advancements in Large language models (LLMs) have demonstrated remarkable capabilities across diverse domains. While they exhibit strong zero-shot performance on various tasks, LLMs' effectiveness in music-related applications remains limited due to the relatively small proportion of music-specific knowledge in their training data. To address this limitation, we propose MusT-RAG, a comprehensive framework based on Retrieval Augmented Generation (RAG) to adapt general-purpose LLMs for text-only music question answering (MQA) tasks. RAG is a technique that provides external knowledge to LLMs by retrieving relevant context information when generating answers to questions. To optimize RAG for the music domain, we (1) propose MusWikiDB, a music-specialized vector database for the retrieval stage, and (2) utilizes context information during both inference and fine-tuning processes to effectively transform general-purpose LLMs into music-specific models. Our experiment demonstrates that MusT-RAG significantly outperforms traditional fine-tuning approaches in enhancing LLMs' music domain adaptation capabilities, showing consistent improvements across both in-domain and out-of-domain MQA benchmarks. Additionally, our MusWikiDB proves substantially more effective than general Wikipedia corpora, delivering superior performance and computational efficiency.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-31T08:31:05Z</published>
+    <arxiv:comment>This is an earlier version of the paper - ArtistMus: A Globally Diverse, Artist-Centric Benchmark for Retrieval-Augmented Music Question Answering. The latest version is available at: (arXiv:2512.05430)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Daeyong Kwon</name>
+    </author>
+    <author>
+      <name>SeungHeon Doh</name>
+    </author>
+    <author>
+      <name>Juhan Nam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.11863v1</id>
+    <title>Utilizing Metadata for Better Retrieval-Augmented Generation</title>
+    <updated>2026-01-17T01:11:03Z</updated>
+    <link href="https://arxiv.org/abs/2601.11863v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.11863v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation systems depend on retrieving semantically relevant document chunks to support accurate, grounded outputs from large language models. In structured and repetitive corpora such as regulatory filings, chunk similarity alone often fails to distinguish between documents with overlapping language. Practitioners often flatten metadata into input text as a heuristic, but the impact and trade-offs of this practice remain poorly understood. We present a systematic study of metadata-aware retrieval strategies, comparing plain-text baselines with approaches that embed metadata directly. Our evaluation spans metadata-as-text (prefix and suffix), a dual-encoder unified embedding that fuses metadata and content in a single index, dual-encoder late-fusion retrieval, and metadata-aware query reformulation. Across multiple retrieval metrics and question types, we find that prefixing and unified embeddings consistently outperform plain-text baselines, with the unified at times exceeding prefixing while being easier to maintain. Beyond empirical comparisons, we analyze embedding space, showing that metadata integration improves effectiveness by increasing intra-document cohesion, reducing inter-document confusion, and widening the separation between relevant and irrelevant chunks. Field-level ablations show that structural cues provide strong disambiguating signals. Our code, evaluation framework, and the RAGMATE-10K dataset are publicly hosted.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-17T01:11:03Z</published>
+    <arxiv:comment>The 48th European Conference on Information Retrieval (ECIR 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Raquib Bin Yousuf</name>
+    </author>
+    <author>
+      <name>Shengzhe Xu</name>
+    </author>
+    <author>
+      <name>Mandar Sharma</name>
+    </author>
+    <author>
+      <name>Andrew Neeser</name>
+    </author>
+    <author>
+      <name>Chris Latimer</name>
+    </author>
+    <author>
+      <name>Naren Ramakrishnan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.01763v2</id>
+    <title>Retrieval Models Aren't Tool-Savvy: Benchmarking Tool Retrieval for Large Language Models</title>
+    <updated>2025-05-26T15:19:40Z</updated>
+    <link href="https://arxiv.org/abs/2503.01763v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.01763v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tool learning aims to augment large language models (LLMs) with diverse tools, enabling them to act as agents for solving practical tasks. Due to the limited context length of tool-using LLMs, adopting information retrieval (IR) models to select useful tools from large toolsets is a critical initial step. However, the performance of IR models in tool retrieval tasks remains underexplored and unclear. Most tool-use benchmarks simplify this step by manually pre-annotating a small set of relevant tools for each task, which is far from the real-world scenarios. In this paper, we propose ToolRet, a heterogeneous tool retrieval benchmark comprising 7.6k diverse retrieval tasks, and a corpus of 43k tools, collected from existing datasets. We benchmark six types of models on ToolRet. Surprisingly, even the models with strong performance in conventional IR benchmarks, exhibit poor performance on ToolRet. This low retrieval quality degrades the task pass rate of tool-use LLMs. As a further step, we contribute a large-scale training dataset with over 200k instances, which substantially optimizes the tool retrieval ability of IR models.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-03T17:37:16Z</published>
+    <arxiv:comment>ACL 2025. Code: https://github.com/mangopy/tool-retrieval-benchmark</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zhengliang Shi</name>
+    </author>
+    <author>
+      <name>Yuhan Wang</name>
+    </author>
+    <author>
+      <name>Lingyong Yan</name>
+    </author>
+    <author>
+      <name>Pengjie Ren</name>
+    </author>
+    <author>
+      <name>Shuaiqiang Wang</name>
+    </author>
+    <author>
+      <name>Dawei Yin</name>
+    </author>
+    <author>
+      <name>Zhaochun Ren</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.19754v1</id>
+    <title>Reconstructing Context: Evaluating Advanced Chunking Strategies for Retrieval-Augmented Generation</title>
+    <updated>2025-04-28T12:52:05Z</updated>
+    <link href="https://arxiv.org/abs/2504.19754v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.19754v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation (RAG) has become a transformative approach for enhancing large language models (LLMs) by grounding their outputs in external knowledge sources. Yet, a critical question persists: how can vast volumes of external knowledge be managed effectively within the input constraints of LLMs? Traditional methods address this by chunking external documents into smaller, fixed-size segments. While this approach alleviates input limitations, it often fragments context, resulting in incomplete retrieval and diminished coherence in generation. To overcome these shortcomings, two advanced techniques, late chunking and contextual retrieval, have been introduced, both aiming to preserve global context. Despite their potential, their comparative strengths and limitations remain unclear. This study presents a rigorous analysis of late chunking and contextual retrieval, evaluating their effectiveness and efficiency in optimizing RAG systems. Our results indicate that contextual retrieval preserves semantic coherence more effectively but requires greater computational resources. In contrast, late chunking offers higher efficiency but tends to sacrifice relevance and completeness.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-28T12:52:05Z</published>
+    <arxiv:comment>13 pages, 2 figures, Second Workshop on Knowledge-Enhanced Information Retrieval, ECIR 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Carlo Merola</name>
+    </author>
+    <author>
+      <name>Jaspinder Singh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.14025v1</id>
+    <title>Large Language Models and Multimodal Retrieval for Visual Word Sense Disambiguation</title>
+    <updated>2023-10-21T14:35:42Z</updated>
+    <link href="https://arxiv.org/abs/2310.14025v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.14025v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Visual Word Sense Disambiguation (VWSD) is a novel challenging task with the goal of retrieving an image among a set of candidates, which better represents the meaning of an ambiguous word within a given context. In this paper, we make a substantial step towards unveiling this interesting task by applying a varying set of approaches. Since VWSD is primarily a text-image retrieval task, we explore the latest transformer-based methods for multimodal retrieval. Additionally, we utilize Large Language Models (LLMs) as knowledge bases to enhance the given phrases and resolve ambiguity related to the target word. We also study VWSD as a unimodal problem by converting to text-to-text and image-to-image retrieval, as well as question-answering (QA), to fully explore the capabilities of relevant models. To tap into the implicit knowledge of LLMs, we experiment with Chain-of-Thought (CoT) prompting to guide explainable answer generation. On top of all, we train a learn to rank (LTR) model in order to combine our different modules, achieving competitive ranking results. Extensive experiments on VWSD demonstrate valuable insights to effectively drive future directions.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-21T14:35:42Z</published>
+    <arxiv:comment>Conference on Empirical Methods in Natural Language Processing (EMNLP) 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing</arxiv:journal_ref>
+    <author>
+      <name>Anastasia Kritharoula</name>
+    </author>
+    <author>
+      <name>Maria Lymperaiou</name>
+    </author>
+    <author>
+      <name>Giorgos Stamou</name>
+    </author>
+    <arxiv:doi>10.18653/v1/2023.emnlp-main.807</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.18653/v1/2023.emnlp-main.807" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.00744v2</id>
+    <title>CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG</title>
+    <updated>2026-03-12T11:55:58Z</updated>
+    <link href="https://arxiv.org/abs/2411.00744v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.00744v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have demonstrated impressive ability in generation and reasoning tasks but struggle with handling up-to-date knowledge, leading to inaccuracies or hallucinations. Retrieval-Augmented Generation (RAG) mitigates this by retrieving and incorporating external knowledge into input prompts. In particular, due to LLMs' context window limitations and long-context hallucinations, only the most relevant "chunks" are retrieved. However, current RAG systems face three key challenges: (1) chunks are often retrieved independently without considering their relationships, such as redundancy and ordering; (2) the utility of chunks is non-monotonic, as adding more chunks can degrade quality; and (3) retrieval strategies fail to adapt to the unique characteristics of different queries. To overcome these challenges, we design a cost-constrained retrieval optimization framework for RAG. We adopt a Monte Carlo Tree Search (MCTS) based strategy to find the optimal chunk combination order, which considers the chunks' correlations. In addition, to address the non-monotonicity of chunk utility, instead of treating budget exhaustion as the termination condition, we design a utility computation strategy to identify the optimal chunk combination without necessarily exhausting the budget. Furthermore, we propose a configuration agent that predicts optimal configurations for each query domain, improving our framework's adaptability and efficiency. Experimental results demonstrate up to a 30% improvement over baseline models, highlighting the framework's effectiveness, scalability, and suitability. Our source code has been released at https://github.com/wang0702/CARROT.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-01T17:11:16Z</published>
+    <arxiv:comment>Accepted to ICDE 2026. Updated title (previously "CORAG: A Cost-Constrained Retrieval Optimization System for Retrieval-Augmented Generation")</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Ziting Wang</name>
+    </author>
+    <author>
+      <name>Haitao Yuan</name>
+    </author>
+    <author>
+      <name>Wei Dong</name>
+    </author>
+    <author>
+      <name>Gao Cong</name>
+    </author>
+    <author>
+      <name>Feifei Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.28358v2</id>
+    <title>How Do LLMs Cite? A Mechanistic Interpretation of Attribution in Retrieval-Augmented Generation</title>
+    <updated>2026-09-19T14:34:15Z</updated>
+    <link href="https://arxiv.org/abs/2606.28358v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.28358v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) aims to enhance the trustworthiness of Large Language Models (LLMs) by grounding their outputs in external documents, often using inline citations for verifiability. However, the faithfulness of these citations -- whether the model genuinely uses a source to generate an answer -- remains a critical, unverified assumption. This paper offers the first mechanistic account of how a large language model decides whether to attach an inline citation while answering a factoid question. Using the Llama-3.1-8B-Instruct model in a controlled experimental environment based on the PopQA dataset, we employ an activation patching approach. We map the underlying mechanism responsible for citation, discovering that it is not a single, localized component but a distributed, multi-stage "attributional ensemble" of attention heads and MLP layers. We show that amplifying or attenuating only those critical heads and MLPs repairs over 90% of missed citations and eliminates 69% of spurious ones on PopQA without harming answer accuracy. Although gains on the multi-document HotpotQA benchmark are modest, the same component set still moves citation rates in the intended direction, indicating that the underlying mechanism is not dataset-specific. The results reveal a potential disconnect between the model's apparent reasoning and its internal computational pathway, suggesting that inline citations can create a false sense of security.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-09T07:06:13Z</published>
+    <arxiv:comment>This preprint has not undergone peer review or any post-submission improvements or corrections. The Version of Record of this contribution is published in Advances in Information Retrieval, ECIR 2026, Lecture Notes in Computer Science, vol. 16485, pp. 458-473, and is available online at https://doi.org/10.1007/978-3-032-21324-2_35</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Advances in Information Retrieval, ECIR 2026. Lecture Notes in Computer Science, vol. 16485, pp. 458-473. Springer, Cham (2026)</arxiv:journal_ref>
+    <author>
+      <name>Ian van Dort</name>
+      <arxiv:affiliation>University of Amsterdam</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Maria Heuss</name>
+      <arxiv:affiliation>University of Amsterdam</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1007/978-3-032-21324-2_35</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-032-21324-2_35" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.07220v2</id>
+    <title>Blended RAG: Improving RAG (Retriever-Augmented Generation) Accuracy with Semantic Search and Hybrid Query-Based Retrievers</title>
+    <updated>2024-08-04T15:32:37Z</updated>
+    <link href="https://arxiv.org/abs/2404.07220v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.07220v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) is a prevalent approach to infuse a private knowledge base of documents with Large Language Models (LLM) to build Generative Q\&amp;A (Question-Answering) systems. However, RAG accuracy becomes increasingly challenging as the corpus of documents scales up, with Retrievers playing an outsized role in the overall RAG accuracy by extracting the most relevant document from the corpus to provide context to the LLM. In this paper, we propose the 'Blended RAG' method of leveraging semantic search techniques, such as Dense Vector indexes and Sparse Encoder indexes, blended with hybrid query strategies. Our study achieves better retrieval results and sets new benchmarks for IR (Information Retrieval) datasets like NQ and TREC-COVID datasets. We further extend such a 'Blended Retriever' to the RAG system to demonstrate far superior results on Generative Q\&amp;A datasets like SQUAD, even surpassing fine-tuning performance.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-22T17:13:46Z</published>
+    <arxiv:comment>Paper accepted by MIPR and presented at The 7th IEEE International Conference on Multimedia Information. Processing and Retrieval (IEEE-MIPR 2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>IEEE 15 October 2024</arxiv:journal_ref>
+    <author>
+      <name>Kunal Sawarkar</name>
+    </author>
+    <author>
+      <name>Abhilasha Mangal</name>
+    </author>
+    <author>
+      <name>Shivam Raj Solanki</name>
+    </author>
+    <arxiv:doi>10.1109/MIPR62202.2024.00031</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MIPR62202.2024.00031" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.03030v1</id>
+    <title>Multi-Task Retrieval-Augmented Text Generation with Relevance Sampling</title>
+    <updated>2022-07-07T00:57:02Z</updated>
+    <link href="https://arxiv.org/abs/2207.03030v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.03030v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies multi-task training of retrieval-augmented generation models for knowledge-intensive tasks. We propose to clean the training set by utilizing a distinct property of knowledge-intensive generation: The connection of query-answer pairs to items in the knowledge base. We filter training examples via a threshold of confidence on the relevance labels, whether a pair is answerable by the knowledge base or not. We train a single Fusion-in-Decoder (FiD) generator on seven combined tasks of the KILT benchmark. The experimental results suggest that our simple yet effective approach substantially improves competitive baselines on two strongly imbalanced tasks; and shows either smaller improvements or no significant regression on the remaining tasks. Furthermore, we demonstrate our multi-task training with relevance label sampling scales well with increased model capacity and achieves state-of-the-art results in five out of seven KILT tasks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-07T00:57:02Z</published>
+    <arxiv:comment>Accepted at the ICML 2022 Workshop on Knowledge Retrieval and Language Models (KRLM)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Sebastian Hofstätter</name>
+    </author>
+    <author>
+      <name>Jiecao Chen</name>
+    </author>
+    <author>
+      <name>Karthik Raman</name>
+    </author>
+    <author>
+      <name>Hamed Zamani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.02832v2</id>
+    <title>PersianRAG: A Retrieval-Augmented Generation System for Persian Language</title>
+    <updated>2024-11-06T11:19:42Z</updated>
+    <link href="https://arxiv.org/abs/2411.02832v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.02832v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval augmented generation (RAG) models, which integrate large-scale pre-trained generative models with external retrieval mechanisms, have shown significant success in various natural language processing (NLP) tasks. However, applying RAG models in Persian language as a low-resource language, poses distinct challenges. These challenges primarily involve the preprocessing, embedding, retrieval, prompt construction, language modeling, and response evaluation of the system. In this paper, we address the challenges towards implementing a real-world RAG system for Persian language called PersianRAG. We propose novel solutions to overcome these obstacles and evaluate our approach using several Persian benchmark datasets. Our experimental results demonstrate the capability of the PersianRAG framework to enhance question answering task in Persian.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-05T06:11:17Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hossein Hosseini</name>
+    </author>
+    <author>
+      <name>Mohammad Sobhan Zare</name>
+    </author>
+    <author>
+      <name>Amir Hossein Mohammadi</name>
+    </author>
+    <author>
+      <name>Arefeh Kazemi</name>
+    </author>
+    <author>
+      <name>Zahra Zojaji</name>
+    </author>
+    <author>
+      <name>Mohammad Ali Nematbakhsh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.14464v1</id>
+    <title>Tree of Reviews: A Tree-based Dynamic Iterative Retrieval Framework for Multi-hop Question Answering</title>
+    <updated>2024-04-22T09:25:05Z</updated>
+    <link href="https://arxiv.org/abs/2404.14464v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.14464v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-hop question answering is a knowledge-intensive complex problem. Large Language Models (LLMs) use their Chain of Thoughts (CoT) capability to reason complex problems step by step, and retrieval-augmentation can effectively alleviate factual errors caused by outdated and unknown knowledge in LLMs. Recent works have introduced retrieval-augmentation in the CoT reasoning to solve multi-hop question answering. However, these chain methods have the following problems: 1) Retrieved irrelevant paragraphs may mislead the reasoning; 2) An error in the chain structure may lead to a cascade of errors.
+  In this paper, we propose a dynamic retrieval framework called Tree of Reviews (ToR), where the root node is the question, and the other nodes are paragraphs from retrieval, extending different reasoning paths from the root node to other nodes. Our framework dynamically decides to initiate a new search, reject, or accept based on the paragraphs on the reasoning paths. Compared to related work, we introduce a tree structure to handle each retrieved paragraph separately, alleviating the misleading effect of irrelevant paragraphs on the reasoning path; the diversity of reasoning path extension reduces the impact of a single reasoning error on the whole. We conducted experiments on three different multi-hop question answering datasets. The results show that compared to the baseline methods, ToR achieves state-of-the-art performance in both retrieval and response generation. In addition, we propose two tree-based search optimization strategies, pruning and effective expansion, to reduce time overhead and increase the diversity of path extension. We will release our code.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-22T09:25:05Z</published>
+    <arxiv:comment>Keywords: Muti-hop Question Answering; Retrieval-Augmented Generation; Tree of Thought; Reasoning TLDR: We proposed a tree-based dynamic, iterative retrieval framework for multi-hop question answering</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Li Jiapeng</name>
+    </author>
+    <author>
+      <name>Liu Runze</name>
+    </author>
+    <author>
+      <name>Li Yabo</name>
+    </author>
+    <author>
+      <name>Zhou Tong</name>
+    </author>
+    <author>
+      <name>Li Mingling</name>
+    </author>
+    <author>
+      <name>Chen Xiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.21439v1</id>
+    <title>Towards Better Instruction Following Retrieval Models</title>
+    <updated>2025-05-27T17:14:37Z</updated>
+    <link href="https://arxiv.org/abs/2505.21439v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.21439v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern information retrieval (IR) models, trained exclusively on standard &lt;query, passage&gt; pairs, struggle to effectively interpret and follow explicit user instructions. We introduce InF-IR, a large-scale, high-quality training corpus tailored for enhancing retrieval models in Instruction-Following IR. InF-IR expands traditional training pairs into over 38,000 expressive &lt;instruction, query, passage&gt; triplets as positive samples. In particular, for each positive triplet, we generate two additional hard negative examples by poisoning both instructions and queries, then rigorously validated by an advanced reasoning model (o3-mini) to ensure semantic plausibility while maintaining instructional incorrectness. Unlike existing corpora that primarily support computationally intensive reranking tasks for decoder-only language models, the highly contrastive positive-negative triplets in InF-IR further enable efficient representation learning for smaller encoder-only models, facilitating direct embedding-based retrieval. Using this corpus, we train InF-Embed, an instruction-aware Embedding model optimized through contrastive learning and instruction-query attention mechanisms to align retrieval outcomes precisely with user intents. Extensive experiments across five instruction-based retrieval benchmarks demonstrate that InF-Embed significantly surpasses competitive baselines by 8.1% in p-MRR, measuring the instruction-following capabilities.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-27T17:14:37Z</published>
+    <arxiv:comment>Retrieval Models, Embedding, Retrieval with Instructions</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yuchen Zhuang</name>
+    </author>
+    <author>
+      <name>Aaron Trinh</name>
+    </author>
+    <author>
+      <name>Rushi Qiang</name>
+    </author>
+    <author>
+      <name>Haotian Sun</name>
+    </author>
+    <author>
+      <name>Chao Zhang</name>
+    </author>
+    <author>
+      <name>Hanjun Dai</name>
+    </author>
+    <author>
+      <name>Bo Dai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.11895v1</id>
+    <title>Deploying Large Language Models With Retrieval Augmented Generation</title>
+    <updated>2024-11-07T22:11:51Z</updated>
+    <link href="https://arxiv.org/abs/2411.11895v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.11895v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Knowing that the generative capabilities of large language models (LLM) are sometimes hampered by tendencies to hallucinate or create non-factual responses, researchers have increasingly focused on methods to ground generated outputs in factual data. Retrieval Augmented Generation (RAG) has emerged as a key approach for integrating knowledge from data sources outside of the LLM's training set, including proprietary and up-to-date information. While many research papers explore various RAG strategies, their true efficacy is tested in real-world applications with actual data. The journey from conceiving an idea to actualizing it in the real world is a lengthy process. We present insights from the development and field-testing of a pilot project that integrates LLMs with RAG for information retrieval. Additionally, we examine the impacts on the information value chain, encompassing people, processes, and technology. Our aim is to identify the opportunities and challenges of implementing this emerging technology, particularly within the context of behavioral research in the information systems (IS) field. The contributions of this work include the development of best practices and recommendations for adopting this promising technology while ensuring compliance with industry regulations through a proposed AI governance model.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-07T22:11:51Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Sonal Prabhune</name>
+    </author>
+    <author>
+      <name>Donald J. Berndt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.16874v1</id>
+    <title>Enhancing Retrieval Processes for Language Generation with Augmented Queries</title>
+    <updated>2024-02-06T13:19:53Z</updated>
+    <link href="https://arxiv.org/abs/2402.16874v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.16874v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the rapidly changing world of smart technology, searching for documents has become more challenging due to the rise of advanced language models. These models sometimes face difficulties, like providing inaccurate information, commonly known as "hallucination." This research focuses on addressing this issue through Retrieval-Augmented Generation (RAG), a technique that guides models to give accurate responses based on real facts. To overcome scalability issues, the study explores connecting user queries with sophisticated language models such as BERT and Orca2, using an innovative query optimization process. The study unfolds in three scenarios: first, without RAG, second, without additional assistance, and finally, with extra help. Choosing the compact yet efficient Orca2 7B model demonstrates a smart use of computing resources. The empirical results indicate a significant improvement in the initial language model's performance under RAG, particularly when assisted with prompts augmenters. Consistency in document retrieval across different encodings highlights the effectiveness of using language model-generated queries. The introduction of UMAP for BERT further simplifies document retrieval while maintaining strong results.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-06T13:19:53Z</published>
+    <arxiv:comment>28 pages, 10 annexes, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Procedia Computer Science, Volume 231, 2024, Pages 1234-1245</arxiv:journal_ref>
+    <author>
+      <name>Julien Pierre Edmond Ghali</name>
+    </author>
+    <author>
+      <name>Kosuke Shima</name>
+    </author>
+    <author>
+      <name>Koichi Moriyama</name>
+    </author>
+    <author>
+      <name>Atsuko Mutoh</name>
+    </author>
+    <author>
+      <name>Nobuhiro Inuzuka</name>
+    </author>
+    <arxiv:doi>10.1016/j.procs.2024.02.245</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.procs.2024.02.245" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.10981v2</id>
+    <title>A Survey on Retrieval-Augmented Text Generation for Large Language Models</title>
+    <updated>2024-08-23T00:17:02Z</updated>
+    <link href="https://arxiv.org/abs/2404.10981v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.10981v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) merges retrieval methods with deep learning advancements to address the static limitations of large language models (LLMs) by enabling the dynamic integration of up-to-date external information. This methodology, focusing primarily on the text domain, provides a cost-effective solution to the generation of plausible but possibly incorrect responses by LLMs, thereby enhancing the accuracy and reliability of their outputs through the use of real-world data. As RAG grows in complexity and incorporates multiple concepts that can influence its performance, this paper organizes the RAG paradigm into four categories: pre-retrieval, retrieval, post-retrieval, and generation, offering a detailed perspective from the retrieval viewpoint. It outlines RAG's evolution and discusses the field's progression through the analysis of significant studies. Additionally, the paper introduces evaluation methods for RAG, addressing the challenges faced and proposing future research directions. By offering an organized framework and categorization, the study aims to consolidate existing research on RAG, clarify its technological underpinnings, and highlight its potential to broaden the adaptability and applications of LLMs.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-17T01:27:42Z</published>
+    <arxiv:comment>Ongoing Work</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>ACM Computing Surveys, Volume 58, Issue 12, Article No.: 300, Pages 1 - 38, 2026</arxiv:journal_ref>
+    <author>
+      <name>Yizheng Huang</name>
+    </author>
+    <author>
+      <name>Jimmy Huang</name>
+    </author>
+    <arxiv:doi>10.1145/3805774</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3805774" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.10081v3</id>
+    <title>DRAGIN: Dynamic Retrieval Augmented Generation based on the Information Needs of Large Language Models</title>
+    <updated>2024-09-21T08:27:16Z</updated>
+    <link href="https://arxiv.org/abs/2403.10081v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.10081v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dynamic retrieval augmented generation (RAG) paradigm actively decides when and what to retrieve during the text generation process of Large Language Models (LLMs). There are two key elements of this paradigm: identifying the optimal moment to activate the retrieval module (deciding when to retrieve) and crafting the appropriate query once retrieval is triggered (determining what to retrieve). However, current dynamic RAG methods fall short in both aspects. Firstly, the strategies for deciding when to retrieve often rely on static rules. Moreover, the strategies for deciding what to retrieve typically limit themselves to the LLM's most recent sentence or the last few tokens, while the LLM's real-time information needs may span across the entire context. To overcome these limitations, we introduce a new framework, DRAGIN, i.e., Dynamic Retrieval Augmented Generation based on the real-time Information Needs of LLMs. Our framework is specifically designed to make decisions on when and what to retrieve based on the LLM's real-time information needs during the text generation process. We evaluate DRAGIN along with existing methods comprehensively over 4 knowledge-intensive generation datasets. Experimental results show that DRAGIN achieves superior performance on all tasks, demonstrating the effectiveness of our method. We have open-sourced all the code, data, and models in GitHub: https://github.com/oneal2000/DRAGIN/tree/main</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-15T07:45:37Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Weihang Su</name>
+    </author>
+    <author>
+      <name>Yichen Tang</name>
+    </author>
+    <author>
+      <name>Qingyao Ai</name>
+    </author>
+    <author>
+      <name>Zhijing Wu</name>
+    </author>
+    <author>
+      <name>Yiqun Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.20245v1</id>
+    <title>Retrieval Augmented Structured Generation: Business Document Information Extraction As Tool Use</title>
+    <updated>2024-05-30T16:54:42Z</updated>
+    <link href="https://arxiv.org/abs/2405.20245v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.20245v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Business Document Information Extraction (BDIE) is the problem of transforming a blob of unstructured information (raw text, scanned documents, etc.) into a structured format that downstream systems can parse and use. It has two main tasks: Key-Information Extraction (KIE) and Line Items Recognition (LIR). In this paper, we argue that BDIE is best modeled as a Tool Use problem, where the tools are these downstream systems. We then present Retrieval Augmented Structured Generation (RASG), a novel general framework for BDIE that achieves state of the art (SOTA) results on both KIE and LIR tasks on BDIE benchmarks.
+  The contributions of this paper are threefold: (1) We show, with ablation benchmarks, that Large Language Models (LLMs) with RASG are already competitive with or surpasses current SOTA Large Multimodal Models (LMMs) without RASG on BDIE benchmarks. (2) We propose a new metric class for Line Items Recognition, General Line Items Recognition Metric (GLIRM), that is more aligned with practical BDIE use cases compared to existing metrics, such as ANLS*, DocILE, and GriTS. (3) We provide a heuristic algorithm for backcalculating bounding boxes of predicted line items and tables without the need for vision encoders. Finally, we claim that, while LMMs might sometimes offer marginal performance benefits, LLMs + RASG is oftentimes superior given real-world applications and constraints of BDIE.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-30T16:54:42Z</published>
+    <arxiv:comment>Accepted by IEEE 7th International Conference on Multimedia Information Processing and Retrieval (MIPR), 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Franz Louis Cesista</name>
+    </author>
+    <author>
+      <name>Rui Aguiar</name>
+    </author>
+    <author>
+      <name>Jason Kim</name>
+    </author>
+    <author>
+      <name>Paolo Acilo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.11626v1</id>
+    <title>Metacognitive Retrieval-Augmented Large Language Models</title>
+    <updated>2024-02-18T15:41:31Z</updated>
+    <link href="https://arxiv.org/abs/2402.11626v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.11626v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation have become central in natural language processing due to their efficacy in generating factual content. While traditional methods employ single-time retrieval, more recent approaches have shifted towards multi-time retrieval for multi-hop reasoning tasks. However, these strategies are bound by predefined reasoning steps, potentially leading to inaccuracies in response generation. This paper introduces MetaRAG, an approach that combines the retrieval-augmented generation process with metacognition. Drawing from cognitive psychology, metacognition allows an entity to self-reflect and critically evaluate its cognitive processes. By integrating this, MetaRAG enables the model to monitor, evaluate, and plan its response strategies, enhancing its introspective reasoning abilities. Through a three-step metacognitive regulation pipeline, the model can identify inadequacies in initial cognitive responses and fixes them. Empirical evaluations show that MetaRAG significantly outperforms existing methods.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-18T15:41:31Z</published>
+    <arxiv:comment>Accepted by WWW 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yujia Zhou</name>
+    </author>
+    <author>
+      <name>Zheng Liu</name>
+    </author>
+    <author>
+      <name>Jiajie Jin</name>
+    </author>
+    <author>
+      <name>Jian-Yun Nie</name>
+    </author>
+    <author>
+      <name>Zhicheng Dou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.13127v1</id>
+    <title>Activation-Guided Graph Retrieval for Cognitive Memory Reconstruction in Language Model Systems</title>
+    <updated>2026-11-09T19:13:16Z</updated>
+    <link href="https://arxiv.org/abs/2611.13127v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.13127v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented language model systems generally select context by query-conditioned relevance. We argue that long-lived AI systems require a second operator: activation-conditioned memory availability. We specify an architecture in which request and goal cues seed an authorized memory graph, activation and fan attenuation allocate a bounded traversal frontier, retrieved entities recursively emit cues, and a typed evidence graph is reconstructed before generation. The specification yields five architectural consequences about candidate selection, traversal control, graph regularization, evidence reconstruction, and reinforcement. We derive implementation-level cost estimates and define ablations, failure conditions, and a reproducible evaluation protocol. The central claim is narrowed or falsified if a simpler graph reranker matches full traversal on causal and temporal recovery under equal budgets. This architecture-and-analysis preprint reports no benchmark measurements. If the claim holds, retrieval returns the evidence path that makes a memory available, not only a ranked list.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-09T19:13:16Z</published>
+    <arxiv:comment>Architecture and analysis preprint; no benchmark measurements. Companion research essay and revision notes: https://achiral.ai/research/activation-guided-graph-retrieval</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Marvin Danig</name>
+      <arxiv:affiliation>Achiral Research</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.03027v1</id>
+    <title>Improving Retrieval-Augmented Large Language Models via Data Importance Learning</title>
+    <updated>2023-07-06T14:44:07Z</updated>
+    <link href="https://arxiv.org/abs/2307.03027v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.03027v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval augmentation enables large language models to take advantage of external knowledge, for example on tasks like question answering and data imputation. However, the performance of such retrieval-augmented models is limited by the data quality of their underlying retrieval corpus. In this paper, we propose an algorithm based on multilinear extension for evaluating the data importance of retrieved data points. There are exponentially many terms in the multilinear extension, and one key contribution of this paper is a polynomial time algorithm that computes exactly, given a retrieval-augmented model with an additive utility function and a validation set, the data importance of data points in the retrieval corpus using the multilinear extension of the model's utility function. We further proposed an even more efficient (ε, δ)-approximation algorithm. Our experimental results illustrate that we can enhance the performance of large language models by only pruning or reweighting the retrieval corpus, without requiring further training. For some tasks, this even allows a small model (e.g., GPT-JT), augmented with a search engine API, to outperform GPT-3.5 (without retrieval augmentation). Moreover, we show that weights based on multilinear extension can be computed efficiently in practice (e.g., in less than ten minutes for a corpus with 100 million elements).</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-06T14:44:07Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Xiaozhong Lyu</name>
+    </author>
+    <author>
+      <name>Stefan Grafberger</name>
+    </author>
+    <author>
+      <name>Samantha Biegel</name>
+    </author>
+    <author>
+      <name>Shaopeng Wei</name>
+    </author>
+    <author>
+      <name>Meng Cao</name>
+    </author>
+    <author>
+      <name>Sebastian Schelter</name>
+    </author>
+    <author>
+      <name>Ce Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.04647v1</id>
+    <title>Coordinated Semantic Alignment and Evidence Constraints for Retrieval-Augmented Generation with Large Language Models</title>
+    <updated>2026-03-04T22:21:04Z</updated>
+    <link href="https://arxiv.org/abs/2603.04647v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.04647v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval augmented generation mitigates limitations of large language models in factual consistency and knowledge updating by introducing external knowledge. However, practical applications still suffer from semantic misalignment between retrieved results and generation objectives, as well as insufficient evidence utilization. To address these challenges, this paper proposes a retrieval augmented generation method that integrates semantic alignment with evidence constraints through coordinated modeling of retrieval and generation stages. The method first represents the relevance between queries and candidate evidence within a unified semantic space. This ensures that retrieved results remain semantically consistent with generation goals and reduces interference from noisy evidence and semantic drift. On this basis, an explicit evidence constraint mechanism is introduced. Retrieved evidence is transformed from an implicit context into a core control factor in generation. This restricts the expression scope of generated content and strengthens dependence on evidence. By jointly modeling semantic consistency and evidence constraints within a unified framework, the proposed approach improves factual reliability and verifiability while preserving natural language fluency. Comparative results show stable improvements across multiple generation quality metrics. This confirms the effectiveness and necessity of coordinated semantic alignment and evidence constraint modeling in retrieval augmented generation tasks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-04T22:21:04Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Xin Chen</name>
+    </author>
+    <author>
+      <name>Saili Uday Gadgil</name>
+    </author>
+    <author>
+      <name>Jiarong Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.14745v3</id>
+    <title>Fine-Tuning Large Language Models for Relation Extraction within a Retrieval-Augmented Generation Framework</title>
+    <updated>2026-11-21T13:33:57Z</updated>
+    <link href="https://arxiv.org/abs/2406.14745v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.14745v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Information Extraction (IE) plays a pivotal role in transforming unstructured data into structured formats, such as Knowledge Graphs. One of the main tasks within IE is Relation Extraction (RE), which identifies relations between entities in text data. This process enriches the semantic understanding of documents, enabling more precise information retrieval and query answering. Recent works leveraging pre-trained language models have demonstrated significant performance improvements in RE. In the current era of Large Language Models (LLMs), fine-tuning these LLMs can mitigate the limitations of zero-shot RE methods, particularly in overcoming the domain adaptation challenges inherent in RE. This work explores not only the effectiveness of fine-tuned LLMs but also their integration into a Retrieval-Augmented Generation (RAG)-based RE approach to address domain adaptation challenges when general-purpose LLMs serve as generators within the RAG framework. Empirical evaluations on the TACRED, TACRED-Revisited (TACREV), and Re-TACRED datasets reveal substantial performance improvements with fine-tuned LLMs, such as Llama2-7B, Mistral-7B, and Flan-T5 Large and surpass previous methods on these datasets.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-20T21:27:57Z</published>
+    <arxiv:comment>Published in the Proceedings of the 1st Joint Workshop on Large Language Models and Structure Modeling (XLLM 2025) co-located with ACL 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Sefika Efeoglu</name>
+    </author>
+    <author>
+      <name>Adrian Paschke</name>
+    </author>
+    <arxiv:doi>10.18653/v1/2025.xllm-1.1</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.18653/v1/2025.xllm-1.1" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.03181v5</id>
+    <title>C-RAG: Certified Generation Risks for Retrieval-Augmented Language Models</title>
+    <updated>2024-07-30T02:47:47Z</updated>
+    <link href="https://arxiv.org/abs/2402.03181v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.03181v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the impressive capabilities of large language models (LLMs) across diverse applications, they still suffer from trustworthiness issues, such as hallucinations and misalignments. Retrieval-augmented language models (RAG) have been proposed to enhance the credibility of generations by grounding external knowledge, but the theoretical understandings of their generation risks remains unexplored. In this paper, we answer: 1) whether RAG can indeed lead to low generation risks, 2) how to provide provable guarantees on the generation risks of RAG and vanilla LLMs, and 3) what sufficient conditions enable RAG models to reduce generation risks. We propose C-RAG, the first framework to certify generation risks for RAG models. Specifically, we provide conformal risk analysis for RAG models and certify an upper confidence bound of generation risks, which we refer to as conformal generation risk. We also provide theoretical guarantees on conformal generation risks for general bounded risk functions under test distribution shifts. We prove that RAG achieves a lower conformal generation risk than that of a single LLM when the quality of the retrieval model and transformer is non-trivial. Our intensive empirical results demonstrate the soundness and tightness of our conformal generation risk guarantees across four widely-used NLP datasets on four state-of-the-art retrieval models.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-05T16:46:16Z</published>
+    <arxiv:comment>Accepted to ICML 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mintong Kang</name>
+    </author>
+    <author>
+      <name>Nezihe Merve Gürel</name>
+    </author>
+    <author>
+      <name>Ning Yu</name>
+    </author>
+    <author>
+      <name>Dawn Song</name>
+    </author>
+    <author>
+      <name>Bo Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.09308v3</id>
+    <title>Differentiable Retrieval Augmentation via Generative Language Modeling for E-commerce Query Intent Classification</title>
+    <updated>2023-09-15T09:27:20Z</updated>
+    <link href="https://arxiv.org/abs/2308.09308v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.09308v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval augmentation, which enhances downstream models by a knowledge retriever and an external corpus instead of by merely increasing the number of model parameters, has been successfully applied to many natural language processing (NLP) tasks such as text classification, question answering and so on. However, existing methods that separately or asynchronously train the retriever and downstream model mainly due to the non-differentiability between the two parts, usually lead to degraded performance compared to end-to-end joint training. In this paper, we propose Differentiable Retrieval Augmentation via Generative lANguage modeling(Dragan), to address this problem by a novel differentiable reformulation. We demonstrate the effectiveness of our proposed method on a challenging NLP task in e-commerce search, namely query intent classification. Both the experimental results and ablation study show that the proposed method significantly and reasonably improves the state-of-the-art baselines on both offline evaluation and online A/B test.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-18T05:05:35Z</published>
+    <arxiv:comment>5 pages, 2 figures; accepted by CIKM2023</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Chenyu Zhao</name>
+    </author>
+    <author>
+      <name>Yunjiang Jiang</name>
+    </author>
+    <author>
+      <name>Yiming Qiu</name>
+    </author>
+    <author>
+      <name>Han Zhang</name>
+    </author>
+    <author>
+      <name>Wen-Yun Yang</name>
+    </author>
+    <arxiv:doi>10.1145/3583780.3615210</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3583780.3615210" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.15294v2</id>
+    <title>Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy</title>
+    <updated>2023-10-23T09:58:13Z</updated>
+    <link href="https://arxiv.org/abs/2305.15294v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.15294v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models are powerful text processors and reasoners, but are still subject to limitations including outdated knowledge and hallucinations, which necessitates connecting them to the world. Retrieval-augmented large language models have raised extensive attention for grounding model generation on external knowledge. However, retrievers struggle to capture relevance, especially for queries with complex information needs. Recent work has proposed to improve relevance modeling by having large language models actively involved in retrieval, i.e., to improve retrieval with generation. In this paper, we show that strong performance can be achieved by a method we call Iter-RetGen, which synergizes retrieval and generation in an iterative manner. A model output shows what might be needed to finish a task, and thus provides an informative context for retrieving more relevant knowledge which in turn helps generate a better output in the next iteration. Compared with recent work which interleaves retrieval with generation when producing an output, Iter-RetGen processes all retrieved knowledge as a whole and largely preserves the flexibility in generation without structural constraints. We evaluate Iter-RetGen on multi-hop question answering, fact verification, and commonsense reasoning, and show that it can flexibly leverage parametric knowledge and non-parametric knowledge, and is superior to or competitive with state-of-the-art retrieval-augmented baselines while causing fewer overheads of retrieval and generation. We can further improve performance via generation-augmented retrieval adaptation.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-24T16:17:36Z</published>
+    <arxiv:comment>Preprint</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zhihong Shao</name>
+    </author>
+    <author>
+      <name>Yeyun Gong</name>
+    </author>
+    <author>
+      <name>Yelong Shen</name>
+    </author>
+    <author>
+      <name>Minlie Huang</name>
+    </author>
+    <author>
+      <name>Nan Duan</name>
+    </author>
+    <author>
+      <name>Weizhu Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.14021v1</id>
+    <title>Accelerating Retrieval-Augmented Language Model Serving with Speculation</title>
+    <updated>2024-01-25T09:06:44Z</updated>
+    <link href="https://arxiv.org/abs/2401.14021v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.14021v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented language models (RaLM) have demonstrated the potential to solve knowledge-intensive natural language processing (NLP) tasks by combining a non-parametric knowledge base with a parametric language model. Instead of fine-tuning a fully parametric model, RaLM excels at its low-cost adaptation to the latest data and better source attribution mechanisms. Among various RaLM approaches, iterative RaLM delivers a better generation quality due to a more frequent interaction between the retriever and the language model. Despite the benefits, iterative RaLM usually encounters high overheads due to the frequent retrieval step. To this end, we propose RaLMSpec, a speculation-inspired framework that provides generic speed-up over iterative RaLM while preserving the same model outputs through speculative retrieval and batched verification. By further incorporating prefetching, optimal speculation stride scheduler, and asynchronous verification, RaLMSpec can automatically exploit the acceleration potential to the fullest. For naive iterative RaLM serving, extensive evaluations over three language models on four downstream QA datasets demonstrate that RaLMSpec can achieve a speed-up ratio of 1.75-2.39x, 1.04-1.39x, and 1.31-1.77x when the retriever is an exact dense retriever, approximate dense retriever, and sparse retriever respectively compared with the baseline. For KNN-LM serving, RaLMSpec can achieve a speed-up ratio up to 7.59x and 2.45x when the retriever is an exact dense retriever and approximate dense retriever, respectively, compared with the baseline.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-25T09:06:44Z</published>
+    <arxiv:comment>Preprint</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zhihao Zhang</name>
+    </author>
+    <author>
+      <name>Alan Zhu</name>
+    </author>
+    <author>
+      <name>Lijie Yang</name>
+    </author>
+    <author>
+      <name>Yihua Xu</name>
+    </author>
+    <author>
+      <name>Lanting Li</name>
+    </author>
+    <author>
+      <name>Phitchaya Mangpo Phothilimthana</name>
+    </author>
+    <author>
+      <name>Zhihao Jia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.06101v2</id>
+    <title>RALLRec: Improving Retrieval Augmented Large Language Model Recommendation with Representation Learning</title>
+    <updated>2025-02-11T05:53:00Z</updated>
+    <link href="https://arxiv.org/abs/2502.06101v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.06101v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have been integrated into recommendation systems to enhance user behavior comprehension. The Retrieval Augmented Generation (RAG) technique is further incorporated into these systems to retrieve more relevant items and improve system performance. However, existing RAG methods rely primarily on textual semantics and often fail to incorporate the most relevant items, limiting the effectiveness of the systems.
+  In this paper, we propose Representation learning for retrieval-Augmented Large Language model Recommendation (RALLRec). Specifically, we enhance textual semantics by prompting LLMs to generate more detailed item descriptions, followed by joint representation learning of textual and collaborative semantics, which are extracted by the LLM and recommendation models, respectively. Considering the potential time-varying characteristics of user interest, a simple yet effective reranking method is further introduced to capture the dynamics of user preference. We conducted extensive experiments on three real-world datasets, and the evaluation results validated the effectiveness of our method. Code is made public at https://github.com/JianXu95/RALLRec.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-10T02:15:12Z</published>
+    <arxiv:comment>Accepted by TheWebConf'25 (WWW'25) as a Short Paper</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Jian Xu</name>
+    </author>
+    <author>
+      <name>Sichun Luo</name>
+    </author>
+    <author>
+      <name>Xiangyu Chen</name>
+    </author>
+    <author>
+      <name>Haoming Huang</name>
+    </author>
+    <author>
+      <name>Hanxu Hou</name>
+    </author>
+    <author>
+      <name>Linqi Song</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.05850v2</id>
+    <title>MameLoshnLM: Yiddish Language Model and Evaluation Benchmark</title>
+    <updated>2026-09-14T10:30:55Z</updated>
+    <link href="https://arxiv.org/abs/2608.05850v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.05850v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present MameLoshnLM, the first open-source 8B-parameter language model built specifically for Yiddish. Despite Yiddish's rich textual tradition, its limited digital presence and the scarcity of reliable evaluation resources have constrained progress in Yiddish language modeling. Existing multilingual corpora and benchmarks are often poor proxies for the language, containing substantial amounts of noisy, machine-translated, and misclassified text. We address these gaps by introducing Oytser, a high-quality Yiddish pretraining corpus that combines contemporary web-native sources with literary materials, and Kashes, a multi-task benchmark spanning translation, linguistic analysis, information extraction, and language understanding. Using these resources, we continue pretraining Llama 3.1 8B to obtain MameLoshnLM. Across the tasks in the benchmark, MameLoshnLM outperforms open baselines of similar scale. Our analyses show that these gains are not only quantitative: relative to general-purpose multilingual models, MameLoshnLM better captures language-defining lexical and morphological patterns, pointing to a broader failure mode of noisy web-scale multilingual data for low-resource languages. Our results provide both a foundation for Yiddish NLP and a practical template for language model development in historically rich but digitally underrepresented languages.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-06T10:24:08Z</published>
+    <arxiv:comment>Accepted at the Conference on Language Modeling (COLM) 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Proceedings of the Third Conference on Language Modeling (COLM 2026), 2026</arxiv:journal_ref>
+    <author>
+      <name>Uri Katz</name>
+    </author>
+    <author>
+      <name>Omer Goldman</name>
+    </author>
+    <author>
+      <name>Tomasz Limisiewicz</name>
+    </author>
+    <author>
+      <name>Reut Tsarfaty</name>
+    </author>
+    <author>
+      <name>Noah A. Smith</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.01113v3</id>
+    <title>GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation</title>
+    <updated>2025-12-11T03:45:04Z</updated>
+    <link href="https://arxiv.org/abs/2502.01113v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.01113v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation (RAG) has proven effective in integrating knowledge into large language models (LLMs). However, conventional RAGs struggle to capture complex relationships between pieces of knowledge, limiting their performance in intricate reasoning that requires integrating knowledge from multiple sources. Recently, graph-enhanced retrieval augmented generation (GraphRAG) builds graph structure to explicitly model these relationships, enabling more effective and efficient retrievers. Nevertheless, its performance is still hindered by the noise and incompleteness within the graph structure. To address this, we introduce GFM-RAG, a novel graph foundation model (GFM) for retrieval augmented generation. GFM-RAG is powered by an innovative graph neural network that reasons over graph structure to capture complex query-knowledge relationships. The GFM with 8M parameters undergoes a two-stage training process on large-scale datasets, comprising 60 knowledge graphs with over 14M triples and 700k documents. This results in impressive performance and generalizability for GFM-RAG, making it the first graph foundation model applicable to unseen datasets for retrieval without any fine-tuning required. Extensive experiments on three multi-hop QA datasets and seven domain-specific RAG datasets demonstrate that GFM-RAG achieves state-of-the-art performance while maintaining efficiency and alignment with neural scaling laws, highlighting its potential for further improvement.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-03T07:04:29Z</published>
+    <arxiv:comment>Accepted by NeurIPS 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Linhao Luo</name>
+    </author>
+    <author>
+      <name>Zicheng Zhao</name>
+    </author>
+    <author>
+      <name>Gholamreza Haffari</name>
+    </author>
+    <author>
+      <name>Dinh Phung</name>
+    </author>
+    <author>
+      <name>Chen Gong</name>
+    </author>
+    <author>
+      <name>Shirui Pan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.21676v2</id>
+    <title>How do language models learn facts? Dynamics, curricula and hallucinations</title>
+    <updated>2025-07-24T14:04:20Z</updated>
+    <link href="https://arxiv.org/abs/2503.21676v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.21676v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models accumulate vast knowledge during pre-training, yet the dynamics governing this acquisition remain poorly understood. This work investigates the learning dynamics of language models on a synthetic factual recall task, uncovering three key findings: First, language models learn in three phases, exhibiting a performance plateau before acquiring precise factual knowledge. Mechanistically, this plateau coincides with the formation of attention-based circuits that support recall. Second, the training data distribution significantly impacts learning dynamics, as imbalanced distributions lead to shorter plateaus. Finally, hallucinations emerge simultaneously with knowledge, and integrating new knowledge into the model through fine-tuning is challenging, as it quickly corrupts its existing parametric memories. Our results emphasize the importance of data distribution in knowledge acquisition and suggest novel data scheduling strategies to accelerate neural network training.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-27T16:43:45Z</published>
+    <arxiv:comment>Accepted at the 2nd Conference on Language Modeling (2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Conference on Language Modeling (2025)</arxiv:journal_ref>
+    <author>
+      <name>Nicolas Zucchet</name>
+    </author>
+    <author>
+      <name>Jörg Bornschein</name>
+    </author>
+    <author>
+      <name>Stephanie Chan</name>
+    </author>
+    <author>
+      <name>Andrew Lampinen</name>
+    </author>
+    <author>
+      <name>Razvan Pascanu</name>
+    </author>
+    <author>
+      <name>Soham De</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.00083v3</id>
+    <title>In-Context Retrieval-Augmented Language Models</title>
+    <updated>2023-08-01T12:10:15Z</updated>
+    <link href="https://arxiv.org/abs/2302.00083v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.00083v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Language Modeling (RALM) methods, which condition a language model (LM) on relevant documents from a grounding corpus during generation, were shown to significantly improve language modeling performance. In addition, they can mitigate the problem of factually inaccurate text generation and provide natural source attribution mechanism. Existing RALM approaches focus on modifying the LM architecture in order to facilitate the incorporation of external information, significantly complicating deployment. This paper considers a simple alternative, which we dub In-Context RALM: leaving the LM architecture unchanged and prepending grounding documents to the input, without any further training of the LM. We show that In-Context RALM that builds on off-the-shelf general purpose retrievers provides surprisingly large LM gains across model sizes and diverse corpora. We also demonstrate that the document retrieval and ranking mechanism can be specialized to the RALM setting to further boost performance. We conclude that In-Context RALM has considerable potential to increase the prevalence of LM grounding, particularly in settings where a pretrained LM must be used without modification or even via API access.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-31T20:26:16Z</published>
+    <arxiv:comment>Accepted for publication in Transactions of the Association for Computational Linguistics (TACL). pre-MIT Press publication version</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Ori Ram</name>
+    </author>
+    <author>
+      <name>Yoav Levine</name>
+    </author>
+    <author>
+      <name>Itay Dalmedigos</name>
+    </author>
+    <author>
+      <name>Dor Muhlgay</name>
+    </author>
+    <author>
+      <name>Amnon Shashua</name>
+    </author>
+    <author>
+      <name>Kevin Leyton-Brown</name>
+    </author>
+    <author>
+      <name>Yoav Shoham</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.16826v1</id>
+    <title>A Query-Aware Multi-Path Knowledge Graph Fusion Approach for Enhancing Retrieval-Augmented Generation in Large Language Models</title>
+    <updated>2025-07-07T02:22:54Z</updated>
+    <link href="https://arxiv.org/abs/2507.16826v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.16826v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval Augmented Generation (RAG) has gradually emerged as a promising paradigm for enhancing the accuracy and factual consistency of content generated by large language models (LLMs). However, existing RAG studies primarily focus on retrieving isolated segments using similarity-based matching methods, while overlooking the intrinsic connections between them. This limitation hampers performance in RAG tasks. To address this, we propose QMKGF, a Query-Aware Multi-Path Knowledge Graph Fusion Approach for Enhancing Retrieval Augmented Generation. First, we design prompt templates and employ general-purpose LLMs to extract entities and relations, thereby generating a knowledge graph (KG) efficiently. Based on the constructed KG, we introduce a multi-path subgraph construction strategy that incorporates one-hop relations, multi-hop relations, and importance-based relations, aiming to improve the semantic relevance between the retrieved documents and the user query. Subsequently, we designed a query-aware attention reward model that scores subgraph triples based on their semantic relevance to the query. Then, we select the highest score subgraph and enrich subgraph with additional triples from other subgraphs that are highly semantically relevant to the query. Finally, the entities, relations, and triples within the updated subgraph are utilised to expand the original query, thereby enhancing its semantic representation and improving the quality of LLMs' generation. We evaluate QMKGF on the SQuAD, IIRC, Culture, HotpotQA, and MuSiQue datasets. On the HotpotQA dataset, our method achieves a ROUGE-1 score of 64.98\%, surpassing the BGE-Rerank approach by 9.72 percentage points (from 55.26\% to 64.98\%). Experimental results demonstrate the effectiveness and superiority of the QMKGF approach.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-07T02:22:54Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Qikai Wei</name>
+    </author>
+    <author>
+      <name>Huansheng Ning</name>
+    </author>
+    <author>
+      <name>Chunlong Han</name>
+    </author>
+    <author>
+      <name>Jianguo Ding</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.13249v2</id>
+    <title>R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation</title>
+    <updated>2024-10-30T06:41:45Z</updated>
+    <link href="https://arxiv.org/abs/2406.13249v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.13249v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval augmented generation (RAG) has been applied in many scenarios to augment large language models (LLMs) with external documents provided by retrievers. However, a semantic gap exists between LLMs and retrievers due to differences in their training objectives and architectures. This misalignment forces LLMs to passively accept the documents provided by the retrievers, leading to incomprehension in the generation process, where the LLMs are burdened with the task of distinguishing these documents using their inherent knowledge. This paper proposes R$^2$AG, a novel enhanced RAG framework to fill this gap by incorporating Retrieval information into Retrieval Augmented Generation. Specifically, R$^2$AG utilizes the nuanced features from the retrievers and employs a R$^2$-Former to capture retrieval information. Then, a retrieval-aware prompting strategy is designed to integrate retrieval information into LLMs' generation. Notably, R$^2$AG suits low-source scenarios where LLMs and retrievers are frozen. Extensive experiments across five datasets validate the effectiveness, robustness, and efficiency of R$^2$AG. Our analysis reveals that retrieval information serves as an anchor to aid LLMs in the generation process, thereby filling the semantic gap.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-19T06:19:48Z</published>
+    <arxiv:comment>Accepted to EMNLP 2024 Findings</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Fuda Ye</name>
+    </author>
+    <author>
+      <name>Shuangyin Li</name>
+    </author>
+    <author>
+      <name>Yongqi Zhang</name>
+    </author>
+    <author>
+      <name>Lei Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.02228v2</id>
+    <title>Unforgettable Generalization in Language Models</title>
+    <updated>2026-08-05T15:54:56Z</updated>
+    <link href="https://arxiv.org/abs/2409.02228v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.02228v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>When language models (LMs) are trained to forget (or "unlearn'') a skill, how precisely does their behavior change? We study the behavior of transformer LMs in which tasks have been forgotten via fine-tuning on randomized labels. Such LMs learn to generate near-random predictions for individual examples in the "training'' set used for forgetting. Across tasks, however, LMs exhibit extreme variability in whether LM predictions change on examples outside the training set. In some tasks (like entailment classification), forgetting generalizes robustly, and causes models to produce uninformative predictions on new task instances; in other tasks (like physical commonsense reasoning and scientific question answering) forgetting affects only the training examples, and models continue to perform the "forgotten'' task accurately even for examples very similar to those that appeared in the training set. Dataset difficulty is not predictive of whether a behavior can be forgotten; instead, generalization in forgetting is (weakly) predicted by the confidence of LMs' initial task predictions and the variability of LM representations of training data, with low confidence and low variability both associated with greater generalization. Perhaps most surprisingly, random-label forgetting appears to be somewhat insensitive to the contents of the training set: for example, models trained on science questions with random labels continue to answer other science questions accurately, but begin to produce random labels on entailment classification tasks. Finally, we show that even generalizable forgetting is shallow: linear probes trained on LMs' representations can still perform tasks reliably after forgetting. Our results highlight the difficulty and unpredictability of performing targeted skill removal from models via fine-tuning.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-03T18:55:54Z</published>
+    <arxiv:comment>18 pages, 9 figures, published in First Conference on Language Modeling 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>First Conference on Language Modeling (2024)</arxiv:journal_ref>
+    <author>
+      <name>Eric Zhang</name>
+    </author>
+    <author>
+      <name>Leshem Choshen</name>
+    </author>
+    <author>
+      <name>Jacob Andreas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29075v1</id>
+    <title>CRISS: A Retrieval-Augmented AI Chatbot for Assisting Cancer Registrars</title>
+    <updated>2026-09-24T06:05:11Z</updated>
+    <link href="https://arxiv.org/abs/2609.29075v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29075v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cancer registrars, including Oncology Data Specialists (ODSs), must interpret complex and frequently updated coding and staging standards. We developed CRISS (Cancer Registry Intelligent Support System), a retrieval-augmented generation (RAG) conversational assistant that provides rapid, citation-supported access to registry guidance. This study evaluated whether CRISS could (1) support accurate and citation-supported responses, (2) improve access to and interpretation of relevant guidance, and (3) support training/helpdesk use while preserving human oversight of final abstraction decisions. We built a domain-specific knowledge base from national cancer registry standards, segmented into metadata-tagged passages and indexed as dense embeddings. Retrieved passages were used to generate citation-grounded responses through a large language model (LLM). Open-weight, proprietary, and non-RAG baseline models across Gemini and GPT families were evaluated on easy, medium, and hard registry questions using an LLM-as-a-Judge protocols. RAG configurations consistently outperformed non-RAG approaches, especially as question difficulty increased. Mean grounding scores for RAG were 0.62/0.56/0.59 across easy/medium/hard tiers versus 0.29/0.26/0.29 for non-RAG. RAG models also achieved higher semantic-similarity scores overall. Proprietary RAG models performed strongest on easy and medium questions, while local RAG models ranked highest on hard questions and proprietary models were generally more cautious. Domain-specific RAG improved evidence grounding and response quality for cancer registry questions while enabling citation-supported assistance across complexity levels. CRISS demonstrates the potential of human-centered, citation-grounded AI to support cancer registrars while preserving human oversight for final coding decisions.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T06:05:11Z</published>
+    <arxiv:comment>21 pages, 13 figures, 7 tables. Keywords: cancer registry, retrieval-augmented generation, large language models, conversational AI, clinical informatics, oncology data specialists, medical question answering, AI safety, clinical decision support</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Vani Seth</name>
+    </author>
+    <author>
+      <name>Mohammad Beheshti</name>
+    </author>
+    <author>
+      <name>Anirudh Kambhampati</name>
+    </author>
+    <author>
+      <name>Vishwa Bhayani</name>
+    </author>
+    <author>
+      <name>Lucinda Ham</name>
+    </author>
+    <author>
+      <name>Prasad Calyam</name>
+    </author>
+    <author>
+      <name>Iris Zachary</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.11722v1</id>
+    <title>RAC: Retrieval-Augmented Clarification for Faithful Conversational Search</title>
+    <updated>2026-01-16T19:16:38Z</updated>
+    <link href="https://arxiv.org/abs/2601.11722v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.11722v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Clarification questions help conversational search systems resolve ambiguous or underspecified user queries. While prior work has focused on fluency and alignment with user intent, especially through facet extraction, much less attention has been paid to grounding clarifications in the underlying corpus. Without such grounding, systems risk asking questions that cannot be answered from the available documents. We introduce RAC (Retrieval-Augmented Clarification), a framework for generating corpus-faithful clarification questions. After comparing several indexing strategies for retrieval, we fine-tune a large language model to make optimal use of research context and to encourage the generation of evidence-based question. We then apply contrastive preference optimization to favor questions supported by retrieved passages over ungrounded alternatives. Evaluated on four benchmarks, RAC demonstrate significant improvements over baselines. In addition to LLM-as-Judge assessments, we introduce novel metrics derived from NLI and data-to-text to assess how well questions are anchored in the context, and we demonstrate that our approach consistently enhances faithfulness.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-16T19:16:38Z</published>
+    <arxiv:comment>This is the author's version of the work. The definitive version is published in: Proceedings of the 48th European Conference on Information Retrieval (ECIR '26), 29 March--2 April, 2026, Delft, Netherlands</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Ahmed Rayane Kebir</name>
+    </author>
+    <author>
+      <name>Vincent Guigue</name>
+    </author>
+    <author>
+      <name>Lynda Said Lhadj</name>
+    </author>
+    <author>
+      <name>Laure Soulier</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.05395v2</id>
+    <title>Why is constrained neural language generation particularly challenging?</title>
+    <updated>2025-04-13T19:54:25Z</updated>
+    <link href="https://arxiv.org/abs/2206.05395v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.05395v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in deep neural language models combined with the capacity of large scale datasets have accelerated the development of natural language generation systems that produce fluent and coherent texts (to various degrees of success) in a multitude of tasks and application contexts. However, controlling the output of these models for desired user and task needs is still an open challenge. This is crucial not only to customizing the content and style of the generated language, but also to their safe and reliable deployment in the real world. We present an extensive survey on the emerging topic of constrained neural language generation in which we formally define and categorize the problems of natural language generation by distinguishing between conditions and constraints (the latter being testable conditions on the output text instead of the input), present constrained text generation tasks, and review existing methods and evaluation metrics for constrained text generation. Our aim is to highlight recent progress and trends in this emerging field, informing on the most promising directions and limitations towards advancing the state-of-the-art of constrained neural language generation research.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-11T02:07:33Z</published>
+    <arxiv:comment>This survey is specifically focused on constrained neural language generation. For a more general survey of NLG literature, please see "Neural language generation: Formulation, methods, and evaluation" at arXiv:2007.15780</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Published in Transactions on Machine Learning Research (02/2025)</arxiv:journal_ref>
+    <author>
+      <name>Cristina Garbacea</name>
+    </author>
+    <author>
+      <name>Qiaozhu Mei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.15784v1</id>
+    <title>CLARINET: Augmenting Language Models to Ask Clarification Questions for Retrieval</title>
+    <updated>2024-04-28T18:21:31Z</updated>
+    <link href="https://arxiv.org/abs/2405.15784v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.15784v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Users often make ambiguous requests that require clarification. We study the problem of asking clarification questions in an information retrieval setting, where systems often face ambiguous search queries and it is challenging to turn the uncertainty in the retrieval model into a natural language question. We present CLARINET, a system that asks informative clarification questions by choosing questions whose answers would maximize certainty in the correct candidate. Our approach works by augmenting a large language model (LLM) to condition on a retrieval distribution, finetuning end-to-end to generate the question that would have maximized the rank of the true candidate at each turn. When evaluated on a real-world retrieval dataset of users searching for books, our system outperforms traditional heuristics such as information gain on retrieval success by 17% and vanilla-prompted LLMs by 39% relative.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-28T18:21:31Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yizhou Chi</name>
+    </author>
+    <author>
+      <name>Jessy Lin</name>
+    </author>
+    <author>
+      <name>Kevin Lin</name>
+    </author>
+    <author>
+      <name>Dan Klein</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.13622v1</id>
+    <title>Automated Evaluation of Retrieval-Augmented Language Models with Task-Specific Exam Generation</title>
+    <updated>2024-05-22T13:14:11Z</updated>
+    <link href="https://arxiv.org/abs/2405.13622v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.13622v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a new method to measure the task-specific accuracy of Retrieval-Augmented Large Language Models (RAG). Evaluation is performed by scoring the RAG on an automatically-generated synthetic exam composed of multiple choice questions based on the corpus of documents associated with the task. Our method is an automated, cost-efficient, interpretable, and robust strategy to select the optimal components for a RAG system. We leverage Item Response Theory (IRT) to estimate the quality of an exam and its informativeness on task-specific accuracy. IRT also provides a natural way to iteratively improve the exam by eliminating the exam questions that are not sufficiently informative about a model's ability. We demonstrate our approach on four new open-ended Question-Answering tasks based on Arxiv abstracts, StackExchange questions, AWS DevOps troubleshooting guides, and SEC filings. In addition, our experiments reveal more general insights into factors impacting RAG performance like size, retrieval mechanism, prompting and fine-tuning. Most notably, our findings show that choosing the right retrieval algorithms often leads to bigger performance gains than simply using a larger language model.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-22T13:14:11Z</published>
+    <arxiv:comment>Proceedings of the 41st International Conference on Machine Learning (ICML), 29 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Gauthier Guinet</name>
+    </author>
+    <author>
+      <name>Behrooz Omidvar-Tehrani</name>
+    </author>
+    <author>
+      <name>Anoop Deoras</name>
+    </author>
+    <author>
+      <name>Laurent Callot</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.23396v1</id>
+    <title>Lost in Decoding? Reproducing and Stress-Testing the Look-Ahead Prior in Generative Retrieval</title>
+    <updated>2026-04-25T17:58:15Z</updated>
+    <link href="https://arxiv.org/abs/2604.23396v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.23396v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative retrieval (GR) ranks documents by autoregressively generating document identifiers. Because many GR methods rely on trie-constrained beam search, they are vulnerable to early pruning of relevant prefixes under finite-beam decoding. Planning Ahead in Generative Retrieval (PAG) mitigates this failure mode by using simultaneous decoding to compute a document-level look-ahead prior that guides subsequent sequential decoding. We reproduce PAG at inference time and stress-test its decoding behavior. Using the authors' released checkpoint and identifier/trie artifacts under the reported decoding setup, we reproduce the main effectiveness results on MS MARCO Dev and TREC-DL 2019/2020, and corroborate the reported beam-size-latency trade-off in our hardware setting. Beyond reproduction, we introduce plan drift diagnostics that quantify how intent-preserving query variations alter the planner's top-n candidate set and highest-weight planner tokens, and how these changes affect guided decoding. We find that PAG's planning signal is brittle under lexical surface-form variation: intent-preserving typos can trigger plan collapse, where the planned candidate pool shifts enough that the look-ahead bonus provides little useful guidance, effectively reverting decoding toward weaker unguided search. We further evaluate fixed-index cross-lingual robustness using non-English mMARCO queries against an English index, and assess query-side mitigation strategies that require no re-indexing; query translation provides the strongest recovery in our setting. Overall, our results confirm PAG's reported effectiveness and the benefit of planning-guided decoding under the released inference setup, while showing that these gains depend on the stability of the planning signal under realistic query variation and query-document mismatch.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-25T17:58:15Z</published>
+    <arxiv:comment>12 pages, 5 figures, 9 tables; accepted to the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval, July 20-24, 2026, Melbourne/Naarm, Australia</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '26), pages XXX-XXX, 2026</arxiv:journal_ref>
+    <author>
+      <name>Kidist Amde Mekonnen</name>
+    </author>
+    <author>
+      <name>Yongkang Li</name>
+    </author>
+    <author>
+      <name>Yubao Tang</name>
+    </author>
+    <author>
+      <name>Simon Lupart</name>
+    </author>
+    <author>
+      <name>Maarten de Rijke</name>
+    </author>
+    <arxiv:doi>10.1145/3805712.3808567</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3805712.3808567" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.00083v3</id>
+    <title>BadRAG: Identifying Vulnerabilities in Retrieval Augmented Generation of Large Language Models</title>
+    <updated>2026-09-29T14:26:15Z</updated>
+    <link href="https://arxiv.org/abs/2406.00083v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.00083v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) enhances Large Language Models (LLMs) by retrieving relevant information from external knowledge bases to provide more accurate, contextually informed, and up-to-date responses. However, this reliance on external knowledge introduces significant security vulnerabilities, as many RAG systems (e.g., Google Search) rely on large and unsanitized data repositories (e.g., Reddit). In this paper, we unveil a novel threat in which attackers steer the RAG system's response by injecting malicious passages into its knowledge base. When a user's query contains attacker-specified trigger words, the RAG retrieves and refers to these malicious passages, enabling the attacker to steer the response without altering the user input or modifying the RAG weights. BadRAG operates in two phases: (i) malicious passages are optimized to be retrieved exclusively when trigger words appear in user queries; (ii) these passages are meticulously crafted to achieve adversarial generation objectives, including denial of service, sentiment manipulation, context leakage, and tool misuse. Our experiments show that injecting just 10 malicious passages (0.04\% of the external corpora) achieves a 98.2\% retrieval success rate and increases negative response rates from 0.22\% to 72\% for queries containing triggers.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-03T02:25:33Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jiaqi Xue</name>
+    </author>
+    <author>
+      <name>Mengxin Zheng</name>
+    </author>
+    <author>
+      <name>Yebowen Hu</name>
+    </author>
+    <author>
+      <name>Fei Liu</name>
+    </author>
+    <author>
+      <name>Xun Chen</name>
+    </author>
+    <author>
+      <name>Qian Lou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.26938v1</id>
+    <title>GRaSP: Latency-Aware Optimization for Geo-Distributed Retrieval-Augmented Generation</title>
+    <updated>2026-10-17T23:20:16Z</updated>
+    <link href="https://arxiv.org/abs/2610.26938v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.26938v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) is increasingly served across geo-distributed cloud and edge infrastructures, where wide-area latency, cross-region egress cost, and data-residency rules compete with retrieval quality. Conventional pipelines rank by semantic similarity alone and ignore where content lives, inflating tail latency and cost. We formalize the Geo-RAG Selection Problem (GRaSP), a drop-in re-scoring layer that decays relevance by latency and adds an optional cost penalty under a cardinality budget and per-region caps, with no retraining. We first settle its complexity: the base formulation is a linear objective over a partition matroid, solved optimally by an O(N log N) greedy algorithm, rather than NP-hard as a knapsack framing suggests, with hardness entering only under an additive egress budget. On a five-node CloudLab testbed emulating a four-region WAN over the Natural Questions corpus (2.68M passages), GRaSP's benefit is placement-dependent: under uniform placement it cuts fetch latency at negligible quality cost; under topical (residency-like) placement it traces a recall-latency Pareto frontier that dominates relevance-only, nearest-k, and a latency-budgeted baseline. At a moderate latency setting, GRaSP lowers P90 fetch latency by 41% while retaining 78% of relevance-only's recall, with sub-millisecond selection overhead, stable to 200 queries/s. Findings generalize across four public BEIR benchmarks. In end-to-end question answering, GRaSP reduces context-fetch latency by 43% while remaining within 0.062 absolute EM of relevance-only retrieval.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-17T23:20:16Z</published>
+    <arxiv:comment>Accepted at the 4th International ACM SIGIR Conference on Information Retrieval in the Asia Pacific (SIGIR-AP 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Hardik Ruparel</name>
+    </author>
+    <author>
+      <name>Raj Kumar Pandey</name>
+    </author>
+    <author>
+      <name>Pramod Kumar</name>
+    </author>
+    <arxiv:doi>10.1145/3848000.3850202</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3848000.3850202" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.08994v1</id>
+    <title>Guardian Crawler: Retrieval-First Knowledge Discovery with Bounded LLM Augmentation for Noisy Web Intelligence</title>
+    <updated>2026-08-10T01:28:11Z</updated>
+    <link href="https://arxiv.org/abs/2608.08994v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.08994v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieving relevant evidence from noisy web data is challenging, particularly in sensitive domains containing incomplete reports, heterogeneous language, and irrelevant content. We present Guardian Crawler, a reproducible retrieval-first testbed for controlled experiments on knowledge discovery and evidence-grounded summarization over synthetic web-like corpora. The architecture combines BM25 retrieval with risk-aware, embedding-augmented, and hybrid reranking, followed by constrained retrieval-augmented generation with explicit document citations. Experiments on a synthetic 900-document corpus and 10 queries produced the highest descriptive retrieval scores under risk-based reranking, with P@10 = 1.00 and NDCG@10 = 0.94, compared with 0.94 and 0.81 for BM25. The best hybrid and BM25+Semantic configurations reached NDCG@10 values of 0.94 and 0.88, respectively. All 41 evaluable generated bullets passed the lexical coverage threshold; an automated LLM judge classified 36 as supported, one as partially supported, and four as unsupported. These results demonstrate the feasibility of Guardian Crawler as a controlled testbed but do not establish statistical superiority, human-validated faithfulness, or transfer to live-web investigative environments.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-10T01:28:11Z</published>
+    <arxiv:comment>8 pages, 2 figures. Accepted as a Short Paper at KDIR 2026 (International Conference on Knowledge Discovery and Information Retrieval)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Joshua Castillo</name>
+    </author>
+    <author>
+      <name>Santosh Nukavarapu</name>
+    </author>
+    <author>
+      <name>Ravi Mukkamala</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.03989v2</id>
+    <title>Stronger Baselines for Retrieval-Augmented Generation with Long-Context Language Models</title>
+    <updated>2026-01-12T14:40:22Z</updated>
+    <link href="https://arxiv.org/abs/2506.03989v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.03989v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the rise of long-context language models (LMs) capable of processing tens of thousands of tokens in a single context window, do multi-stage retrieval-augmented generation (RAG) pipelines still offer measurable benefits over simpler, single-stage approaches? To assess this question, we conduct a controlled evaluation for QA tasks under systematically scaled token budgets, comparing two recent multi-stage pipelines, ReadAgent and RAPTOR, against three baselines, including DOS RAG (Document's Original Structure RAG), a simple retrieve-then-read method that preserves original passage order. Despite its straightforward design, DOS RAG consistently matches or outperforms more intricate methods on multiple long-context QA benchmarks. We trace this strength to a combination of maintaining source fidelity and document structure, prioritizing recall within effective context windows, and favoring simplicity over added pipeline complexity. We recommend establishing DOS RAG as a simple yet strong baseline for future RAG evaluations, paired with state-of-the-art embedding and language models, and benchmarked under matched token budgets, to ensure that added pipeline complexity is justified by clear performance gains as models continue to improve.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-04T14:16:28Z</published>
+    <arxiv:comment>11 pages, 6 figures, for associated source code, see https://github.com/alex-laitenberger/stronger-baselines-rag</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP 2025), pages 32559-32569</arxiv:journal_ref>
+    <author>
+      <name>Alex Laitenberger</name>
+    </author>
+    <author>
+      <name>Christopher D. Manning</name>
+    </author>
+    <author>
+      <name>Nelson F. Liu</name>
+    </author>
+    <arxiv:doi>10.18653/v1/2025.emnlp-main.1656</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.18653/v1/2025.emnlp-main.1656" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.20541v1</id>
+    <title>NANOGPT: A Query-Driven Large Language Model Retrieval-Augmented Generation System for Nanotechnology Research</title>
+    <updated>2025-02-27T21:40:22Z</updated>
+    <link href="https://arxiv.org/abs/2502.20541v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.20541v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents the development and application of a Large Language Model Retrieval-Augmented Generation (LLM-RAG) system tailored for nanotechnology research. The system leverages the capabilities of a sophisticated language model to serve as an intelligent research assistant, enhancing the efficiency and comprehensiveness of literature reviews in the nanotechnology domain. Central to this LLM-RAG system is its advanced query backend retrieval mechanism, which integrates data from multiple reputable sources. The system retrieves relevant literature by utilizing Google Scholar's advanced search, and scraping open-access papers from Elsevier, Springer Nature, and ACS Publications. This multifaceted approach ensures a broad and diverse collection of up-to-date scholarly articles and papers. The proposed system demonstrates significant potential in aiding researchers by providing a streamlined, accurate, and exhaustive literature retrieval process, thereby accelerating research advancements in nanotechnology. The effectiveness of the LLM-RAG system is validated through rigorous testing, illustrating its capability to significantly reduce the time and effort required for comprehensive literature reviews, while maintaining high accuracy, query relevance and outperforming standard, publicly available LLMS.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-27T21:40:22Z</published>
+    <arxiv:comment>61 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Achuth Chandrasekhar</name>
+    </author>
+    <author>
+      <name>Omid Barati Farimani</name>
+    </author>
+    <author>
+      <name>Olabode T. Ajenifujah</name>
+    </author>
+    <author>
+      <name>Janghoon Ock</name>
+    </author>
+    <author>
+      <name>Amir Barati Farimani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.18150v2</id>
+    <title>Unsupervised Information Refinement Training of Large Language Models for Retrieval-Augmented Generation</title>
+    <updated>2024-06-12T03:21:15Z</updated>
+    <link href="https://arxiv.org/abs/2402.18150v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.18150v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation (RAG) enhances large language models (LLMs) by incorporating additional information from retrieval. However, studies have shown that LLMs still face challenges in effectively using the retrieved information, even ignoring it or being misled by it. The key reason is that the training of LLMs does not clearly make LLMs learn how to utilize input retrieved texts with varied quality. In this paper, we propose a novel perspective that considers the role of LLMs in RAG as ``Information Refiner'', which means that regardless of correctness, completeness, or usefulness of retrieved texts, LLMs can consistently integrate knowledge within the retrieved texts and model parameters to generate the texts that are more concise, accurate, and complete than the retrieved texts. To this end, we propose an information refinement training method named InFO-RAG that optimizes LLMs for RAG in an unsupervised manner. InFO-RAG is low-cost and general across various tasks. Extensive experiments on zero-shot prediction of 11 datasets in diverse tasks including Question Answering, Slot-Filling, Language Modeling, Dialogue, and Code Generation show that InFO-RAG improves the performance of LLaMA2 by an average of 9.39\% relative points. InFO-RAG also shows advantages in in-context learning and robustness of RAG.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-28T08:24:38Z</published>
+    <arxiv:comment>ACL 2024 Main</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Shicheng Xu</name>
+    </author>
+    <author>
+      <name>Liang Pang</name>
+    </author>
+    <author>
+      <name>Mo Yu</name>
+    </author>
+    <author>
+      <name>Fandong Meng</name>
+    </author>
+    <author>
+      <name>Huawei Shen</name>
+    </author>
+    <author>
+      <name>Xueqi Cheng</name>
+    </author>
+    <author>
+      <name>Jie Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.10697v1</id>
+    <title>A Survey on Retrieval And Structuring Augmented Generation with Large Language Models</title>
+    <updated>2025-09-12T21:25:25Z</updated>
+    <link href="https://arxiv.org/abs/2509.10697v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.10697v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have revolutionized natural language processing with their remarkable capabilities in text generation and reasoning. However, these models face critical challenges when deployed in real-world applications, including hallucination generation, outdated knowledge, and limited domain expertise. Retrieval And Structuring (RAS) Augmented Generation addresses these limitations by integrating dynamic information retrieval with structured knowledge representations. This survey (1) examines retrieval mechanisms including sparse, dense, and hybrid approaches for accessing external knowledge; (2) explore text structuring techniques such as taxonomy construction, hierarchical classification, and information extraction that transform unstructured text into organized representations; and (3) investigate how these structured representations integrate with LLMs through prompt-based methods, reasoning frameworks, and knowledge embedding techniques. It also identifies technical challenges in retrieval efficiency, structure quality, and knowledge integration, while highlighting research opportunities in multimodal retrieval, cross-lingual structures, and interactive systems. This comprehensive overview provides researchers and practitioners with insights into RAS methods, applications, and future directions.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-12T21:25:25Z</published>
+    <arxiv:comment>KDD'25 survey track</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Pengcheng Jiang</name>
+    </author>
+    <author>
+      <name>Siru Ouyang</name>
+    </author>
+    <author>
+      <name>Yizhu Jiao</name>
+    </author>
+    <author>
+      <name>Ming Zhong</name>
+    </author>
+    <author>
+      <name>Runchu Tian</name>
+    </author>
+    <author>
+      <name>Jiawei Han</name>
+    </author>
+    <arxiv:doi>10.1145/3711896.3736557</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3711896.3736557" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.28397v2</id>
+    <title>GLM-RAG: Graph Language Models for Graph-Based Retrieval-Augmented Generation</title>
+    <updated>2026-10-08T11:33:14Z</updated>
+    <link href="https://arxiv.org/abs/2607.28397v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.28397v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation (RAG) over knowledge graphs requires retrievers that can effectively capture both graph structure and semantic information. Recent approaches have explored graph neural network (GNN)-based retrievers to model graph topology in multi-hop reasoning tasks. In parallel, graph language models (GLMs) have emerged as a promising paradigm that integrates graph reasoning and the semantic capabilities of language models. In this work, we introduce a GLM-based retriever and investigate the comparative strengths of GLM-based, GNN-based, and traditional vector-search-based retrievers in single- and multi-hop RAG settings, and with a particular focus on transferability to unseen domains. Our findings suggest that finetuned GLM retrievers generalize better out of domain, achieving SOTA on two multi-hop benchmarks. On in-domain multi-hop QA datasets they remain comparable to prior work, with promising scaling as parameters and subgraph coverage increase. GNN-based retrievers achieve higher graph coverage with an efficient training setup, whereas the vector-search baseline excels at single-hop datasets.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-30T15:49:34Z</published>
+    <arxiv:comment>Accepted to AACL-IJCNLP 2026, 9 pages, 19 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Maya Arseven</name>
+    </author>
+    <author>
+      <name>Anette Frank</name>
+    </author>
+    <author>
+      <name>Beni Egressy</name>
+    </author>
+    <author>
+      <name>Johann Higl</name>
+    </author>
+    <author>
+      <name>Moritz Plenz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.09077v1</id>
+    <title>A Large Language Model-based Framework for Semi-Structured Tender Document Retrieval-Augmented Generation</title>
+    <updated>2024-10-04T16:46:07Z</updated>
+    <link href="https://arxiv.org/abs/2410.09077v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.09077v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The drafting of documents in the procurement field has progressively become more complex and diverse, driven by the need to meet legal requirements, adapt to technological advancements, and address stakeholder demands. While large language models (LLMs) show potential in document generation, most LLMs lack specialized knowledge in procurement. To address this gap, we use retrieval-augmented techniques to achieve professional document generation, ensuring accuracy and relevance in procurement documentation.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-04T16:46:07Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yilong Zhao</name>
+    </author>
+    <author>
+      <name>Daifeng Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.04862v1</id>
+    <title>Distributional Data Augmentation Methods for Low Resource Language</title>
+    <updated>2023-09-09T19:01:59Z</updated>
+    <link href="https://arxiv.org/abs/2309.04862v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.04862v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Text augmentation is a technique for constructing synthetic data from an under-resourced corpus to improve predictive performance. Synthetic data generation is common in numerous domains. However, recently text augmentation has emerged in natural language processing (NLP) to improve downstream tasks. One of the current state-of-the-art text augmentation techniques is easy data augmentation (EDA), which augments the training data by injecting and replacing synonyms and randomly permuting sentences. One major obstacle with EDA is the need for versatile and complete synonym dictionaries, which cannot be easily found in low-resource languages. To improve the utility of EDA, we propose two extensions, easy distributional data augmentation (EDDA) and type specific similar word replacement (TSSR), which uses semantic word context information and part-of-speech tags for word replacement and augmentation. In an extensive empirical evaluation, we show the utility of the proposed methods, measured by F1 score, on two representative datasets in Swedish as an example of a low-resource language. With the proposed methods, we show that augmented data improve classification performances in low-resource settings.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-09T19:01:59Z</published>
+    <arxiv:comment>AAAI 2023 Workshop on Knowledge Augmented Methods for NLP</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Mosleh Mahamud</name>
+    </author>
+    <author>
+      <name>Zed Lee</name>
+    </author>
+    <author>
+      <name>Isak Samsten</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.05970v1</id>
+    <title>Optimization Methods for Personalizing Large Language Models through Retrieval Augmentation</title>
+    <updated>2024-04-09T02:58:05Z</updated>
+    <link href="https://arxiv.org/abs/2404.05970v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.05970v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies retrieval-augmented approaches for personalizing large language models (LLMs), which potentially have a substantial impact on various applications and domains. We propose the first attempt to optimize the retrieval models that deliver a limited number of personal documents to large language models for the purpose of personalized generation. We develop two optimization algorithms that solicit feedback from the downstream personalized generation tasks for retrieval optimization -- one based on reinforcement learning whose reward function is defined using any arbitrary metric for personalized generation and another based on knowledge distillation from the downstream LLM to the retrieval model. This paper also introduces a pre- and post-generation retriever selection model that decides what retriever to choose for each LLM input. Extensive experiments on diverse tasks from the language model personalization (LaMP) benchmark reveal statistically significant improvements in six out of seven datasets.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-09T02:58:05Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Alireza Salemi</name>
+    </author>
+    <author>
+      <name>Surya Kallumadi</name>
+    </author>
+    <author>
+      <name>Hamed Zamani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.16420v1</id>
+    <title>M-RAG: Reinforcing Large Language Model Performance through Retrieval-Augmented Generation with Multiple Partitions</title>
+    <updated>2024-05-26T04:03:13Z</updated>
+    <link href="https://arxiv.org/abs/2405.16420v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.16420v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) enhances Large Language Models (LLMs) by retrieving relevant memories from an external database. However, existing RAG methods typically organize all memories in a whole database, potentially limiting focus on crucial memories and introducing noise. In this paper, we introduce a multiple partition paradigm for RAG (called M-RAG), where each database partition serves as a basic unit for RAG execution. Based on this paradigm, we propose a novel framework that leverages LLMs with Multi-Agent Reinforcement Learning to optimize different language generation tasks explicitly. Through comprehensive experiments conducted on seven datasets, spanning three language generation tasks and involving three distinct language model architectures, we confirm that M-RAG consistently outperforms various baseline methods, achieving improvements of 11%, 8%, and 12% for text summarization, machine translation, and dialogue generation, respectively.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-26T04:03:13Z</published>
+    <arxiv:comment>This paper has been accepted by ACL 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zheng Wang</name>
+    </author>
+    <author>
+      <name>Shu Xian Teo</name>
+    </author>
+    <author>
+      <name>Jieer Ouyang</name>
+    </author>
+    <author>
+      <name>Yongjun Xu</name>
+    </author>
+    <author>
+      <name>Wei Shi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.04186v2</id>
+    <title>Analogy Generation by Prompting Large Language Models: A Case Study of InstructGPT</title>
+    <updated>2022-10-11T01:31:37Z</updated>
+    <link href="https://arxiv.org/abs/2210.04186v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.04186v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a novel application of prompting Pre-trained Language Models (PLMs) to generate analogies and study how to design effective prompts for two task settings: generating a source concept analogous to a given target concept (aka Analogous Concept Generation or ACG), and generating an explanation of the similarity between a given pair of target concept and source concept (aka Analogous Explanation Generation or AEG). We found that it is feasible to prompt InstructGPT to generate meaningful analogies and the best prompts tend to be precise imperative statements especially with a low temperature setting. We also systematically analyzed the sensitivity of the InstructGPT model to prompt design, temperature, and injected spelling errors, and found that the model is particularly sensitive to certain variations (e.g., questions vs. imperative statements). Further, we conducted human evaluation on 1.4k of the generated analogies and found that the quality of generations varies substantially by model size. The largest InstructGPT model can achieve human-level performance at generating meaningful analogies for a given target while there is still room for improvement on the AEG task.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-09T06:35:14Z</published>
+    <arxiv:comment>Accepted to 15th International Conference on Natural Language Generation (INLG 2022)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Bhavya Bhavya</name>
+    </author>
+    <author>
+      <name>Jinjun Xiong</name>
+    </author>
+    <author>
+      <name>Chengxiang Zhai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.02152v3</id>
+    <title>Generative Retrieval with Few-shot Indexing</title>
+    <updated>2025-12-23T05:50:45Z</updated>
+    <link href="https://arxiv.org/abs/2408.02152v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.02152v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing generative retrieval (GR) methods rely on training-based indexing, which fine-tunes a model to memorise associations between queries and the document identifiers (docids) of relevant documents. Training-based indexing suffers from high training costs, under-utilisation of pre-trained knowledge in large language models (LLMs), and limited adaptability to dynamic document corpora. To address the issues, we propose a few-shot indexing-based GR framework (Few-Shot GR). It has a few-shot indexing process without any training, where we prompt an LLM to generate docids for all documents in a corpus, ultimately creating a docid bank for the entire corpus. During retrieval, we feed a query to the same LLM and constrain it to generate a docid within the docid bank created during indexing, and then map the generated docid back to its corresponding document. Moreover, we devise few-shot indexing with one-to-many mapping to further enhance Few-Shot GR. Experiments show that Few-Shot GR achieves superior performance to state-of-the-art GR methods requiring heavy training.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-04T22:00:34Z</published>
+    <arxiv:comment>Accepted for publication at the 48th European Conference on Information Retrieval (ECIR 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Arian Askari</name>
+    </author>
+    <author>
+      <name>Chuan Meng</name>
+    </author>
+    <author>
+      <name>Mohammad Aliannejadi</name>
+    </author>
+    <author>
+      <name>Zhaochun Ren</name>
+    </author>
+    <author>
+      <name>Evangelos Kanoulas</name>
+    </author>
+    <author>
+      <name>Suzan Verberne</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.13958v3</id>
+    <title>A Survey of Graph Retrieval-Augmented Generation for Customized Large Language Models</title>
+    <updated>2025-09-29T06:55:52Z</updated>
+    <link href="https://arxiv.org/abs/2501.13958v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.13958v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have demonstrated remarkable capabilities in a wide range of tasks, yet their application to specialized domains remains challenging due to the need for deep expertise. Retrieval-Augmented generation (RAG) has emerged as a promising solution to customize LLMs for professional fields by seamlessly integrating external knowledge bases, enabling real-time access to domain-specific expertise during inference. Despite its potential, traditional RAG systems, based on flat text retrieval, face three critical challenges: (i) complex query understanding in professional contexts, (ii) difficulties in knowledge integration across distributed sources, and (iii) system efficiency bottlenecks at scale. This survey presents a systematic analysis of Graph-based Retrieval-Augmented Generation (GraphRAG), a new paradigm that revolutionizes domain-specific LLM applications. GraphRAG addresses traditional RAG limitations through three key innovations: (i) graph-structured knowledge representation that explicitly captures entity relationships and domain hierarchies, (ii) efficient graph-based retrieval techniques that enable context-preserving knowledge retrieval with multihop reasoning ability, and (iii) structure-aware knowledge integration algorithms that leverage retrieved knowledge for accurate and logical coherent generation of LLMs. In this survey, we systematically analyze the technical foundations of GraphRAG and examine current implementations across various professional domains, identifying key technical challenges and promising research directions. All the related resources of GraphRAG, including research papers, open-source data, and projects, are collected for the community in https://github.com/DEEP-PolyU/Awesome-GraphRAG.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-21T06:25:21Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Qinggang Zhang</name>
+    </author>
+    <author>
+      <name>Shengyuan Chen</name>
+    </author>
+    <author>
+      <name>Yuanchen Bei</name>
+    </author>
+    <author>
+      <name>Zheng Yuan</name>
+    </author>
+    <author>
+      <name>Huachi Zhou</name>
+    </author>
+    <author>
+      <name>Zijin Hong</name>
+    </author>
+    <author>
+      <name>Hao Chen</name>
+    </author>
+    <author>
+      <name>Yilin Xiao</name>
+    </author>
+    <author>
+      <name>Chuang Zhou</name>
+    </author>
+    <author>
+      <name>Junnan Dong</name>
+    </author>
+    <author>
+      <name>Yi Chang</name>
+    </author>
+    <author>
+      <name>Xiao Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.11353v3</id>
+    <title>THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models</title>
+    <updated>2024-11-30T02:27:09Z</updated>
+    <link href="https://arxiv.org/abs/2409.11353v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.11353v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hallucination, the generation of factually incorrect content, is a growing challenge in Large Language Models (LLMs). Existing detection and mitigation methods are often isolated and insufficient for domain-specific needs, lacking a standardized pipeline. This paper introduces THaMES (Tool for Hallucination Mitigations and EvaluationS), an integrated framework and library addressing this gap. THaMES offers an end-to-end solution for evaluating and mitigating hallucinations in LLMs, featuring automated test set generation, multifaceted benchmarking, and adaptable mitigation strategies. It automates test set creation from any corpus, ensuring high data quality, diversity, and cost-efficiency through techniques like batch processing, weighted sampling, and counterfactual validation. THaMES assesses a model's ability to detect and reduce hallucinations across various tasks, including text generation and binary classification, applying optimal mitigation strategies like In-Context Learning (ICL), Retrieval Augmented Generation (RAG), and Parameter-Efficient Fine-tuning (PEFT). Evaluations of state-of-the-art LLMs using a knowledge base of academic papers, political news, and Wikipedia reveal that commercial models like GPT-4o benefit more from RAG than ICL, while open-weight models like Llama-3.1-8B-Instruct and Mistral-Nemo gain more from ICL. Additionally, PEFT significantly enhances the performance of Llama-3.1-8B-Instruct in both evaluation tasks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-17T16:55:25Z</published>
+    <arxiv:comment>NeurIPS 2024 SoLaR (Socially Responsible Language Modelling Research ) Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>NeurIPS Workshop on Socially Responsible Language Modelling Research 2024</arxiv:journal_ref>
+    <author>
+      <name>Mengfei Liang</name>
+    </author>
+    <author>
+      <name>Archish Arun</name>
+    </author>
+    <author>
+      <name>Zekun Wu</name>
+    </author>
+    <author>
+      <name>Cristian Munoz</name>
+    </author>
+    <author>
+      <name>Jonathan Lutch</name>
+    </author>
+    <author>
+      <name>Emre Kazim</name>
+    </author>
+    <author>
+      <name>Adriano Koshiyama</name>
+    </author>
+    <author>
+      <name>Philip Treleaven</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.06474v2</id>
+    <title>Self-Augmenting Retrieval for Diffusion Language Models</title>
+    <updated>2026-10-29T16:45:03Z</updated>
+    <link href="https://arxiv.org/abs/2606.06474v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.06474v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Diffusion language models generate text by iteratively denoising an entire response in parallel, holding a noisy draft of the answer at every step. We show that these intermediate states surface salient entities early in the denoising trajectory, making them a useful lookahead signal for retrieval-augmented generation (RAG). We further demonstrate that grounding generation in retrieved evidence sharply reduces inter-token dependence, making RAG particularly well suited to parallel decoding. We exploit both through Self-Augmenting Retrieval for Diffusion Language Models (SARDI), a dynamic RAG framework that uses speculative token predictions to guide retrieval during denoising. SARDI is training-free, retriever-agnostic, and applicable to any reasoning-capable discrete diffusion language model. Across five multi-hop QA benchmarks, SARDI outperforms training-free diffusion and autoregressive retrieval baselines at up to 4x higher throughput.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-04T17:56:27Z</published>
+    <arxiv:comment>ICML 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Paul Jünger</name>
+    </author>
+    <author>
+      <name>Justin Lovelace</name>
+    </author>
+    <author>
+      <name>Linxi Zhao</name>
+    </author>
+    <author>
+      <name>Dongyoung Go</name>
+    </author>
+    <author>
+      <name>Kilian Q. Weinberger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.06985v10</id>
+    <title>Retrieval Augmented Generation using Engineering Design Knowledge</title>
+    <updated>2024-08-26T10:05:43Z</updated>
+    <link href="https://arxiv.org/abs/2307.06985v10" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.06985v10" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Aiming to support Retrieval Augmented Generation (RAG) in the design process, we present a method to identify explicit, engineering design facts - {head entity :: relationship :: tail entity} from patented artefact descriptions. Given a sentence with a pair of entities (based on noun phrases) marked in a unique manner, our method extracts the relationship that is explicitly communicated in the sentence. For this task, we create a dataset of 375,084 examples and fine-tune language models for relation identification (token classification) and elicitation (sequence-to-sequence). The token classification approach achieves up to 99.7 % accuracy. Upon applying the method to a domain of 4,870 fan system patents, we populate a knowledge base of over 2.93 million facts. Using this knowledge base, we demonstrate how Large Language Models (LLMs) are guided by explicit facts to synthesise knowledge and generate technical and cohesive responses when sought out for knowledge retrieval tasks in the design process.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-13T17:25:28Z</published>
+    <arxiv:comment>Resources: Dataset - https://huggingface.co/datasets/siddharthl1293/engineering_design_facts Training Infrastructure - https://zenodo.org/records/12012131 Trained model - https://huggingface.co/siddharthl1293/albert-albert-large-v2 Application - https://github.com/siddharthl93/engineering-design-knowledge</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>L. Siddharth</name>
+    </author>
+    <author>
+      <name>Jianxi Luo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.00073v1</id>
+    <title>Trustworthiness of Children Stories Generated by Large Language Models</title>
+    <updated>2023-07-25T22:55:51Z</updated>
+    <link href="https://arxiv.org/abs/2308.00073v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.00073v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have shown a tremendous capacity for generating literary text. However, their effectiveness in generating children's stories has yet to be thoroughly examined. In this study, we evaluate the trustworthiness of children's stories generated by LLMs using various measures, and we compare and contrast our results with both old and new children's stories to better assess their significance. Our findings suggest that LLMs still struggle to generate children's stories at the level of quality and nuance found in actual stories</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-25T22:55:51Z</published>
+    <arxiv:comment>10 pages, 4 figures. To be published in 16th International Natural Language Generation Conference</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Prabin Bhandari</name>
+    </author>
+    <author>
+      <name>Hannah Marie Brennan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.07924v1</id>
+    <title>Decoupling Semantics and Logic: A Training-Free Coarse-to-Fine Pipeline for Video Retrieval-Augmented Generation</title>
+    <updated>2026-06-06T01:17:40Z</updated>
+    <link href="https://arxiv.org/abs/2606.07924v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.07924v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents our system description for the 2nd Workshop on Multimodal Augmented Generation via MultimodAl Retrieval (MAGMaR). Addressing the critical challenges of cross-lingual long-video comprehension, strict persona adherence, and zero-hallucination temporal grounding, we propose a fully training-free, two-stage cascaded Video RAG pipeline. Our architecture strategically decouples semantic retrieval from cognitive logical reasoning through a modality-aware division of labor. In the first stage, a high-recall semantic pre-fetching module employs dense retrieval using only high-fidelity visual summaries and global text descriptions, explicitly isolating noisy modalities (e.g., OCR and ASR) to maintain a pristine vector space. In the second stage, an Adaptive, Iterative, and Reasoning-based (A.I.R.) filtering agent, powered by a commercial Large Language Model (LLM), performs fine-grained cognitive reranking. The agent re-incorporates full multimodal contexts to enforce strict logical alignment with user personas, effectively pruning semantically similar but logically irrelevant candidates. Finally, a Prompt Sculpting mechanism constrains the generator to synthesize the distilled subset into strictly formatted JSON responses with exact chunk-level citations. Evaluated on the RAG track, our resource-aware approach shows exceptional precision in both information retrieval and persona-conditioned generation.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-06T01:17:40Z</published>
+    <arxiv:comment>To be presented at ACL 2026 MAGMAR Workshop (Oral; Retrieval leaderboard No.1)</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jiaxin Dai</name>
+    </author>
+    <author>
+      <name>Zehang Wei</name>
+    </author>
+    <author>
+      <name>Jiamin Yan</name>
+    </author>
+    <author>
+      <name>Xiang Xiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.12138v5</id>
+    <title>Retrieval-Augmented Generation Must Move Beyond Factual Grounding to Represent Diverse Opinions</title>
+    <updated>2026-10-06T17:18:54Z</updated>
+    <link href="https://arxiv.org/abs/2604.12138v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.12138v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) systems are built on an unexamined assumption - that queries have correct answers and retrieval should converge toward them. This position paper argues that this creates a factual bias where RAG systems optimize for reducing epistemic uncertainty while ignoring the aleatoric uncertainty, inherent in opinion-rich content. The consequences go beyond technical limitations- due to risk of minority voice erasure and risk of opinion manipulation. To address this, we formalize opinion-aware retrieval through uncertainty quantification and derive a unified objective using the Wasserstein distance. As an existence proof, we present Opinion-Aware RAG (O-RAG), which enriches documents with LLM-extracted, entity-linked opinion metadata before indexing. Across e-commerce seller forums and public hotel reviews, O-RAG reduces Wasserstein distance to corpus-level sentiment distributions by 18-48%, and human evaluators preferred its responses 79.2% of the time. We close with a research agenda for opinion-aware RAG.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-13T23:39:39Z</published>
+    <arxiv:comment>17 pages, Accepted at 19th International Conference on Natural Language Generation 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Aditya Agrawal</name>
+    </author>
+    <author>
+      <name>Alwarappan Nakkiran</name>
+    </author>
+    <author>
+      <name>Aman Singh Thakur</name>
+    </author>
+    <author>
+      <name>Alex Karlsson</name>
+    </author>
+    <author>
+      <name>Harsha Aduri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.03660v1</id>
+    <title>Retrieval Augmented Chest X-Ray Report Generation using OpenAI GPT models</title>
+    <updated>2023-05-05T16:28:03Z</updated>
+    <link href="https://arxiv.org/abs/2305.03660v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.03660v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose Retrieval Augmented Generation (RAG) as an approach for automated radiology report writing that leverages multimodally aligned embeddings from a contrastively pretrained vision language model for retrieval of relevant candidate radiology text for an input radiology image and a general domain generative model like OpenAI text-davinci-003, gpt-3.5-turbo and gpt-4 for report generation using the relevant radiology text retrieved. This approach keeps hallucinated generations under check and provides capabilities to generate report content in the format we desire leveraging the instruction following capabilities of these generative models. Our approach achieves better clinical metrics with a BERTScore of 0.2865 (Δ+ 25.88%) and Semb score of 0.4026 (Δ+ 6.31%). Our approach can be broadly relevant for different clinical settings as it allows to augment the automated radiology report generation process with content relevant for that setting while also having the ability to inject user intents and requirements in the prompts as part of the report generation process to modulate the content and format of the generated reports as applicable for that clinical setting.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-05T16:28:03Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Mercy Ranjit</name>
+    </author>
+    <author>
+      <name>Gopinath Ganapathy</name>
+    </author>
+    <author>
+      <name>Ranjit Manuel</name>
+    </author>
+    <author>
+      <name>Tanuja Ganu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.12586v1</id>
+    <title>G-Refer: Graph Retrieval-Augmented Large Language Model for Explainable Recommendation</title>
+    <updated>2025-02-18T06:42:38Z</updated>
+    <link href="https://arxiv.org/abs/2502.12586v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.12586v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Explainable recommendation has demonstrated significant advantages in informing users about the logic behind recommendations, thereby increasing system transparency, effectiveness, and trustworthiness. To provide personalized and interpretable explanations, existing works often combine the generation capabilities of large language models (LLMs) with collaborative filtering (CF) information. CF information extracted from the user-item interaction graph captures the user behaviors and preferences, which is crucial for providing informative explanations. However, due to the complexity of graph structure, effectively extracting the CF information from graphs still remains a challenge. Moreover, existing methods often struggle with the integration of extracted CF information with LLMs due to its implicit representation and the modality gap between graph structures and natural language explanations. To address these challenges, we propose G-Refer, a framework using graph retrieval-augmented large language models (LLMs) for explainable recommendation. Specifically, we first employ a hybrid graph retrieval mechanism to retrieve explicit CF signals from both structural and semantic perspectives. The retrieved CF information is explicitly formulated as human-understandable text by the proposed graph translation and accounts for the explanations generated by LLMs. To bridge the modality gap, we introduce knowledge pruning and retrieval-augmented fine-tuning to enhance the ability of LLMs to process and utilize the retrieved CF information to generate explanations. Extensive experiments show that G-Refer achieves superior performance compared with existing methods in both explainability and stability. Codes and data are available at https://github.com/Yuhan1i/G-Refer.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-18T06:42:38Z</published>
+    <arxiv:comment>Accepted by WWW 2025, research track</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yuhan Li</name>
+    </author>
+    <author>
+      <name>Xinni Zhang</name>
+    </author>
+    <author>
+      <name>Linhao Luo</name>
+    </author>
+    <author>
+      <name>Heng Chang</name>
+    </author>
+    <author>
+      <name>Yuxiang Ren</name>
+    </author>
+    <author>
+      <name>Irwin King</name>
+    </author>
+    <author>
+      <name>Jia Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.17331v1</id>
+    <title>Augmentation-Adapted Retriever Improves Generalization of Language Models as Generic Plug-In</title>
+    <updated>2023-05-27T02:26:52Z</updated>
+    <link href="https://arxiv.org/abs/2305.17331v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.17331v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval augmentation can aid language models (LMs) in knowledge-intensive tasks by supplying them with external information. Prior works on retrieval augmentation usually jointly fine-tune the retriever and the LM, making them closely coupled. In this paper, we explore the scheme of generic retrieval plug-in: the retriever is to assist target LMs that may not be known beforehand or are unable to be fine-tuned together. To retrieve useful documents for unseen target LMs, we propose augmentation-adapted retriever (AAR), which learns LM's preferences obtained from a known source LM. Experiments on the MMLU and PopQA datasets demonstrate that our AAR trained with a small source LM is able to significantly improve the zero-shot generalization of larger target LMs ranging from 250M Flan-T5 to 175B InstructGPT. Further analysis indicates that the preferences of different LMs overlap, enabling AAR trained with a single source LM to serve as a generic plug-in for various target LMs. Our code is open-sourced at https://github.com/OpenMatch/Augmentation-Adapted-Retriever.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-27T02:26:52Z</published>
+    <arxiv:comment>Accepted to ACL 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zichun Yu</name>
+    </author>
+    <author>
+      <name>Chenyan Xiong</name>
+    </author>
+    <author>
+      <name>Shi Yu</name>
+    </author>
+    <author>
+      <name>Zhiyuan Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.06371v1</id>
+    <title>A Comprehensive Review of State-of-The-Art Methods for Java Code Generation from Natural Language Text</title>
+    <updated>2023-06-10T07:27:51Z</updated>
+    <link href="https://arxiv.org/abs/2306.06371v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.06371v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Java Code Generation consists in generating automatically Java code from a Natural Language Text. This NLP task helps in increasing programmers' productivity by providing them with immediate solutions to the simplest and most repetitive tasks. Code generation is a challenging task because of the hard syntactic rules and the necessity of a deep understanding of the semantic aspect of the programming language. Many works tried to tackle this task using either RNN-based, or Transformer-based models. The latter achieved remarkable advancement in the domain and they can be divided into three groups: (1) encoder-only models, (2) decoder-only models, and (3) encoder-decoder models. In this paper, we provide a comprehensive review of the evolution and progress of deep learning models in Java code generation task. We focus on the most important methods and present their merits and limitations, as well as the objective functions used by the community. In addition, we provide a detailed description of datasets and evaluation metrics used in the literature. Finally, we discuss results of different models on CONCODE dataset, then propose some future directions.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-10T07:27:51Z</published>
+    <arxiv:comment>Published at Elsevier's Natural Language Processing Journal</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Natural Language Processing Journal, Volume 3, 2023, 100013, ISSN 2949-7191</arxiv:journal_ref>
+    <author>
+      <name>Jessica López Espejel</name>
+    </author>
+    <author>
+      <name>Mahaman Sanoussi Yahaya Alassan</name>
+    </author>
+    <author>
+      <name>El Mehdi Chouham</name>
+    </author>
+    <author>
+      <name>Walid Dahhane</name>
+    </author>
+    <author>
+      <name>El Hassane Ettifouri</name>
+    </author>
+    <arxiv:doi>10.1016/j.nlp.2023.100013</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.nlp.2023.100013" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.13707v1</id>
+    <title>Retrieval Augmented Generation-Based Incident Resolution Recommendation System for IT Support</title>
+    <updated>2024-09-06T13:06:29Z</updated>
+    <link href="https://arxiv.org/abs/2409.13707v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.13707v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Clients wishing to implement generative AI in the domain of IT Support and AIOps face two critical issues: domain coverage and model size constraints due to model choice limitations. Clients might choose to not use larger proprietary models such as GPT-4 due to cost and privacy concerns and so are limited to smaller models with potentially less domain coverage that do not generalize to the client's domain. Retrieval augmented generation is a common solution that addresses both of these issues: a retrieval system first retrieves the necessary domain knowledge which a smaller generative model leverages as context for generation. We present a system developed for a client in the IT Support domain for support case solution recommendation that combines retrieval augmented generation (RAG) for answer generation with an encoder-only model for classification and a generative large language model for query generation. We cover architecture details, data collection and annotation, development journey and preliminary validations, expected final deployment process and evaluation plans, and finally lessons learned.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-06T13:06:29Z</published>
+    <arxiv:comment>7 pages, 3 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Paulina Toro Isaza</name>
+    </author>
+    <author>
+      <name>Michael Nidd</name>
+    </author>
+    <author>
+      <name>Noah Zheutlin</name>
+    </author>
+    <author>
+      <name>Jae-wook Ahn</name>
+    </author>
+    <author>
+      <name>Chidansh Amitkumar Bhatt</name>
+    </author>
+    <author>
+      <name>Yu Deng</name>
+    </author>
+    <author>
+      <name>Ruchi Mahindru</name>
+    </author>
+    <author>
+      <name>Martin Franz</name>
+    </author>
+    <author>
+      <name>Hans Florian</name>
+    </author>
+    <author>
+      <name>Salim Roukos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.20724v4</id>
+    <title>Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation</title>
+    <updated>2025-02-05T17:45:24Z</updated>
+    <link href="https://arxiv.org/abs/2410.20724v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.20724v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) demonstrate strong reasoning abilities but face limitations such as hallucinations and outdated knowledge. Knowledge Graph (KG)-based Retrieval-Augmented Generation (RAG) addresses these issues by grounding LLM outputs in structured external knowledge from KGs. However, current KG-based RAG frameworks still struggle to optimize the trade-off between retrieval effectiveness and efficiency in identifying a suitable amount of relevant graph information for the LLM to digest. We introduce SubgraphRAG, extending the KG-based RAG framework that retrieves subgraphs and leverages LLMs for reasoning and answer prediction. Our approach innovatively integrates a lightweight multilayer perceptron with a parallel triple-scoring mechanism for efficient and flexible subgraph retrieval while encoding directional structural distances to enhance retrieval effectiveness. The size of retrieved subgraphs can be flexibly adjusted to match the query's need and the downstream LLM's capabilities. This design strikes a balance between model complexity and reasoning power, enabling scalable and generalizable retrieval processes. Notably, based on our retrieved subgraphs, smaller LLMs like Llama3.1-8B-Instruct deliver competitive results with explainable reasoning, while larger models like GPT-4o achieve state-of-the-art accuracy compared with previous baselines -- all without fine-tuning. Extensive evaluations on the WebQSP and CWQ benchmarks highlight SubgraphRAG's strengths in efficiency, accuracy, and reliability by reducing hallucinations and improving response grounding.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T04:39:32Z</published>
+    <arxiv:comment>Accepted by ICLR 2025; Code available at https://github.com/Graph-COM/SubgraphRAG</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Mufei Li</name>
+    </author>
+    <author>
+      <name>Siqi Miao</name>
+    </author>
+    <author>
+      <name>Pan Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.05149v1</id>
+    <title>Retrieval-Generation Synergy Augmented Large Language Models</title>
+    <updated>2023-10-08T12:50:57Z</updated>
+    <link href="https://arxiv.org/abs/2310.05149v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.05149v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models augmented with task-relevant documents have demonstrated impressive performance on knowledge-intensive tasks. However, regarding how to obtain effective documents, the existing methods are mainly divided into two categories. One is to retrieve from an external knowledge base, and the other is to utilize large language models to generate documents. We propose an iterative retrieval-generation collaborative framework. It is not only able to leverage both parametric and non-parametric knowledge, but also helps to find the correct reasoning path through retrieval-generation interactions, which is very important for tasks that require multi-step reasoning. We conduct experiments on four question answering datasets, including single-hop QA and multi-hop QA tasks. Empirical results show that our method significantly improves the reasoning ability of large language models and outperforms previous baselines.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-08T12:50:57Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zhangyin Feng</name>
+    </author>
+    <author>
+      <name>Xiaocheng Feng</name>
+    </author>
+    <author>
+      <name>Dezhi Zhao</name>
+    </author>
+    <author>
+      <name>Maojin Yang</name>
+    </author>
+    <author>
+      <name>Bing Qin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.01431v2</id>
+    <title>Benchmarking Large Language Models in Retrieval-Augmented Generation</title>
+    <updated>2023-12-20T11:54:11Z</updated>
+    <link href="https://arxiv.org/abs/2309.01431v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.01431v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) is a promising approach for mitigating the hallucination of large language models (LLMs). However, existing research lacks rigorous evaluation of the impact of retrieval-augmented generation on different large language models, which make it challenging to identify the potential bottlenecks in the capabilities of RAG for different LLMs. In this paper, we systematically investigate the impact of Retrieval-Augmented Generation on large language models. We analyze the performance of different large language models in 4 fundamental abilities required for RAG, including noise robustness, negative rejection, information integration, and counterfactual robustness. To this end, we establish Retrieval-Augmented Generation Benchmark (RGB), a new corpus for RAG evaluation in both English and Chinese. RGB divides the instances within the benchmark into 4 separate testbeds based on the aforementioned fundamental abilities required to resolve the case. Then we evaluate 6 representative LLMs on RGB to diagnose the challenges of current LLMs when applying RAG. Evaluation reveals that while LLMs exhibit a certain degree of noise robustness, they still struggle significantly in terms of negative rejection, information integration, and dealing with false information. The aforementioned assessment outcomes indicate that there is still a considerable journey ahead to effectively apply RAG to LLMs.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-04T08:28:44Z</published>
+    <arxiv:comment>Accepted to AAAI 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jiawei Chen</name>
+    </author>
+    <author>
+      <name>Hongyu Lin</name>
+    </author>
+    <author>
+      <name>Xianpei Han</name>
+    </author>
+    <author>
+      <name>Le Sun</name>
+    </author>
+  </entry>
+</feed>

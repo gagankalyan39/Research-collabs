@@ -1,0 +1,52 @@
+{
+  "title": "Protein Structure Prediction in the 3D HP Model Using Deep Reinforcement Learning",
+  "title_overridden": true,
+  "authors": [
+    "Giovanny Espitia",
+    "Yui Tik Pang",
+    "James C. Gumbart"
+  ],
+  "abstract": "We address protein structure prediction in the 3D Hydrophobic-Polar lattice model through two novel deep learning architectures. For proteins under 36 residues, our hybrid reservoir-based model combines fixed random projections with trainable deep layers, achieving optimal conformations with 25% fewer training episodes. For longer sequences, we employ a long short-term memory network with multi-headed attention, matching best-known energy values. Both architectures leverage a stabilized Deep Q-Learning framework with experience replay and target networks, demonstrating consistent achievement of optimal conformations while significantly improving training efficiency compared to existing methods.",
+  "venue": "Qeios",
+  "published_year": 2025,
+  "published_date": "2025-01-31",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W4407020078__Protein_Structure_Prediction_in_the_3D_HP_Model_Using_De.pdf",
+  "doi": "10.32388/2o1wfi",
+  "arxiv_id": "2412.20329",
+  "openalex_id": "W4407020078",
+  "source_url": "https://arxiv.org/pdf/2412.20329.pdf",
+  "department": "BIO",
+  "topics": [
+    "Protein Structure and Dynamics",
+    "Machine Learning in Bioinformatics",
+    "Computational Drug Discovery Methods",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs"
+  ],
+  "cited_by_count": 1,
+  "referenced_works": [
+    "W63064086",
+    "W123766325",
+    "W1640378004",
+    "W1970442796",
+    "W1990924548",
+    "W2034936723",
+    "W2054217036",
+    "W2085548090",
+    "W2101206889",
+    "W2133564696",
+    "W2145339207",
+    "W2623057586",
+    "W2626778328",
+    "W2902347647",
+    "W2948394366",
+    "W2973809955",
+    "W4211086715",
+    "W4311253683"
+  ],
+  "sha256": "3611e1d49193588b88880c79c22c2584b444973bb8f1ee63106556ecadf38116",
+  "page_count": 15
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Portfolio Diversification Revisited",
+  "title_overridden": true,
+  "authors": [
+    "Charles Shaw"
+  ],
+  "abstract": "We relax a number of assumptions in Alexeev and Tapon (2012) in order to account for non-normally distributed, skewed, multi-regime, and leptokurtic asset return distributions. We calibrate a Markov-modulated Levy process model to equity market data to demonstrate the merits of our approach, and show that the calibrated models do a good job of matching the empirical moments. Finally, we argue that much of the related literature on portfolio diversification relies on assumptions that are in tension with certain observable regularities and which, if ignored, may lead to underestimation of risk.",
+  "venue": "arXiv",
+  "published_year": 2022,
+  "published_date": "2022-04-28",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2204.13398v1__Portfolio_Diversification_Revisited.pdf",
+  "doi": null,
+  "arxiv_id": "2204.13398v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2204.13398v1",
+  "department": "ECO",
+  "topics": [
+    "q-fin.PM",
+    "q-fin.GN",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting",
+    "credit risk modeling"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "89c4cad563c18bfd7d80b0935fce0ffa8ef07be3d94582a8414081586a7c68a5",
+  "page_count": 26
+}

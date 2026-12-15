@@ -1,0 +1,31 @@
+{
+  "title": "Risk Measures in Quantitative Finance",
+  "title_overridden": true,
+  "authors": [
+    "Sovan Mitra"
+  ],
+  "abstract": "This paper was presented and written for two seminars: a national UK University Risk Conference and a Risk Management industry workshop. The target audience is therefore a cross section of Academics and industry professionals. The current ongoing global credit crunch has highlighted the importance of risk measurement in Finance to companies and regulators alike. Despite risk measurement's central importance to risk management, few papers exist reviewing them or following their evolution from its foremost beginnings up to the present day risk measures. This paper reviews the most important portfolio risk measures in Financial Mathematics, from Bernoulli (1738) to Markowitz's Portfolio Theory, to the presently preferred risk measures such as CVaR (conditional Value at Risk). We provide a chronological review of the risk measures and survey less commonly known risk measures e.g. Treynor ratio.",
+  "venue": "arXiv",
+  "published_year": 2009,
+  "published_date": "2009-04-06",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "0904.0870v1__Risk_Measures_in_Quantitative_Finance.pdf",
+  "doi": null,
+  "arxiv_id": "0904.0870v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/0904.0870v1",
+  "department": "ECO",
+  "topics": [
+    "q-fin.RM",
+    "q-fin.GN",
+    "q-fin.PM",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "31979ee94cb3f33121d45676a69ed7097b9c2006a74f4977caa328aefba2cddc",
+  "page_count": 13
+}

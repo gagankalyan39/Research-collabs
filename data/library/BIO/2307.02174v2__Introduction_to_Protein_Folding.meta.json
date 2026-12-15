@@ -1,0 +1,39 @@
+{
+  "title": "Introduction to Protein Folding",
+  "title_overridden": true,
+  "authors": [
+    "Juami H. M. van Gils",
+    "Erik van Dijk",
+    "Ali May",
+    "Halima Mouhib",
+    "Jochem Bijlard",
+    "Annika Jacobsen",
+    "Isabel Houtkamp",
+    "K. Anton Feenstra",
+    "Sanne Abeln"
+  ],
+  "abstract": "While many good textbooks are available on Protein Structure, Molecular Simulations, Thermodynamics and Bioinformatics methods in general, there is no good introductory level book for the field of Structural Bioinformatics. This book aims to give an introduction into Structural Bioinformatics, which is where the previous topics meet to explore three dimensional protein structures through computational analysis. We provide an overview of existing computational techniques, to validate, simulate, predict and analyse protein structures. More importantly, it will aim to provide practical knowledge about how and when to use such techniques. We will consider proteins from three major vantage points: Protein structure quantification, Protein structure prediction, and Protein simulation & dynamics. In this chapter we explore basic physical and chemical concepts required to understand protein folding. We introduce major (de)stabilising factors of folded protein structures such as the hydrophobic effect and backbone entropy. In addition, we consider different states along the folding pathway, as well as natively disordered proteins and aggregated protein states. In this chapter, an intuitive understanding is provided about the protein folding process, to prepare for the next chapter on the thermodynamics of protein folding. In particular, it is emphasized that protein folding is a stochastic process and that proteins unfold and refold in a dynamic equilibrium. The effect of temperature on the stability of the folded and unfolded states is also explained.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-07-05",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2307.02174v2__Introduction_to_Protein_Folding.pdf",
+  "doi": null,
+  "arxiv_id": "2307.02174v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2307.02174v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "77424c4e1e3e3782936a0525d9a6665c05545d6263d755a84b821e04625adf27",
+  "page_count": 18
+}

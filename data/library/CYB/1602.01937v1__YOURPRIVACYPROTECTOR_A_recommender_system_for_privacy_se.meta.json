@@ -1,0 +1,33 @@
+{
+  "title": "YOURPRIVACYPROTECTOR, A recommender system for privacy settings in social networks",
+  "title_overridden": true,
+  "authors": [
+    "Kambiz Ghazinour",
+    "Stan Matwin",
+    "Marina Sokolova"
+  ],
+  "abstract": "Ensuring privacy of users of social networks is probably an unsolvable conundrum. At the same time, an informed use of the existing privacy options by the social network participants may alleviate - or even prevent - some of the more drastic privacy-averse incidents. Unfortunately, recent surveys show that an average user is either not aware of these options or does not use them, probably due to their perceived complexity. It is therefore reasonable to believe that tools assisting users with two tasks: 1) understanding their social net behavior in terms of their privacy settings and broad privacy categories, and 2)recommending reasonable privacy options, will be a valuable tool for everyday privacy practice in a social network context. This paper presents YourPrivacyProtector, a recommender system that shows how simple machine learning techniques may provide useful assistance in these two tasks to Facebook users. We support our claim with empirical results of application of YourPrivacyProtector to two groups of Facebook users.",
+  "venue": "International journal of security, privacy and trust management. (IJSPTM) Volume 2, No 4, Aug. 2013",
+  "published_year": 2016,
+  "published_date": "2016-02-05",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1602.01937v1__YOURPRIVACYPROTECTOR_A_recommender_system_for_privacy_se.pdf",
+  "doi": "10.5121/ijsptm.2013.2402",
+  "arxiv_id": "1602.01937v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1602.01937v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "cs.CY",
+    "cs.IR",
+    "cs.SI",
+    "differential privacy",
+    "anomaly detection"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "a60999ed2a16ef4381520fd30beab9be7c79fbf1d95b4c88f2dd7d0b0bd0c234",
+  "page_count": 15
+}

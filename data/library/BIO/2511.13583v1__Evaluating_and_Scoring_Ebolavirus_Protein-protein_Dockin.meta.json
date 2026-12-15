@@ -1,0 +1,35 @@
+{
+  "title": "Evaluating and Scoring Ebolavirus Protein-protein Docking Models Using PIsToN",
+  "title_overridden": true,
+  "authors": [
+    "Azam Shirali",
+    "Vitalii Stebliankin",
+    "Jimeng Shi",
+    "Prem Chapagain",
+    "Giri Narasimhan"
+  ],
+  "abstract": "Protein-protein docking is crucial for understanding how proteins interact. Numerous docking tools have been developed to discover possible conformations of two interacting proteins. However, the reliability and success of these docking tools rely on their scoring function. Accurate and efficient scoring functions are necessary to distinguish between native and non-native docking models to ensure the accuracy of a docking tool. Like in other fields where deep learning methods have been successfully utilized, these methods have also introduced innovative scoring functions. An outstanding tool for scoring and differentiating native-like docking models from non-native or incorrect conformations is called Protein binding Interfaces with Transformer Networks (PIsToN). PIsToN significantly outperforms state-of-the-art scoring functions. Using models of complexes obtained from binding the Ebola Virus Protein VP40 to the host cell's Sec24c protein as an example, we show how to evaluate docking models using PIsToN.",
+  "venue": "arXiv",
+  "published_year": 2025,
+  "published_date": "2025-11-17",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2511.13583v1__Evaluating_and_Scoring_Ebolavirus_Protein-protein_Dockin.pdf",
+  "doi": null,
+  "arxiv_id": "2511.13583v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2511.13583v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "c55514ae27327dfcf6338ecbc2f928bcb071ca1a89a2f14defd73a294670bfc7",
+  "page_count": 14
+}

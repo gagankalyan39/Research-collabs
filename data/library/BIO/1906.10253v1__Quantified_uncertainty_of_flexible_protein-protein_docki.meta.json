@@ -1,0 +1,31 @@
+{
+  "title": "Quantified uncertainty of flexible protein-protein docking algorithms",
+  "title_overridden": true,
+  "authors": [
+    "Nathan Clement"
+  ],
+  "abstract": "The strength or weakness of an algorithm is ultimately governed by the confidence of its result. When the domain of the problem is large (e.g. traversal of a high-dimensional space), a perfect solution cannot be obtained, so approximations must be made. These approximations often lead to a reported quantity of interest (QOI) which varies between runs, decreasing the confidence of any single run. When the algorithm further computes this final QOI based on uncertain or noisy data, the variability (or lack of confidence) of the final QOI increases. Unbounded, these two sources of uncertainty (algorithmic approximations and uncertainty in input data) can result in a reported statistic that has low correlation with ground truth. In biological applications, this is especially applicable, as the search space is generally approximated at least to some degree (e.g. a high percentage of protein structures are invalid or energetically unfavorable) and the explicit conversion from continuous to discrete space for protein representation implies some uncertainty in the input data. This research applies uncertainty quantification techniques to the difficult protein-protein docking problem, first showing the variability that exists in existing software, and then providing a method for computing probabilistic certificates in the form of Chernoff-like bounds. Finally, this paper leverages these probabilistic certificates to accurately bound the uncertainty in docking from two docking algorithms, providing a QOI that is both robust and statistically meaningful.",
+  "venue": "arXiv",
+  "published_year": 2019,
+  "published_date": "2019-06-24",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1906.10253v1__Quantified_uncertainty_of_flexible_protein-protein_docki.pdf",
+  "doi": null,
+  "arxiv_id": "1906.10253v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1906.10253v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "dcf248a4b9c7b76bf1b69426e97fc994a53c2d4888c346c2d163af9236f81821",
+  "page_count": 22
+}

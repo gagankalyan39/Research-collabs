@@ -1,0 +1,38 @@
+{
+  "title": "Thermodynamics of Protein Folding",
+  "title_overridden": true,
+  "authors": [
+    "Juami H. M. van Gils",
+    "Halima Mouhib",
+    "Erik van Dijk",
+    "Maurits Dijkstra",
+    "Isabel Houtkamp",
+    "Arthur Goetzee",
+    "Sanne Abeln",
+    "K. Anton Feenstra"
+  ],
+  "abstract": "While many good textbooks are available on Protein Structure, Molecular Simulations, Thermodynamics and Bioinformatics methods in general, there is no good introductory level book for the field of Structural Bioinformatics. This book aims to give an introduction into Structural Bioinformatics, which is where the previous topics meet to explore three dimensional protein structures through computational analysis. We provide an overview of existing computational techniques, to validate, simulate, predict and analyse protein structures. More importantly, it will aim to provide practical knowledge about how and when to use such techniques. We will consider proteins from three major vantage points: Protein structure quantification, Protein structure prediction, and Protein simulation & dynamics. In the previous chapter, \"Introduction to Protein Folding\", we introduced the concept of free energy and the protein folding landscape. Here, we provide a deeper, more formal underpinning of free energy in terms of the entropy and enthalpy; to this end, we will first need to better define the meaning of equilibrium, entropy and enthalpy. When we understand these concepts, we will come back for a more quantitative explanation of protein folding and dynamics. We will discuss the influence of temperature on the free energy landscape, and the difference between microstates and macrostates.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-07-05",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2307.02175v2__Thermodynamics_of_Protein_Folding.pdf",
+  "doi": null,
+  "arxiv_id": "2307.02175v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2307.02175v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "b7534f1b7d9df5de201791d1431911c0d0250a9f138c1d051c8a550ce4e386b8",
+  "page_count": 22
+}

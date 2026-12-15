@@ -1,0 +1,31 @@
+{
+  "title": "Unwitting Markowitz' Simplification of Portfolio Random Returns",
+  "title_overridden": true,
+  "authors": [
+    "Victor Olkhov"
+  ],
+  "abstract": "In his famous paper, Markowitz (1952) derived the dependence of portfolio random returns on the random returns of its securities. This result allowed Markowitz to obtain his famous expression for portfolio variance. We show that Markowitz's equation for portfolio random returns and the expression for portfolio variance, which results from it, describe a simplified approximation of the real markets when the volumes of all consecutive trades with the securities are assumed to be constant during the averaging interval. To show this, we consider the investor who doesn't trade shares of securities of his portfolio. The investor only observes the trades made in the market with his securities and derives the time series that model the trades with his portfolio as with a single security. These time series describe the portfolio return and variance in exactly the same way as the time series of trades with securities describe their returns and variances. The portfolio time series reveal the dependence of portfolio random returns on the random returns of securities and on the ratio of the random volumes of trades with the securities to the random volumes of trades with the portfolio. If we assume that all volumes of the consecutive trades with securities are constant, obtain Markowitz's equation for the portfolio's random returns. The market-based variance of the portfolio accounts for the effects of random fluctuations of the volumes of the consecutive trades. The use of Markowitz variance may give significantly higher or lower estimates than market-based portfolio variance.",
+  "venue": "arXiv",
+  "published_year": 2025,
+  "published_date": "2025-08-11",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2508.08148v1__Unwitting_Markowitz_Simplification_of_Portfolio_Random_R.pdf",
+  "doi": null,
+  "arxiv_id": "2508.08148v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2508.08148v1",
+  "department": "ECO",
+  "topics": [
+    "econ.GN",
+    "q-fin.GN",
+    "q-fin.PM",
+    "q-fin.ST",
+    "causal inference",
+    "financial fraud detection"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "3600dceea8f8237d6dfbb1d2a4ddc1d844decbfacdd2b893404335efccadb905",
+  "page_count": 10
+}

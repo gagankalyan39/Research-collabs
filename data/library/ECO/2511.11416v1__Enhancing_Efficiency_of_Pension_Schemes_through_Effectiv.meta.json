@@ -1,0 +1,31 @@
+{
+  "title": "Enhancing Efficiency of Pension Schemes through Effective Risk Governance: A Kenyan Perspective",
+  "title_overridden": true,
+  "authors": [
+    "Sylvester Willys Namagwa"
+  ],
+  "abstract": "The efficiency of pension schemes in Kenya invites elevated interest owing to the increasing pension contribution amounts and the expectation that benefits paid out of these schemes would protect members from old age poverty. The study investigates the intervening effect of risk management on the relationship between corporate governance and the efficiency of pension schemes in Kenya. The study employs panel data consisting of 896 observations from 128 schemes in a sample period from 2015 to 2021. The study finds that risk management significantly mediates the relationship between employee representatives on the board of trustees, as a component of corporate governance, and the efficiency of pension schemes. Consequently, the mediation effect of risk management indicates that when employee representatives are involved in governance, the presence of strong risk management practices ensures that their contributions lead to improved efficiency. Risk management, therefore, serves as a critical safeguard that enables governance structures to function more effectively and contribute to the overall performance of the scheme.",
+  "venue": "Journal of Financial Risk Management, 2025, 14(3), 304-324",
+  "published_year": 2025,
+  "published_date": "2025-11-14",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2511.11416v1__Enhancing_Efficiency_of_Pension_Schemes_through_Effectiv.pdf",
+  "doi": "10.4236/jfrm.2025.143017",
+  "arxiv_id": "2511.11416v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2511.11416v1",
+  "department": "ECO",
+  "topics": [
+    "q-fin.RM",
+    "cs.CY",
+    "q-fin.GN",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "0e9fe39f9cc371ae1dae2680403e493534b3798e444b01a7abdbd576bc361d5a",
+  "page_count": 21
+}

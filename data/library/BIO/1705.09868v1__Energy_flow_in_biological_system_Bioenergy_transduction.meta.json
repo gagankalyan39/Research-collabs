@@ -1,0 +1,33 @@
+{
+  "title": "Energy flow in biological system: Bioenergy transduction of V1-ATPase molecular rotary motor from E. hirae",
+  "title_overridden": true,
+  "authors": [
+    "Ichiro Yamato",
+    "Takeshi Murata",
+    "Andrei Khrennikov"
+  ],
+  "abstract": "We classify research fields in biology into those on flows of materials, energy, and information. As a representative energy transducing machinery in biology, our research target, V1-ATPase from a bacterium Enterococcus hirae, a typical molecular rotary motor is introduced. Structures of several intermediates of the rotary motor are described and the molecular mechanism of the motor converting chemical energy into mechanical energy is discussed. Comments and considerations on the information flow in biology, especially on the thermodynamic entropy in quantum physical and biological systems, are added in a separate section containing the biologist friendly presentation of this complicated question.",
+  "venue": "Progress in Biophysics and Molecular Biology 130, Part A, 33-38 (2017)",
+  "published_year": 2017,
+  "published_date": "2017-05-27",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1705.09868v1__Energy_flow_in_biological_system_Bioenergy_transduction.pdf",
+  "doi": null,
+  "arxiv_id": "1705.09868v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1705.09868v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "quant-ph",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "efd4ce77fa2f98f3a43485ca6413999c016d93ebe3ba6ae97822ee1af44cbe38",
+  "page_count": 16
+}

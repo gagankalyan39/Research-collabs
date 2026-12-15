@@ -1,0 +1,39 @@
+{
+  "title": "DiffDock-PP: Rigid Protein-Protein Docking with Diffusion Models",
+  "title_overridden": true,
+  "authors": [
+    "Mohamed Amine Ketata",
+    "Cedrik Laue",
+    "Ruslan Mammadov",
+    "Hannes Stärk",
+    "Menghua Wu",
+    "Gabriele Corso",
+    "Céline Marquet",
+    "Regina Barzilay",
+    "Tommi S. Jaakkola"
+  ],
+  "abstract": "Understanding how proteins structurally interact is crucial to modern biology, with applications in drug discovery and protein design. Recent machine learning methods have formulated protein-small molecule docking as a generative problem with significant performance boosts over both traditional and deep learning baselines. In this work, we propose a similar approach for rigid protein-protein docking: DiffDock-PP is a diffusion generative model that learns to translate and rotate unbound protein structures into their bound conformations. We achieve state-of-the-art performance on DIPS with a median C-RMSD of 4.85, outperforming all considered baselines. Additionally, DiffDock-PP is faster than all search-based methods and generates reliable confidence estimates for its predictions. Our code is publicly available at $\\texttt{https://github.com/ketatam/DiffDock-PP}$",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-04-08",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2304.03889v1__DiffDock-PP_Rigid_Protein-Protein_Docking_with_Diffusion.pdf",
+  "doi": null,
+  "arxiv_id": "2304.03889v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2304.03889v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.LG",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "f0b7d6b93a898fdc792a056a956f0eed9b3d4384da065c1328b42cb35cd8f90e",
+  "page_count": 10
+}

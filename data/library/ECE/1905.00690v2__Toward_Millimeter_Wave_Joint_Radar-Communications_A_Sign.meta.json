@@ -1,0 +1,35 @@
+{
+  "title": "Toward Millimeter Wave Joint Radar-Communications: A Signal Processing Perspective",
+  "title_overridden": true,
+  "authors": [
+    "Kumar Vijay Mishra",
+    "Bhavani Shankar M. R.",
+    "Visa Koivunen",
+    "Björn Ottersten",
+    "Sergiy A. Vorobyov"
+  ],
+  "abstract": "Synergistic design of communications and radar systems with common spectral and hardware resources is heralding a new era of efficiently utilizing a limited radio-frequency spectrum. Such a joint radar-communications (JRC) model has advantages of low-cost, compact size, less power consumption, spectrum sharing, improved performance, and safety due to enhanced information sharing. Today, millimeter-wave (mm-wave) communications have emerged as the preferred technology for short distance wireless links because they provide transmission bandwidth that is several gigahertz wide. This band is also promising for short-range radar applications, which benefit from the high-range resolution arising from large transmit signal bandwidths. Signal processing techniques are critical in implementation of mmWave JRC systems. Major challenges are joint waveform design and performance criteria that would optimally trade-off between communications and radar functionalities. Novel multiple-input-multiple-output (MIMO) signal processing techniques are required because mmWave JRC systems employ large antenna arrays. There are opportunities to exploit recent advances in cognition, compressed sensing, and machine learning to reduce required resources and dynamically allocate them with low overheads. This article provides a signal processing perspective of mmWave JRC systems with an emphasis on waveform design.",
+  "venue": "IEEE Signal Processing Magazine, vol. 36, no. 5, pp. 100-114, Sept. 2019",
+  "published_year": 2019,
+  "published_date": "2019-05-02",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1905.00690v2__Toward_Millimeter_Wave_Joint_Radar-Communications_A_Sign.pdf",
+  "doi": null,
+  "arxiv_id": "1905.00690v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1905.00690v2",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks",
+    "biomedical signals",
+    "wireless communications"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "118b9e6124820e71082d081694cecfc0c16165e7a2b4ffa6d24085790b4aae1d",
+  "page_count": 24
+}

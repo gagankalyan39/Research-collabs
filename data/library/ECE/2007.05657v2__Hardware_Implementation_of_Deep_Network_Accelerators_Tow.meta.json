@@ -1,0 +1,37 @@
+{
+  "title": "Hardware Implementation of Deep Network Accelerators Towards Healthcare and Biomedical Applications",
+  "title_overridden": true,
+  "authors": [
+    "Mostafa Rahimi Azghadi",
+    "Corey Lammie",
+    "Jason K. Eshraghian",
+    "Melika Payvand",
+    "Elisa Donati",
+    "Bernabe Linares-Barranco",
+    "Giacomo Indiveri"
+  ],
+  "abstract": "The advent of dedicated Deep Learning (DL) accelerators and neuromorphic processors has brought on new opportunities for applying both Deep and Spiking Neural Network (SNN) algorithms to healthcare and biomedical applications at the edge. This can facilitate the advancement of medical Internet of Things (IoT) systems and Point of Care (PoC) devices. In this paper, we provide a tutorial describing how various technologies including emerging memristive devices, Field Programmable Gate Arrays (FPGAs), and Complementary Metal Oxide Semiconductor (CMOS) can be used to develop efficient DL accelerators to solve a wide variety of diagnostic, pattern recognition, and signal processing problems in healthcare. Furthermore, we explore how spiking neuromorphic processors can complement their DL counterparts for processing biomedical signals. The tutorial is augmented with case studies of the vast literature on neural network and neuromorphic hardware as applied to the healthcare domain. We benchmark various hardware platforms by performing a sensor fusion signal processing task combining electromyography (EMG) signals with computer vision. Comparisons are made between dedicated neuromorphic processors and embedded AI accelerators in terms of inference latency and energy. Finally, we provide our analysis of the field and share a perspective on the advantages, disadvantages, challenges, and opportunities that various accelerators and neuromorphic processors introduce to healthcare and biomedical domains.",
+  "venue": "IEEE Transactions on Biomedical Circuits and Systems, 2020",
+  "published_year": 2020,
+  "published_date": "2020-07-11",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2007.05657v2__Hardware_Implementation_of_Deep_Network_Accelerators_Tow.pdf",
+  "doi": "10.1109/TBCAS.2020.3036081",
+  "arxiv_id": "2007.05657v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2007.05657v2",
+  "department": "ECE",
+  "topics": [
+    "cs.AR",
+    "cs.LG",
+    "eess.SP",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "3221aeb5875d9023ac4e1545638143f07fc8874c6665b963d18eac9ee80ffe26",
+  "page_count": 23
+}

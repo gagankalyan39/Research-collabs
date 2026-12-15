@@ -1,0 +1,35 @@
+{
+  "title": "Highly flexible protein-peptide docking using CABS-dock",
+  "title_overridden": true,
+  "authors": [
+    "Maciej Pawel Ciemny",
+    "Mateusz Kurcinski",
+    "Konrad Jakub Kozak",
+    "Andrzej Kolinski",
+    "Sebastian Kmiecik"
+  ],
+  "abstract": "Protein-peptide molecular docking is a difficult modeling problem. It is even more challenging when significant conformational changes that may occur during the binding process need to be predicted. In this chapter, we demonstrate the capabilities and features of the CABS-dock server for flexible protein-peptide docking. CABS-dock allows highly efficient modeling of full peptide flexibility and significant flexibility of a protein receptor. During CABS-dock docking, the peptide folding and binding process is explicitly simulated and no information about the peptide binding site or its structure, is used. This chapter presents a successful CABS-dock use for docking a potentially therapeutic peptide to a protein target. Moreover, simulation contact maps, a new CABS-dock feature, are described and applied to the docking test case. Finally, a tutorial for running CABS-dock from the command line or command line scripts is provided. The CABS-dock web server is available from http://biocomp.chem.uw.edu.pl/CABSdock/",
+  "venue": "Ora Schueler-Furman and Nir London (eds.), Modeling Peptide-Protein Interactions: Methods and Protocols, Methods in Molecular Biology, vol. 1561, 2017",
+  "published_year": 2016,
+  "published_date": "2016-05-30",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1605.09303v2__Highly_flexible_protein-peptide_docking_using_CABS-dock.pdf",
+  "doi": "10.1007/978-1-4939-6798-8_6",
+  "arxiv_id": "1605.09303v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1605.09303v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "6e6dfb3bea9b0b1d1a8b4d1e1d3050cf154e7935e715ef258cfd4c776930a2a6",
+  "page_count": 25
+}

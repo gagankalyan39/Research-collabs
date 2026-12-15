@@ -1,0 +1,35 @@
+{
+  "title": "CABS-dock web server for the flexible docking of peptides to proteins without prior knowledge of the binding site",
+  "title_overridden": true,
+  "authors": [
+    "Mateusz Kurcinski",
+    "Michal Jamroz",
+    "Maciej Blaszczyk",
+    "Andrzej Kolinski",
+    "Sebastian Kmiecik"
+  ],
+  "abstract": "Protein-peptide interactions play a key role in cell functions. Their structural characterization, though challenging, is important for the discovery of new drugs. The CABS-dock web server provides an interface for modeling protein-peptide interactions using a highly efficient protocol for the flexible docking of peptides to proteins. While other docking algorithms require pre-defined localization of the binding site, CABS-dock doesn't require such knowledge. Given a protein receptor structure and a peptide sequence (and starting from random conformations and positions of the peptide), CABS-dock performs simulation search for the binding site allowing for full flexibility of the peptide and small fluctuations of the receptor backbone. This protocol was extensively tested over the largest dataset of non-redundant protein-peptide interactions available to date (including bound and unbound docking cases). For over 80% of bound and unbound data set cases, we obtained models with high or medium accuracy (sufficient for practical applications). Additionally, as optional features, CABS-dock can exclude user-selected binding modes from docking search or to increase the level of flexibility for chosen receptor fragments. CABS-dock is freely available as a web server at http://biocomp.chem.uw.edu.pl/CABSdock",
+  "venue": "Nucleic Acids Research, 43 (W1): W419-W424, 2015",
+  "published_year": 2015,
+  "published_date": "2015-03-06",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1503.02032v1__CABS-dock_web_server_for_the_flexible_docking_of_peptide.pdf",
+  "doi": "10.1093/nar/gkv456",
+  "arxiv_id": "1503.02032v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1503.02032v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "2523b7e5d313e30a065721e57ae3ac87f2f6d9aa7db47ff5b30b8499986cde11",
+  "page_count": 23
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Any Regulation of Risk Increases Risk",
+  "title_overridden": true,
+  "authors": [
+    "Philip Z. Maymin",
+    "Zakhar G. Maymin"
+  ],
+  "abstract": "We show that any objective risk measurement algorithm mandated by central banks for regulated financial entities will result in more risk being taken on by those financial entities than would otherwise be the case. Furthermore, the risks taken on by the regulated financial entities are far more systemically concentrated than they would have been otherwise, making the entire financial system more fragile. This result leaves three directions for the future of financial regulation: continue regulating by enforcing risk measurement algorithms at the cost of occasional severe crises, regulate more severely and subjectively by fully nationalizing all financial entities, or abolish all central banking regulations including deposit insurance to let risk be determined by the entities themselves and, ultimately, by their depositors through voluntary market transactions rather than by the taxpayers through enforced government participation.",
+  "venue": "arXiv",
+  "published_year": 2010,
+  "published_date": "2010-04-10",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1004.1670v4__Any_Regulation_of_Risk_Increases_Risk.pdf",
+  "doi": null,
+  "arxiv_id": "1004.1670v4",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1004.1670v4",
+  "department": "ECO",
+  "topics": [
+    "q-fin.RM",
+    "q-fin.GN",
+    "q-fin.PM",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "0b480d07749d57e7a9d620c865eac6ff1b5d558fdf57e9098facc3203b28ed60",
+  "page_count": 25
+}

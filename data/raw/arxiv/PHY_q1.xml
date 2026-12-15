@@ -1,0 +1,1899 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/GTZjhrEt33zwIYpYWkHGjkhjHVE</id>
+  <title>arXiv Query: search_query=cat:quant-ph AND (all:quantum OR all:error OR all:correction OR all:variational)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:01:27Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:quant-ph+AND+(all:quantum+OR+(all:error+OR+(all:correction+OR+all:variational)))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>191980</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1311.2485v2</id>
+    <title>Continuous-time quantum error correction</title>
+    <updated>2013-12-01T00:04:10Z</updated>
+    <link href="https://arxiv.org/abs/1311.2485v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1311.2485v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Continuous-time quantum error correction (CTQEC) is an approach to protecting quantum information from noise in which both the noise and the error correcting operations are treated as processes that are continuous in time. This chapter investigates CTQEC based on continuous weak measurements and feedback from the point of view of the subsystem principle, which states that protected quantum information is contained in a subsystem of the Hilbert space. We study how to approach the problem of constructing CTQEC protocols by looking at the evolution of the state of the system in an encoded basis in which the subsystem containing the protected information is explicit. This point of view allows us to reduce the problem to that of protecting a known state, and to design CTQEC procedures from protocols for the protection of a single qubit. We show how previously studied CTQEC schemes with both direct and indirect feedback can be obtained from strategies for the protection of a single qubit via weak measurements and weak unitary operations. We also review results on the performance of CTQEC with direct feedback in cases of Markovian and non-Markovian decoherence, where we have shown that due to the existence of a Zeno regime in non-Markovian dynamics, the performance of CTQEC can exhibit a quadratic improvement if the time resolution of the weak error-correcting operations is high enough to reveal the non-Markovian character of the noise process.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-11-11T16:34:10Z</published>
+    <arxiv:comment>22 pages, 3 figures, this is a chapter in the book "Quantum Error Correction", edited by Daniel A. Lidar and Todd A. Brun, (Cambridge University Press, 2013), at http://www.cambridge.org/us/academic/subjects/physics/quantum-physics-quantum-information-and-quantum-computation/quantum-error-correction</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>In "Quantum Error Correction", edited by Daniel A. Lidar and Todd A. Brun, (Cambridge University Press, 2013)</arxiv:journal_ref>
+    <author>
+      <name>Ognyan Oreshkov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1610.04013v1</id>
+    <title>Entanglement-Assisted Quantum Error-Correcting Codes</title>
+    <updated>2016-10-13T10:31:34Z</updated>
+    <link href="https://arxiv.org/abs/1610.04013v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1610.04013v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide a self-contained introduction for entanglement-assisted quantum error-correcting codes in this book chapter.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-10-13T10:31:34Z</published>
+    <arxiv:comment>This is a chapter in the book "Quantum Error Correction", edited by Daniel A. Lidar and Todd A. Brun, (Cambridge University Press, 2013)</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>In "Quantum Error Correction", edited by Daniel A. Lidar and Todd A. Brun, Cambridge University Press, 2013 (ISBN: 9780521897877)</arxiv:journal_ref>
+    <author>
+      <name>Todd Brun</name>
+    </author>
+    <author>
+      <name>Min-Hsiu Hsieh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.29983v1</id>
+    <title>Cqlib: A High-Performance Software Stack for Quantum Computing</title>
+    <updated>2026-11-23T03:48:06Z</updated>
+    <link href="https://arxiv.org/abs/2611.29983v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.29983v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents Cqlib, a high-performance software stack for quantum computing built around a unified quantum circuit model. Its native Rust core provides efficient implementations of circuit processing, quantum-state and operator computation, compilation, and optimization, while Python and C interfaces support algorithm development and system integration. Cqlib covers quantum program construction, simulation, analysis, compilation, device adaptation, and result processing under consistent program semantics. Through OpenQASM and the Quantum Control Instruction Set (QCIS), Cqlib supports program representation and hardware-oriented execution. Cqlib further provides backend interfaces for device execution, with Cqlib-Tianyan serving as one implementation for QCIS-compatible quantum hardware. Evaluations using parameterized compilation tasks from Benchpress and related tests show that Cqlib achieves good functional coverage, compilation correctness, and execution efficiency within the evaluated task scope. We develop Cqlib-Algorithm as a modular library of reusable operators and composable components for widely used quantum algorithms, including quantum search, phase estimation, and variational algorithms, with additional support for error mitigation. To complement these building blocks with domain-specific workflows, we further develop Cqlib-VQE, Cqlib-QAOA, and Cqlib-QML for application-level studies in quantum chemistry, combinatorial optimization, and quantum machine learning, respectively. Cqlib also integrates source-grounded Skills and MCP-based tools to support agent-assisted program generation, backend execution, and result-guided workflow refinement. Overall, Cqlib provides a unified and extensible software foundation that connects quantum algorithm development, simulation, compilation, and execution on QCIS-compatible quantum hardware.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-23T03:48:06Z</published>
+    <arxiv:comment>32 pages, 6 figures. A general-purpose and extensible software framework for quantum computing</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name> Tianyan Quantum Group</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0602157v1</id>
+    <title>An Introduction to Error-Correcting Codes: From Classical to Quantum</title>
+    <updated>2006-02-18T03:17:50Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0602157v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0602157v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  This report surveys quantum error-correcting codes. As Preskill claimed, 21st century would be the golden age of quantum error correction. Quantum channels behave differently from classical channels, so researchers face difficulties in developing robust quantum codes. Fortunately, the classical error control methods have been well developed. If we can learn many lessons from classical coding theory, we can expedite the development of quantum codes. Scientists have discovered that quantum error correction shares many concepts with classical counterpart. Both quantum and classical coding schemes add redundancy to information to protect against noises. They also have similar conditions for error detectability and correctability.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-02-18T03:17:50Z</published>
+    <arxiv:comment>This is a brief introduction to quantum error correction schemes. Comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Hsun-Hsien Chang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0304016v2</id>
+    <title>Quantum Computing and Error Correction</title>
+    <updated>2003-04-03T12:11:28Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0304016v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0304016v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The main ideas of quantum error correction are introduced. These are encoding, extraction of syndromes, error operators, and code construction. It is shown that general noise and relaxation of a set of 2-state quantum systems can always be understood as a combination of Pauli operators acting on the system. Each quantum error correcting code allows a subset of these errors to be corrected. In many situations the noise is such that the remaining uncorrectable errors are unlikely to arise, and hence quantum error correction has a high probability of success. In order to achieve the best noise tolerance in the presence of noise and imprecision throughout the computer, a hierarchical construction of a quantum computer is proposed.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-04-02T15:02:52Z</published>
+    <arxiv:comment>12 pages, a very simple tutorial introduction to error correction, with emphasis on avoiding misconceptions regarding the treatment of noise</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>A. Steane in "Decoherence and its implications in quantum computation and information transfer", Gonis and Turchi, eds, pp.284-298 (IOS Press, Amsterdam, 2001)</arxiv:journal_ref>
+    <author>
+      <name>A. M. Steane</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0811.3734v1</id>
+    <title>Quantum error correction beyond qubits</title>
+    <updated>2008-11-24T07:15:27Z</updated>
+    <link href="https://arxiv.org/abs/0811.3734v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0811.3734v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Quantum computation and communication rely on the ability to manipulate quantum states robustly and with high fidelity. Thus, some form of error correction is needed to protect fragile quantum superposition states from corruption by so-called decoherence noise. Indeed, the discovery of quantum error correction (QEC) turned the field of quantum information from an academic curiosity into a developing technology. Here we present a continuous-variable experimental implementation of a QEC code, based upon entanglement among 9 optical beams. In principle, this 9-wavepacket adaptation of Shor's original 9-qubit scheme allows for full quantum error correction against an arbitrary single-beam (single-party) error.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-11-24T07:15:27Z</published>
+    <arxiv:comment>realization of a Gaussian error correction protocol suitable for non-Gaussian error correction</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Nature Physics 5, 541 (2009)</arxiv:journal_ref>
+    <author>
+      <name>Takao Aoki</name>
+    </author>
+    <author>
+      <name>Go Takahashi</name>
+    </author>
+    <author>
+      <name>Tadashi Kajiya</name>
+    </author>
+    <author>
+      <name>Jun-ichi Yoshikawa</name>
+    </author>
+    <author>
+      <name>Samuel L. Braunstein</name>
+    </author>
+    <author>
+      <name>Peter van Loock</name>
+    </author>
+    <author>
+      <name>Akira Furusawa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.03672v1</id>
+    <title>Quantum Error Correction</title>
+    <updated>2019-10-08T20:30:06Z</updated>
+    <link href="https://arxiv.org/abs/1910.03672v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.03672v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum error correction is a set of methods to protect quantum information--that is, quantum states--from unwanted environmental interactions (decoherence) and other forms of noise. The information is stored in a quantum error-correcting code, which is a subspace in a larger Hilbert space. This code is designed so that the most common errors move the state into an error space orthogonal to the original code space while preserving the information in the state. It is possible to determine whether an error has occurred by a suitable measurement and to apply a unitary correction that returns the state to the code space, without measuring (and hence disturbing) the protected state itself. In general, codewords of a quantum code are entangled states. No code that stores information can protect against all possible errors; instead, codes are designed to correct a specific error set, which should be chosen to match the most likely types of noise. An error set is represented by a set of operators that can multiply the codeword state. Quantum error correction is used to protect information in quantum communication (where quantum states pass through noisy channels) and quantum computation (where quantum states are transformed through a sequence of imperfect computational steps in the presence of environmental decoherence to solve a computational problem). In quantum computation, error correction is just one component of fault-tolerant design.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-08T20:30:06Z</published>
+    <arxiv:comment>Article submitted to the "Oxford Research Encyclopedia of Physics"; it gives a brief history and pedagogical introduction to the subject, with references to the larger field. 35 pages, 3 figures. This article should be readable without any detailed knowledge of either quantum computation or error correction</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Oxford Research Encyclopedia of Physics, Feb 2020</arxiv:journal_ref>
+    <author>
+      <name>Todd A. Brun</name>
+    </author>
+    <arxiv:doi>10.1093/acrefore/9780190871994.013.35</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/acrefore/9780190871994.013.35" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.19833v1</id>
+    <title>Quantum Error Correction in Quaternionic Hilbert Spaces</title>
+    <updated>2025-04-28T14:34:57Z</updated>
+    <link href="https://arxiv.org/abs/2504.19833v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.19833v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose quaternion-based strategies for quantum error correction by extending quantum mechanics into quaternionic Hilbert spaces. Building on the properties of quaternionic quantum states, we define quaternionic analogues of Pauli operators and quantum gates, ensuring inner product preservation and Hilbert space conditions. A simple encoding scheme maps logical qubits into quaternionic systems, introducing natural redundancy and enhanced resilience against noise. We construct a quaternionic extension of the five-qubit code, introducing a framework of 15 syndrome measurements to detect quaternionic errors, including quaternionically rotated error components. Numerical estimates show that the quaternionic five-qubit code achieves a logical error threshold of approximately $p_{th} \approx 0.015$, demonstrating improved performance compared to the standard complex-valued code. These results suggest a new pathway for quantum error correction in high-noise environments, leveraging the richer structure of quaternionic quantum mechanics to improve fault tolerance.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-28T14:34:57Z</published>
+    <arxiv:comment>10 pages, 1 figure, 2 tables. New submission on quaternionic extensions of quantum error correction. A quaternionic five-qubit code with improved error threshold is constructed and analyzed</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Valentine Nyirahafashimana</name>
+    </author>
+    <author>
+      <name>Nurisya Mohd Shah</name>
+    </author>
+    <author>
+      <name>Umair Abdul Halim</name>
+    </author>
+    <author>
+      <name>Mohamed Othman</name>
+    </author>
+    <author>
+      <name>Sharifah Kartini Said Husain</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1307.5893v3</id>
+    <title>Error suppression and error correction in adiabatic quantum computation I: techniques and challenges</title>
+    <updated>2013-11-18T23:46:33Z</updated>
+    <link href="https://arxiv.org/abs/1307.5893v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1307.5893v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Adiabatic quantum computation (AQC) is known to possess some intrinsic robustness, though it is likely that some form of error correction will be necessary for large scale computations. Error handling routines developed for circuit-model quantum computation do not transfer easily to the AQC model since these routines typically require high-quality quantum gates, a resource not generally allowed in AQC. There are two main techniques known to suppress errors during an AQC implementation: energy gap protection and dynamical decoupling. Here we show that both these methods are intimately related and can be analyzed within the same formalism. We analyze the effectiveness of such error suppression techniques and identify critical constraints on the performance of error suppression in AQC, suggesting that error suppression by itself is insufficient for large-scale, fault-tolerant AQC and that a form of error correction is needed. We discuss progress towards implementing error correction in AQC and enumerate several key outstanding problems.
+  This work is a companion paper to "Error suppression and error correction in adiabatic quantum computation II: non-equilibrium dynamics"', which provides a dynamical model perspective on the techniques and limitations of error suppression and error correction in AQC. In this paper we discuss the same results within a quantum information framework, permitting an intuitive discussion of error suppression and correction in encoded AQC.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-07-22T21:18:39Z</published>
+    <arxiv:comment>12 pages, 2 figures. Companion paper to "Error suppression and error correction in adiabatic quantum computation II: non-equilibrium dynamics". Updated title, abstract, and bibliography to emphasize relation to companion paper. Updated to match published version</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. X 3, 041013 (2013)</arxiv:journal_ref>
+    <author>
+      <name>Kevin C. Young</name>
+    </author>
+    <author>
+      <name>Mohan Sarovar</name>
+    </author>
+    <author>
+      <name>Robin Blume-Kohout</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevX.3.041013</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevX.3.041013" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1307.5892v4</id>
+    <title>Error suppression and error correction in adiabatic quantum computation II: non-equilibrium dynamics</title>
+    <updated>2014-01-03T18:21:29Z</updated>
+    <link href="https://arxiv.org/abs/1307.5892v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1307.5892v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While adiabatic quantum computing (AQC) has some robustness to noise and decoherence it is widely believed that encoding, error suppression and error correction will be required to scale AQC to large problem sizes. Previous works have established at least two different techniques for error suppression in AQC. In this paper we derive a model for describing the dynamics of encoded AQC and show that previous constructions for error suppression can be unified with this dynamical model. In addition the model clarifies the mechanisms of error suppression and allow identification of its weaknesses. In the second half of the paper we utilize our description of non-equilibrium dynamics in encoded AQC to construct methods for error correction in AQC by cooling local degrees of freedom (qubits). While this is shown to be possible in principle, we also identify the key challenge to this approach: the requirement of high-weight Hamiltonians. Finally, we use our dynamical model to perform a simplified thermal stability analysis of concatenated-stabilizer-code encoded many-body systems for AQC or quantum memories.
+  This work is a companion paper to "\textit{Error suppression and error correction in adiabatic quantum computation I: techniques and challenges}" (Phys. Rev. X, 3, 041013 (2013)), which provides a quantum information perspective on the techniques and limitations of error suppression and correction in AQC. In this paper we couch the same results within a dynamical framework, which allows for detailed analysis of the non-equilibrium dynamics of error suppression and correction in encoded AQC.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-07-22T21:18:00Z</published>
+    <arxiv:comment>40 pages, 8 figures. Companion paper to "Error suppression and error correction in adiabatic quantum computation I: techniques and challenges". Changes in version 4: updated references. Published version</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>New. J. Phys., vol. 15, p. 125032 (2013)</arxiv:journal_ref>
+    <author>
+      <name>Mohan Sarovar</name>
+    </author>
+    <author>
+      <name>Kevin C. Young</name>
+    </author>
+    <arxiv:doi>10.1088/1367-2630/15/12/125032</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1367-2630/15/12/125032" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.07522v2</id>
+    <title>Thermodynamic Recycling of Algorithmic Failure Branches: Quantum-Computer Demonstration with Quantum Error Correction</title>
+    <updated>2026-04-26T08:18:22Z</updated>
+    <link href="https://arxiv.org/abs/2601.07522v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.07522v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Thermodynamic trade-off relations dictate fundamental limits on the performance of thermodynamic tasks through costs such as heat dissipation. Here, we propose a framework called thermodynamic recycling to circumvent these limits in quantum processors by exploiting failure branches of quantum algorithms, which are usually discarded. The key component is an athermal bath naturally generated during the resetting of a failure branch. By coupling this bath to a target system prior to relaxation, thermodynamic tasks can be performed beyond conventional thermodynamic limits. We apply this framework to information erasure and derive the reduction in heat dissipation analytically. As a demonstration, we implement our framework on IBM's superconducting quantum processor by combining the Harrow--Hassidim--Lloyd algorithm with three-qubit quantum error correction, thereby reducing the heat dissipated in erasing syndrome information. Despite substantial noise and errors in current hardware, our method achieves erasure with heat dissipation below the Landauer limit. This work establishes an operational connection between quantum computing and quantum thermodynamics for resource-efficient quantum computation.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-12T13:25:08Z</published>
+    <arxiv:comment>9 pages, 5 figures. Experiments with quantum error correction have been added</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Nobumasa Ishida</name>
+    </author>
+    <author>
+      <name>Yoshihiko Hasegawa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2304.11442v2</id>
+    <title>Stabilizer Formalism for Operator Algebra Quantum Error Correction</title>
+    <updated>2024-02-15T18:54:30Z</updated>
+    <link href="https://arxiv.org/abs/2304.11442v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.11442v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a stabilizer formalism for the general quantum error correction framework called operator algebra quantum error correction (OAQEC), which generalizes Gottesman's formulation for traditional quantum error correcting codes (QEC) and Poulin's for operator quantum error correction and subsystem codes (OQEC). The construction generates hybrid classical-quantum stabilizer codes and we formulate a theorem that fully characterizes the Pauli errors that are correctable for a given code, generalizing the fundamental theorems for the QEC and OQEC stabilizer formalisms. We discover hybrid versions of the Bacon-Shor subsystem codes motivated by the formalism, and we apply the theorem to derive a result that gives the distance of such codes. We show how some recent hybrid subspace code constructions are captured by the formalism, and we also indicate how it extends to qudits.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-22T16:45:50Z</published>
+    <arxiv:comment>26 pages. To appear in Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 8, 1261 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Guillaume Dauphinais</name>
+    </author>
+    <author>
+      <name>David W. Kribs</name>
+    </author>
+    <author>
+      <name>Michael Vasmer</name>
+    </author>
+    <arxiv:doi>10.22331/q-2024-02-21-1261</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2024-02-21-1261" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.09234v1</id>
+    <title>Autonomous Quantum Error Correction in a Four-Photon Kerr Parametric Oscillator</title>
+    <updated>2022-03-17T10:54:18Z</updated>
+    <link href="https://arxiv.org/abs/2203.09234v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.09234v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous quantum error correction has gained considerable attention to avoid complicated measurements and feedback. Despite its simplicity compared with the conventional measurement-based quantum error correction, it is still a far from practical technique because of significant hardware overhead. We propose an autonomous quantum error correction scheme for a rotational symmetric bosonic code in a four-photon Kerr parametric oscillator. Our scheme is the simplest possible error correction scheme that can surpass the break-even point -- it requires only a single continuous microwave tone. We also introduce an unconditional reset scheme that requires one more continuous microwave tone in addition to that for the error correction. The key properties underlying this simplicity are protected quasienergy states of a four-photon Kerr parametric oscillator and the degeneracy in its quasienergy level structure. These properties eliminate the need for state-by-state correction in the Fock basis. Our schemes greatly reduce the complexity of autonomous quantum error correction and thus may accelerate the use of the bosonic code for practical quantum computation.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-17T10:54:18Z</published>
+    <arxiv:comment>This work will be published in npj Quantum Information</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>npj Quantum Inf. 8, 40 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Sangil Kwon</name>
+    </author>
+    <author>
+      <name>Shohei Watabe</name>
+    </author>
+    <author>
+      <name>Jaw-Shen Tsai</name>
+    </author>
+    <arxiv:doi>10.1038/s41534-022-00553-z</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1038/s41534-022-00553-z" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0406063v3</id>
+    <title>Probabilities of failure for quantum error correction</title>
+    <updated>2006-02-18T22:11:11Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0406063v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0406063v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We investigate the performance of a quantum error-correcting code when pushed beyond its intended capacity to protect information against errors, presenting formulae for the probability of failure when the errors affect more qudits than that specified by the code's minimum distance. Such formulae provide a means to rank different codes of the same minimum distance. We consider both error detection and error correction, treating explicit examples in the case of stabilizer codes constructed from qubits and encoding a single qubit.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-06-09T21:46:12Z</published>
+    <arxiv:comment>20 pages, 7 figures. Quantum Inf. Process., to appear</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Inf. Process. 4, 399 (2005)</arxiv:journal_ref>
+    <author>
+      <name>A. J. Scott</name>
+    </author>
+    <arxiv:doi>10.1007/s11128-005-0002-1</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11128-005-0002-1" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.17156v2</id>
+    <title>Sparse Mamba Decoder for Quantum Error Correction: Efficient Defect-Centric Processing of Surface Code Syndromes</title>
+    <updated>2026-05-20T22:01:02Z</updated>
+    <link href="https://arxiv.org/abs/2605.17156v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.17156v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum error correction (QEC) is essential for building fault-tolerant quantum computers, requiring decoders that are simultaneously accurate, fast, and scalable. Most state-of-the-art neural decoders achieve high accuracy but process the full dense syndrome array of size $O(d^2 R) $regardless of the actual error rate, where d is the code distance and R is the number of measurement rounds. At physically relevant error rates (p ~ 0.1%), fewer than 5% of syndrome entries contain active detection events -- yet existing decoders process the entire syndrome volume. We introduce the Sparse Mamba Decoder (SMD), a defect-centric neural decoder that processes only the k active detection events using a 13-dimensional feature representation per defect and a Mamba state-space backbone, achieving $O(k)$ complexity. Across depolarizing, uniform circuit-level, SI1000, and Google Sycamore experimental benchmarks, SMD reduces the MWPM logical error rate by up to 49% at $d \le 5$ under SI1000 noise, runs 95-467x faster than the Tesseract near-MLD decoder and 232-463x faster than Belief Matching, and maintains nearly constant latency (24-57 us) across d = 3-9 under uniform circuit-level noise. On the Sycamore experimental dataset, the SMD ensemble matches or slightly surpasses the dense Mamba decoder of Varbanov et al. All results are obtained on commodity NVIDIA GPUs with 7.5-16M parameters, without specialized accelerators.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-16T21:01:29Z</published>
+    <arxiv:comment>22 pages, 7 figures, 10 tables. Neural decoder for surface code quantum error correction. Submitted to Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Samira Sayedsalehi</name>
+    </author>
+    <author>
+      <name>Nader Bagherzadeh</name>
+    </author>
+    <author>
+      <name>Maxim Shcherbakov</name>
+    </author>
+    <author>
+      <name>Jean-Luc Gaudiot</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0004072v1</id>
+    <title>An Introduction to Quantum Error Correction</title>
+    <updated>2000-04-18T21:23:26Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0004072v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0004072v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Quantum states are very delicate, so it is likely some sort of quantum error correction will be necessary to build reliable quantum computers. The theory of quantum error-correcting codes has some close ties to and some striking differences from the theory of classical error-correcting codes. Many quantum codes can be described in terms of the stabilizer of the codewords. The stabilizer is a finite Abelian group, and allows a straightforward characterization of the error-correcting properties of the code. The stabilizer formalism for quantum codes also illustrates the relationships to classical coding theory, particularly classical codes over GF(4), the finite field with four elements.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2000-04-18T21:23:26Z</published>
+    <arxiv:comment>15 pages, AMSLaTeX, talk given at AMS Short Course on Quantum Computation</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>in Quantum Computation: A Grand Mathematical Challenge for the Twenty-First Century and the Millennium, ed. S. J. Lomonaco, Jr., pp. 221-235 (American Mathematical Society, Providence, Rhode Island, 2002)</arxiv:journal_ref>
+    <author>
+      <name>Daniel Gottesman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.02829v3</id>
+    <title>Kitaev's quantum double model as an error correcting code</title>
+    <updated>2020-09-22T07:52:51Z</updated>
+    <link href="https://arxiv.org/abs/1908.02829v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.02829v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Kitaev's quantum double models in 2D provide some of the most commonly studied examples of topological quantum order. In particular, the ground space is thought to yield a quantum error-correcting code. We offer an explicit proof that this is the case for arbitrary finite groups. Actually a stronger claim is shown: any two states with zero energy density in some contractible region must have the same reduced state in that region. Alternatively, the local properties of a gauge-invariant state are fully determined by specifying that its holonomies in the region are trivial. We contrast this result with the fact that local properties of gauge-invariant states are not generally determined by specifying all of their non-Abelian fluxes -- that is, the Wilson loops of lattice gauge theory do not form a complete commuting set of observables. We also note that the methods developed by P. Naaijkens (PhD thesis, 2012) under a different context can be adapted to provide another proof of the error correcting property of Kitaev's model. Finally, we compute the topological entanglement entropy in Kitaev's model, and show, contrary to previous claims in the literature, that it does not depend on whether the "log dim R" term is included in the definition of entanglement entropy.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.str-el" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-07T20:41:58Z</published>
+    <arxiv:comment>added a subsection and two appendices on topological entanglement entropy; fixed some typos; Accepted in Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 4, 331 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Shawn X. Cui</name>
+    </author>
+    <author>
+      <name>Dawei Ding</name>
+    </author>
+    <author>
+      <name>Xizhi Han</name>
+    </author>
+    <author>
+      <name>Geoffrey Penington</name>
+    </author>
+    <author>
+      <name>Daniel Ranard</name>
+    </author>
+    <author>
+      <name>Brandon C. Rayhaun</name>
+    </author>
+    <author>
+      <name>Zhou Shangnan</name>
+    </author>
+    <arxiv:doi>10.22331/q-2020-09-24-331</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2020-09-24-331" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1812.08451v5</id>
+    <title>Optimizing Quantum Error Correction Codes with Reinforcement Learning</title>
+    <updated>2020-04-09T17:09:51Z</updated>
+    <link href="https://arxiv.org/abs/1812.08451v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1812.08451v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum error correction is widely thought to be the key to fault-tolerant quantum computation. However, determining the most suited encoding for unknown error channels or specific laboratory setups is highly challenging. Here, we present a reinforcement learning framework for optimizing and fault-tolerantly adapting quantum error correction codes. We consider a reinforcement learning agent tasked with modifying a family of surface code quantum memories until a desired logical error rate is reached. Using efficient simulations with about 70 data qubits with arbitrary connectivity, we demonstrate that such a reinforcement learning agent can determine near-optimal solutions, in terms of the number of data qubits, for various error models of interest. Moreover, we show that agents trained on one setting are able to successfully transfer their experience to different settings. This ability for transfer learning showcases the inherent strengths of reinforcement learning and the applicability of our approach for optimization from off-line simulations to on-line laboratory settings.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-12-20T09:54:05Z</published>
+    <arxiv:comment>21 pages, 13 figures, 1 table, updated reference list, accepted for publication in Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 3, 215 (2019)</arxiv:journal_ref>
+    <author>
+      <name>Hendrik Poulsen Nautrup</name>
+    </author>
+    <author>
+      <name>Nicolas Delfosse</name>
+    </author>
+    <author>
+      <name>Vedran Dunjko</name>
+    </author>
+    <author>
+      <name>Hans J. Briegel</name>
+    </author>
+    <author>
+      <name>Nicolai Friis</name>
+    </author>
+    <arxiv:doi>10.22331/q-2019-12-16-215</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2019-12-16-215" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.07841v3</id>
+    <title>Quantum Error Correction resilient against Atom Loss</title>
+    <updated>2025-09-19T07:49:40Z</updated>
+    <link href="https://arxiv.org/abs/2412.07841v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.07841v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate quantum error correction protocols for neutral atoms quantum processors in the presence of atom loss. We complement the surface code with loss detection units (LDU) and analyze its performances by means of circuit-level simulations for two distinct protocols -- the standard LDU and a teleportation-based LDU --, focussing on the impact of both atom loss and depolarizing noise on the logical error probability. We introduce and employ a new adaptive decoding procedure that leverages the knowledge of loss locations provided by the LDUs, improving logical error probabilities by nearly three orders of magnitude compared to a naive decoder. For the considered error models, our results demonstrate the existence of an error threshold line that depends linearly on the probabilities of atom loss and of depolarizing errors. For zero depolarizing noise, the atom loss threshold is about $2.6\%$.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-10T19:00:01Z</published>
+    <arxiv:comment>26 pages, 17 figures, 1 table, final version for quantum journal</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 9, 1884 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Hugo Perrin</name>
+    </author>
+    <author>
+      <name>Sven Jandura</name>
+    </author>
+    <author>
+      <name>Guido Pupillo</name>
+    </author>
+    <arxiv:doi>10.22331/q-2025-10-13-1884</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2025-10-13-1884" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0306190v1</id>
+    <title>Proposal for a simple quantum error correction test gate in linear optics</title>
+    <updated>2003-06-27T21:24:50Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0306190v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0306190v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We describe a linear quantum optical circuit capable of demonstrating a simple quantum error correction code in a four photon experiment.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-06-27T21:24:50Z</published>
+    <arxiv:comment>to appear in Journal of Selected Topics in Quantum Electronics</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>IEEE Journal of Selected Topics in Quantum Electronics, 9, 1495 (2003).</arxiv:journal_ref>
+    <author>
+      <name>T. C. Ralph</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1812.08767v4</id>
+    <title>Theory of variational quantum simulation</title>
+    <updated>2019-09-29T12:13:03Z</updated>
+    <link href="https://arxiv.org/abs/1812.08767v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1812.08767v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The variational method is a versatile tool for classical simulation of a variety of quantum systems. Great efforts have recently been devoted to its extension to quantum computing for efficiently solving static many-body problems and simulating real and imaginary time dynamics. In this work, we first review the conventional variational principles, including the Rayleigh-Ritz method for solving static problems, and the Dirac and Frenkel variational principle, the McLachlan's variational principle, and the time-dependent variational principle, for simulating real time dynamics. We focus on the simulation of dynamics and discuss the connections of the three variational principles. Previous works mainly focus on the unitary evolution of pure states. In this work, we introduce variational quantum simulation of mixed states under general stochastic evolution. We show how the results can be reduced to the pure state case with a correction term that takes accounts of global phase alignment. For variational simulation of imaginary time evolution, we also extend it to the mixed state scenario and discuss variational Gibbs state preparation. We further elaborate on the design of ansatz that is compatible with post-selection measurement and the implementation of the generalised variational algorithms with quantum circuits. Our work completes the theory of variational quantum simulation of general real and imaginary time evolution and it is applicable to near-term quantum hardware.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-12-20T18:52:17Z</published>
+    <arxiv:comment>41 pages, accepted by Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 3, 191 (2019)</arxiv:journal_ref>
+    <author>
+      <name>Xiao Yuan</name>
+    </author>
+    <author>
+      <name>Suguru Endo</name>
+    </author>
+    <author>
+      <name>Qi Zhao</name>
+    </author>
+    <author>
+      <name>Ying Li</name>
+    </author>
+    <author>
+      <name>Simon Benjamin</name>
+    </author>
+    <arxiv:doi>10.22331/q-2019-10-07-191</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2019-10-07-191" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.01301v4</id>
+    <title>Performance Analysis of Quantum CSS Error-Correcting Codes via MacWilliams Identities</title>
+    <updated>2025-12-11T08:25:35Z</updated>
+    <link href="https://arxiv.org/abs/2305.01301v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.01301v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analyze the performance of quantum stabilizer codes, one of the most important classes for practical implementations, on both symmetric and asymmetric quantum channels. To this aim, we first derive the weight enumerator (WE) for the undetectable errors based on the quantum MacWilliams identities. The WE is then used to evaluate tight upper bounds on the error rate of CSS quantum codes with \acl{MW} decoding. For surface codes we also derive a simple closed form expression of the bounds over the depolarizing channel. We introduce a novel approach that combines the knowledge of WE with a logical operator analysis, allowing the derivation of the exact asymptotic error rate for short codes. For example, on a depolarizing channel with physical error rate $ρ\to 0$, the logical error rate $ρ_\mathrm{L}$ is asymptotically $ρ_\mathrm{L} \approx 16 ρ^2$ for the $[[9,1,3]]$ Shor code, $ρ_\mathrm{L} \approx 16.3 ρ^2$ for the $[[7,1,3]]$ Steane code, $ρ_\mathrm{L} \approx 18.7 ρ^2$ for the $[[13,1,3]]$ surface code, and $ρ_\mathrm{L} \approx 149.3 ρ^3$ for the $[[41,1,5]]$ surface code. For larger codes our bound provides $ρ_\mathrm{L} \approx 1215 ρ^4$ and $ρ_\mathrm{L} \approx 663 ρ^5$ for the $[[85,1,7]]$ and the $[[181,1,10]]$ surface codes, respectively. Finally, we extend our analysis to include realistic, noisy syndrome extraction circuits by modeling error propagation throughout gadgets. This enables estimation of logical error rates under faulty measurements. The performance analysis serves as a design tool for developing fault-tolerant quantum systems by guiding the selection of quantum codes based on their error correction capability. Additionally, it offers a novel perspective on quantum degeneracy, showing it represents the fraction of non-correctable error patterns shared by multiple logical operators.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-02T10:19:02Z</published>
+    <arxiv:comment>25 pages, 10 figures, accepted in Quantum journal</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 9, 1950 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Diego Forlivesi</name>
+    </author>
+    <author>
+      <name>Lorenzo Valentini</name>
+    </author>
+    <author>
+      <name>Marco Chiani</name>
+    </author>
+    <arxiv:doi>10.22331/q-2025-12-16-1950</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2025-12-16-1950" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.01376v2</id>
+    <title>Fault-tolerant Quantum Error Correction Using a Linear Array of Emitters</title>
+    <updated>2025-03-24T08:13:18Z</updated>
+    <link href="https://arxiv.org/abs/2403.01376v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.01376v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a fault-tolerant quantum error correction architecture consisting of a linear array of emitters and delay lines. In our scheme, a resource state for fault-tolerant quantum computation is generated by letting the emitters interact with a stream of photons and their neighboring emitters. Depending on the number of emitters $n_e$, we study the effect of delay line errors in two regimes: when $n_e$ is a small constant of order unity and when $n_e$ scales with the code distance. Between these two regimes, the logical error rate steadily decreases as $n_e$ increases, from a scaling of $\exp(-cη^{-1/2})$ to $\exp(-c'η^{-1})$, where $η$ is the error rate per unit length in the delay line, for some constants $c,c'&gt;0$. We also carry out a detailed study of the break-even point and the fault-tolerance overhead. These studies suggest that the multi-emitter architecture, using the state-of-the-art delay lines, can be used to demonstrate error suppression, assuming other sources of errors are sufficiently small.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-03T02:40:29Z</published>
+    <arxiv:comment>27 pages, 14 figures, Accepted for publication in Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 9, 1676 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Jintae Kim</name>
+    </author>
+    <author>
+      <name>Jung Hoon Han</name>
+    </author>
+    <author>
+      <name>Isaac H. Kim</name>
+    </author>
+    <arxiv:doi>10.22331/q-2025-03-26-1676</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2025-03-26-1676" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/9911011v3</id>
+    <title>Constructing quantum error-correcting codes for p^m-state systems from classical error-correcting codes</title>
+    <updated>2000-06-26T08:19:14Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/9911011v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/9911011v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We generalize the construction of quantum error-correcting codes from GF(4)-linear codes by Calderbank et al. to p^m-state systems. Then we show how to determine the error from a syndrome. Finally we discuss a systematic construction of quantum codes with efficient decoding algorithms.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1999-11-04T13:04:20Z</published>
+    <arxiv:comment>10 pages, LaTeX2e. To appear in IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences (ISSN 0916-8508), vol. E83-A, no. 10, Oct. 2000. Revision on Dec. 14, 1999: Added a note on a systematic construction of quantum codes with efficient decoding algorithms. Revision on June 26, 2000: Corrected lots of errors, and added a review on the overall error correction process. No original materials were added</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>IEICE Trans. Fundamentals, vol. E83-A, no. 10, pp. 1878-1883, Oct. 2000. Available from http://search.ieice.org/</arxiv:journal_ref>
+    <author>
+      <name>Ryutaroh Matsumoto</name>
+    </author>
+    <author>
+      <name>Tomohiko Uyematsu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2107.14252v2</id>
+    <title>Pauli channels can be estimated from syndrome measurements in quantum error correction</title>
+    <updated>2022-09-14T08:05:11Z</updated>
+    <link href="https://arxiv.org/abs/2107.14252v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.14252v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The performance of quantum error correction can be significantly improved if detailed information about the noise is available, allowing to optimize both codes and decoders. It has been proposed to estimate error rates from the syndrome measurements done anyway during quantum error correction. While these measurements preserve the encoded quantum state, it is currently not clear how much information about the noise can be extracted in this way. So far, apart from the limit of vanishing error rates, rigorous results have only been established for some specific codes. In this work, we rigorously resolve the question for arbitrary stabilizer codes. The main result is that a stabilizer code can be used to estimate Pauli channels with correlations across a number of qubits given by the pure distance. This result does not rely on the limit of vanishing error rates, and applies even if high weight errors occur frequently. Moreover, it also allows for measurement errors within the framework of quantum data-syndrome codes. Our proof combines Boolean Fourier analysis, combinatorics and elementary algebraic geometry. It is our hope that this work opens up interesting applications, such as the online adaptation of a decoder to time-varying noise.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-29T18:01:10Z</published>
+    <arxiv:comment>15 pages, 1 figure; Version 2: Updated with journal (Quantum) version, including a new example</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 6, 809 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Thomas Wagner</name>
+    </author>
+    <author>
+      <name>Hermann Kampermann</name>
+    </author>
+    <author>
+      <name>Dagmar Bruß</name>
+    </author>
+    <author>
+      <name>Martin Kliesch</name>
+    </author>
+    <arxiv:doi>10.22331/q-2022-09-19-809</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2022-09-19-809" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.03560v3</id>
+    <title>Quantum variational learning for quantum error-correcting codes</title>
+    <updated>2022-10-03T17:25:03Z</updated>
+    <link href="https://arxiv.org/abs/2204.03560v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.03560v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum error correction is believed to be a necessity for large-scale fault-tolerant quantum computation. In the past two decades, various constructions of quantum error-correcting codes (QECCs) have been developed, leading to many good code families. However, the majority of these codes are not suitable for near-term quantum devices. Here we present VarQEC, a noise-resilient variational quantum algorithm to search for quantum codes with a hardware-efficient encoding circuit. The cost functions are inspired by the most general and fundamental requirements of a QECC, the Knill-Laflamme conditions. Given the target noise channel (or the target code parameters) and the hardware connectivity graph, we optimize a shallow variational quantum circuit to prepare the basis states of an eligible code. In principle, VarQEC can find quantum codes for any error model, whether additive or non-additive, degenerate or non-degenerate, pure or impure. We have verified its effectiveness by (re)discovering some symmetric and asymmetric codes, e.g., $((n,2^{n-6},3))_2$ for $n$ from 7 to 14. We also found new $((6,2,3))_2$ and $((7,2,3))_2$ codes that are not equivalent to any stabilizer code, and extensive numerical evidence with VarQEC suggests that a $((7,3,3))_2$ code does not exist. Furthermore, we found many new channel-adaptive codes for error models involving nearest-neighbor correlated errors. Our work sheds new light on the understanding of QECC in general, which may also help to enhance near-term device performance with channel-adaptive error-correcting codes.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-07T16:38:27Z</published>
+    <arxiv:comment>34 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 6, 828 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Chenfeng Cao</name>
+    </author>
+    <author>
+      <name>Chao Zhang</name>
+    </author>
+    <author>
+      <name>Zipeng Wu</name>
+    </author>
+    <author>
+      <name>Markus Grassl</name>
+    </author>
+    <author>
+      <name>Bei Zeng</name>
+    </author>
+    <arxiv:doi>10.22331/q-2022-10-06-828</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2022-10-06-828" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.05863v1</id>
+    <title>Using the Parameterized Quantum Circuit combined with Variational-Quantum-Eigensolver (VQE) to create an Intelligent social workers' schedule problem solver</title>
+    <updated>2020-10-12T17:14:37Z</updated>
+    <link href="https://arxiv.org/abs/2010.05863v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.05863v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The social worker scheduling problem is a class of combinatorial optimization problems that combines scheduling with routing issues. These types of problems with classical computing can only be solved, in the best of cases, in an approximate way and significantly when the input data does not grow considerably. Today, the focus on the quantum computer should no longer be only on its enormous computing power, but also on the use of its imperfection for this era, (Noisy Intermediate-Scale Quantum (NISQ)) to create a powerful optimization and learning device that uses variational techniques. We had already proposed a formulation and solution of this problem using the capacity of the quantum computer. In this article, we present some broad results of the experimentation techniques. And above all, we propose an adaptive and intelligence solution, which efficiently recalculates the schedules of social workers. Taking into account new restrictions and changes in the initial conditions, by using a case-based reasoning system and the variational quantum eigensolver based on a finite-depth quantum circuit. That encodes the ground state of the Hamiltonian of social workers.
+  The quantum feasibility of the algorithm will be modelled with docplex and tested on IBMQ computers.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-12T17:14:37Z</published>
+    <arxiv:comment>Quantum algorithms, Variational Quantum Eigensolver, variational quantum computing, Case-based reasoning, combinatorial optimization algorithms</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Atchade Parfait Adelomou</name>
+    </author>
+    <author>
+      <name>Elisabet Golobardes Ribe</name>
+    </author>
+    <author>
+      <name>Xavier Vilasis Cardona</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.10504v2</id>
+    <title>Tianyan: Cloud services with quantum advantage</title>
+    <updated>2025-12-16T01:28:55Z</updated>
+    <link href="https://arxiv.org/abs/2512.10504v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.10504v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tianyan Quantum Cloud Platform offers cloud services demonstrating quantum advantage capabilities with a Zuchongzhi 3.0-like superconducting quantum processor. This cloud-accessible superconducting quantum prototype, named Tianyan-287, features 105 qubits and achieves high operational fidelities, with single-qubit gates, two-qubit gates, and readout fidelity at 99.90%, 99.56%, 98.7%, respectively. For a specific benchmark task involving random circuit sampling on a 74-qubit system over 24 cycles, the platform completes one million samples in just 18.4 minutes. In contrast, state-of-the-art classical supercomputers would require approximately 16,000 years to complete the equivalent calculation. To facilitate this, the platform provides access via Cqlib, an open-source SDK designed for working with quantum systems at the level of extended quantum circuits, operators, and primitives. The cloud service aims to democratize access to high-performance quantum hardware, enabling the community to validate and explore practical quantum advantages.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-11T10:23:39Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name> Tianyan Quantum Group</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/9601029v3</id>
+    <title>Multiple Particle Interference and Quantum Error Correction</title>
+    <updated>1996-05-13T10:43:34Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/9601029v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/9601029v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The concept of multiple particle interference is discussed, using insights provided by the classical theory of error correcting codes. This leads to a discussion of error correction in a quantum communication channel or a quantum computer. Methods of error correction in the quantum regime are presented, and their limitations assessed. A quantum channel can recover from arbitrary decoherence of x qubits if K bits of quantum information are encoded using n quantum bits, where K/n can be greater than 1-2 H(2x/n), but must be less than 1 - 2 H(x/n). This implies exponential reduction of decoherence with only a polynomial increase in the computing resources required. Therefore quantum computation can be made free of errors in the presence of physically realistic levels of decoherence. The methods also allow isolation of quantum communication from noise and evesdropping (quantum privacy amplification).</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1996-01-29T18:05:15Z</published>
+    <arxiv:comment>Submitted to Proc. Roy. Soc. Lond. A. in November 1995, accepted May 1996. 39 pages, 6 figures. This is now the final version. The changes are some added references, changed final figure, and a more precise use of the word `decoherence'. I would like to propose the word `defection' for a general unknown error of a single qubit (rotation and/or entanglement). It is useful because it captures the nature of the error process, and has a verb form `to defect'. Random unitary changes (rotations) of a qubit are caused by defects in the quantum computer; to entangle randomly with the environment is to form a treacherous alliance with an enemy of successful quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Proc.Roy.Soc.Lond. A452 (1996) 2551</arxiv:journal_ref>
+    <author>
+      <name>Andrew Steane</name>
+      <arxiv:affiliation>Clarendon Laboratory, Oxford University</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1098/rspa.1996.0136</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1098/rspa.1996.0136" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.11552v3</id>
+    <title>Learning Encodings by Maximizing State Distinguishability: Variational Quantum Error Correction</title>
+    <updated>2026-09-02T06:44:44Z</updated>
+    <link href="https://arxiv.org/abs/2506.11552v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.11552v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum error correction is crucial for protecting quantum information against decoherence. Traditional codes like the surface code require substantial overhead, making them impractical for near-term, early fault-tolerant devices. We propose a novel objective function for tailoring error correction codes to specific noise structures by maximizing the distinguishability between quantum states after a noise channel, ensuring efficient recovery operations. We formalize this concept with the distinguishability loss function, serving as a machine learning objective to discover resource-efficient encoding circuits optimized for given noise characteristics. We implement this methodology using variational techniques, termed variational quantum error correction (VarQEC). Our approach yields codes with desirable theoretical and practical properties and outperforms standard codes in various scenarios. We also provide proof-of-concept demonstrations on IBM and IQM hardware devices, highlighting the practical relevance of our procedure.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-13T08:02:37Z</published>
+    <arxiv:comment>47 pages, 24 figures, 8 tables</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Sci. Technol. 11, 045036 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Nico Meyer</name>
+    </author>
+    <author>
+      <name>Christopher Mutschler</name>
+    </author>
+    <author>
+      <name>Andreas Maier</name>
+    </author>
+    <author>
+      <name>Daniel D. Scherer</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/ae98b1</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/ae98b1" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1107.2148v3</id>
+    <title>An introduction to reliable quantum computation</title>
+    <updated>2013-12-05T11:03:32Z</updated>
+    <link href="https://arxiv.org/abs/1107.2148v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1107.2148v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This is an introduction to software methods of quantum fault tolerance. Broadly speaking, these methods describe strategies for using the noisy hardware components of a quantum computer to perform computations while continually monitoring and actively correcting the hardware faults. We discuss parallels and differences with similar methods for ordinary digital computation, we discuss some of the noise models used in designing and analyzing noisy quantum circuits, and we sketch the logic of some of the central results in this area of research.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-07-11T21:04:48Z</published>
+    <arxiv:comment>34 pages, 25 jpeg figures, uses cupbook.sty and fncychap.sty; chapter 5 in "Quantum Error Correction," edited by Daniel A. Lidar and Todd A. Brun, (Cambridge University Press, 2013)</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>In "Quantum Error Correction", edited by Daniel A. Lidar and Todd A. Brun, (Cambridge University Press, 2013)</arxiv:journal_ref>
+    <author>
+      <name>Panos Aliferis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0008049v3</id>
+    <title>Correlated Errors in Quantum Error Corrections</title>
+    <updated>2001-01-11T05:02:19Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0008049v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0008049v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We show that errors are not generated correlatedly provided that quantum bits do not directly interact with (or couple to) each other. Generally, this no-qubits-interaction condition is assumed except for the case where two-qubit gate operation is being performed. In particular, the no-qubits-interaction condition is satisfied in the collective decoherence models. Thus, errors are not correlated in the collective decoherence. Consequently, we can say that current quantum error correcting codes which correct single-qubit-errors will work in most cases including the collective decoherence.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2000-08-10T06:48:53Z</published>
+    <arxiv:comment>no correction, 3 pages, RevTex</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. A 63, 022303 (2001)</arxiv:journal_ref>
+    <author>
+      <name>W. Y. Hwang</name>
+    </author>
+    <author>
+      <name>D. Ahn</name>
+    </author>
+    <author>
+      <name>S. W. Hwang</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.63.022303</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.63.022303" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.20233v1</id>
+    <title>Characterization of $n$-Dimensional Toric and Burst-Error-Correcting Quantum Codes from Lattice Codes</title>
+    <updated>2024-10-26T17:29:20Z</updated>
+    <link href="https://arxiv.org/abs/2410.20233v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.20233v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum error correction is essential for the development of any scalable quantum computer. In this work we introduce a generalization of a quantum interleaving method for combating clusters of errors in toric quantum error-correcting codes. We present new $n$-dimensional toric quantum codes, where $n\geq 5$, which are featured by lattice codes and apply the proposed quantum interleaving method to such new $n$-dimensional toric quantum codes. Through the application of this method to these novel $n$-dimensional toric quantum codes we derive new $n$-dimensional quantum burst-error-correcting codes. Consequently, $n$-dimensional toric quantum codes and burst-error-correcting quantum codes are provided offering both a good code rate and a significant coding gain when it comes to toric quantum codes. Another important consequence from the presented $n$-dimensional toric quantum codes is that if the Golomb and Welch conjecture in \cite{perfcodes} regarding the Lee sphere in $n$ dimensions for the respective close packings holds true, then it follows that these $n$-dimensional toric quantum codes are the only possible ones to be obtained from lattice codes. Moreover, such a methodology can be applied for burst error correction in cases involving localized errors, quantum data storage and quantum channels with memory.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-26T17:29:20Z</published>
+    <arxiv:comment>This manuscript is the proposed generalization of the work New Three and Four-Dimensional Toric and Burst-Error-Correcting Quantum Codes</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Cibele Cristina Trinca</name>
+    </author>
+    <author>
+      <name>Reginaldo Palazzo</name>
+    </author>
+    <author>
+      <name>J. Carmelo Interlando</name>
+    </author>
+    <author>
+      <name>Ricardo Augusto Watanabe</name>
+    </author>
+    <author>
+      <name>Clarice Dias de Albuquerque</name>
+    </author>
+    <author>
+      <name>Edson Donizete de Carvalho</name>
+    </author>
+    <author>
+      <name>Antonio Aparecido de Andrade</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0504189v3</id>
+    <title>Operator quantum error correction</title>
+    <updated>2006-01-17T19:31:55Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0504189v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0504189v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  This paper is an expanded and more detailed version of our recent work in which the Operator Quantum Error Correction formalism was introduced. This is a new scheme for the error correction of quantum operations that incorporates the known techniques - i.e. the standard error correction model, the method of decoherence-free subspaces, and the noiseless subsystem method - as special cases, and relies on a generalized mathematical framework for noiseless subsystems that applies to arbitrary quantum operations. We also discuss a number of examples and introduce the notion of ``unitarily noiseless subsystems''.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-04-26T02:42:56Z</published>
+    <arxiv:comment>21 pages, to appear in Quantum Information &amp; Computation</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quant. Inf. &amp; Comp., 6 (2006), 383-399.</arxiv:journal_ref>
+    <author>
+      <name>David W. Kribs</name>
+    </author>
+    <author>
+      <name>Raymond Laflamme</name>
+    </author>
+    <author>
+      <name>David Poulin</name>
+    </author>
+    <author>
+      <name>Maia Lesosky</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.02336v3</id>
+    <title>Variational Quantum Singular Value Decomposition</title>
+    <updated>2021-06-24T16:06:30Z</updated>
+    <link href="https://arxiv.org/abs/2006.02336v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.02336v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Singular value decomposition is central to many problems in engineering and scientific fields. Several quantum algorithms have been proposed to determine the singular values and their associated singular vectors of a given matrix. Although these algorithms are promising, the required quantum subroutines and resources are too costly on near-term quantum devices. In this work, we propose a variational quantum algorithm for singular value decomposition (VQSVD). By exploiting the variational principles for singular values and the Ky Fan Theorem, we design a novel loss function such that two quantum neural networks (or parameterized quantum circuits) could be trained to learn the singular vectors and output the corresponding singular values. Furthermore, we conduct numerical simulations of VQSVD for random matrices as well as its applications in image compression of handwritten digits. Finally, we discuss the applications of our algorithm in recommendation systems and polar decomposition. Our work explores new avenues for quantum information processing beyond the conventional protocols that only works for Hermitian data, and reveals the capability of matrix decomposition on near-term quantum devices.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-03T15:32:08Z</published>
+    <arxiv:comment>23 pages, v3 accepted by Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 5, 483 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Xin Wang</name>
+    </author>
+    <author>
+      <name>Zhixin Song</name>
+    </author>
+    <author>
+      <name>Youle Wang</name>
+    </author>
+    <arxiv:doi>10.22331/q-2021-06-29-483</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2021-06-29-483" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.09855v3</id>
+    <title>Detecting crosstalk errors in quantum information processors</title>
+    <updated>2020-09-10T03:53:10Z</updated>
+    <link href="https://arxiv.org/abs/1908.09855v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.09855v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Crosstalk occurs in most quantum computing systems with more than one qubit. It can cause a variety of correlated and nonlocal crosstalk errors that can be especially harmful to fault-tolerant quantum error correction, which generally relies on errors being local and relatively predictable. Mitigating crosstalk errors requires understanding, modeling, and detecting them. In this paper, we introduce a comprehensive framework for crosstalk errors and a protocol for detecting and localizing them. We give a rigorous definition of crosstalk errors that captures a wide range of disparate physical phenomena that have been called "crosstalk", and a concrete model for crosstalk-free quantum processors. Errors that violate this model are crosstalk errors. Next, we give an equivalent but purely operational (model-independent) definition of crosstalk errors. Using this definition, we construct a protocol for detecting a large class of crosstalk errors in a multi-qubit processor by finding conditional dependencies between observed experimental probabilities. It is highly efficient, in the sense that the number of unique experiments required scales at most cubically, and very often quadratically, with the number of qubits. We demonstrate the protocol using simulations of 2-qubit and 6-qubit processors.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-26T18:00:18Z</published>
+    <arxiv:comment>v3 is the version accepted and published in Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 4, 321 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Mohan Sarovar</name>
+    </author>
+    <author>
+      <name>Timothy Proctor</name>
+    </author>
+    <author>
+      <name>Kenneth Rudinger</name>
+    </author>
+    <author>
+      <name>Kevin Young</name>
+    </author>
+    <author>
+      <name>Erik Nielsen</name>
+    </author>
+    <author>
+      <name>Robin Blume-Kohout</name>
+    </author>
+    <arxiv:doi>10.22331/q-2020-09-11-321</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2020-09-11-321" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1312.0165v1</id>
+    <title>Fault tolerance for holonomic quantum computation</title>
+    <updated>2013-12-01T00:30:43Z</updated>
+    <link href="https://arxiv.org/abs/1312.0165v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1312.0165v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We review an approach to fault-tolerant holonomic quantum computation on stabilizer codes. We explain its workings as based on adiabatic dragging of the subsystem containing the logical information around suitable loops along which the information remains protected.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-12-01T00:30:43Z</published>
+    <arxiv:comment>16 pages, this is a chapter in the book "Quantum Error Correction", edited by Daniel A. Lidar and Todd A. Brun, (Cambridge University Press, 2013), at http://www.cambridge.org/us/academic/subjects/physics/quantum-physics-quantum-information-and-quantum-computation/quantum-error-correction</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>In "Quantum Error Correction", edited by Daniel A. Lidar and Todd A. Brun, (Cambridge University Press, 2013)</arxiv:journal_ref>
+    <author>
+      <name>Ognyan Oreshkov</name>
+    </author>
+    <author>
+      <name>Todd A. Brun</name>
+    </author>
+    <author>
+      <name>Daniel A. Lidar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.00752v5</id>
+    <title>Quantum error mitigation via matrix product operators</title>
+    <updated>2022-10-13T11:25:24Z</updated>
+    <link href="https://arxiv.org/abs/2201.00752v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.00752v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the era of noisy intermediate-scale quantum (NISQ) devices, the number of controllable hardware qubits is insufficient to implement quantum error correction (QEC). As an alternative, quantum error mitigation (QEM) can suppress errors in measurement results via repeated experiments and postprocessing of data. Typical techniques for error mitigation, e.g., the quasi-probability decomposition method, ignore correlated errors between different gates. Here, we introduce a QEM method based on the matrix product operator (MPO) representation of a quantum circuit that can characterize the noise channel with polynomial complexity. Our technique is demonstrated on a $\rm{depth}=20$ fully parallel quantum circuit of up to $N_q=20$ qubits undergoing local and global noise. The circuit error is reduced by several times with only a small bond dimension $D^{\prime} = 1$ for the noise channel. The MPO representation increases the accuracy of modeling noise without consuming more experimental resources, which improves the QEM performance and broadens its scope of application. Our method is hopeful of being applied to circuits in higher dimensions with more qubits and deeper depth.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-03T16:57:43Z</published>
+    <arxiv:comment>13 pages, 13 figures, to appear in PRX Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>PRX Quantum 3, 040313 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Yuchen Guo</name>
+    </author>
+    <author>
+      <name>Shuo Yang</name>
+    </author>
+    <arxiv:doi>10.1103/PRXQuantum.3.040313</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PRXQuantum.3.040313" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.21300v1</id>
+    <title>The Average Relative Entropy and Transpilation Depth determines the noise robustness in Variational Quantum Classifiers</title>
+    <updated>2026-03-22T15:55:15Z</updated>
+    <link href="https://arxiv.org/abs/2603.21300v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.21300v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Variational Quantum Algorithms (VQAs) have been extensively researched for applications in Quantum Machine Learning (QML), Optimization, and Molecular simulations. Although designed for Noisy Intermediate-Scale Quantum (NISQ) devices, VQAs are predominantly evaluated classically due to uncertain results on noisy devices and limited resource availability. Raising concern over the reproducibility of simulated VQAs on noisy hardware. While prior studies indicate that VQAs may exhibit noise resilience in specific parameterized shallow quantum circuits, there are no definitive measures to establish what defines a shallow circuit or the optimal circuit depth for VQAs on a noisy platform. These challenges extend naturally to Variational Quantum Classification (VQC) algorithms, a subclass of VQAs for supervised learning. In this article, we propose a relative entropy-based metric to verify whether a VQC model would perform similarly on a noisy device as it does on simulations. We establish a strong correlation between the average relative entropy difference in classes, transpilation circuit depth, and their performance difference on a noisy quantum device. Our results further indicate that circuit depth alone is insufficient to characterize shallow circuits. We present empirical evidence to support these assertions across a diverse array of techniques for implementing VQC, datasets, and multiple noisy quantum devices.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-22T15:55:15Z</published>
+    <arxiv:comment>Variational Quantum Classifier, Quantum Machine Learning, Quantum Relative Entropy, Noise Resilient Quantum Circuits, Shallow Circuits</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Aakash Ravindra Shinde</name>
+    </author>
+    <author>
+      <name>Arianne Meijer - van de Griend</name>
+    </author>
+    <author>
+      <name>Jukka K. Nurminen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.00784v1</id>
+    <title>Low-Depth Flag-Style Syndrome Extraction for Small Quantum Error-Correction Codes</title>
+    <updated>2023-05-01T12:08:09Z</updated>
+    <link href="https://arxiv.org/abs/2305.00784v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.00784v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Flag-style fault-tolerance has become a linchpin in the realization of small fault-tolerant quantum-error correction experiments. The flag protocol's utility hinges on low qubit overhead, which is typically much smaller than in other approaches. However, as in most fault-tolerance protocols, the advantages of flag-style error correction come with a tradeoff: fault tolerance can be guaranteed, but such protocols involve high-depth circuits, due to the need for repeated stabilizer measurements. Here, we demonstrate that a dynamic choice of stabilizer measurements, based on past syndromes, and the utilization of elements from the full stabilizer group, leads to flag protocols with lower-depth syndrome-extraction circuits for the [[5,1,3]] code, as well as for the Steane code when compared to the standard methods in flag fault tolerance. We methodically prove that our new protocols yield fault-tolerant lookup tables, and demonstrate them with a pseudothreshold simulation, showcasing large improvements for all protocols when compared to previously-established methods. This work opens the dialogue on exploiting the properties of the full stabilizer group for reducing circuit overhead in fault-tolerant quantum-error correction.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-01T12:08:09Z</published>
+    <arxiv:comment>submitted to IEEE International Conference on Quantum Computing and Engineering (QCE23)</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Proceedings of the 2023 IEEE International Conference on Quantum Computing and Engineering (QCE), 1, p. 63-69</arxiv:journal_ref>
+    <author>
+      <name>Dhruv Bhatnagar</name>
+    </author>
+    <author>
+      <name>Matthew Steinberg</name>
+    </author>
+    <author>
+      <name>David Elkouss</name>
+    </author>
+    <author>
+      <name>Carmen G. Almudever</name>
+    </author>
+    <author>
+      <name>Sebastian Feld</name>
+    </author>
+    <arxiv:doi>10.1109/QCE57702.2023.00016</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/QCE57702.2023.00016" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.04009v3</id>
+    <title>Error Bounds for Open Quantum Systems with Harmonic Bosonic Bath</title>
+    <updated>2025-10-22T15:02:00Z</updated>
+    <link href="https://arxiv.org/abs/2408.04009v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.04009v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the dependence of physical observable of open quantum systems with Bosonic bath on the bath correlation function. We provide an error estimate of the difference of physical observable induced by the variation of bath correlation function, based on diagrammatic and combinatorial arguments. This gives a mathematically rigorous justification of the result in [Mascherpa et al, Phys Rev Lett 2017].</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-07T18:00:28Z</published>
+    <arxiv:comment>Accepted by Quantum</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <arxiv:journal_ref>Quantum 9, 1896 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Kaizhao Liu</name>
+    </author>
+    <author>
+      <name>Jianfeng Lu</name>
+    </author>
+    <arxiv:doi>10.22331/q-2025-10-28-1896</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2025-10-28-1896" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.00555v2</id>
+    <title>Quantum Error Correction with Quantum Autoencoders</title>
+    <updated>2023-03-06T10:41:40Z</updated>
+    <link href="https://arxiv.org/abs/2202.00555v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.00555v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Active quantum error correction is a central ingredient to achieve robust quantum processors. In this paper we investigate the potential of quantum machine learning for quantum error correction in a quantum memory. Specifically, we demonstrate how quantum neural networks, in the form of quantum autoencoders, can be trained to learn optimal strategies for active detection and correction of errors, including spatially correlated computational errors as well as qubit losses. We highlight that the denoising capabilities of quantum autoencoders are not limited to the protection of specific states but extend to the entire logical codespace. We also show that quantum neural networks can be used to discover new logical encodings that are optimally adapted to the underlying noise. Moreover, we find that, even in the presence of moderate noise in the quantum autoencoders themselves, they may still be successfully used to perform beneficial quantum error correction and thereby extend the lifetime of a logical qubit.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-01T16:55:14Z</published>
+    <arxiv:comment>12 pages, 12 figures + appendix</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 7, 942 (2023)</arxiv:journal_ref>
+    <author>
+      <name>David F. Locher</name>
+    </author>
+    <author>
+      <name>Lorenzo Cardarelli</name>
+    </author>
+    <author>
+      <name>Markus Müller</name>
+    </author>
+    <arxiv:doi>10.22331/q-2023-03-09-942</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2023-03-09-942" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.09249v3</id>
+    <title>Space-Efficient Quantum Error Reduction without log Factors</title>
+    <updated>2026-03-16T19:03:55Z</updated>
+    <link href="https://arxiv.org/abs/2502.09249v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.09249v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given an algorithm that outputs the correct answer with bounded error, say $1/3$, it is sometimes desirable to reduce this error to some arbitrarily small $\varepsilon$ -- e.g., if one wants to call the algorithm many times as a subroutine. The usual method, for both quantum and randomized algorithms, is majority voting, which incurs a multiplicative overhead of $O(\log\frac{1}{\varepsilon})$ from calling the algorithm this many times.
+  Transducers are a recently introduced model of quantum computation, and it is possible to reduce the ``error'' of a transducer arbitrarily with only constant overhead, using a construction analogous to majority voting called purification. Even error-free transducers map to bounded-error quantum algorithms, so this does not let you reduce algorithmic error for free, but it does allow bounded-error quantum algorithms to be composed without incurring log factors.
+  In this paper, we present a new highly simplified purifier, that can be understood as a weighted walk on a line similar to a random walk interpretation of majority voting. Our purifier has much smaller space and time complexity than the previous one. Indeed, it only uses one additional counter, and only performs two increment and two decrement operations on each iteration. It also has quadratically better dependence on the soundness-completeness gap of the algorithm being purified. We prove that our purifier has optimal query complexity, even down to the constant, which matters when one composes quantum algorithms to super-constant depth.
+  Purifiers can be seen as a way of turning a ``Monte Carlo'' quantum algorithm into a ``Las Vegas'' quantum algorithm -- a process for which there is no classical analogue. Our simplified construction sheds light on this strange quantum phenomenon, and could have implications for the complexity of composed quantum algorithms.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-13T12:04:39Z</published>
+    <arxiv:comment>44 pages. Journal version, with Quantum style</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 10, 2039 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Aleksandrs Belovs</name>
+    </author>
+    <author>
+      <name>Stacey Jeffery</name>
+    </author>
+    <arxiv:doi>10.22331/q-2026-03-23-2039</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2026-03-23-2039" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1907.04769v3</id>
+    <title>Improving Variational Quantum Optimization using CVaR</title>
+    <updated>2020-04-13T14:20:41Z</updated>
+    <link href="https://arxiv.org/abs/1907.04769v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1907.04769v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hybrid quantum/classical variational algorithms can be implemented on noisy intermediate-scale quantum computers and can be used to find solutions for combinatorial optimization problems. Approaches discussed in the literature minimize the expectation of the problem Hamiltonian for a parameterized trial quantum state. The expectation is estimated as the sample mean of a set of measurement outcomes, while the parameters of the trial state are optimized classically. This procedure is fully justified for quantum mechanical observables such as molecular energies. In the case of classical optimization problems, which yield diagonal Hamiltonians, we argue that aggregating the samples in a different way than the expected value is more natural. In this paper we propose the Conditional Value-at-Risk as an aggregation function. We empirically show -- using classical simulation as well as quantum hardware -- that this leads to faster convergence to better solutions for all combinatorial optimization problems tested in our study. We also provide analytical results to explain the observed difference in performance between different variational algorithms.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-07-10T15:02:12Z</published>
+    <arxiv:comment>11 pages, 9 figures, accepted in Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 4, 256 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Panagiotis Kl. Barkoutsos</name>
+    </author>
+    <author>
+      <name>Giacomo Nannicini</name>
+    </author>
+    <author>
+      <name>Anton Robert</name>
+    </author>
+    <author>
+      <name>Ivano Tavernelli</name>
+    </author>
+    <author>
+      <name>Stefan Woerner</name>
+    </author>
+    <arxiv:doi>10.22331/q-2020-04-20-256</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2020-04-20-256" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1710.01022v2</id>
+    <title>Quantum optimization using variational algorithms on near-term quantum devices</title>
+    <updated>2017-10-09T09:08:26Z</updated>
+    <link href="https://arxiv.org/abs/1710.01022v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1710.01022v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Universal fault-tolerant quantum computers will require error-free execution of long sequences of quantum gate operations, which is expected to involve millions of physical qubits. Before the full power of such machines will be available, near-term quantum devices will provide several hundred qubits and limited error correction. Still, there is a realistic prospect to run useful algorithms within the limited circuit depth of such devices. Particularly promising are optimization algorithms that follow a hybrid approach: the aim is to steer a highly entangled state on a quantum system to a target state that minimizes a cost function via variation of some gate parameters. This variational approach can be used both for classical optimization problems as well as for problems in quantum chemistry. The challenge is to converge to the target state given the limited coherence time and connectivity of the qubits. In this context, the quantum volume as a metric to compare the power of near-term quantum devices is discussed.
+  With focus on chemistry applications, a general description of variational algorithms is provided and the mapping from fermions to qubits is explained. Coupled-cluster and heuristic trial wave-functions are considered for efficiently finding molecular ground states. Furthermore, simple error-mitigation schemes are introduced that could improve the accuracy of determining ground-state energies. Advancing these techniques may lead to near-term demonstrations of useful quantum computation with systems containing several hundred qubits.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-10-03T08:08:56Z</published>
+    <arxiv:comment>Contribution to the special issue of Quantum Science &amp; Technology on "What would you do with 1000 qubits"</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Science and Technology, Volume 3, Number 3 2018</arxiv:journal_ref>
+    <author>
+      <name>Nikolaj Moll</name>
+    </author>
+    <author>
+      <name>Panagiotis Barkoutsos</name>
+    </author>
+    <author>
+      <name>Lev S. Bishop</name>
+    </author>
+    <author>
+      <name>Jerry M. Chow</name>
+    </author>
+    <author>
+      <name>Andrew Cross</name>
+    </author>
+    <author>
+      <name>Daniel J. Egger</name>
+    </author>
+    <author>
+      <name>Stefan Filipp</name>
+    </author>
+    <author>
+      <name>Andreas Fuhrer</name>
+    </author>
+    <author>
+      <name>Jay M. Gambetta</name>
+    </author>
+    <author>
+      <name>Marc Ganzhorn</name>
+    </author>
+    <author>
+      <name>Abhinav Kandala</name>
+    </author>
+    <author>
+      <name>Antonio Mezzacapo</name>
+    </author>
+    <author>
+      <name>Peter Müller</name>
+    </author>
+    <author>
+      <name>Walter Riess</name>
+    </author>
+    <author>
+      <name>Gian Salis</name>
+    </author>
+    <author>
+      <name>John Smolin</name>
+    </author>
+    <author>
+      <name>Ivano Tavernelli</name>
+    </author>
+    <author>
+      <name>Kristan Temme</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/aab822</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/aab822" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.03568v3</id>
+    <title>Quantum error correction with fractal topological codes</title>
+    <updated>2023-09-19T17:16:53Z</updated>
+    <link href="https://arxiv.org/abs/2201.03568v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.03568v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, a class of fractal surface codes (FSCs), has been constructed on fractal lattices with Hausdorff dimension $2+ε$, which admits a fault-tolerant non-Clifford CCZ gate. We investigate the performance of such FSCs as fault-tolerant quantum memories. We prove that there exist decoding strategies with non-zero thresholds for bit-flip and phase-flip errors in the FSCs with Hausdorff dimension $2+ε$. For the bit-flip errors, we adapt the sweep decoder, developed for string-like syndromes in the regular 3D surface code, to the FSCs by designing suitable modifications on the boundaries of the holes in the fractal lattice. Our adaptation of the sweep decoder for the FSCs maintains its self-correcting and single-shot nature. For the phase-flip errors, we employ the minimum-weight-perfect-matching (MWPM) decoder for the point-like syndromes. We report a sustainable fault-tolerant threshold ($\sim 1.7\%$) under phenomenological noise for the sweep decoder and the code capacity threshold (lower bounded by $2.95\%$) for the MWPM decoder for a particular FSC with Hausdorff dimension $D_H\approx2.966$. The latter can be mapped to a lower bound of the critical point of a confinement-Higgs transition on the fractal lattice, which is tunable via the Hausdorff dimension.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.str-el" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-lat" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-10T19:00:00Z</published>
+    <arxiv:comment>24+13 pages, 10 figures, the simulation code is available at https://github.com/dua-arpit/single_shot_decoding_fractal, minor changes made in v2 and v3, v3 version uses the Quantum journal LaTeX template</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 7, 1122 (2023)</arxiv:journal_ref>
+    <author>
+      <name>Arpit Dua</name>
+    </author>
+    <author>
+      <name>Tomas Jochym-O'Connor</name>
+    </author>
+    <author>
+      <name>Guanyu Zhu</name>
+    </author>
+    <arxiv:doi>10.22331/q-2023-09-26-1122</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2023-09-26-1122" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.01264v3</id>
+    <title>Experimental error mitigation using linear rescaling for variational quantum eigensolving with up to 20 qubits</title>
+    <updated>2021-11-17T19:52:45Z</updated>
+    <link href="https://arxiv.org/abs/2106.01264v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.01264v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum computers have the potential to help solve a range of physics and chemistry problems, but noise in quantum hardware currently limits our ability to obtain accurate results from the execution of quantum-simulation algorithms. Various methods have been proposed to mitigate the impact of noise on variational algorithms, including several that model the noise as damping expectation values of observables. In this work, we benchmark various methods, including a new method proposed here. We compare their performance in estimating the ground-state energies of several instances of the 1D mixed-field Ising model using the variational-quantum-eigensolver algorithm with up to 20 qubits on two of IBM's quantum computers. We find that several error-mitigation techniques allow us to recover energies to within 10% of the true values for circuits containing up to about 25 ansatz layers, where each layer consists of CNOT gates between all neighboring qubits and Y-rotations on all qubits.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-02T16:18:31Z</published>
+    <arxiv:comment>final version, to appear in Quantum Science and Technology (2021); 10 pages (main paper) + 6 pages (appendices), 8 figures (main paper) + 6 figures (appendices)</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>2022 Quantum Sci. Technol. 7 015024</arxiv:journal_ref>
+    <author>
+      <name>Eliott Rosenberg</name>
+    </author>
+    <author>
+      <name>Paul Ginsparg</name>
+    </author>
+    <author>
+      <name>Peter L. McMahon</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/ac3b37</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/ac3b37" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.00487v2</id>
+    <title>Echo-evolution data generation for quantum error mitigation via neural networks</title>
+    <updated>2025-01-20T11:47:14Z</updated>
+    <link href="https://arxiv.org/abs/2311.00487v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.00487v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Neural networks provide a prospective tool for error mitigation in quantum simulation of physical systems. However, we need both noisy and noise-free data to train neural networks to mitigate errors in quantum computing results. Here, we propose a physics-motivated method to generate training data for quantum error mitigation via neural networks, which does not require classical simulation and target circuit simplification. In particular, we propose to use the echo evolution of a quantum system to collect noisy and noise-free data for training a neural network. Under this method, the initial state evolves forward and backward in time, returning to the initial state at the end of evolution. When run on a noisy quantum processor, the resulting state will be affected by the quantum noise accumulated during evolution. Having a vector of observable values of the initial (noise-free) state and the resulting (noisy) state allows us to compose training data for a neural network. We demonstrate that a feed-forward fully connected neural network trained on echo-evolution-generated data can correct results of forward-in-time evolution. Our findings can enhance the application of neural networks to error mitigation in quantum computing.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-01T12:40:10Z</published>
+    <arxiv:comment>published in Quantum Information Processing</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Inf Process 23, 405 (2024)</arxiv:journal_ref>
+    <author>
+      <name>D. V. Babukhin</name>
+    </author>
+    <arxiv:doi>10.1007/s11128-024-04603-7</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11128-024-04603-7" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.16161v2</id>
+    <title>Variational quantum algorithm with information sharing</title>
+    <updated>2021-07-23T10:58:43Z</updated>
+    <link href="https://arxiv.org/abs/2103.16161v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.16161v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce an optimisation method for variational quantum algorithms and experimentally demonstrate a 100-fold improvement in efficiency compared to naive implementations. The effectiveness of our approach is shown by obtaining multi-dimensional energy surfaces for small molecules and a spin model. Our method solves related variational problems in parallel by exploiting the global nature of Bayesian optimisation and sharing information between different optimisers. Parallelisation makes our method ideally suited to next generation of variational problems with many physical degrees of freedom. This addresses a key challenge in scaling-up quantum algorithms towards demonstrating quantum advantage for problems of real-world interest.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-30T08:42:46Z</published>
+    <arxiv:comment>10 pages, 6 figures, use of IBM Quantum devices</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>npj Quantum Inf 7, 116 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Chris N. Self</name>
+    </author>
+    <author>
+      <name>Kiran E. Khosla</name>
+    </author>
+    <author>
+      <name>Alistair W. R. Smith</name>
+    </author>
+    <author>
+      <name>Frederic Sauvage</name>
+    </author>
+    <author>
+      <name>Peter D. Haynes</name>
+    </author>
+    <author>
+      <name>Johannes Knolle</name>
+    </author>
+    <author>
+      <name>Florian Mintert</name>
+    </author>
+    <author>
+      <name>M. S. Kim</name>
+    </author>
+    <arxiv:doi>10.1038/s41534-021-00452-9</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1038/s41534-021-00452-9" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1008.2529v6</id>
+    <title>Quantum f-divergences and error correction</title>
+    <updated>2017-06-27T16:55:06Z</updated>
+    <link href="https://arxiv.org/abs/1008.2529v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1008.2529v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum f-divergences are a quantum generalization of the classical notion of f-divergences, and are a special case of Petz' quasi-entropies. Many well known distinguishability measures of quantum states are given by, or derived from, f-divergences; special examples include the quantum relative entropy, the Renyi relative entropies, and the Chernoff and Hoeffding measures. Here we show that the quantum f-divergences are monotonic under the dual of Schwarz maps whenever the defining function is operator convex. This extends and unifies all previously known monotonicity results. We also analyze the case where the monotonicity inequality holds with equality, and extend Petz' reversibility theorem for a large class of f-divergences and other distinguishability measures. We apply our findings to the problem of quantum error correction, and show that if a stochastic map preserves the pairwise distinguishability on a set of states, as measured by a suitable f-divergence, then its action can be reversed on that set by another stochastic map that can be constructed from the original one in a canonical way. We also provide an integral representation for operator convex functions on the positive half-line, which is the main ingredient in extending previously known results on the monotonicity inequality and the case of equality. We also consider some special cases where the convexity of f is sufficient for the monotonicity, and obtain the inverse Holder inequality for operators as an application. The presentation is completely self-contained and requires only standard knowledge of matrix analysis.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-08-15T15:37:02Z</published>
+    <arxiv:comment>v6: An error in Proposition 2.12 (on the continuity of the quantum f-divergences) has been corrected, and the proofs of Theorem 4.3 and Proposition A.3 have been updated accordingly. No change in the main content of the paper. See also Proposition 3.8 and Appendix D in arXiv:1604.03089v4 for the continuity properties of quantum f-divergences</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <arxiv:journal_ref>Reviews in Mathematical Physics, volume 23, issue 7, pp. 691 -- 747, (2011)</arxiv:journal_ref>
+    <author>
+      <name>F. Hiai</name>
+    </author>
+    <author>
+      <name>M. Mosonyi</name>
+    </author>
+    <author>
+      <name>D. Petz</name>
+    </author>
+    <author>
+      <name>C. Beny</name>
+    </author>
+    <arxiv:doi>10.1142/S0129055X11004412</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S0129055X11004412" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.13678v4</id>
+    <title>Rare Event Simulation of Quantum Error-Correcting Circuits</title>
+    <updated>2026-10-13T18:35:45Z</updated>
+    <link href="https://arxiv.org/abs/2509.13678v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.13678v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe a practical approach for accessing the logical failure rates of quantum error-correcting (QEC) circuits under low physical (component) failure rate regimes. Standard Monte Carlo is often the de facto approach for studying the failure rates of quantum circuits. However, in the study of fault-tolerant error-correcting circuits, the ability to extend this approach to low physical failure rates is limited. In particular, the use of Monte Carlo to access circuits that are relatively large or have high correcting power becomes more difficult as we lower the input failure rates of the individual components (gates) in the circuit. For these reasons, many simulations studying the circuit model go no lower than end-to-end logical failure rates in the 10^{-6} regime. In this report, we outline an approach that borrows from earlier work by Bravyi and Vargo to the more complex circuit noise model. Earlier works studied both the capacity and phenomenological noise models, but the work is insufficient for generating similar simulations in the circuit-noise model. To the best of our knowledge, our team is the first to develop a full prescription of the rare event simulation by splitting technique for the circuit-based noise model. We have also generated promising results that are confirmed by standard Monte Carlo simulation under an accessible regime. This work shows that we can access noise in the circuit-model prescription of quantum error-correcting code to failure rates below 10^{-20} regime.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-17T04:12:14Z</published>
+    <arxiv:comment>Accepted on Sept 29, 2026 for publication in Quantum Journal; 15 pages, 15 figures; includes a new treatment of circuits with leakage noise and post-selection, added author contribution statement</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 10, 2237 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Carolyn Mayer</name>
+    </author>
+    <author>
+      <name>Anand Ganti</name>
+    </author>
+    <author>
+      <name>Uzoma Onunkwo</name>
+    </author>
+    <author>
+      <name>Tzvetan Metodi</name>
+    </author>
+    <author>
+      <name>Benjamin Anker</name>
+    </author>
+    <author>
+      <name>Jacek Skryzalin</name>
+    </author>
+    <arxiv:doi>10.22331/q-2026-10-15-2237</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2026-10-15-2237" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1704.06662v2</id>
+    <title>Fault-Tolerant Quantum Computing in the Pauli or Clifford Frame with Slow Error Diagnostics</title>
+    <updated>2017-12-25T21:56:38Z</updated>
+    <link href="https://arxiv.org/abs/1704.06662v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1704.06662v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of fault-tolerant quantum computation in the presence of slow error diagnostics, either caused by measurement latencies or slow decoding algorithms. Our scheme offers a few improvements over previously existing solutions, for instance it does not require active error correction and results in a reduced error-correction overhead when error diagnostics is much slower than the gate time. In addition, we adapt our protocol to cases where the underlying error correction strategy chooses the optimal correction amongst all Clifford gates instead of the usual Pauli gates. The resulting Clifford frame protocol is of independent interest as it can increase error thresholds and could find applications in other areas of quantum computation.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-04-21T18:00:06Z</published>
+    <arxiv:comment>11 pages, 6 figures. Comments welcome! v2: Included version accepted to the Quantum journal</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 2, 43 (2018)</arxiv:journal_ref>
+    <author>
+      <name>Christopher Chamberland</name>
+    </author>
+    <author>
+      <name>Pavithran Iyer</name>
+    </author>
+    <author>
+      <name>David Poulin</name>
+    </author>
+    <arxiv:doi>10.22331/q-2018-01-04-43</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2018-01-04-43" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1705.04087v2</id>
+    <title>Two Gilbert-Varshamov Type Existential Bounds for Asymmetric Quantum Error-Correcting Codes</title>
+    <updated>2017-10-19T07:23:23Z</updated>
+    <link href="https://arxiv.org/abs/1705.04087v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1705.04087v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this note we report two versions of Gilbert-Varshamov type existential bounds for asymmetric quantum error-correcting codes.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-05-11T09:31:54Z</published>
+    <arxiv:comment>To be published in Quantum Information Processing. svjour3.cls, 6 pages, no figure</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Information Processing, vol.16, article 285, 2017</arxiv:journal_ref>
+    <author>
+      <name>Ryutaroh Matsumoto</name>
+    </author>
+    <arxiv:doi>10.1007/s11128-017-1748-y</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11128-017-1748-y" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/9706064v1</id>
+    <title>Information-theoretic approach to quantum error correction and reversible measurement</title>
+    <updated>1997-06-30T20:04:29Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/9706064v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/9706064v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Quantum operations provide a general description of the state changes allowed by quantum mechanics. The reversal of quantum operations is important for quantum error-correcting codes, teleportation, and reversing quantum measurements. We derive information-theoretic conditions and equivalent algebraic conditions that are necessary and sufficient for a general quantum operation to be reversible. We analyze the thermodynamic cost of error correction and show that error correction can be regarded as a kind of ``Maxwell demon,'' for which there is an entropy cost associated with information obtained from measurements performed during error correction. A prescription for thermodynamically efficient error correction is given.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1997-06-30T20:04:29Z</published>
+    <arxiv:comment>31 pages, REVTEX, one figure in LaTeX, submitted to Proceedings of the ITP Conference on Quantum Coherence and Decoherence</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>M. A. Nielsen</name>
+      <arxiv:affiliation>Center for Advanced Studies, University of New Mexico</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Carlton M. Caves</name>
+      <arxiv:affiliation>Center for Advanced Studies, University of New Mexico</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Benjamin Schumacher</name>
+      <arxiv:affiliation>Physics Department, Kenyon College</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Howard Barnum</name>
+      <arxiv:affiliation>Center for Advanced Studies, University of New Mexico</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1098/rspa.1998.0160</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1098/rspa.1998.0160" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.03745v2</id>
+    <title>A case study of variational quantum algorithms for a job shop scheduling problem</title>
+    <updated>2022-02-11T12:33:21Z</updated>
+    <link href="https://arxiv.org/abs/2109.03745v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.03745v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Combinatorial optimization models a vast range of industrial processes aiming at improving their efficiency. In general, solving this type of problem exactly is computationally intractable. Therefore, practitioners rely on heuristic solution approaches. Variational quantum algorithms are optimization heuristics that can be demonstrated with available quantum hardware. In this case study, we apply four variational quantum heuristics running on IBM's superconducting quantum processors to the job shop scheduling problem. Our problem optimizes a steel manufacturing process. A comparison on 5 qubits shows that the recent filtering variational quantum eigensolver (F-VQE) converges faster and samples the global optimum more frequently than the quantum approximate optimization algorithm (QAOA), the standard variational quantum eigensolver (VQE), and variational quantum imaginary time evolution (VarQITE). Furthermore, F-VQE readily solves problem sizes of up to 23 qubits on hardware without error mitigation post processing.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-08T16:05:50Z</published>
+    <arxiv:comment>16 pages, 8 figures, 3 tables. Additional hardware experiments, minor clarifications. As published in EPJ Quantum Technol</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>EPJ Quantum Technol. 9, 5 (2022)</arxiv:journal_ref>
+    <author>
+      <name>David Amaro</name>
+    </author>
+    <author>
+      <name>Matthias Rosenkranz</name>
+    </author>
+    <author>
+      <name>Nathan Fitzpatrick</name>
+    </author>
+    <author>
+      <name>Koji Hirano</name>
+    </author>
+    <author>
+      <name>Mattia Fiorentini</name>
+    </author>
+    <arxiv:doi>10.1140/epjqt/s40507-022-00123-4</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1140/epjqt/s40507-022-00123-4" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0806.2102v1</id>
+    <title>Combating entanglement sudden death with non-local quantum-error correction</title>
+    <updated>2008-06-12T15:45:11Z</updated>
+    <link href="https://arxiv.org/abs/0806.2102v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0806.2102v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We study the possibility of preventing finite-time disentanglement caused by dissipation by making use of "non-local quantum error correction. This is made in comparison of previous results, where was shown that "local" quantum error correction can delay disentanglement, but can also cause entanglement sudden death when is not originally present.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-06-12T15:45:11Z</published>
+    <arxiv:comment>To be published in Int. J. Quantum Information. In the proceedings of Quantum 2008: IV workshop ad memoriam of Carlo Novero</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Isabel Sainz</name>
+    </author>
+    <author>
+      <name>Gunnar Bjork</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/0612185v1</id>
+    <title>Approaches to Quantum Error Correction</title>
+    <updated>2006-12-21T17:26:26Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/0612185v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/0612185v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The purpose of this little survey is to give a simple description of the main approaches to quantum error correction and quantum fault-tolerance. Our goal is to convey the necessary intuitions both for the problems and their solutions in this area. After characterising quantum errors we present several error-correction schemes and outline the elements of a full fledged fault-tolerant computation, which works error-free even though all of its components can be faulty. We also mention alternative approaches to error-correction, so called error-avoiding or decoherence-free schemes. Technical details and generalisations are kept to a minimum.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-12-21T17:26:26Z</published>
+    <arxiv:comment>29 pages, 5 figures, survey written for Poincare seminar lecture 19 Nov. 2005. Bookchapter in "Quantum Decoherence", Poincare seminar 2005, Progress in Mathematical Physics series, Birhaeuser, p. 85--123, 2006</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Julia Kempe</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/quant-ph/9802009v1</id>
+    <title>Quantum Convolutional Error Correction Codes</title>
+    <updated>1998-02-03T10:11:06Z</updated>
+    <link href="https://arxiv.org/abs/quant-ph/9802009v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/quant-ph/9802009v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  I report two general methods to construct quantum convolutional codes for quantum registers with internal $N$ states. Using one of these methods, I construct a quantum convolutional code of rate 1/4 which is able to correct one general quantum error for every eight consecutive quantum registers.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1998-02-03T10:11:06Z</published>
+    <arxiv:comment>To be reported in the 1st NASA Conf. on Quantum Comp., uses llncs.sty, 12 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>H. F. Chau</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.10471v2</id>
+    <title>Permutational-key quantum homomorphic encryption with homomorphic quantum error-correction</title>
+    <updated>2025-06-04T19:33:51Z</updated>
+    <link href="https://arxiv.org/abs/2204.10471v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.10471v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The gold-standard for security in quantum cryptographic protocols is information-theoretic security. Information-theoretic security is surely future-proof, because it makes no assumptions on the hardness of any computational problems and relies only on the fundamental laws of quantum mechanics. Here, we revisit a permutational-key quantum homomorphic encryption protocol with information-theoretic security. We explain how to integrate this protocol with quantum error correction that has the error correction encoding as a homomorphism. This feature enables both client and server to apply the encoding and decoding step for the quantum error correction, without use of the encrypting permutation-key.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-22T02:47:07Z</published>
+    <arxiv:comment>Title change, paper is rewritten to focus on permutational-key quantum homomorphic encryption. 7 pages, two columns</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yingkai Ouyang</name>
+    </author>
+    <author>
+      <name>Peter P. Rohde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.05759v2</id>
+    <title>Variational circuit compiler for quantum error correction</title>
+    <updated>2021-04-03T22:19:21Z</updated>
+    <link href="https://arxiv.org/abs/1911.05759v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.05759v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum error correction is vital for implementing universal quantum computing. A key component is the encoding circuit that maps a product state of physical qubits into the encoded multipartite entangled logical state. Known methods are typically not 'optimal' either in terms of the circuit depth (and therefore the error burden) or the specifics of the target platform, i.e. the native gates and topology of a system. This work introduces a variational compiler for efficiently finding the encoding circuit of general quantum error correcting codes with given quantum hardware. Focusing on the noisy intermediate scale quantum regime, we show how to systematically compile the circuit following an optimising process seeking to minimise the number of noisy operations that are allowed by the noisy quantum hardware or to obtain the highest fidelity of the encoded state with noisy gates. We demonstrate our method by deriving novel encoders for logic states of the five qubit code and the seven qubit Steane code. We describe ways to augment the discovered circuits with error detection. Our method is applicable quite generally for compiling the encoding circuits of quantum error correcting codes.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-13T19:06:11Z</published>
+    <arxiv:comment>12 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. Applied 15, 034068 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Xiaosi Xu</name>
+    </author>
+    <author>
+      <name>Simon C. Benjamin</name>
+    </author>
+    <author>
+      <name>Xiao Yuan</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevApplied.15.034068</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevApplied.15.034068" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.11918v3</id>
+    <title>New perspectives on covariant quantum error correction</title>
+    <updated>2021-08-01T00:36:54Z</updated>
+    <link href="https://arxiv.org/abs/2005.11918v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.11918v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Covariant codes are quantum codes such that a symmetry transformation on the logical system could be realized by a symmetry transformation on the physical system, usually with limited capability of performing quantum error correction (an important case being the Eastin--Knill theorem). The need for understanding the limits of covariant quantum error correction arises in various realms of physics including fault-tolerant quantum computation, condensed matter physics and quantum gravity. Here, we explore covariant quantum error correction with respect to continuous symmetries from the perspectives of quantum metrology and quantum resource theory, establishing solid connections between these formerly disparate fields. We prove new and powerful lower bounds on the infidelity of covariant quantum error correction, which not only extend the scope of previous no-go results but also provide a substantial improvement over existing bounds. Explicit lower bounds are derived for both erasure and depolarizing noises. We also present a type of covariant codes which nearly saturates these lower bounds.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-25T04:33:59Z</published>
+    <arxiv:comment>25 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 5, 521 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Sisi Zhou</name>
+    </author>
+    <author>
+      <name>Zi-Wen Liu</name>
+    </author>
+    <author>
+      <name>Liang Jiang</name>
+    </author>
+    <arxiv:doi>10.22331/q-2021-08-09-521</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2021-08-09-521" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1909.05156v2</id>
+    <title>Robustness-optimized quantum error correction</title>
+    <updated>2020-06-04T15:29:25Z</updated>
+    <link href="https://arxiv.org/abs/1909.05156v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1909.05156v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum error correction codes are usually designed to correct errors regardless of their physical origins. In large-scale devices, this is an essential feature. In smaller-scale devices, however, the main error sources are often understood, and this knowledge could be exploited for more efficient error correction. Optimizing the quantum error correction protocol is therefore a promising strategy in smaller devices. Typically, this involves tailoring the protocol to a given decoherence channel by solving an appropriate optimization problem. Here we introduce a new optimization-based approach, which maximizes the robustness to faults in the recovery. Our approach is inspired by recent experiments, where such faults have been a significant source of logical errors. We illustrate this approach with a three-qubit model, and show how near-term experiments could benefit from more robust quantum error correction protocols.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-09-11T15:50:19Z</published>
+    <arxiv:comment>10 pages, 4 figures, RevTeX 4.1. v2: Updated to match published version</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Sci. Technol. 5, 025004 (2020)</arxiv:journal_ref>
+    <author>
+      <name>David Layden</name>
+    </author>
+    <author>
+      <name>Louisa Ruixue Huang</name>
+    </author>
+    <author>
+      <name>Paola Cappellaro</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/ab79b2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/ab79b2" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.20534v1</id>
+    <title>Quantum Resilience: Canadian Innovations in Quantum Error Correction and Quantum Error Mitigation</title>
+    <updated>2025-05-26T21:39:46Z</updated>
+    <link href="https://arxiv.org/abs/2505.20534v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.20534v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In celebration of the 2025 International Year of Quantum Science and Technology, this article highlights the pioneering achievements and ongoing innovations in quantum error correction and quantum error mitigation by Canadian institutions, academia and industry alike. Emphasizing Canada's central role in advancing these two related areas, we summarize landmark theoretical breakthroughs, cutting-edge experiments, and emerging techniques aimed at reducing and/or eliminating errors incurred when using a quantum computer. This community-focused overview underscores Canada's leadership in addressing the critical challenge of noise in quantum information science.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-26T21:39:46Z</published>
+    <arxiv:comment>Invited review article for "Physics in Canada" publication in celebration of the 2025 International Year of Quantum Science and Technology. Comments and feedback are welcome</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Gaurav Saxena</name>
+    </author>
+    <author>
+      <name>Jack S. Baker</name>
+    </author>
+    <author>
+      <name>Pablo Díez Valle</name>
+    </author>
+    <author>
+      <name>William E. Salazar</name>
+    </author>
+    <author>
+      <name>Kevin Ferreira</name>
+    </author>
+    <author>
+      <name>Thi Ha Kyaw</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1601.06321v2</id>
+    <title>Superdense Coding Interleaved with Forward Error Correction</title>
+    <updated>2016-04-13T20:37:04Z</updated>
+    <link href="https://arxiv.org/abs/1601.06321v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1601.06321v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Superdense coding promises increased classical capacity and communication security but this advantage may be undermined by noise in the quantum channel. We present a numerical study of how forward error correction (FEC) applied to the encoded classical message can be used to mitigate against quantum channel noise. By studying the bit error rate under different FEC codes, we identify the unique role that burst errors play in superdense coding, and we show how these can be mitigated against by interleaving the FEC codewords prior to transmission. We conclude that classical FEC with interleaving is a useful method to improve the performance in near-term demonstrations of superdense coding.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-01-23T22:53:04Z</published>
+    <arxiv:comment>7 pages; contributed to special issue of Quantum Measurements and Quantum Metrology</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Measurements and Quantum Metrology, 3, 1-8 (2016)</arxiv:journal_ref>
+    <author>
+      <name>Ronald J. Sadlier</name>
+    </author>
+    <author>
+      <name>Travis S. Humble</name>
+    </author>
+    <arxiv:doi>10.1515/qmetro-2016-0001</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1515/qmetro-2016-0001" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.07223v1</id>
+    <title>Quantum Error Correction and Detection for Quantum Machine Learning</title>
+    <updated>2026-01-12T05:41:10Z</updated>
+    <link href="https://arxiv.org/abs/2601.07223v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.07223v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>At the intersection of quantum computing and machine learning, quantum machine learning (QML) is poised to revolutionize artificial intelligence. However, the vulnerability of the current generation of quantum computers to noise and computational error poses a significant barrier to this vision. Whilst quantum error correction (QEC) offers a promising solution for almost any type of hardware noise, its application requires millions of qubits to encode even a simple logical algorithm, rendering it impractical in the near term. In this chapter, we examine strategies for integrating QEC and quantum error detection (QED) into QML under realistic resource constraints. We first quantify the resource demands of fully error-corrected QML and propose a partial QEC approach that reduces overhead while enabling error correction. We then demonstrate the application of a simple QED method, evaluating its impact on QML performance and highlighting challenges we have yet to overcome before we achieve fully fault-tolerant QML.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-12T05:41:10Z</published>
+    <arxiv:comment>This book chapter has been accepted for Springer Nature Quantum Robustness in Artificial Intelligence and will appear in the book: https://link.springer.com/book/9783032111524?srsltid=AfmBOood7vZYc5xJYtLrQWND4pjedgfWAfAFFocjvnNS1lrNpVBwvJcO#accessibility-information</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Eromanga Adermann</name>
+    </author>
+    <author>
+      <name>Haiyue Kang</name>
+    </author>
+    <author>
+      <name>Martin Sevior</name>
+    </author>
+    <author>
+      <name>Muhammad Usman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.07626v2</id>
+    <title>Generalization Error Bound for Quantum Machine Learning in NISQ Era -- A Survey</title>
+    <updated>2025-02-04T02:56:15Z</updated>
+    <link href="https://arxiv.org/abs/2409.07626v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.07626v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the mounting anticipation for the quantum revolution, the success of Quantum Machine Learning (QML) in the Noisy Intermediate-Scale Quantum (NISQ) era hinges on a largely unexplored factor: the generalization error bound, a cornerstone of robust and reliable machine learning models. Current QML research, while exploring novel algorithms and applications extensively, is predominantly situated in the context of noise-free, ideal quantum computers. However, Quantum Circuit (QC) operations in NISQ-era devices are susceptible to various noise sources and errors. In this article, we conduct a Systematic Mapping Study (SMS) to explore the state-of-the-art generalization bound for supervised QML in NISQ-era and analyze the latest practices in the field. Our study systematically summarizes the existing computational platforms with quantum hardware, datasets, optimization techniques, and the common properties of the bounds found in the literature. We further present the performance accuracy of various approaches in classical benchmark datasets like the MNIST and IRIS datasets. The SMS also highlights the limitations and challenges in QML in the NISQ era and discusses future research directions to advance the field. Using a detailed Boolean operators query in five reliable indexers, we collected 544 papers and filtered them to a small set of 37 relevant articles. This filtration was done following the best practice of SMS with well-defined research questions and inclusion and exclusion criteria.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-11T21:17:30Z</published>
+    <arxiv:comment>Quantum Machine Intelligence</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Mach. Intell. 6, 90 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Bikram Khanal</name>
+    </author>
+    <author>
+      <name>Pablo Rivas</name>
+    </author>
+    <author>
+      <name>Arun Sanjel</name>
+    </author>
+    <author>
+      <name>Korn Sooksatra</name>
+    </author>
+    <author>
+      <name>Ernesto Quevedo</name>
+    </author>
+    <author>
+      <name>Alejandro Rodriguez</name>
+    </author>
+    <arxiv:doi>10.1007/s42484-024-00204-w</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s42484-024-00204-w" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.02593v2</id>
+    <title>Superpositions of thermalisations in relativistic quantum field theory</title>
+    <updated>2025-02-04T23:33:19Z</updated>
+    <link href="https://arxiv.org/abs/2307.02593v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.02593v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent results in relativistic quantum information and quantum thermodynamics have independently shown that in the quantum regime, a system may fail to thermalise when subject to quantum-controlled application of the same, single thermalisation channel. For example, an accelerating system with fixed proper acceleration is known to thermalise to an acceleration-dependent temperature, known as the Unruh temperature. However, the same system in a superposition of spatially translated trajectories that share the same proper acceleration fails to thermalise. Here, we provide an explanation of these results using the framework of quantum field theory in relativistic noninertial reference frames. We show how a probe that accelerates in a superposition of spatial translations interacts with incommensurate sets of field modes. In special cases where the modes are orthogonal (for example, when the Rindler wedges are translated in a direction orthogonal to the plane of motion), thermalisation does indeed result, corroborating the here provided explanation. We then discuss how this description relates to an information-theoretic approach aimed at studying quantum aspects of temperature through quantum-controlled thermalisations. The present work draws a connection between research in quantum information, relativistic physics, and quantum thermodynamics, in particular showing that relativistic quantum effects can provide a natural realisation of quantum thermodynamical scenarios.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-05T18:42:17Z</published>
+    <arxiv:comment>Accepted for publication in Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 9, 1629 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Joshua Foo</name>
+    </author>
+    <author>
+      <name>Magdalena Zych</name>
+    </author>
+    <arxiv:doi>10.22331/q-2025-02-11-1629</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2025-02-11-1629" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.15444v4</id>
+    <title>Quantum games and synchronicity</title>
+    <updated>2026-01-09T01:09:04Z</updated>
+    <link href="https://arxiv.org/abs/2408.15444v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.15444v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the flavour of categorical quantum mechanics, we extend nonlocal games to allow quantum questions and answers, using quantum sets (special symmetric dagger Frobenius algebras) and the quantum functions of Musto, Reutter, and Verdon [arXiv:1711.07945]. Equations are presented using a diagrammatic calculus for tensor categories. To this quantum question and answer setting, we extend the standard definitions, including strategies, correlations, and synchronicity, and we use these definitions to extend results about synchronicity. We extend the graph homomorphism (isomorphism) game to quantum graphs, and show it is synchronous (bisynchronous) and connect its perfect (bi)strategies to quantum graph homomorphisms (isomorphisms). Our extended definitions agree with the existing quantum games literature, except in the case of synchronicity.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-27T23:27:59Z</published>
+    <arxiv:comment>60 pages. Accepted at Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 10, 1964 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Adina Goldberg</name>
+    </author>
+    <arxiv:doi>10.22331/q-2026-01-14-1964</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2026-01-14-1964" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.15923v1</id>
+    <title>Universal quantum computation and quantum error correction with ultracold atomic mixtures</title>
+    <updated>2020-10-29T20:17:14Z</updated>
+    <link href="https://arxiv.org/abs/2010.15923v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.15923v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum information platforms made great progress in the control of many-body entanglement and the implementation of quantum error correction, but it remains a challenge to realize both in the same setup. Here, we propose a mixture of two ultracold atomic species as a platform for universal quantum computation with long-range entangling gates, while providing a natural candidate for quantum error-correction. In this proposed setup, one atomic species realizes localized collective spins of tunable length, which form the fundamental unit of information. The second atomic species yields phononic excitations, which are used to entangle collective spins. Finally, we discuss a finite-dimensional version of the Gottesman-Kitaev-Preskill code to protect quantum information encoded in the collective spins, opening up the possibility to universal fault-tolerant quantum computation in ultracold atom systems.</summary>
+    <category term="cond-mat.quant-gas" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-29T20:17:14Z</published>
+    <arxiv:comment>12 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.quant-gas"/>
+    <arxiv:journal_ref>Quantum Science and Technology 7, 015008 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Valentin Kasper</name>
+    </author>
+    <author>
+      <name>Daniel González-Cuadra</name>
+    </author>
+    <author>
+      <name>Apoorva Hegde</name>
+    </author>
+    <author>
+      <name>Andy Xia</name>
+    </author>
+    <author>
+      <name>Alexandre Dauphin</name>
+    </author>
+    <author>
+      <name>Felix Huber</name>
+    </author>
+    <author>
+      <name>Eberhard Tiemann</name>
+    </author>
+    <author>
+      <name>Maciej Lewenstein</name>
+    </author>
+    <author>
+      <name>Fred Jendrzejewski</name>
+    </author>
+    <author>
+      <name>Philipp Hauke</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/ac2d39</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/ac2d39" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.13543v2</id>
+    <title>Finding eigenvectors with a quantum variational algorithm</title>
+    <updated>2025-01-13T18:10:53Z</updated>
+    <link href="https://arxiv.org/abs/2311.13543v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.13543v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a hybrid variational quantum algorithm that finds a random eigenvector of a unitary matrix with a known quantum circuit. The algorithm is based on the SWAP test on trial states generated by a parametrized quantum circuit. The eigenvector is described by a compact set of classical parameters that can be used to reproduce the found approximation to the eigenstate on demand. This variational eigenvector finder can be adapted to solve the generalized eigenvalue problem, to find the eigenvectors of normal matrices and to perform quantum principal component analysis (QPCA) on unknown input mixed states. These algorithms can all be run with low depth quantum circuits, suitable for an efficient implementation on noisy intermediate state quantum computers (NISQC) and, with some restrictions, on linear optical systems. Limitations and potential applications are discussed.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-22T17:36:42Z</published>
+    <arxiv:comment>18 pages, 7 figures. Comments welcome. v2.0 Revised version with a new section (comparison to alternative quantum algorithms) and small corrections</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Inf Process 23, 254 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Juan Carlos Garcia-Escartin</name>
+    </author>
+    <arxiv:doi>10.1007/s11128-024-04461-3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11128-024-04461-3" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.02608v2</id>
+    <title>Variational Graphical Quantum Error Correction Codes</title>
+    <updated>2025-03-12T16:56:02Z</updated>
+    <link href="https://arxiv.org/abs/2410.02608v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.02608v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum error correction is essential for achieving fault-tolerant quantum computation. However, most typical quantum error-correcting codes are designed for generic noise models, which may fail to accurately capture the intricate noise characteristics of real quantum devices, limiting their practical performance. This work introduces a learning-based framework for the constructing of quantum error-correcting codes, termed Variational Graphical Quantum Error Correction (VGQEC) codes, which adapts to specific noise profiles of different quantum devices, enabling the design of noise-tailored codes. Specifically, inspired by Quon, a graphical language for quantum information, VGQEC codes incorporate tunable parameters embedded within their Quon graphs, allowing dynamic reconfigurations of the graph structures through parameter adjustments. As the first application of this approach, we show that this flexibility in code designs facilitates seamless transitions between various code families, exemplified by the establishment of a bridge between the five-qubit repetition code and the [[5,1,3]] code, thereby combining their respective advantages. Additionally, a VGQEC code derived from the three-qubit repetition code is fine-tuned for the amplitude damping noise, showcasing the approach's ability for noise-specific code design. Moreover, we experimentally demonstrate the effectiveness of the three-qubit VGQEC code in the low-to-medium noise regime with a photonic system, highlighting its potential for real-world applications.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-03T15:47:48Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yuguo Shao</name>
+    </author>
+    <author>
+      <name>Yong-Chang Li</name>
+    </author>
+    <author>
+      <name>Fuchuan Wei</name>
+    </author>
+    <author>
+      <name>Hao Zhan</name>
+    </author>
+    <author>
+      <name>Ben Wang</name>
+    </author>
+    <author>
+      <name>Zhaohui Wei</name>
+    </author>
+    <author>
+      <name>Lijian Zhang</name>
+    </author>
+    <author>
+      <name>Zhengwei Liu</name>
+    </author>
+    <arxiv:doi>10.1038/s42005-026-02681-w</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1038/s42005-026-02681-w" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.10189v3</id>
+    <title>Error mitigation with Clifford quantum-circuit data</title>
+    <updated>2021-11-16T23:44:44Z</updated>
+    <link href="https://arxiv.org/abs/2005.10189v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.10189v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Achieving near-term quantum advantage will require accurate estimation of quantum observables despite significant hardware noise. For this purpose, we propose a novel, scalable error-mitigation method that applies to gate-based quantum computers. The method generates training data $\{X_i^{\text{noisy}},X_i^{\text{exact}}\}$ via quantum circuits composed largely of Clifford gates, which can be efficiently simulated classically, where $X_i^{\text{noisy}}$ and $X_i^{\text{exact}}$ are noisy and noiseless observables respectively. Fitting a linear ansatz to this data then allows for the prediction of noise-free observables for arbitrary circuits. We analyze the performance of our method versus the number of qubits, circuit depth, and number of non-Clifford gates. We obtain an order-of-magnitude error reduction for a ground-state energy problem on 16 qubits in an IBMQ quantum computer and on a 64-qubit noisy simulator.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-20T16:53:43Z</published>
+    <arxiv:comment>16 pages, 14 figures. New numerical results added. A version accepted by Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 5, 592 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Piotr Czarnik</name>
+    </author>
+    <author>
+      <name>Andrew Arrasmith</name>
+    </author>
+    <author>
+      <name>Patrick J. Coles</name>
+    </author>
+    <author>
+      <name>Lukasz Cincio</name>
+    </author>
+    <arxiv:doi>10.22331/q-2021-11-26-592</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2021-11-26-592" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.16233v2</id>
+    <title>Bounds on Autonomous Quantum Error Correction</title>
+    <updated>2025-07-05T22:42:28Z</updated>
+    <link href="https://arxiv.org/abs/2308.16233v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.16233v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous quantum memories are a way to passively protect quantum information using engineered dissipation that creates an ``always-on'' decoder. We analyze Markovian autonomous decoders that can be implemented with a wide range of qubit and bosonic error-correcting codes, and derive several upper bounds and a lower bound on the logical error rate in terms of correction and noise rates. These bounds suggest that, in general, there is always a correction rate, possibly size-dependent, above which autonomous memories exhibit arbitrarily long coherence times. For any given autonomous memory, size dependence of this correction rate is difficult to rule out: we point to common scenarios where autonomous decoders that stochastically implement active error correction must operate at rates that grow with code size. For codes with a threshold, we show that it is possible to achieve faster-than-polynomial decay of the logical error rate with code size by using superlogarithmic scaling of the correction rate. We illustrate our results with several examples. One example is an exactly solvable global dissipative toric code model that can achieve an effective logical error rate that decreases exponentially with the linear lattice size, provided that the recovery rate grows proportionally with the linear lattice size.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-30T18:00:07Z</published>
+    <arxiv:comment>48 pages, 8 figures, 1 table</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 9, 1804 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Oles Shtanko</name>
+    </author>
+    <author>
+      <name>Yu-Jie Liu</name>
+    </author>
+    <author>
+      <name>Simon Lieu</name>
+    </author>
+    <author>
+      <name>Alexey V. Gorshkov</name>
+    </author>
+    <author>
+      <name>Victor V. Albert</name>
+    </author>
+    <arxiv:doi>10.22331/q-2025-07-22-1804</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2025-07-22-1804" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.04501v3</id>
+    <title>Achieving the quantum field theory limit in far-from-equilibrium quantum link models</title>
+    <updated>2022-12-14T13:20:12Z</updated>
+    <link href="https://arxiv.org/abs/2112.04501v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.04501v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Realizations of gauge theories in setups of quantum synthetic matter open up the possibility of probing salient exotic phenomena in condensed matter and high-energy physics, along with potential applications in quantum information and science technologies. In light of the impressive ongoing efforts to achieve such realizations, a fundamental question regarding quantum link model regularizations of lattice gauge theories is how faithfully they capture the quantum field theory limit of gauge theories. Recent work [Zache, Van Damme, Halimeh, Hauke, and Banerjee, at https://journals.aps.org/prd/abstract/10.1103/PhysRevD.106.L091502 has shown through analytic derivations, exact diagonalization, and infinite matrix product state calculations that the low-energy physics of $1+1$D $\mathrm{U}(1)$ quantum link models approaches the quantum field theory limit already at small link spin length $S$. Here, we show that the approach to this limit also lends itself to the far-from-equilibrium quench dynamics of lattice gauge theories, as demonstrated by our numerical simulations of the Loschmidt return rate and the chiral condensate in infinite matrix product states, which work directly in the thermodynamic limit. Similar to our findings in equilibrium that show a distinct behavior between half-integer and integer link spin lengths, we find that criticality emerging in the Loschmidt return rate is fundamentally different between half-integer and integer spin quantum link models in the regime of strong electric-field coupling. Our results further affirm that state-of-the-art finite-size ultracold-atom and NISQ-device implementations of quantum link lattice gauge theories have the real potential to simulate their quantum field theory limit even in the far-from-equilibrium regime.</summary>
+    <category term="cond-mat.quant-gas" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.str-el" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-lat" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-08T19:00:00Z</published>
+    <arxiv:comment>Accepted in Quantum</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.quant-gas"/>
+    <arxiv:journal_ref>Quantum 6, 878 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Jad C. Halimeh</name>
+    </author>
+    <author>
+      <name>Maarten Van Damme</name>
+    </author>
+    <author>
+      <name>Torsten V. Zache</name>
+    </author>
+    <author>
+      <name>Debasish Banerjee</name>
+    </author>
+    <author>
+      <name>Philipp Hauke</name>
+    </author>
+    <arxiv:doi>10.22331/q-2022-12-19-878</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2022-12-19-878" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.11810v4</id>
+    <title>Searching for Coherent States: From Origins to Quantum Gravity</title>
+    <updated>2021-01-25T15:09:47Z</updated>
+    <link href="https://arxiv.org/abs/2003.11810v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.11810v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We discuss the notion of coherent states from three different perspectives: the seminal approach of Schroedinger, the experimental take of quantum optics, and the theoretical developments in quantum gravity. This comparative study tries to emphasise the connections between the approaches, and to offer a coherent short story of the field, so to speak. It may be useful for pedagogical purposes, as well as for specialists of quantum optics and quantum gravity willing to embed their perspective within a wider landscape.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.hist-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-26T09:30:00Z</published>
+    <arxiv:comment>Accepted for publication in Quantum</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 5, 390 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Pierre Martin-Dussaud</name>
+    </author>
+    <arxiv:doi>10.22331/q-2021-01-28-390</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2021-01-28-390" title="doi"/>
+  </entry>
+</feed>

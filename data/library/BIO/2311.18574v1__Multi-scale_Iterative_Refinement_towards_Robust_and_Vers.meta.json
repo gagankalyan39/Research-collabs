@@ -1,0 +1,34 @@
+{
+  "title": "Multi-scale Iterative Refinement towards Robust and Versatile Molecular Docking",
+  "title_overridden": true,
+  "authors": [
+    "Jiaxian Yan",
+    "Zaixi Zhang",
+    "Kai Zhang",
+    "Qi Liu"
+  ],
+  "abstract": "Molecular docking is a key computational tool utilized to predict the binding conformations of small molecules to protein targets, which is fundamental in the design of novel drugs. Despite recent advancements in geometric deep learning-based approaches leading to improvements in blind docking efficiency, these methods have encountered notable challenges, such as limited generalization performance on unseen proteins, the inability to concurrently address the settings of blind docking and site-specific docking, and the frequent occurrence of physical implausibilities such as inter-molecular steric clash. In this study, we introduce DeltaDock, a robust and versatile framework designed for efficient molecular docking to overcome these challenges. DeltaDock operates in a two-step process: rapid initial complex structures sampling followed by multi-scale iterative refinement of the initial structures. In the initial stage, to sample accurate structures with high efficiency, we develop a ligand-dependent binding site prediction model founded on large protein models and graph neural networks. This model is then paired with GPU-accelerated sampling algorithms. The sampled structures are updated using a multi-scale iterative refinement module that captures both protein-ligand atom-atom interactions and residue-atom interactions in the following stage. Distinct from previous geometric deep learning methods that are conditioned on the blind docking setting, DeltaDock demonstrates superior performance in both blind docking and site-specific docking settings. Comprehensive experimental results reveal that DeltaDock consistently surpasses baseline methods in terms of docking accuracy. Furthermore, it displays remarkable generalization capabilities and proficiency for predicting physically valid structures, thereby attesting to its robustness and reliability in various scenarios.",
+  "venue": "arXiv",
+  "published_year": 2023,
+  "published_date": "2023-11-30",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2311.18574v1__Multi-scale_Iterative_Refinement_towards_Robust_and_Vers.pdf",
+  "doi": null,
+  "arxiv_id": "2311.18574v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2311.18574v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.LG",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "f9186b13fef1c833e267706a03793c092b779a4648fee3684103a8317789f1eb",
+  "page_count": 13
+}

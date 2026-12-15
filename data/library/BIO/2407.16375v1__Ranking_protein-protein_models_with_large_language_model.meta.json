@@ -1,0 +1,32 @@
+{
+  "title": "Ranking protein-protein models with large language models and graph neural networks",
+  "title_overridden": true,
+  "authors": [
+    "Xiaotong Xu",
+    "Alexandre M. J. J. Bonvin"
+  ],
+  "abstract": "Protein-protein interactions (PPIs) are associated with various diseases, including cancer, infections, and neurodegenerative disorders. Obtaining three-dimensional structural information on these PPIs serves as a foundation to interfere with those or to guide drug design. Various strategies can be followed to model those complexes, all typically resulting in a large number of models. A challenging step in this process is the identification of good models (near-native PPI conformations) from the large pool of generated models. To address this challenge, we previously developed DeepRank-GNN-esm, a graph-based deep learning algorithm for ranking modelled PPI structures harnessing the power of protein language models. Here, we detail the use of our software with examples. DeepRank-GNN-esm is freely available at https://github.com/haddocking/DeepRank-GNN-esm",
+  "venue": "arXiv",
+  "published_year": 2024,
+  "published_date": "2024-07-23",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2407.16375v1__Ranking_protein-protein_models_with_large_language_model.pdf",
+  "doi": null,
+  "arxiv_id": "2407.16375v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2407.16375v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.AI",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "560b2f595d4f56cee5d8dbfe1216651f5998ca1912bfac0bd4bfd87862efda3d",
+  "page_count": 14
+}

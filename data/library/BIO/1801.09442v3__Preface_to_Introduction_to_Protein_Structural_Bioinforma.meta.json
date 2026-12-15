@@ -1,0 +1,32 @@
+{
+  "title": "Preface to Introduction to Protein Structural Bioinformatics",
+  "title_overridden": true,
+  "authors": [
+    "K. Anton Feenstra",
+    "Sanne Abeln"
+  ],
+  "abstract": "While many good textbooks are available on Protein Structure, Molecular Simulations, Thermodynamics and Bioinformatics methods in general, there is no good introductory level book for the field of Structural Bioinformatics. This book aims to give an introduction into Structural Bioinformatics, which is where the previous topics meet to explore three dimensional protein structures through computational analysis. We provide an overview of existing computational techniques, to validate, simulate, predict and analyse protein structures. More importantly, it will aim to provide practical knowledge about how and when to use such techniques. We will consider proteins from three major vantage points: Protein structure quantification, Protein structure prediction, and Protein simulation & dynamics.",
+  "venue": "arXiv",
+  "published_year": 2018,
+  "published_date": "2018-01-29",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1801.09442v3__Preface_to_Introduction_to_Protein_Structural_Bioinforma.pdf",
+  "doi": null,
+  "arxiv_id": "1801.09442v3",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1801.09442v3",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery",
+    "computational biology"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "a2fcf0d294db1c25e14712ebcf7711c9373be3e82653795f51fb93201e43a4f2",
+  "page_count": 9
+}

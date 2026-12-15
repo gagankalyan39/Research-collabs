@@ -1,0 +1,34 @@
+{
+  "title": "How Not to Handle Keys: Timing Attacks on FIDO Authenticator Privacy",
+  "title_overridden": true,
+  "authors": [
+    "Michal Kepkowski",
+    "Lucjan Hanzlik",
+    "Ian Wood",
+    "Mohamed Ali Kaafar"
+  ],
+  "abstract": "This paper presents a timing attack on the FIDO2 (Fast IDentity Online) authentication protocol that allows attackers to link user accounts stored in vulnerable authenticators, a serious privacy concern. FIDO2 is a new standard specified by the FIDO industry alliance for secure token online authentication. It complements the W3C WebAuthn specification by providing means to use a USB token or other authenticator as a second factor during the authentication process. From a cryptographic perspective, the protocol is a simple challenge-response where the elliptic curve digital signature algorithm is used to sign challenges. To protect the privacy of the user the token uses unique key pairs per service. To accommodate for small memory, tokens use various techniques that make use of a special parameter called a key handle sent by the service to the token. We identify and analyse a vulnerability in the way the processing of key handles is implemented that allows attackers to remotely link user accounts on multiple services. We show that for vulnerable authenticators there is a difference between the time it takes to process a key handle for a different service but correct authenticator, and for a different authenticator but correct service. This difference can be used to perform a timing attack allowing an adversary to link user's accounts across services. We present several real world examples of adversaries that are in a position to execute our attack and can benefit from linking accounts. We found that two of the eight hardware authenticators we tested were vulnerable despite FIDO level 1 certification. This vulnerability cannot be easily mitigated on authenticators because, for security reasons, they usually do not allow firmware updates. In addition, we show that due to the way existing browsers implement the WebAuthn standard, the attack can be executed remotely.",
+  "venue": "arXiv",
+  "published_year": 2022,
+  "published_date": "2022-05-17",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2205.08071v1__How_Not_to_Handle_Keys_Timing_Attacks_on_FIDO_Authentica.pdf",
+  "doi": null,
+  "arxiv_id": "2205.08071v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2205.08071v1",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus",
+    "zero-trust security"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "5aac5f4ab823aa0e82f49d7a8a0f1633f3ba66b2963e5cdbcec0f44c88a6cb58",
+  "page_count": 22
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Large Graph Signal Denoising with Application to Differential Privacy",
+  "title_overridden": true,
+  "authors": [
+    "Elie Chedemail",
+    "Basile de Loynes",
+    "Fabien Navarro",
+    "Baptiste Olivier"
+  ],
+  "abstract": "Over the last decade, signal processing on graphs has become a very active area of research. Specifically, the number of applications, for instance in statistical or deep learning, using frames built from graphs, such as wavelets on graphs, has increased significantly. We consider in particular the case of signal denoising on graphs via a data-driven wavelet tight frame methodology. This adaptive approach is based on a threshold calibrated using Stein's unbiased risk estimate adapted to a tight-frame representation. We make it scalable to large graphs using Chebyshev-Jackson polynomial approximations, which allow fast computation of the wavelet coefficients, without the need to compute the Laplacian eigendecomposition. However, the overcomplete nature of the tight-frame, transforms a white noise into a correlated one. As a result, the covariance of the transformed noise appears in the divergence term of the SURE, thus requiring the computation and storage of the frame, which leads to an impractical calculation for large graphs. To estimate such covariance, we develop and analyze a Monte-Carlo strategy, based on the fast transformation of zero mean and unit variance random variables. This new data-driven denoising methodology finds a natural application in differential privacy. A comprehensive performance analysis is carried out on graphs of varying size, from real and simulated data.",
+  "venue": "IEEE Transactions on Signal and Information Processing over Networks, vol. 8, pp. 788-798, 2022",
+  "published_year": 2022,
+  "published_date": "2022-09-05",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2209.02043v1__Large_Graph_Signal_Denoising_with_Application_to_Differe.pdf",
+  "doi": "10.1109/TSIPN.2022.3205555",
+  "arxiv_id": "2209.02043v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2209.02043v1",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "stat.ME",
+    "stat.ML",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "2a0a460f18588138337b4219150b567621580c91c6b98de124bec97c29ff397e",
+  "page_count": 11
+}

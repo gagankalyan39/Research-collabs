@@ -1,0 +1,2050 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/4BzSF7HxauRkhvTyv8uPOBAUuQ8</id>
+  <title>arXiv Query: search_query=cat:cs.AR AND (all:accelerator OR all:quantization OR all:FPGA)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:01:15Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.AR+AND+(all:accelerator+OR+(all:quantization+OR+all:FPGA))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>4550</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2010.14684v1</id>
+    <title>Substream-Centric Maximum Matchings on FPGA</title>
+    <updated>2020-10-28T00:31:27Z</updated>
+    <link href="https://arxiv.org/abs/2010.14684v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.14684v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Developing high-performance and energy-efficient algorithms for maximum matchings is becoming increasingly important in social network analysis, computational sciences, scheduling, and others. In this work, we propose the first maximum matching algorithm designed for FPGAs; it is energy-efficient and has provable guarantees on accuracy, performance, and storage utilization. To achieve this, we forego popular graph processing paradigms, such as vertex-centric programming, that often entail large communication costs. Instead, we propose a substream-centric approach, in which the input stream of data is divided into substreams processed independently to enable more parallelism while lowering communication costs. We base our work on the theory of streaming graph algorithms and analyze 14 models and 28 algorithms. We use this analysis to provide theoretical underpinning that matches the physical constraints of FPGA platforms. Our algorithm delivers high performance (more than 4x speedup over tuned parallel CPU variants), low memory, high accuracy, and effective usage of FPGA resources. The substream-centric approach could easily be extended to other algorithms to offer low-power and high-performance graph processing on FPGAs.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-28T00:31:27Z</published>
+    <arxiv:comment>Best Paper finalist at ACM FPGA'19, invited to special issue of ACM TRETS'20</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>Proceedings of the ACM Transactions on Reconfigurable Technology and Systems (TRETS), 2020. Proceedings of the 27th ACM/SIGDA International Symposium on Field-Programmable Gate Arrays (FPGA), 2019</arxiv:journal_ref>
+    <author>
+      <name>Maciej Besta</name>
+    </author>
+    <author>
+      <name>Marc Fischer</name>
+    </author>
+    <author>
+      <name>Tal Ben-Nun</name>
+    </author>
+    <author>
+      <name>Dimitri Stanojevic</name>
+    </author>
+    <author>
+      <name>Johannes De Fine Licht</name>
+    </author>
+    <author>
+      <name>Torsten Hoefler</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.24713v2</id>
+    <title>FPGA Co-Design for Efficient N:M Sparse and Quantized Model Inference</title>
+    <updated>2026-01-20T14:13:05Z</updated>
+    <link href="https://arxiv.org/abs/2512.24713v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.24713v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have demonstrated remarkable performance across a wide range of language processing tasks. However, this success comes at the cost of substantial computation and memory requirements, which significantly impedes their deployment in resource-constrained environments. To address this challenge, this work introduces an automation framework that leverages weight pruning and low-bit quantization, and presents a hardware-software co-design method that generates accelerators on the Field-Programmable Gate Array (FPGA) platform. In particular, we implement a unified pipeline that applies N:M structured pruning and 4-bit integer quantization to reduce the memory footprint, followed by optimized dequantization and matrix multiplication to enhance LLM inference on several hardware platforms, including CPUs, NVIDIA GPUs with Dense and 2:4 Sparse Tensor Cores, and a custom systolic-array-based FPGA accelerator. Utilizing 2:4 sparsity combined with quantization on $4096 \times 4096$ matrices, our approach achieves a reduction of up to $4\times$ in weight storage and a $1.71\times$ speedup in matrix multiplication, yielding a $1.29\times$ end-to-end latency reduction compared to dense GPU baselines. Scaling analysis on the LLaMA-7B model further shows that structured sparsity enhances the throughput per token by $1.36\times$. These results demonstrate the synergy of fine-grained N:M sparsity and quantization for enabling efficient and deployable LLM inference, while the proposed FPGA accelerator offers a flexible architectural path for supporting a broader class of sparsity patterns beyond the fixed 2:4 hardware constraints.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-31T08:27:40Z</published>
+    <arxiv:comment>Withdrawn due to substantial inconsistencies between the machine-learning pipeline and the independently developed FPGA-based hardware accelerator. The manuscript does not reflect a coherent, jointly developed system and a clearly integrated methodology</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Fen-Yu Hsieh</name>
+    </author>
+    <author>
+      <name>Yun-Chang Teng</name>
+    </author>
+    <author>
+      <name>Ding-Yong Hong</name>
+    </author>
+    <author>
+      <name>Jan-Jan Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.03763v1</id>
+    <title>Systolic Sparse Tensor Slices: FPGA Building Blocks for Sparse and Dense AI Acceleration</title>
+    <updated>2025-02-06T03:49:29Z</updated>
+    <link href="https://arxiv.org/abs/2502.03763v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.03763v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>FPGA architectures have recently been enhanced to meet the substantial computational demands of modern deep neural networks (DNNs). To this end, both FPGA vendors and academic researchers have proposed in-fabric blocks that perform efficient tensor computations. However, these blocks are primarily optimized for dense computation, while most DNNs exhibit sparsity. To address this limitation, we propose incorporating structured sparsity support into FPGA architectures. We architect 2D systolic in-fabric blocks, named systolic sparse tensor (SST) slices, that support multiple degrees of sparsity to efficiently accelerate a wide variety of DNNs. SSTs support dense operation, 2:4 (50%) and 1:4 (75%) sparsity, as well as a new 1:3 (66.7%) sparsity level to further increase flexibility. When demonstrating on general matrix multiplication (GEMM) accelerators, which are the heart of most current DNN accelerators, our sparse SST-based designs attain up to 5x higher FPGA frequency and 10.9x lower area, compared to traditional FPGAs. Moreover, evaluation of the proposed SSTs on state-of-the-art sparse ViT and CNN models exhibits up to 3.52x speedup with minimal area increase of up to 13.3%, compared to dense in-fabric acceleration.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-06T03:49:29Z</published>
+    <arxiv:comment>Accepted as full paper at FPGA 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Endri Taka</name>
+    </author>
+    <author>
+      <name>Ning-Chi Huang</name>
+    </author>
+    <author>
+      <name>Chi-Chih Chang</name>
+    </author>
+    <author>
+      <name>Kai-Chiang Wu</name>
+    </author>
+    <author>
+      <name>Aman Arora</name>
+    </author>
+    <author>
+      <name>Diana Marculescu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.14917v2</id>
+    <title>Scalable FPGA Framework for Real-Time Denoising in High-Throughput Imaging: A DRAM-Optimized Pipeline using High-Level Synthesis</title>
+    <updated>2025-11-25T16:00:05Z</updated>
+    <link href="https://arxiv.org/abs/2508.14917v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.14917v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>High-throughput imaging workflows, such as Parallel Rapid Imaging with Spectroscopic Mapping (PRISM), generate data at rates that exceed conventional real-time processing capabilities. We present a scalable FPGA-based preprocessing pipeline for real-time denoising, implemented via High-Level Synthesis (HLS) and optimized for DRAM-backed buffering. Our architecture performs frame subtraction and averaging directly on streamed image data, minimizing latency through burst-mode AXI4 interfaces. The resulting kernel operates below the inter-frame interval, enabling inline denoising and reducing dataset size for downstream CPU/GPU analysis. Validated under PRISM-scale acquisition, this modular FPGA framework offers a practical solution for latency-sensitive imaging workflows in spectroscopy and microscopy.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.ins-det" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-15T13:22:29Z</published>
+    <arxiv:comment>FPGA-based denoising pipeline for PRISM-scale imaging. Real-time frame subtraction and averaging via burst-mode AXI4 and DRAM buffering. Benchmarked against CPU/GPU workflows; scalable across multi-bank FPGA setups. Acknowledgements revised for consistency with journal submission; scientific content remains unchanged</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <arxiv:journal_ref>Weichien Liao, Computational physics framework for real-time imaging denoising: FPGA-based DRAM optimization with high-level synthesis, Computer Physics Communications, Volume 328, 2026</arxiv:journal_ref>
+    <author>
+      <name>Weichien Liao</name>
+    </author>
+    <arxiv:doi>10.1016/j.cpc.2026.110312</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cpc.2026.110312" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1807.10695v1</id>
+    <title>FPGA-Based CNN Inference Accelerator Synthesized from Multi-Threaded C Software</title>
+    <updated>2018-07-27T15:46:16Z</updated>
+    <link href="https://arxiv.org/abs/1807.10695v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1807.10695v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A deep-learning inference accelerator is synthesized from a C-language software program parallelized with Pthreads. The software implementation uses the well-known producer/consumer model with parallel threads interconnected by FIFO queues. The LegUp high-level synthesis (HLS) tool synthesizes threads into parallel FPGA hardware, translating software parallelism into spatial parallelism. A complete system is generated where convolution, pooling and padding are realized in the synthesized accelerator, with remaining tasks executing on an embedded ARM processor. The accelerator incorporates reduced precision, and a novel approach for zero-weight-skipping in convolution. On a mid-sized Intel Arria 10 SoC FPGA, peak performance on VGG-16 is 138 effective GOPS.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-07-27T15:46:16Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>J. H. Kim, B. Grady, R. Lian, J. Brothers and J. H. Anderson, "FPGA-based CNN inference accelerator synthesized from multi-threaded C software," 2017 30th IEEE International System-on-Chip Conference (SOCC), Munich, 2017, pp. 268-273</arxiv:journal_ref>
+    <author>
+      <name>Jin Hee Kim</name>
+    </author>
+    <author>
+      <name>Brett Grady</name>
+    </author>
+    <author>
+      <name>Ruolong Lian</name>
+    </author>
+    <author>
+      <name>John Brothers</name>
+    </author>
+    <author>
+      <name>Jason H. Anderson</name>
+    </author>
+    <arxiv:doi>10.1109/SOCC.2017.8226056</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/SOCC.2017.8226056" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.08193v1</id>
+    <title>N3H-Core: Neuron-designed Neural Network Accelerator via FPGA-based Heterogeneous Computing Cores</title>
+    <updated>2021-12-15T15:12:00Z</updated>
+    <link href="https://arxiv.org/abs/2112.08193v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.08193v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accelerating the neural network inference by FPGA has emerged as a popular option, since the reconfigurability and high performance computing capability of FPGA intrinsically satisfies the computation demand of the fast-evolving neural algorithms. However, the popular neural accelerators on FPGA (e.g., Xilinx DPU) mainly utilize the DSP resources for constructing their processing units, while the rich LUT resources are not well exploited. Via the software-hardware co-design approach, in this work, we develop an FPGA-based heterogeneous computing system for neural network acceleration. From the hardware perspective, the proposed accelerator consists of DSP- and LUT-based GEneral Matrix-Multiplication (GEMM) computing cores, which forms the entire computing system in a heterogeneous fashion. The DSP- and LUT-based GEMM cores are computed w.r.t a unified Instruction Set Architecture (ISA) and unified buffers. Along the data flow of the neural network inference path, the computation of the convolution/fully-connected layer is split into two portions, handled by the DSP- and LUT-based GEMM cores asynchronously. From the software perspective, we mathematically and systematically model the latency and resource utilization of the proposed heterogeneous accelerator, regarding varying system design configurations. Through leveraging the reinforcement learning technique, we construct a framework to achieve end-to-end selection and optimization of the design specification of target heterogeneous accelerator, including workload split strategy, mixed-precision quantization scheme, and resource allocation of DSP- and LUT-core. In virtue of the proposed design framework and heterogeneous computing system, our design outperforms the state-of-the-art Mix&amp;Match design with latency reduced by 1.12-1.32x with higher inference accuracy. The N3H-core is open-sourced at: https://github.com/elliothe/N3H_Core.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-15T15:12:00Z</published>
+    <arxiv:comment>11 pages, 12 figures, In Proceedings of the 2022 ACM/SIGDA International Symposium on Field-Programmable Gate Arrays (FPGA'22), February 27-March 1, 2022, Virtual Event, CA, USA</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Yu Gong</name>
+    </author>
+    <author>
+      <name>Zhihan Xu</name>
+    </author>
+    <author>
+      <name>Zhezhi He</name>
+    </author>
+    <author>
+      <name>Weifeng Zhang</name>
+    </author>
+    <author>
+      <name>Xiaobing Tu</name>
+    </author>
+    <author>
+      <name>Xiaoyao Liang</name>
+    </author>
+    <author>
+      <name>Li Jiang</name>
+    </author>
+    <arxiv:doi>10.1145/3490422.3502367</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3490422.3502367" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.03868v2</id>
+    <title>FlightLLM: Efficient Large Language Model Inference with a Complete Mapping Flow on FPGAs</title>
+    <updated>2024-01-09T06:47:46Z</updated>
+    <link href="https://arxiv.org/abs/2401.03868v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.03868v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer-based Large Language Models (LLMs) have made a significant impact on various domains. However, LLMs' efficiency suffers from both heavy computation and memory overheads. Compression techniques like sparsification and quantization are commonly used to mitigate the gap between LLM's computation/memory overheads and hardware capacity. However, existing GPU and transformer-based accelerators cannot efficiently process compressed LLMs, due to the following unresolved challenges: low computational efficiency, underutilized memory bandwidth, and large compilation overheads.
+  This paper proposes FlightLLM, enabling efficient LLMs inference with a complete mapping flow on FPGAs. In FlightLLM, we highlight an innovative solution that the computation and memory overhead of LLMs can be solved by utilizing FPGA-specific resources (e.g., DSP48 and heterogeneous memory hierarchy). We propose a configurable sparse DSP chain to support different sparsity patterns with high computation efficiency. Second, we propose an always-on-chip decode scheme to boost memory bandwidth with mixed-precision support. Finally, to make FlightLLM available for real-world LLMs, we propose a length adaptive compilation method to reduce the compilation overhead. Implemented on the Xilinx Alveo U280 FPGA, FlightLLM achieves 6.0$\times$ higher energy efficiency and 1.8$\times$ better cost efficiency against commercial GPUs (e.g., NVIDIA V100S) on modern LLMs (e.g., LLaMA2-7B) using vLLM and SmoothQuant under the batch size of one. FlightLLM beats NVIDIA A100 GPU with 1.2$\times$ higher throughput using the latest Versal VHK158 FPGA.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-08T13:00:53Z</published>
+    <arxiv:comment>Accepted to FPGA'24</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Shulin Zeng</name>
+    </author>
+    <author>
+      <name>Jun Liu</name>
+    </author>
+    <author>
+      <name>Guohao Dai</name>
+    </author>
+    <author>
+      <name>Xinhao Yang</name>
+    </author>
+    <author>
+      <name>Tianyu Fu</name>
+    </author>
+    <author>
+      <name>Hongyi Wang</name>
+    </author>
+    <author>
+      <name>Wenheng Ma</name>
+    </author>
+    <author>
+      <name>Hanbo Sun</name>
+    </author>
+    <author>
+      <name>Shiyao Li</name>
+    </author>
+    <author>
+      <name>Zixiao Huang</name>
+    </author>
+    <author>
+      <name>Yadong Dai</name>
+    </author>
+    <author>
+      <name>Jintao Li</name>
+    </author>
+    <author>
+      <name>Zehao Wang</name>
+    </author>
+    <author>
+      <name>Ruoyu Zhang</name>
+    </author>
+    <author>
+      <name>Kairui Wen</name>
+    </author>
+    <author>
+      <name>Xuefei Ning</name>
+    </author>
+    <author>
+      <name>Yu Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.07595v1</id>
+    <title>Non-Relational Databases on FPGAs: Survey, Design Decisions, Challenges</title>
+    <updated>2020-07-15T10:22:02Z</updated>
+    <link href="https://arxiv.org/abs/2007.07595v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.07595v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Non-relational database systems (NRDS), such as graph, document, key-value, and wide-column, have gained much attention in various trending (business) application domains like smart logistics, social network analysis, and medical applications, due to their data model variety and scalability. The broad data variety and sheer size of datasets pose unique challenges for the system design and runtime (incl. power consumption). While CPU performance scaling becomes increasingly more difficult, we argue that NRDS can benefit from adding field programmable gate arrays (FPGAs) as accelerators. However, FPGA-accelerated NRDS have not been systematically studied, yet.
+  To facilitate understanding of this emerging domain, we explore the fit of FPGA acceleration for NRDS with a focus on data model variety. We define the term NRDS class as a group of non-relational database systems supporting the same data model. This survey describes and categorizes the inherent differences and non-trivial trade-offs of relevant NRDS classes as well as their commonalities in the context of common design decisions when building such a system with FPGAs. For example, we found in the literature that for key-value stores the FPGA should be placed into the system as a smart network interface card (SmartNIC) to benefit from direct access of the FPGA to the network. However, more complex data models and processing of other classes (e.g., graph and document) commonly require more elaborate near-data or socket accelerator placements where the FPGA respectively has the only or shared access to main memory. Across the different classes, FPGAs can be used as communication layer or for acceleration of operators and data access. We close with open research and engineering challenges to outline the future of FPGA-accelerated NRDS.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-15T10:22:02Z</published>
+    <arxiv:comment>FPGA, hardware acceleration, non-relational databases, graph, document, key-value; 28 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Jonas Dann</name>
+    </author>
+    <author>
+      <name>Daniel Ritter</name>
+    </author>
+    <author>
+      <name>Holger Fröning</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.06955v1</id>
+    <title>FPGA-Accelerated RISC-V ISA Extensions for Efficient Neural Network Inference on Edge Devices</title>
+    <updated>2025-11-10T11:04:01Z</updated>
+    <link href="https://arxiv.org/abs/2511.06955v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.06955v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Edge AI deployment faces critical challenges balancing computational performance, energy efficiency, and resource constraints. This paper presents FPGA-accelerated RISC-V instruction set architecture (ISA) extensions for efficient neural network inference on resource-constrained edge devices. We introduce a custom RISC-V core with four novel ISA extensions (FPGA.VCONV, FPGA.GEMM, FPGA.RELU, FPGA.CUSTOM) and integrated neural network accelerators, implemented and validated on the Xilinx PYNQ-Z2 platform. The complete system achieves 2.14x average latency speedup and 49.1% energy reduction versus an ARM Cortex-A9 software baseline across four benchmark models (MobileNet V2, ResNet-18, EfficientNet Lite, YOLO Tiny). Hardware implementation closes timing with +12.793 ns worst negative slack at 50 MHz while using 0.43% LUTs and 11.4% BRAM for the base core and 38.8% DSPs when accelerators are active. Hardware verification confirms successful FPGA deployment with verified 64 KB BRAM memory interface and AXI interconnect functionality. All performance metrics are obtained from physical hardware measurements. This work establishes a reproducible framework for ISA-guided FPGA acceleration that complements fixed-function ASICs by trading peak performance for programmability.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-10T11:04:01Z</published>
+    <arxiv:comment>12 pages, 7 figures. Includes complete FPGA implementation on PYNQ-Z2 platform with hardware-validated results. Target applications: industrial inspection, agricultural sensing, warehouse robotics, and remote monitoring. Code and bitstreams available at https://github.com/aryapkar/fpga-riscv-nn-extensions</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Arya Parameshwara</name>
+    </author>
+    <author>
+      <name>Santosh Hanamappa Mokashi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1802.00438v1</id>
+    <title>Combined Spatial and Temporal Blocking for High-Performance Stencil Computation on FPGAs Using OpenCL</title>
+    <updated>2018-02-01T10:55:40Z</updated>
+    <link href="https://arxiv.org/abs/1802.00438v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1802.00438v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent developments in High Level Synthesis tools have attracted software programmers to accelerate their high-performance computing applications on FPGAs. Even though it has been shown that FPGAs can compete with GPUs in terms of performance for stencil computation, most previous work achieve this by avoiding spatial blocking and restricting input dimensions relative to FPGA on-chip memory. In this work we create a stencil accelerator using Intel FPGA SDK for OpenCL that achieves high performance without having such restrictions. We combine spatial and temporal blocking to avoid input size restrictions, and employ multiple FPGA-specific optimizations to tackle issues arisen from the added design complexity. Accelerator parameter tuning is guided by our performance model, which we also use to project performance for the upcoming Intel Stratix 10 devices. On an Arria 10 GX 1150 device, our accelerator can reach up to 760 and 375 GFLOP/s of compute performance, for 2D and 3D stencils, respectively, which rivals the performance of a highly-optimized GPU implementation. Furthermore, we estimate that the upcoming Stratix 10 devices can achieve a performance of up to 3.5 TFLOP/s and 1.6 TFLOP/s for 2D and 3D stencil computation, respectively.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-02-01T10:55:40Z</published>
+    <arxiv:comment>FPGA '18: 2018 ACM/SIGDA International Symposium on Field-Programmable Gate Arrays</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Hamid Reza Zohouri</name>
+    </author>
+    <author>
+      <name>Artur Podobas</name>
+    </author>
+    <author>
+      <name>Satoshi Matsuoka</name>
+    </author>
+    <arxiv:doi>10.1145/3174243.3174248</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3174243.3174248" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.18975v4</id>
+    <title>FastMamba: A High-Speed and Efficient Mamba Accelerator on FPGA with Accurate Quantization</title>
+    <updated>2025-07-28T13:28:06Z</updated>
+    <link href="https://arxiv.org/abs/2505.18975v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.18975v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>State Space Models (SSMs), like recent Mamba2, have achieved remarkable performance and received extensive attention. However, deploying Mamba2 on resource-constrained edge devices encounters many problems: severe outliers within the linear layer challenging the quantization, diverse and irregular element-wise tensor operations, and hardware-unfriendly nonlinear functions in the SSM block. To address these issues, this paper presents FastMamba, a dedicated accelerator on FPGA with hardware-algorithm co-design to promote the deployment efficiency of Mamba2. Specifically, we successfully achieve 8-bit quantization for linear layers through Hadamard transformation to eliminate outliers. Moreover, a hardware-friendly and fine-grained power-of-two quantization framework is presented for the SSM block and convolution layer, and a first-order linear approximation is developed to optimize the nonlinear functions. Based on the accurate algorithm quantization, we propose an accelerator that integrates parallel vector processing units, pipelined execution dataflow, and an efficient SSM Nonlinear Approximation Unit, which enhances computational efficiency and reduces hardware complexity. Finally, we evaluate FastMamba on Xilinx VC709 FPGA. For the input prefill task on Mamba2-130M, FastMamba achieves 68.80\times and 8.90\times speedup over Intel Xeon 4210R CPU and NVIDIA RTX 3090 GPU, respectively. In the output decode experiment with Mamba2-2.7B, FastMamba attains 6\times higher energy efficiency than RTX 3090 GPU.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-25T04:54:53Z</published>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Aotao Wang</name>
+    </author>
+    <author>
+      <name>Haikuo Shao</name>
+    </author>
+    <author>
+      <name>Shaobo Ma</name>
+    </author>
+    <author>
+      <name>Zhongfeng Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.11716v1</id>
+    <title>Automated Floorplanning for Partially Reconfigurable Designs on Heterogenrous FPGAs</title>
+    <updated>2020-11-23T20:41:03Z</updated>
+    <link href="https://arxiv.org/abs/2011.11716v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.11716v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Floorplanning problem has been extensively explored for homogeneous FPGAs. Most modern FPGAs consist of heterogeneous resources in the form of configurable logic blocks, DSP blocks, BRAMs and more. Very little work has been done for heterogeneous FPGAs. In addition, features like partial reconfigurability allow on-the-fly changes to the executable design that can result in enhanced performance and very efficient utilization of resources. In this paper, we have designed a floorplanner for Partially Reconfigurable (PR) designs in FPGA that smartly decides one of the three proposed resource allocation schemes to floorplan a particular type of reconfigurable region. We also propose a White Space Detection algorithm for efficient management of white space inside an FPGA in order to reduce the area and the wire length. The floorplanner is demonstrated on Xilinx Virtex 5 and Artix 7 FPGA architectures and can be easily integrated with existing vendor-supplied Place and Route tools. The main objective of the floorplanner is to reduce the wire length, minimize wasted resources and the area. The performance of our floorplanner is evaluated using MCNC benchmarks. We have compared our proposed floorplanner with other previously published results reported in the literature. We observe a substantial improvement in the overall wire length as well as the execution time. Also, the floorplanner was integrated with vendor supplied place and route tools (Xilinx Vivado) to automate the floorplanning flow. The automation process was tested on a partially reconfigurable median filter used in image processing applications.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-23T20:41:03Z</published>
+    <arxiv:comment>This paper was accepted as a poster in ACM SIGDA International Symposium on FPGA, 2016</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Pingakshya Goswami</name>
+    </author>
+    <author>
+      <name>Dinesh Bhatia</name>
+    </author>
+    <arxiv:doi>10.1145/2847263.2847323</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/2847263.2847323" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.05626v1</id>
+    <title>A Composable Dynamic Sparse Dataflow Architecture for Efficient Event-based Vision Processing on FPGA</title>
+    <updated>2024-01-11T02:36:36Z</updated>
+    <link href="https://arxiv.org/abs/2401.05626v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.05626v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Event-based vision represents a paradigm shift in how vision information is captured and processed. By only responding to dynamic intensity changes in the scene, event-based sensing produces far less data than conventional frame-based cameras, promising to springboard a new generation of high-speed, low-power machines for edge intelligence. However, processing such dynamically sparse input originated from event cameras efficiently in real time, particularly with complex deep neural networks (DNN), remains a formidable challenge. Existing solutions that employ GPUs and other frame-based DNN accelerators often struggle to efficiently process the dynamically sparse event data, missing the opportunities to improve processing efficiency with sparse data. To address this, we propose ESDA, a composable dynamic sparse dataflow architecture that allows customized DNN accelerators to be constructed rapidly on FPGAs for event-based vision tasks. ESDA is a modular system that is composed of a set of parametrizable modules for each network layer type. These modules share a uniform sparse token-feature interface and can be connected easily to compose an all-on-chip dataflow accelerator on FPGA for each network model. To fully exploit the intrinsic sparsity in event data, ESDA incorporates the use of submanifold sparse convolutions that largely enhance the activation sparsity throughout the layers while simplifying hardware implementation. Finally, a network architecture and hardware implementation co-optimizing framework that allows tradeoffs between accuracy and performance is also presented. Experimental results demonstrate that when compared with existing GPU and hardware-accelerated solutions, ESDA achieves substantial speedup and improvement in energy efficiency across different applications, and it allows much wider design space for real-world deployments.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-11T02:36:36Z</published>
+    <arxiv:comment>Accepted to FPGA'24</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Yizhao Gao</name>
+    </author>
+    <author>
+      <name>Baoheng Zhang</name>
+    </author>
+    <author>
+      <name>Yuhao Ding</name>
+    </author>
+    <author>
+      <name>Hayden Kwok-Hay So</name>
+    </author>
+    <arxiv:doi>10.1145/3626202.3637558</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3626202.3637558" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.04404v3</id>
+    <title>fRAC: Remote Accelerator Calls on Hostless FPGAs</title>
+    <updated>2026-11-10T08:56:40Z</updated>
+    <link href="https://arxiv.org/abs/2504.04404v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.04404v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hardware accelerators are essential for meeting microsecond-scale demands in distributed applications, but invoking them over the network remains bottlenecked by host software. Host-mediated paths (RPC, RDMA) still rely on the CPU to reassemble requests and launch accelerators, which dominates end-to-end latency, while packet-level offload on SmartNICs lacks any notion of a complete request. We introduce the Remote Accelerator Call (RAC) paradigm, in which transport ingestion, request reassembly, dispatch, and accelerator invocation are handled entirely in hardware. We build fRAC, a hostless prototype that implements this network-to-accelerator interface as a lightweight shim on an FPGA hosting multiple virtualized accelerators, reconfigurable at runtime in a few milliseconds. Serverless functions backed by fine-grained accelerators are a natural fit, since host-mediated invocation overhead can match or exceed their short execution times. fRAC achieves under 7.8us end-to-end latency while sustaining application throughput of up to 90 Gbps. Compared to highly optimized DPDK-based CPU and DPU baselines, it achieves at least 80% lower latency under saturation, while consuming 85% less power.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-06T08:06:08Z</published>
+    <arxiv:comment>Accepted at ACM SIGOPS Annual Technical Conference (ATC) 2026 Previously titled: OffRAC: Offloading Through Remote Accelerator Calls 17 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Ziyi Yang</name>
+    </author>
+    <author>
+      <name>Krishnan B. Iyer</name>
+    </author>
+    <author>
+      <name>Yixi Chen</name>
+    </author>
+    <author>
+      <name>Ran Shu</name>
+    </author>
+    <author>
+      <name>Zsolt István</name>
+    </author>
+    <author>
+      <name>Marco Canini</name>
+    </author>
+    <author>
+      <name>Suhaib A. Fahmy</name>
+    </author>
+    <arxiv:doi>10.1145/3828523.3857070</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3828523.3857070" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.01511v1</id>
+    <title>TreeLUT: An Efficient Alternative to Deep Neural Networks for Inference Acceleration Using Gradient Boosted Decision Trees</title>
+    <updated>2025-01-02T19:38:07Z</updated>
+    <link href="https://arxiv.org/abs/2501.01511v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.01511v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accelerating machine learning inference has been an active research area in recent years. In this context, field-programmable gate arrays (FPGAs) have demonstrated compelling performance by providing massive parallelism in deep neural networks (DNNs). Neural networks (NNs) are computationally intensive during inference, as they require massive amounts of multiplication and addition, which makes their implementations costly. Numerous studies have recently addressed this challenge to some extent using a combination of sparsity induction, quantization, and transformation of neurons or sub-networks into lookup tables (LUTs) on FPGAs. Gradient boosted decision trees (GBDTs) are a high-accuracy alternative to DNNs in a wide range of regression and classification tasks, particularly for tabular datasets. The basic building block of GBDTs is a decision tree, which resembles the structure of binary decision diagrams. FPGA design flows are heavily optimized to implement such a structure efficiently. In addition to decision trees, GBDTs perform simple operations during inference, including comparison and addition. We present TreeLUT as an open-source tool for implementing GBDTs using an efficient quantization scheme, hardware architecture, and pipelining strategy. It primarily utilizes LUTs with no BRAMs or DSPs on FPGAs, resulting in high efficiency. We show the effectiveness of TreeLUT using multiple classification datasets, commonly used to evaluate ultra-low area and latency architectures. Using these benchmarks, we compare our implementation results with existing DNN and GBDT methods, such as DWN, PolyLUT-Add, NeuraLUT, LogicNets, FINN, hls4ml, and others. Our results show that TreeLUT significantly improves hardware utilization, latency, and throughput at competitive accuracy compared to previous works.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-02T19:38:07Z</published>
+    <arxiv:comment>Accepted by FPGA'25 conference</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>Proceedings of the 2025 ACM/SIGDA International Symposium on Field Programmable Gate Arrays (FPGA '25), February 27-March 1, 2025, Monterey, CA, USA</arxiv:journal_ref>
+    <author>
+      <name>Alireza Khataei</name>
+    </author>
+    <author>
+      <name>Kia Bazargan</name>
+    </author>
+    <arxiv:doi>10.1145/3706628.3708877</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3706628.3708877" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1103.1360v2</id>
+    <title>A Secure Asynchronous FPGA Architecture, Experimental Results and Some Debug Feedback</title>
+    <updated>2011-03-08T12:13:20Z</updated>
+    <link href="https://arxiv.org/abs/1103.1360v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1103.1360v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article presents an asynchronous FPGA architecture for implementing cryptographic algorithms secured against physical cryptanalysis. We discuss the suitability of asynchronous reconfigurable architectures for such applications before proceeding to model the side channel and defining our objectives. The logic block architecture is presented in detail. We discuss several solutions for the interconnect architecture, and how these solutions can be ported to other flavours of interconnect (i.e. single driver). Next We discuss in detail a high speed asynchronous configuration chain architecture used to configure our asynchronous FPGA with simulation results, and we present a 3 X 3 prototype FPGA fabricated in 65 nm CMOS. Lastly we present experiments to test the high speed asynchronous configuration chain and evaluate how far our objectives have been achieved with proposed solutions, and we conclude with emphasis on complementary FPGA CAD algorithms, and the effect of CMOS variation on Side-Channel Vulnerability.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-03-07T20:04:05Z</published>
+    <arxiv:comment>18 Pages, 23 figures. In detail description of a 3X3 Aysnchronous FPGA Tape-Out</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Sumanta Chaudhuri</name>
+    </author>
+    <author>
+      <name>Sylvain Guilley</name>
+    </author>
+    <author>
+      <name>Philippe Hoogvorst</name>
+    </author>
+    <author>
+      <name>Jean-Luc Danger</name>
+    </author>
+    <author>
+      <name>Taha Beyrouthy</name>
+    </author>
+    <author>
+      <name>Alin Razafindraibe</name>
+    </author>
+    <author>
+      <name>Laurent Fesquet</name>
+    </author>
+    <author>
+      <name>Marc Renaudin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.03558v1</id>
+    <title>Studying the Potential of Automatic Optimizations in the Intel FPGA SDK for OpenCL</title>
+    <updated>2022-01-10T14:46:29Z</updated>
+    <link href="https://arxiv.org/abs/2201.03558v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.03558v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>High Level Synthesis (HLS) tools, like the Intel FPGA SDK for OpenCL, improve design productivity and enable efficient design space exploration guided by simple program directives (pragmas), but may sometimes miss important optimizations necessary for high performance. In this paper, we present a study of the tradeoffs in HLS optimizations, and the potential of a modern HLS tool in automatically optimizing an application. We perform the study on a 5-stage camera ISP pipeline using the Intel FPGA SDK for OpenCL and an Arria 10 FPGA Dev Kit. We show that automatic optimizations in the HLS tool are valuable, achieving a up to 2.7X speedup over equivalent CPU execution. With further hand tuning, however, we can achieve up to 36.5X speedup over CPU. We draw several specific lessons about the effectiveness of automatic optimizations guided by simple directives, and the nature of manual rewriting required for high performance.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-10T14:46:29Z</published>
+    <arxiv:comment>Presented in FPGA'20 as a poster. Proceedings of the 2020 ACM/SIGDA International Symposium on Field-Programmable Gate Arrays. 2020</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Adel Ejjeh</name>
+    </author>
+    <author>
+      <name>Vikram Adve</name>
+    </author>
+    <author>
+      <name>Rob Rutenbar</name>
+    </author>
+    <arxiv:doi>10.1145/3373087.3375355</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3373087.3375355" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.11582v3</id>
+    <title>FADO: Floorplan-Aware Directive Optimization for High-Level Synthesis Designs on Multi-Die FPGAs</title>
+    <updated>2023-02-05T08:02:14Z</updated>
+    <link href="https://arxiv.org/abs/2212.11582v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.11582v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-die FPGAs are widely adopted to deploy large hardware accelerators. Two factors impede the performance optimization of HLS designs implemented on multi-die FPGAs. On the one hand, the long net delay due to nets crossing die-boundaries results in an NP-hard problem to properly floorplan and pipeline an application. On the other hand, traditional automated searching flow for HLS directive optimizations targets single-die FPGAs, and hence, it cannot consider the resource constraints on each die and the timing issue incurred by the die-crossings. Further, it leads to an excessively long runtime to legalize the floorplan of HLS designs generated under each group of configurations during directive optimization due to the large design scale.
+  To co-optimize the directives and floorplan of HLS designs on multi-die FPGAs, we propose the FADO framework, which formulates the directive-floorplan co-search problem based on the multi-choice multi-dimensional bin-packing and solves it using an iterative optimization flow. For each step of directive search, a latency-bottleneck-guided greedy algorithm searches for more efficient directive configurations. For floorplanning, instead of repetitively incurring global floorplanning algorithms, we implement a more efficient incremental floorplan legalization algorithm. It mainly applies the worst-fit online bin-packing algorithm to balance the floorplan, together with an offline best-fit-decreasing re-packing to compact the floorplan, followed by pipelining of long wires crossing die-boundaries.
+  Through experiments on HLS designs mixing dataflow and non-dataflow kernels, FADO not only well-automates the co-optimization and finishes within 693X~4925X shorter runtime, compared with DSE assisted by global floorplanning, but also yields an improvement of 1.16X~8.78X in overall workflow execution time after implementation on the Xilinx Alveo U250 FPGA.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-22T10:18:35Z</published>
+    <arxiv:comment>Accepted as a conference paper at FPGA '23. Open source at: https://github.com/RipperJ/FADO</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Linfeng Du</name>
+    </author>
+    <author>
+      <name>Tingyuan Liang</name>
+    </author>
+    <author>
+      <name>Sharad Sinha</name>
+    </author>
+    <author>
+      <name>Zhiyao Xie</name>
+    </author>
+    <author>
+      <name>Wei Zhang</name>
+    </author>
+    <arxiv:doi>10.1145/3543622.3573188</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3543622.3573188" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39570v1</id>
+    <title>LLM Agent-Based Design of RISC-V CPUs with FPGA-in-the-Loop Evaluation</title>
+    <updated>2026-10-29T08:14:01Z</updated>
+    <link href="https://arxiv.org/abs/2610.39570v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39570v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Long-run RTL simulation of CPU candidates can take hours, while short diagnostic runs may miss performance degradation that emerges later in execution. This evaluation cost can delay design decisions in LLM-agent-based CPU development. We present a development environment in which LLM agents implement CPU candidates on an FPGA and use on-board performance measurements to guide design decisions. We applied it to the human-supervised development of a single-cycle RV32I core into a three-wide out-of-order RV32IM core. The final design reaches 5.61 CoreMark/MHz at 130 MHz on a Artix-7 FPGA. For the same CPU candidate running 8,000 CoreMark iterations, FPGA evaluation, including implementation, was 9.6x faster than single-threaded RTL simulation. In one case, board measurements revealed long-run performance degradation in a candidate that improved in a short diagnostic run. The result guided candidate selection and led to RTL-based root-cause analysis and a fix.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T08:14:01Z</published>
+    <arxiv:comment>5 pages, 6 figures, 2 tables. Submitted to IEEE ISCAS 2027. Code and data: https://github.com/kadomoto-lab/llm-cpu-fpga-loop</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Leo Itoh</name>
+    </author>
+    <author>
+      <name>Junichiro Kadomoto</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.15666v1</id>
+    <title>A survey on FPGA-based accelerator for ML models</title>
+    <updated>2024-12-20T08:30:40Z</updated>
+    <link href="https://arxiv.org/abs/2412.15666v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.15666v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper thoroughly surveys machine learning (ML) algorithms acceleration in hardware accelerators, focusing on Field-Programmable Gate Arrays (FPGAs). It reviews 287 out of 1138 papers from the past six years, sourced from four top FPGA conferences. Such selection underscores the increasing integration of ML and FPGA technologies and their mutual importance in technological advancement. Research clearly emphasises inference acceleration (81\%) compared to training acceleration (13\%). Additionally, the findings reveals that CNN dominates current FPGA acceleration research while emerging models like GNN show obvious growth trends. The categorization of the FPGA research papers reveals a wide range of topics, demonstrating the growing relevance of ML in FPGA research. This comprehensive analysis provides valuable insights into the current trends and future directions of FPGA research in the context of ML applications.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-20T08:30:40Z</published>
+    <arxiv:comment>16 pages, 4 figures (Working paper)</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Feng Yan</name>
+    </author>
+    <author>
+      <name>Andreas Koch</name>
+    </author>
+    <author>
+      <name>Oliver Sinnen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.11117v1</id>
+    <title>Towards Autonomous Accelerator Design: FPGA Accelerator Generation with SECDA</title>
+    <updated>2026-06-09T17:14:44Z</updated>
+    <link href="https://arxiv.org/abs/2606.11117v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.11117v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Designing FPGA-based accelerators for modern artificial intelligence workloads requires exploring a large and complex hardware design space that involves architectural parameters, data flow strategies, and memory hierarchies, making the process very time consuming. While existing methodologies such as SECDA enable rapid hardware-software co-design through SystemC simulation and FPGA execution, identifying efficient accelerator configurations remains a largely manual process requiring extensive domain knowledge. SECDA-DSE is a framework that integrates Large Language Models (LLMs) into the SECDA ecosystem to guide design space exploration (DSE) of FPGA-based accelerators. It combines a structured DSE Explorer for generating candidate architectures with an LLM Stack that performs reasoning-guided exploration using retrieval-augmented generation and chain-of-thought prompting, coupled with a feedback loop for iterative and reinforced refinement. Building on our previous work introducing SECDA-DSE, this paper extends its evaluation by generating three accelerator designs, including element-wise vector multiplication, 2D convolution, and matrix transpose, and performing end-to-end execution on FPGA hardware. The results show that SECDA-DSE can generate SECDA-compliant accelerator designs that are successfully synthesized and executed on FPGA hardware. Furthermore, the generated designs capture kernel-specific trade-offs between compute parallelism and data movement, highlighting the potential of LLM-guided exploration to adapt architectural configurations across diverse workloads while reducing exploration time and the need for extensive human expertise.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-09T17:14:44Z</published>
+    <arxiv:comment>Accepted to the Machine Learning for Architecture and Systems Workshop (MLArchSys), co-located with ISCA 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Vinamra Sharma</name>
+    </author>
+    <author>
+      <name>Xingjian Fu</name>
+    </author>
+    <author>
+      <name>Jude Haris</name>
+    </author>
+    <author>
+      <name>José Cano</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1811.08634v4</id>
+    <title>Synetgy: Algorithm-hardware Co-design for ConvNet Accelerators on Embedded FPGAs</title>
+    <updated>2020-05-11T01:45:12Z</updated>
+    <link href="https://arxiv.org/abs/1811.08634v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1811.08634v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Using FPGAs to accelerate ConvNets has attracted significant attention in recent years. However, FPGA accelerator design has not leveraged the latest progress of ConvNets. As a result, the key application characteristics such as frames-per-second (FPS) are ignored in favor of simply counting GOPs, and results on accuracy, which is critical to application success, are often not even reported. In this work, we adopt an algorithm-hardware co-design approach to develop a ConvNet accelerator called Synetgy and a novel ConvNet model called DiracDeltaNet$^{\dagger}$. Both the accelerator and ConvNet are tailored to FPGA requirements. DiracDeltaNet, as the name suggests, is a ConvNet with only $1\times 1$ convolutions while spatial convolutions are replaced by more efficient shift operations. DiracDeltaNet achieves competitive accuracy on ImageNet (88.7\% top-5), but with 42$\times$ fewer parameters and 48$\times$ fewer OPs than VGG16. We further quantize DiracDeltaNet's weights to 4-bit and activations to 4-bits, with less than 1\% accuracy loss. These quantizations exploit well the nature of FPGA hardware. In short, DiracDeltaNet's small model size, low computational OP count, low precision and simplified operators allow us to co-design a highly customized computing unit for an FPGA. We implement the computing units for DiracDeltaNet on an Ultra96 SoC system through high-level synthesis. Our accelerator's final top-5 accuracy of 88.1\% on ImageNet, is higher than all the previously reported embedded FPGA accelerators. In addition, the accelerator reaches an inference speed of 66.3 FPS on the ImageNet classification task, surpassing prior works with similar accuracy by at least 11.6$\times$.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-11-21T08:42:30Z</published>
+    <arxiv:comment>Update to the latest results</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yifan Yang</name>
+    </author>
+    <author>
+      <name>Qijing Huang</name>
+    </author>
+    <author>
+      <name>Bichen Wu</name>
+    </author>
+    <author>
+      <name>Tianjun Zhang</name>
+    </author>
+    <author>
+      <name>Liang Ma</name>
+    </author>
+    <author>
+      <name>Giulio Gambardella</name>
+    </author>
+    <author>
+      <name>Michaela Blott</name>
+    </author>
+    <author>
+      <name>Luciano Lavagno</name>
+    </author>
+    <author>
+      <name>Kees Vissers</name>
+    </author>
+    <author>
+      <name>John Wawrzynek</name>
+    </author>
+    <author>
+      <name>Kurt Keutzer</name>
+    </author>
+    <arxiv:doi>10.1145/3289602.3293902</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3289602.3293902" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1701.03534v1</id>
+    <title>An OpenCL(TM) Deep Learning Accelerator on Arria 10</title>
+    <updated>2017-01-13T00:31:15Z</updated>
+    <link href="https://arxiv.org/abs/1701.03534v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1701.03534v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Convolutional neural nets (CNNs) have become a practical means to perform vision tasks, particularly in the area of image classification. FPGAs are well known to be able to perform convolutions efficiently, however, most recent efforts to run CNNs on FPGAs have shown limited advantages over other devices such as GPUs. Previous approaches on FPGAs have often been memory bound due to the limited external memory bandwidth on the FPGA device. We show a novel architecture written in OpenCL(TM), which we refer to as a Deep Learning Accelerator (DLA), that maximizes data reuse and minimizes external memory bandwidth. Furthermore, we show how we can use the Winograd transform to significantly boost the performance of the FPGA. As a result, when running our DLA on Intel's Arria 10 device we can achieve a performance of 1020 img/s, or 23 img/s/W when running the AlexNet CNN benchmark. This comes to 1382 GFLOPs and is 10x faster with 8.4x more GFLOPS and 5.8x better efficiency than the state-of-the-art on FPGAs. Additionally, 23 img/s/W is competitive against the best publicly known implementation of AlexNet on nVidia's TitanX GPU.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-01-13T00:31:15Z</published>
+    <arxiv:comment>To be published at FPGA 2017</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Utku Aydonat</name>
+    </author>
+    <author>
+      <name>Shane O'Connell</name>
+    </author>
+    <author>
+      <name>Davor Capalija</name>
+    </author>
+    <author>
+      <name>Andrew C. Ling</name>
+    </author>
+    <author>
+      <name>Gordon R. Chiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.08496v1</id>
+    <title>CoQMoE: Co-Designed Quantization and Computation Orchestration for Mixture-of-Experts Vision Transformer on FPGA</title>
+    <updated>2025-06-10T06:49:20Z</updated>
+    <link href="https://arxiv.org/abs/2506.08496v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.08496v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision Transformers (ViTs) exhibit superior performance in computer vision tasks but face deployment challenges on resource-constrained devices due to high computational/memory demands. While Mixture-of-Experts Vision Transformers (MoE-ViTs) mitigate this through a scalable architecture with sub-linear computational growth, their hardware implementation on FPGAs remains constrained by resource limitations. This paper proposes a novel accelerator for efficiently implementing quantized MoE models on FPGAs through two key innovations: (1) A dual-stage quantization scheme combining precision-preserving complex quantizers with hardware-friendly simplified quantizers via scale reparameterization, with only 0.28 $\%$ accuracy loss compared to full precision; (2) A resource-aware accelerator architecture featuring latency-optimized streaming attention kernels and reusable linear operators, effectively balancing performance and resource consumption. Experimental results demonstrate that our accelerator achieves nearly 155 frames per second, a 5.35$\times$ improvement in throughput, and over $80\%$ energy reduction compared to state-of-the-art (SOTA) FPGA MoE accelerators, while maintaining $&lt;1\%$ accuracy loss across vision benchmarks. Our implementation is available at https://github.com/DJ000011/CoQMoE.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-10T06:49:20Z</published>
+    <arxiv:comment>Accepted by Euro-Par 2025 (oral)</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Jiale Dong</name>
+    </author>
+    <author>
+      <name>Hao Wu</name>
+    </author>
+    <author>
+      <name>Zihao Wang</name>
+    </author>
+    <author>
+      <name>Wenqi Lou</name>
+    </author>
+    <author>
+      <name>Zhendong Zheng</name>
+    </author>
+    <author>
+      <name>Lei Gong</name>
+    </author>
+    <author>
+      <name>Chao Wang</name>
+    </author>
+    <author>
+      <name>Xuehai Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.20675v1</id>
+    <title>VQ4SNN: Vector Quantization for Memory-Efficient FPGA Spiking Neural Networks</title>
+    <updated>2026-06-12T15:33:36Z</updated>
+    <link href="https://arxiv.org/abs/2606.20675v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.20675v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Spiking Neural Networks (SNNs) offer an energy-efficient paradigm for edge AI, making them attractive for hardware acceleration. However, deploying dense SNNs on FPGAs is constrained by limited on-chip memory for synaptic weight storage. To address this bottleneck, we propose VQ4SNN, a hardware-aware architecture that reduces memory requirements through Vector Quantization (VQ)-based weight sharing. To the best of our knowledge, this is the first application of VQ to pipelined spatial-dataflow SNN accelerators on FPGAs. VQ4SNN replaces conventional weight storage with a two-level memory organization consisting of compact pointers and a shared codebook of quantized weight vectors. The proposed design integrates FPGA-aware memory mapping with analytical VQ parameter selection, enabling efficient deployment on such accelerators while preserving inference accuracy. The experimental results show a reduction of 52-61% in the total number of BRAMs compared to the state-of-the-art uncompressed FPGA SNNs without increasing overall logic utilization.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-12T15:33:36Z</published>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Dimitrios Sekertzis</name>
+    </author>
+    <author>
+      <name>Giorgos Dimitrakopoulos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1702.06392v2</id>
+    <title>A GPU-Outperforming FPGA Accelerator Architecture for Binary Convolutional Neural Networks</title>
+    <updated>2017-06-08T16:09:55Z</updated>
+    <link href="https://arxiv.org/abs/1702.06392v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1702.06392v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>FPGA-based hardware accelerators for convolutional neural networks (CNNs) have obtained great attentions due to their higher energy efficiency than GPUs. However, it is challenging for FPGA-based solutions to achieve a higher throughput than GPU counterparts. In this paper, we demonstrate that FPGA acceleration can be a superior solution in terms of both throughput and energy efficiency when a CNN is trained with binary constraints on weights and activations. Specifically, we propose an optimized FPGA accelerator architecture tailored for bitwise convolution and normalization that features massive spatial parallelism with deep pipelines stages. A key advantage of the FPGA accelerator is that its performance is insensitive to data batch size, while the performance of GPU acceleration varies largely depending on the batch size of the data. Experiment results show that the proposed accelerator architecture for binary CNNs running on a Virtex-7 FPGA is 8.3x faster and 75x more energy-efficient than a Titan X GPU for processing online individual requests in small batch sizes. For processing static data in large batch sizes, the proposed solution is on a par with a Titan X GPU in terms of throughput while delivering 9.5x higher energy efficiency.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-02-20T05:21:34Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Yixing Li</name>
+    </author>
+    <author>
+      <name>Zichuan Liu</name>
+    </author>
+    <author>
+      <name>Kai Xu</name>
+    </author>
+    <author>
+      <name>Hao Yu</name>
+    </author>
+    <author>
+      <name>Fengbo Ren</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1712.08934v3</id>
+    <title>A Survey of FPGA-Based Neural Network Accelerator</title>
+    <updated>2018-12-06T07:28:26Z</updated>
+    <link href="https://arxiv.org/abs/1712.08934v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1712.08934v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent researches on neural network have shown significant advantage in machine learning over traditional algorithms based on handcrafted features and models. Neural network is now widely adopted in regions like image, speech and video recognition. But the high computation and storage complexity of neural network inference poses great difficulty on its application. CPU platforms are hard to offer enough computation capacity. GPU platforms are the first choice for neural network process because of its high computation capacity and easy to use development frameworks.
+  On the other hand, FPGA-based neural network inference accelerator is becoming a research topic. With specifically designed hardware, FPGA is the next possible solution to surpass GPU in speed and energy efficiency. Various FPGA-based accelerator designs have been proposed with software and hardware optimization techniques to achieve high speed and energy efficiency. In this paper, we give an overview of previous work on neural network inference accelerators based on FPGA and summarize the main techniques used. An investigation from software to hardware, from circuit level to system level is carried out to complete analysis of FPGA-based neural network inference accelerator design and serves as a guide to future work.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-12-24T14:54:41Z</published>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Kaiyuan Guo</name>
+    </author>
+    <author>
+      <name>Shulin Zeng</name>
+    </author>
+    <author>
+      <name>Jincheng Yu</name>
+    </author>
+    <author>
+      <name>Yu Wang</name>
+    </author>
+    <author>
+      <name>Huazhong Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.11272v1</id>
+    <title>Optimization of FPGA-based CNN Accelerators Using Metaheuristics</title>
+    <updated>2022-09-22T18:57:49Z</updated>
+    <link href="https://arxiv.org/abs/2209.11272v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.11272v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, convolutional neural networks (CNNs) have demonstrated their ability to solve problems in many fields and with accuracy that was not possible before. However, this comes with extensive computational requirements, which made general CPUs unable to deliver the desired real-time performance. At the same time, FPGAs have seen a surge in interest for accelerating CNN inference. This is due to their ability to create custom designs with different levels of parallelism. Furthermore, FPGAs provide better performance per watt compared to GPUs. The current trend in FPGA-based CNN accelerators is to implement multiple convolutional layer processors (CLPs), each of which is tailored for a subset of layers. However, the growing complexity of CNN architectures makes optimizing the resources available on the target FPGA device to deliver optimal performance more challenging. In this paper, we present a CNN accelerator and an accompanying automated design methodology that employs metaheuristics for partitioning available FPGA resources to design a Multi-CLP accelerator. Specifically, the proposed design tool adopts simulated annealing (SA) and tabu search (TS) algorithms to find the number of CLPs required and their respective configurations to achieve optimal performance on a given target FPGA device. Here, the focus is on the key specifications and hardware resources, including digital signal processors, block RAMs, and off-chip memory bandwidth. Experimental results and comparisons using four well-known benchmark CNNs are presented demonstrating that the proposed acceleration framework is both encouraging and promising. The SA-/TS-based Multi-CLP achieves 1.31x - 2.37x higher throughput than the state-of-the-art Single-/Multi-CLP approaches in accelerating AlexNet, SqueezeNet 1.1, VGGNet, and GoogLeNet architectures on the Xilinx VC707 and VC709 FPGA boards.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-22T18:57:49Z</published>
+    <arxiv:comment>23 pages, 7 figures, 9 tables. in The Journal of Supercomputing, 2022</arxiv:comment>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Sadiq M. Sait</name>
+    </author>
+    <author>
+      <name>Aiman El-Maleh</name>
+    </author>
+    <author>
+      <name>Mohammad Altakrouri</name>
+    </author>
+    <author>
+      <name>Ahmad Shawahna</name>
+    </author>
+    <arxiv:doi>10.1007/s11227-022-04787-8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11227-022-04787-8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.14350v2</id>
+    <title>Callipepla: Stream Centric Instruction Set and Mixed Precision for Accelerating Conjugate Gradient Solver</title>
+    <updated>2022-12-29T06:43:44Z</updated>
+    <link href="https://arxiv.org/abs/2209.14350v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.14350v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The continued growth in the processing power of FPGAs coupled with high bandwidth memories (HBM), makes systems like the Xilinx U280 credible platforms for linear solvers which often dominate the run time of scientific and engineering applications. In this paper, we present Callipepla, an accelerator for a preconditioned conjugate gradient linear solver (CG). FPGA acceleration of CG faces three challenges: (1) how to support an arbitrary problem and terminate acceleration processing on the fly, (2) how to coordinate long-vector data flow among processing modules, and (3) how to save off-chip memory bandwidth and maintain double (FP64) precision accuracy. To tackle the three challenges, we present (1) a stream-centric instruction set for efficient streaming processing and control, (2) vector streaming reuse (VSR) and decentralized vector flow scheduling to coordinate vector data flow among modules and further reduce off-chip memory accesses with a double memory channel design, and (3) a mixed precision scheme to save bandwidth yet still achieve effective double precision quality solutions. To the best of our knowledge, this is the first work to introduce the concept of VSR for data reusing between on-chip modules to reduce unnecessary off-chip accesses for FPGA accelerators. We prototype the accelerator on a Xilinx U280 HBM FPGA. Our evaluation shows that compared to the Xilinx HPC product, the XcgSolver, Callipepla achieves a speedup of 3.94x, 3.36x higher throughput, and 2.94x better energy efficiency. Compared to an NVIDIA A100 GPU which has 4x the memory bandwidth of Callipepla, we still achieve 77% of its throughput with 3.34x higher energy efficiency. The code is available at https://github.com/UCLA-VAST/Callipepla.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-28T18:26:30Z</published>
+    <arxiv:comment>To appear in FPGA 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Linghao Song</name>
+    </author>
+    <author>
+      <name>Licheng Guo</name>
+    </author>
+    <author>
+      <name>Suhail Basalama</name>
+    </author>
+    <author>
+      <name>Yuze Chi</name>
+    </author>
+    <author>
+      <name>Robert F. Lucas</name>
+    </author>
+    <author>
+      <name>Jason Cong</name>
+    </author>
+    <arxiv:doi>10.1145/3543622.3573182</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3543622.3573182" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.03910v1</id>
+    <title>A Survey of Spiking Neural Network Accelerator on FPGA</title>
+    <updated>2023-07-08T06:02:12Z</updated>
+    <link href="https://arxiv.org/abs/2307.03910v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.03910v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Due to the ability to implement customized topology, FPGA is increasingly used to deploy SNNs in both embedded and high-performance applications. In this paper, we survey state-of-the-art SNN implementations and their applications on FPGA. We collect the recent widely-used spiking neuron models, network structures, and signal encoding formats, followed by the enumeration of related hardware design schemes for FPGA-based SNN implementations. Compared with the previous surveys, this manuscript enumerates the application instances that applied the above-mentioned technical schemes in recent research. Based on that, we discuss the actual acceleration potential of implementing SNN on FPGA. According to our above discussion, the upcoming trends are discussed in this paper and give a guideline for further advancement in related subjects.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-08T06:02:12Z</published>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Murat Isik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1606.06483v1</id>
+    <title>A Soft Processor Overlay with Tightly-coupled FPGA Accelerator</title>
+    <updated>2016-06-21T09:00:33Z</updated>
+    <link href="https://arxiv.org/abs/1606.06483v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1606.06483v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>FPGA overlays are commonly implemented as coarse-grained reconfigurable architectures with a goal to improve designers' productivity through balancing flexibility and ease of configuration of the underlying fabric. To truly facilitate full application acceleration, it is often necessary to also include a highly efficient processor that integrates and collaborates with the accelerators while maintaining the benefits of being implemented within the same overlay framework. This paper presents an open-source soft processor that is designed to tightly-couple with FPGA accelerators as part of an overlay framework. RISC-V is chosen as the instruction set for its openness and portability, and the soft processor is designed as a 4-stage pipeline to balance resource consumption and performance when implemented on FPGAs. The processor is generically implemented so as to promote design portability and compatibility across different FPGA platforms. Experimental results show that integrated software-hardware applications using the proposed tightly-coupled architecture achieve comparable performance as hardware-only accelerators while the proposed architecture provides additional run-time flexibility. The processor has been synthesized to both low-end and high-performance FPGA families from different vendors, achieving the highest frequency of 268.67MHz and resource consumption comparable to existing RISC-V designs.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-06-21T09:00:33Z</published>
+    <arxiv:comment>Presented at 2nd International Workshop on Overlay Architectures for FPGAs (OLAF 2016) arXiv:1605.08149</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Ho-Cheung Ng</name>
+    </author>
+    <author>
+      <name>Cheng Liu</name>
+    </author>
+    <author>
+      <name>Hayden Kwok-Hay So</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.08740v1</id>
+    <title>Architectural Design and Performance Analysis of FPGA based AI Accelerators: A Comprehensive Review</title>
+    <updated>2026-02-25T17:53:35Z</updated>
+    <link href="https://arxiv.org/abs/2603.08740v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.08740v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep learning (DL) has emerged as a rapidly developing advanced technology, enabling the performance of complex tasks involving image recognition, natural language processing, and autonomous decision-making with high levels of accuracy. However, as these technologies evolve and strive to meet the growing demands of real-life applications, the complexity of DL models continues to increase. These models require processing of massive volumes of data, demanding substantial computational power and memory bandwidth. This gives rise to the critical need for hardware accelerators that can deliver both high performance and energy efficiency. Accelerator types include ASIC based solutions, GPU accelerators, and FPGA based implementations. The limitations of ASIC and GPU accelerators have led to FPGAs becoming one of the prominent solutions, offering distinct advantages for DL workloads. FPGAs provide a flexible and reconfigurable platform, allowing model specific customization while maintaining high efficiency. This article explores various hardware level optimizations for DL. These optimizations include techniques such as loop pipelining, parallelism, quantization, and various memory hierarchy enhancements. In addition, it provides an overview of state-of-the-art FPGA-based neural network accelerators. Through the study and analysis of these accelerators, several challenges have been identified, paving the way for future optimizations and innovations in the design of FPGA-based hardware accelerators.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-25T17:53:35Z</published>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Soumita Chatterjee</name>
+    </author>
+    <author>
+      <name>Sudip Ghosh</name>
+    </author>
+    <author>
+      <name>Tamal Ghosh</name>
+    </author>
+    <author>
+      <name>Hafizur Rahaman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.01536v2</id>
+    <title>A CNN Accelerator on FPGA Using Depthwise Separable Convolution</title>
+    <updated>2018-09-06T18:25:41Z</updated>
+    <link href="https://arxiv.org/abs/1809.01536v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.01536v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Convolutional neural networks (CNNs) have been widely deployed in the fields of computer vision and pattern recognition because of their high accuracy. However, large convolution operations are computing-intensive that often requires a powerful computing platform such as Graphics Processing Unit (GPU). This makes it difficult to apply CNNs to portable devices. The state-of-the-art CNNs, such as MobileNetV2 and Xception, adopt depthwise separable convolution to replace the standard convolution for embedded platforms. That significantly reduces operations and parameters with only limited loss in accuracy. This highly structured model is very suitable for Field-Programmable Gate Array (FPGA) implementation. In this paper, a scalable high performance depthwise separable convolution optimized CNN accelerator is proposed. The accelerator can be fit into an FPGA of different sizes, provided the balancing between hardware resources and processing speed. As an example, MobileNetV2 is implemented on Arria 10 SoC FPGA, and the results show this accelerator can classify each picture from ImageNet in 3.75ms, which is about 266.6 frames per second. This achieves 20x speedup if compared to CPU.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-09-03T21:14:54Z</published>
+    <arxiv:comment>Accepted by IEEE Transaction on Circuits and Systems II: Express Briefs, Volume 65, Issue 10, Oct 2018</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Lin Bai</name>
+    </author>
+    <author>
+      <name>Yiming Zhao</name>
+    </author>
+    <author>
+      <name>Xinming Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.05920v1</id>
+    <title>LLM-Driven Design Space Exploration of FPGA-based Accelerators</title>
+    <updated>2026-05-07T09:29:59Z</updated>
+    <link href="https://arxiv.org/abs/2605.05920v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.05920v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Designing field-programmable gate array (FPGA)-based accelerators for modern artificial intelligence workloads requires navigating a large and complex hardware design space encompassing architectural parameters, dataflow strategies, and memory hierarchies, making the process time-consuming and resource-intensive. While the SECDA methodology enables rapid hardware-software co-design of accelerators through SystemC simulation and FPGA execution, identifying optimal accelerator configurations still requires substantial manual effort and domain expertise. This work presents SECDA-DSE, a framework that integrates Large Language Models (LLMs) into the SECDA ecosystem, comprising tools built around SECDA to automate the design space exploration (DSE) of FPGA-based accelerators. SECDA-DSE combines a structured DSE Explorer for generating accelerator configurations with an LLM Stack that performs reasoning-guided exploration using retrieval-augmented generation and chain-of-thought prompting, alongside a feedback loop that enables reinforced fine-tuning for continuous improvement. We demonstrate the feasibility of SECDA-DSE through an initial high-level synthesis based evaluation of a generated accelerator design that meets synthesis timing and resource constraints on an Zynq-7000 FPGA.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-07T09:29:59Z</published>
+    <arxiv:comment>Accepted to the Workshop on Intelligent System Design (InSyDe) co-located with EuroSys '26</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Vinamra Sharma</name>
+    </author>
+    <author>
+      <name>Xingjian Fu</name>
+    </author>
+    <author>
+      <name>Jude Haris</name>
+    </author>
+    <author>
+      <name>José Cano</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.06580v1</id>
+    <title>RISCBench: Benchmarking RISC-V Orchestration Efficiency in FPGA and FPGA-Like Computing Engines</title>
+    <updated>2025-12-27T22:24:59Z</updated>
+    <link href="https://arxiv.org/abs/2603.06580v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.06580v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Heterogeneous systems increasingly rely on RISC-V cores as orchestration engines to manage data movement, synchronization, and scheduling across accelerators and reconfigurable fabrics. Conventional performance metrics, such as FLOPs, TOPS/W, or energy per operation, do not capture orchestration efficiency, even though it often dictates sustained system behavior. This gap is increasingly relevant as systems evolve toward tightly coupled heterogeneous fabrics and co-packaged accelerators, where control-plane behavior determines whether these platforms achieve their promised performance.
+  We present RISCBench, a kernel benchmark suite and open methodology for quantifying orchestration efficiency. RISCBench introduces the Sustained Instantaneous Throughput (SIT) metric, which accumulates instantaneous throughput over near-aggregate execution intervals, capturing sustained efficiency beyond peak rates. The methodology is evaluated across representative platforms spanning soft and hard RISC-V orchestration engines, including FPGA-based prototyping and accelerator-class implementations. Results highlight synchronization and data residency driven tradeoffs that limit realized throughput beyond peak performance, motivating SIT as a practical, platform-independent descriptor for evaluating orchestration efficiency in heterogeneous systems and AI inference applications.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-27T22:24:59Z</published>
+    <arxiv:comment>Appears in The ACM/SIGDA International Symposium on Field-Programmable Gate Arrays conference, FPGA 2026 | February 22-24, 2026 | Seaside, CA, USA. KEYWORDS: Efficiency; Orchestration; RISC-V; AI Inference; Sustainability; SWaP-C</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Dave Ojika</name>
+    </author>
+    <author>
+      <name>Projjal Gupta</name>
+    </author>
+    <author>
+      <name>Preethi Budi</name>
+    </author>
+    <author>
+      <name>Herman Lam</name>
+    </author>
+    <author>
+      <name>Shreya Mehrotra</name>
+    </author>
+    <arxiv:doi>10.1145/3748173.3779569</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3748173.3779569" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.03177v1</id>
+    <title>Systolic-CNN: An OpenCL-defined Scalable Run-time-flexible FPGA Accelerator Architecture for Accelerating Convolutional Neural Network Inference in Cloud/Edge Computing</title>
+    <updated>2020-12-06T03:53:11Z</updated>
+    <link href="https://arxiv.org/abs/2012.03177v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.03177v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents Systolic-CNN, an OpenCL-defined scalable, run-time-flexible FPGA accelerator architecture, optimized for accelerating the inference of various convolutional neural networks (CNNs) in multi-tenancy cloud/edge computing. The existing OpenCL-defined FPGA accelerators for CNN inference are insufficient due to limited flexibility for supporting multiple CNN models at run time and poor scalability resulting in underutilized FPGA resources and limited computational parallelism. Systolic-CNN adopts a highly pipelined and paralleled 1-D systolic array architecture, which efficiently explores both spatial and temporal parallelism for accelerating CNN inference on FPGAs. Systolic-CNN is highly scalable and parameterized, which can be easily adapted by users to achieve up to 100% utilization of the coarse-grained computation resources (i.e., DSP blocks) for a given FPGA. Systolic-CNN is also run-time-flexible in the context of multi-tenancy cloud/edge computing, which can be time-shared to accelerate a variety of CNN models at run time without the need of recompiling the FPGA kernel hardware nor reprogramming the FPGA. The experiment results based on an Intel Arria/Stratix 10 GX FPGA Development board show that the optimized single-precision implementation of Systolic-CNN can achieve an average inference latency of 7ms/2ms, 84ms/33ms, 202ms/73ms, 1615ms/873ms, and 900ms/498ms per image for accelerating AlexNet, ResNet-50, ResNet-152, RetinaNet, and Light-weight RetinaNet, respectively. Codes are available at https://github.com/PSCLab-ASU/Systolic-CNN.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-06T03:53:11Z</published>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Akshay Dua</name>
+    </author>
+    <author>
+      <name>Yixing Li</name>
+    </author>
+    <author>
+      <name>Fengbo Ren</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.03043v1</id>
+    <title>LUXOR: An FPGA Logic Cell Architecture for Efficient Compressor Tree Implementations</title>
+    <updated>2020-03-06T05:54:11Z</updated>
+    <link href="https://arxiv.org/abs/2003.03043v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.03043v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose two tiers of modifications to FPGA logic cell architecture to deliver a variety of performance and utilization benefits with only minor area overheads. In the irst tier, we augment existing commercial logic cell datapaths with a 6-input XOR gate in order to improve the expressiveness of each element, while maintaining backward compatibility. This new architecture is vendor-agnostic, and we refer to it as LUXOR. We also consider a secondary tier of vendor-speciic modifications to both Xilinx and Intel FPGAs, which we refer to as X-LUXOR+ and I-LUXOR+ respectively. We demonstrate that compressor tree synthesis using generalized parallel counters (GPCs) is further improved with the proposed modifications. Using both the Intel adaptive logic module and the Xilinx slice at the 65nm technology node for a comparative study, it is shown that the silicon area overhead is less than 0.5% for LUXOR and 5-6% for LUXOR+, while the delay increments are 1-6% and 3-9% respectively. We demonstrate that LUXOR can deliver an average reduction of 13-19% in logic utilization on micro-benchmarks from a variety of domains.BNN benchmarks benefit the most with an average reduction of 37-47% in logic utilization, which is due to the highly-efficient mapping of the XnorPopcount operation on our proposed LUXOR+ logic cells.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-06T05:54:11Z</published>
+    <arxiv:comment>In Proceedings of the 2020 ACM/SIGDA International Symposium on Field-Programmable Gate Arrays (FPGA'20), February 23-25, 2020, Seaside, CA, USA</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>SeyedRamin Rasoulinezhad</name>
+    </author>
+    <author>
+      <name> Siddhartha</name>
+    </author>
+    <author>
+      <name>Hao Zhou</name>
+    </author>
+    <author>
+      <name>Lingli Wang</name>
+    </author>
+    <author>
+      <name>David Boland</name>
+    </author>
+    <author>
+      <name>Philip H. W. Leong</name>
+    </author>
+    <arxiv:doi>10.1145/3373087.3375303</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3373087.3375303" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.02408v1</id>
+    <title>Facial Expression Recognition System Using DNN Accelerator with Multi-threading on FPGA</title>
+    <updated>2025-11-04T09:39:50Z</updated>
+    <link href="https://arxiv.org/abs/2511.02408v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.02408v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we implement a stand-alone facial expression recognition system on an SoC FPGA with multi-threading using a Deep learning Processor Unit (DPU). The system consists of two steps: one for face detection step and one for facial expression recognition. In the previous work, the Haar Cascade detector was run on a CPU in the face detection step due to FPGA resource limitations, but this detector is less accurate for profile and variable illumination condition images. Moreover, the previous work used a dedicated circuit accelerator, so running a second DNN inference for face detection on the FPGA would require the addition of a new accelerator. As an alternative to this approach, we run the two inferences by DNN on a DPU, which is a general-purpose CNN accelerator of the systolic array type. Our method for face detection using DenseBox and facial expression recognition using CNN on the same DPU enables the efficient use of FPGA resources while maintaining a small circuit size. We also developed a multi-threading technique that improves the overall throughput while increasing the DPU utilization efficiency. With this approach, we achieved an overall system throughput of 25 FPS and a throughput per power consumption of 2.4 times.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-04T09:39:50Z</published>
+    <arxiv:comment>This paper was published in the proceedings of the 2024 Twelfth International Symposium on Computing and Networking Workshops (CANDARW)</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <arxiv:journal_ref>2024 Twelfth International Symposium on Computing and Networking Workshops (CANDARW)</arxiv:journal_ref>
+    <author>
+      <name>Takuto Ando</name>
+    </author>
+    <author>
+      <name>Yusuke Inoue</name>
+    </author>
+    <arxiv:doi>10.1109/CANDARW64572.2024.00025</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/CANDARW64572.2024.00025" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.11081v2</id>
+    <title>Sextans: A Streaming Accelerator for General-Purpose Sparse-Matrix Dense-Matrix Multiplication</title>
+    <updated>2022-01-13T01:09:06Z</updated>
+    <link href="https://arxiv.org/abs/2109.11081v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.11081v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sparse-Matrix Dense-Matrix multiplication (SpMM) is the key operator for a wide range of applications, including scientific computing, graph processing, and deep learning. Architecting accelerators for SpMM is faced with three challenges - (1) the random memory accessing and unbalanced load in processing because of random distribution of elements in sparse matrices, (2) inefficient data handling of the large matrices which can not be fit on-chip, and (3) anon-general-purpose accelerator design where one accelerator can only process a fixed-size problem. In this paper, we present Sextans, an accelerator for general-purpose SpMM processing. Sextans accelerator features (1) fast random access using on-chip memory, (2) streaming access to off-chip large matrices, (3) PE-aware non-zero scheduling for balanced workload with an II=1 pipeline, and (4) hardware flexibility to enable prototyping the hardware once to support SpMMs of different size as a general-purpose accelerator. We leverage high bandwidth memory (HBM) for the efficient accessing of both sparse and dense matrices. In the evaluation, we present an FPGA prototype Sextans which is executable on a Xilinx U280 HBM FPGA board and a projected prototype Sextans-P with higher bandwidth comparable to V100 and more frequency optimization. We conduct a comprehensive evaluation on 1,400 SpMMs on a wide range of sparse matrices including 50 matrices from SNAP and 150 from SuiteSparse. WecompareSextanswith NVIDIA K80 and V100 GPUs.Sextansachieves a 2.50x geomean speedup over K80 GPU andSextans-Pachieves a 1.14x geomean speedup over V100 GPU (4.94x over K80). The code is available at https://github.com/linghaosong/Sextans.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-22T23:50:59Z</published>
+    <arxiv:comment>To appear in FPGA'22</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Linghao Song</name>
+    </author>
+    <author>
+      <name>Yuze Chi</name>
+    </author>
+    <author>
+      <name>Atefeh Sohrabizadeh</name>
+    </author>
+    <author>
+      <name>Young-kyu Choi</name>
+    </author>
+    <author>
+      <name>Jason Lau</name>
+    </author>
+    <author>
+      <name>Jason Cong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.11059v3</id>
+    <title>Evaluating FPGA Accelerator Performance with a Parameterized OpenCL Adaptation of the HPCChallenge Benchmark Suite</title>
+    <updated>2020-06-12T09:16:08Z</updated>
+    <link href="https://arxiv.org/abs/2004.11059v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.11059v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>FPGAs have found increasing adoption in data center applications since a new generation of high-level tools have become available which noticeably reduce development time for FPGA accelerators and still provide high quality of results. There is however no high-level benchmark suite available which specifically enables a comparison of FPGA architectures, programming tools and libraries for HPC applications.
+  To fill this gap, we have developed an OpenCL-based open source implementation of the HPCC benchmark suite for Xilinx and Intel FPGAs. This benchmark can serve to analyze the current capabilities of FPGA devices, cards and development tool flows, track progress over time and point out specific difficulties for FPGA acceleration in the HPC domain. Additionally, the benchmark documents proven performance optimization patterns. We will continue optimizing and porting the benchmark for new generations of FPGAs and design tools and encourage active participation to create a valuable tool for the community.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-23T10:38:18Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Marius Meyer</name>
+    </author>
+    <author>
+      <name>Tobias Kenter</name>
+    </author>
+    <author>
+      <name>Christian Plessl</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.00197v1</id>
+    <title>UltraShare: FPGA-based Dynamic Accelerator Sharing and Allocation</title>
+    <updated>2019-10-01T04:19:40Z</updated>
+    <link href="https://arxiv.org/abs/1910.00197v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.00197v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite all the available commercial and open-source frameworks to ease deploying FPGAs in accelerating applications, the current schemes fail to support sharing multiple accelerators among various applications. There are three main features that an accelerator sharing scheme requires to support: exploiting dynamic parallelism of multiple accelerators for a single application, sharing accelerators among multiple applications, and providing a non-blocking congestion-free environment for applications to invoke the accelerators. In this paper, we developed a scalable fully functional hardware controller, called UltraShare, with a supporting software stack that provides a dynamic accelerator sharing scheme through an accelerators grouping mechanism. UltraShare allows software applications to fully utilize FPGA accelerators in a non-blocking congestion-free environment. Our experimental results for a simple scenario of a combination of three streaming accelerators invocation show an improvement of up to 8x in throughput of the accelerators by removing accelerators idle times.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-01T04:19:40Z</published>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Siavash Rezaei</name>
+    </author>
+    <author>
+      <name>Eli Bozorgzadeh</name>
+    </author>
+    <author>
+      <name>Kanghee Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.15443v1</id>
+    <title>FPGA Based Accelerator for Neural Networks Computation with Flexible Pipelining</title>
+    <updated>2021-12-28T17:04:06Z</updated>
+    <link href="https://arxiv.org/abs/2112.15443v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.15443v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>FPGA is appropriate for fix-point neural networks computing due to high power efficiency and configurability. However, its design must be intensively refined to achieve high performance using limited hardware resources. We present an FPGA-based neural networks accelerator and its optimization framework, which can achieve optimal efficiency for various CNN models and FPGA resources. Targeting high throughput, we adopt layer-wise pipeline architecture for higher DSP utilization. To get the optimal performance, a flexible algorithm to allocate balanced hardware resources to each layer is also proposed, supported by activation buffer design. Through our well-balanced implementation of four CNN models on ZC706, the DSP utilization and efficiency are over 90%. For VGG16 on ZC706, the proposed accelerator achieves the performance of 2.58x, 1.53x and 1.35x better than the referenced non-pipeline architecture [1], pipeline architecture [2] and [3], respectively.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-28T17:04:06Z</published>
+    <arxiv:comment>6 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Qingyang Yi</name>
+    </author>
+    <author>
+      <name>Heming Sun</name>
+    </author>
+    <author>
+      <name>Masahiro Fujita</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.18148v5</id>
+    <title>A Runtime-Adaptive Transformer Neural Network Accelerator on FPGAs</title>
+    <updated>2025-12-27T20:42:56Z</updated>
+    <link href="https://arxiv.org/abs/2411.18148v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.18148v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer neural networks (TNN) excel in natural language processing (NLP), machine translation, and computer vision (CV) without relying on recurrent or convolutional layers. However, they have high computational and memory demands, particularly on resource-constrained devices like FPGAs. Moreover, transformer models vary in processing time across applications, requiring custom models with specific parameters. Designing custom accelerators for each model is complex and time-intensive. Some custom accelerators exist with no runtime adaptability, and they often rely on sparse matrices to reduce latency. However, hardware designs become more challenging due to the need for application-specific sparsity patterns. This paper introduces ADAPTOR, a runtime-adaptive accelerator for dense matrix computations in transformer encoders and decoders on FPGAs. ADAPTOR enhances the utilization of processing elements and on-chip memory, enhancing parallelism and reducing latency. It incorporates efficient matrix tiling to distribute resources across FPGA platforms and is fully quantized for computational efficiency and portability. Evaluations on Xilinx Alveo U55C data center cards and embedded platforms like VC707 and ZCU102 show that our design is 1.2$\times$ and 2.87$\times$ more power efficient than the NVIDIA K80 GPU and the i7-8700K CPU respectively. Additionally, it achieves a speedup of 1.7 to 2.25$\times$ compared to some state-of-the-art FPGA-based accelerators.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-27T08:53:19Z</published>
+    <arxiv:comment>Corrected based on the published journal on Microprocessors and Microsystems</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Ehsan Kabir</name>
+    </author>
+    <author>
+      <name>Jason D. Bakos</name>
+    </author>
+    <author>
+      <name>David Andrews</name>
+    </author>
+    <author>
+      <name>Miaoqing Huang</name>
+    </author>
+    <arxiv:doi>10.1016/j.micpro.2025.105223</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.micpro.2025.105223" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.04240v2</id>
+    <title>Mix and Match: A Novel FPGA-Centric Deep Neural Network Quantization Framework</title>
+    <updated>2020-12-12T00:54:47Z</updated>
+    <link href="https://arxiv.org/abs/2012.04240v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.04240v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep Neural Networks (DNNs) have achieved extraordinary performance in various application domains. To support diverse DNN models, efficient implementations of DNN inference on edge-computing platforms, e.g., ASICs, FPGAs, and embedded systems, are extensively investigated. Due to the huge model size and computation amount, model compression is a critical step to deploy DNN models on edge devices. This paper focuses on weight quantization, a hardware-friendly model compression approach that is complementary to weight pruning. Unlike existing methods that use the same quantization scheme for all weights, we propose the first solution that applies different quantization schemes for different rows of the weight matrix. It is motivated by (1) the distribution of the weights in the different rows are not the same; and (2) the potential of achieving better utilization of heterogeneous FPGA hardware resources. To achieve that, we first propose a hardware-friendly quantization scheme named sum-of-power-of-2 (SP2) suitable for Gaussian-like weight distribution, in which the multiplication arithmetic can be replaced with logic shifter and adder, thereby enabling highly efficient implementations with the FPGA LUT resources. In contrast, the existing fixed-point quantization is suitable for Uniform-like weight distribution and can be implemented efficiently by DSP. Then to fully explore the resources, we propose an FPGA-centric mixed scheme quantization (MSQ) with an ensemble of the proposed SP2 and the fixed-point schemes. Combining the two schemes can maintain, or even increase accuracy due to better matching with weight distributions.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-08T06:25:07Z</published>
+    <arxiv:comment>Accepted by High-Performance Computer Architecture (HPCA'2021)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sung-En Chang</name>
+    </author>
+    <author>
+      <name>Yanyu Li</name>
+    </author>
+    <author>
+      <name>Mengshu Sun</name>
+    </author>
+    <author>
+      <name>Runbin Shi</name>
+    </author>
+    <author>
+      <name>Hayden K. -H. So</name>
+    </author>
+    <author>
+      <name>Xuehai Qian</name>
+    </author>
+    <author>
+      <name>Yanzhi Wang</name>
+    </author>
+    <author>
+      <name>Xue Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.13982v1</id>
+    <title>Exploiting temporal parallelism for LSTM Autoencoder acceleration on FPGA</title>
+    <updated>2026-03-14T15:23:17Z</updated>
+    <link href="https://arxiv.org/abs/2603.13982v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.13982v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recurrent Neural Networks (RNNs) are vital for sequential data processing. Long Short-Term Memory Autoencoders (LSTM-AEs) are particularly effective for unsupervised anomaly detection in time-series data. However, inherent sequential dependencies limit parallel computation. While previous work has explored FPGA-based acceleration for LSTM networks, efforts have typically focused on optimizing a single LSTM layer at a time. We introduce a novel FPGA-based accelerator using a dataflow architecture that exploits temporal parallelism for concurrent multi-layer processing of different timesteps within sequences. Experimental evaluations on four representative LSTM-AE models with varying widths and depths, implemented on a Zynq UltraScale+ MPSoC FPGA, demonstrate significant advantages over CPU (Intel Xeon Gold 5218R) and GPU (NVIDIA V100) implementations. Our accelerator achieves latency speedups up to 79.6x vs. CPU and 18.2x vs. GPU, alongside energy-per-timestep reductions of up to 1722x vs. CPU and 59.3x vs. GPU. These results, including superior network depth scalability, highlight our approach's potential for high-performance, real-time, power-efficient LSTM-AE-based anomaly detection on FPGAs.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-14T15:23:17Z</published>
+    <arxiv:comment>25th International Conference on embedded computer Systems: Architectures, MOdeling and Simulation (SAMOS'2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Aimilios Leftheriotis</name>
+    </author>
+    <author>
+      <name>Dimosthenis Masouros</name>
+    </author>
+    <author>
+      <name>Dimitrios Soudris</name>
+    </author>
+    <author>
+      <name>George Theodoridis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.01441v1</id>
+    <title>Scalable Light-Weight Integration of FPGA Based Accelerators with Chip Multi-Processors</title>
+    <updated>2020-09-03T04:02:47Z</updated>
+    <link href="https://arxiv.org/abs/2009.01441v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.01441v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern multicore systems are migrating from homogeneous systems to heterogeneous systems with accelerator-based computing in order to overcome the barriers of performance and power walls. In this trend, FPGA-based accelerators are becoming increasingly attractive, due to their excellent flexibility and low design cost. In this paper, we propose the architectural support for efficient interfacing between FPGA-based multi-accelerators and chip-multiprocessors (CMPs) connected through the network-on-chip (NoC). Distributed packet receivers and hierarchical packet senders are designed to maintain scalability and reduce the critical path delay under a heavy task load. A dedicated accelerator chaining mechanism is also proposed to facilitate intra-FPGA data reuse among accelerators to circumvent prohibitive communication overhead between the FPGA and processors. In order to evaluate the proposed architecture, a complete system emulation with programmability support is performed using FPGA prototyping. Experimental results demonstrate that the proposed architecture has high-performance, and is light-weight and scalable in characteristics.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-03T04:02:47Z</published>
+    <arxiv:comment>published as a journal (TMSCS) paper in 2018</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Zhe Lin</name>
+    </author>
+    <author>
+      <name>Sharad Sinha</name>
+    </author>
+    <author>
+      <name>Hao Liang</name>
+    </author>
+    <author>
+      <name>Liang Feng</name>
+    </author>
+    <author>
+      <name>Wei Zhang</name>
+    </author>
+    <arxiv:doi>10.1109/TMSCS.2017.2754378</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TMSCS.2017.2754378" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1611.02450v1</id>
+    <title>PipeCNN: An OpenCL-Based FPGA Accelerator for Large-Scale Convolution Neuron Networks</title>
+    <updated>2016-11-08T09:43:03Z</updated>
+    <link href="https://arxiv.org/abs/1611.02450v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.02450v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Convolutional neural networks (CNNs) have been widely employed in many applications such as image classification, video analysis and speech recognition. Being compute-intensive, CNN computations are mainly accelerated by GPUs with high power dissipations. Recently, studies were carried out exploiting FPGA as CNN accelerator because of its reconfigurability and energy efficiency advantage over GPU, especially when OpenCL-based high-level synthesis tools are now available providing fast verification and implementation flows. Previous OpenCL-based design only focused on creating a generic framework to identify performance-related hardware parameters, without utilizing FPGA's special capability of pipelining kernel functions to minimize memory bandwidth requirement. In this work, we propose an FPGA accelerator with a new architecture of deeply pipelined OpenCL kernels. Data reuse and task mapping techniques are also presented to improve design efficiency. The proposed schemes are verified by implementing two representative large-scale CNNs, AlexNet and VGG on Altera Stratix-V A7 FPGA. We have achieved a similar peak performance of 33.9 GOPS with a 34% resource reduction on DSP blocks compared to previous work. Our design is openly accessible and thus can be reused to explore new architectures for neural network accelerators.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-08T09:43:03Z</published>
+    <arxiv:comment>First Draft</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Dong Wang</name>
+    </author>
+    <author>
+      <name>Jianjing An</name>
+    </author>
+    <author>
+      <name>Ke Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.05763v1</id>
+    <title>An Efficient Accelerator for Deep Learning-based Point Cloud Registration on FPGAs</title>
+    <updated>2022-03-11T05:37:18Z</updated>
+    <link href="https://arxiv.org/abs/2203.05763v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.05763v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Point cloud registration is the basis for many robotic applications such as odometry and Simultaneous Localization And Mapping (SLAM), which are increasingly important for autonomous mobile robots. Computational resources and power budgets are limited on these robots, thereby motivating the development of resource-efficient registration method on low-cost FPGAs. In this paper, we propose a novel approach for FPGA-based 3D point cloud registration built upon a recent deep learning-based method, PointNetLK. A highly-efficient FPGA accelerator for PointNet-based feature extraction is designed and implemented on both low-cost and mid-range FPGAs (Avnet Ultra96v2 and Xilinx ZCU104). Our accelerator design is evaluated in terms of registration speed, accuracy, resource usage, and power consumption. Experimental results show that PointNetLK with our accelerator achieves up to 21.34x and 69.60x faster registration speed than the CPU counterpart and ICP, respectively, while only consuming 722mW and maintaining the same level of accuracy.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-11T05:37:18Z</published>
+    <arxiv:comment>6 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Keisuke Sugiura</name>
+    </author>
+    <author>
+      <name>Hiroki Matsutani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.03938v2</id>
+    <title>FPGA-Enabled Machine Learning Applications in Earth Observation: A Systematic Review</title>
+    <updated>2026-03-05T09:41:48Z</updated>
+    <link href="https://arxiv.org/abs/2506.03938v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.03938v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>New UAV technologies and the NewSpace era are transforming Earth Observation missions and data acquisition. Numerous small platforms generate large data volume, straining bandwidth and requiring onboard decision-making to transmit high-quality information in time. While Machine Learning allows real-time autonomous processing, FPGAs balance performance with adaptability to mission-specific requirements, enabling onboard deployment. This review systematically analyzes 68 experiments deploying ML models on FPGAs for Remote Sensing applications. We introduce two distinct taxonomies to capture both efficient model architectures and FPGA implementation strategies. For transparency and reproducibility, we follow PRISMA 2020 guidelines and share all data and code at https://github.com/CedricLeon/Survey_RS-ML-FPGA.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-04T13:30:47Z</published>
+    <arxiv:comment>35 pages, 5 figures, 4 tables. Accepted at ACM Computing Surveys (ACM CSUR). Cite as: Cédric Léonard, Dirk Stober, and Martin Schulz. 2026. FPGA-Enabled Machine Learning Applications in Earth Observation: A Systematic Review. ACM Comput. Surv. 1, 1 (January 2026), 35 pages. https://doi.org/10.1145/3800686</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Cédric Léonard</name>
+      <arxiv:affiliation>Technical University of Munich, Munich, Germany</arxiv:affiliation>
+      <arxiv:affiliation>Remote Sensing Technology Institute</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Dirk Stober</name>
+      <arxiv:affiliation>Technical University of Munich, Munich, Germany</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Martin Schulz</name>
+      <arxiv:affiliation>Technical University of Munich, Munich, Germany</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1145/3800686</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3800686" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.13250v1</id>
+    <title>FFCNN: Fast FPGA based Acceleration for Convolution neural network inference</title>
+    <updated>2022-08-28T16:55:25Z</updated>
+    <link href="https://arxiv.org/abs/2208.13250v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.13250v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new efficient OpenCL-based Accelerator for large scale Convolutional Neural Networks called Fast Inference on FPGAs for Convolution Neural Network (FFCNN). FFCNN is based on a deeply pipelined OpenCL kernels architecture. As pointed out before, high-level synthesis tools such as the OpenCL framework can easily port codes originally designed for CPUs and GPUs to FPGAs, but it is still difficult to make OpenCL codes run efficiently on FPGAs. This work aims to propose an efficient FPGA implementation of OpenCL High-Performance Computing Applications. To do so, a Data reuse and task mapping techniques are also presented to improve design efficiency. In addition, the following motivations were taken into account when developing FFCNN: 1) FFCNN has been designed to be easily implemented on Intel OpenCL SDK based FPGA design flow. 2) In FFFCN, different techniques have been integrated to improve the memory band with and throughput. A performance analysis is conducted on two deep CNN for Large-Scale Images classification. The obtained results, and the comparison with other works designed to accelerate the same types of architectures, show the efficiency and the competitiveness of the proposed accelerator design by significantly improved performance and resource utilization.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-28T16:55:25Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>F. Keddous</name>
+    </author>
+    <author>
+      <name>H-N. Nguyen</name>
+    </author>
+    <author>
+      <name>A. Nakib</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.19263v1</id>
+    <title>A Reconfigurable Framework for AI-FPGA Agent Integration and Acceleration</title>
+    <updated>2026-01-27T06:43:18Z</updated>
+    <link href="https://arxiv.org/abs/2601.19263v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.19263v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Artificial intelligence (AI) is increasingly deployed in real-time and energy-constrained environments, driving demand for hardware platforms that can deliver high performance and power efficiency. While central processing units (CPUs) and graphics processing units (GPUs) have traditionally served as the primary inference engines, their general-purpose nature often leads to inefficiencies under strict latency or power budgets. Field-Programmable Gate Arrays (FPGAs) offer a promising alternative by enabling custom-tailored parallelism and hardware-level optimizations. However, mapping AI workloads to FPGAs remains challenging due to the complexity of hardware-software co-design and data orchestration. This paper presents AI FPGA Agent, an agent-driven framework that simplifies the integration and acceleration of deep neural network inference on FPGAs. The proposed system employs a runtime software agent that dynamically partitions AI models, schedules compute-intensive layers for hardware offload, and manages data transfers with minimal developer intervention. The hardware component includes a parameterizable accelerator core optimized for high-throughput inference using quantized arithmetic. Experimental results demonstrate that the AI FPGA Agent achieves over 10x latency reduction compared to CPU baselines and 2-3x higher energy efficiency than GPU implementations, all while preserving classification accuracy within 0.2% of full-precision references. These findings underscore the potential of AI-FPGA co-design for scalable, energy-efficient AI deployment.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-27T06:43:18Z</published>
+    <arxiv:comment>Accepted at 27th International Symposium on Quality Electronic Design (ISQED'26)</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Aybars Yunusoglu</name>
+    </author>
+    <author>
+      <name>Talha Coskun</name>
+    </author>
+    <author>
+      <name>Hiruna Vishwamith</name>
+    </author>
+    <author>
+      <name>Murat Isik</name>
+    </author>
+    <author>
+      <name>I. Can Dikmen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.03184v1</id>
+    <title>LW-GCN: A Lightweight FPGA-based Graph Convolutional Network Accelerator</title>
+    <updated>2021-11-04T22:29:53Z</updated>
+    <link href="https://arxiv.org/abs/2111.03184v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.03184v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graph convolutional networks (GCNs) have been introduced to effectively process non-euclidean graph data. However, GCNs incur large amounts of irregularity in computation and memory access, which prevents efficient use of traditional neural network accelerators. Moreover, existing dedicated GCN accelerators demand high memory volumes and are difficult to implement onto resource limited edge devices. In this work, we propose LW-GCN, a lightweight FPGA-based accelerator with a software-hardware co-designed process to tackle irregularity in computation and memory access in GCN inference. LW-GCN decomposes the main GCN operations into sparse-dense matrix multiplication (SDMM) and dense matrix multiplication (DMM). We propose a novel compression format to balance workload across PEs and prevent data hazards. Moreover, we apply data quantization and workload tiling, and map both SDMM and DMM of GCN inference onto a uniform architecture on resource limited hardware. Evaluation on GCN and GraphSAGE are performed on Xilinx Kintex-7 FPGA with three popular datasets. Compared to existing CPU, GPU, and state-of-the-art FPGA-based accelerator, LW-GCN reduces latency by up to 60x, 12x and 1.7x and increases power efficiency by up to 912x., 511x and 3.87x, respectively. Furthermore, compared with NVIDIA's latest edge GPU Jetson Xavier NX, LW-GCN achieves speedup and energy savings of 32x and 84x, respectively.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-04T22:29:53Z</published>
+    <arxiv:comment>17 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zhuofu Tao</name>
+    </author>
+    <author>
+      <name>Chen Wu</name>
+    </author>
+    <author>
+      <name>Yuan Liang</name>
+    </author>
+    <author>
+      <name>Lei He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1907.02217v1</id>
+    <title>FusionAccel: A General Re-configurable Deep Learning Inference Accelerator on FPGA for Convolutional Neural Networks</title>
+    <updated>2019-07-04T04:48:04Z</updated>
+    <link href="https://arxiv.org/abs/1907.02217v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1907.02217v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The deep learning accelerator is one of the methods to accelerate deep learning network computations, which is mainly based on convolutional neural network acceleration. To address the fact that concurrent convolutional neural network accelerators are not solely open-source and the exclusiveness of platforms, FusionAccel, a scalable convolutional neural network accelerator hardware architecture with supporting software is proposed. It can adapt to different network structures and can be reconstructed before compilation and reconfigured at runtime. This paper realizes this RTL convolutional neural network accelerator design and functional verifications on a Xilinx Spartan-6 FPGA. The result is identical to that of Caffe-CPU. Since the entire project is based on RTL, it can be migrated to ASIC after replacing some FPGA-specific IPs.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-07-04T04:48:04Z</published>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Shi Shi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.11529v1</id>
+    <title>SuperUROP: An FPGA-Based Spatial Accelerator for Sparse Matrix Operations</title>
+    <updated>2025-09-15T02:39:38Z</updated>
+    <link href="https://arxiv.org/abs/2509.11529v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.11529v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Solving sparse systems of linear equations is a fundamental problem in the field of numerical methods, with applications spanning from circuit design to urban planning. These problems can have millions of constraints, such as when laying out transistors on a circuit, or trying to optimize traffic light timings, making fast sparse solvers extremely important. However, existing state-of-the-art software-level solutions for solving sparse linear systems, termed iterative solvers, are extremely inefficient on current hardware. This inefficiency can be attributed to two key reasons: (1) poor short-term data reuse, which causes frequent, irregular memory accesses, and (2) complex data dependencies, which limit parallelism. Hence, in this paper, we present an FPGA implementation of the existing Azul accelerator, an SRAM-only hardware accelerator that achieves both high memory bandwidth utilization and arithmetic intensity. Azul features a grid of tiles, each of which is composed of a processing element (PE) and a small independent SRAM memory, which are all connected over a network on chip (NoC). We implement Azul on FPGA using simple RISC-V CPU cores connected to a memory hierarchy of different FPGA memory modules. We utilize custom RISC-V ISA augmentations to implement a task-based programming model for the various PEs, allowing communication over the NoC. Finally, we design simple distributed test cases so that we can functionally verify the FPGA implementation, verifying equivalent performance to an architectural simulation of the Azul framework.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-15T02:39:38Z</published>
+    <arxiv:comment>7 pages, 6 figures, work done as the Citadel Undergraduate Research Scholar in the MIT SuperUROP program</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Rishab Parthasarathy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1606.01037v1</id>
+    <title>GRVI Phalanx: A Massively Parallel RISC-V FPGA Accelerator Accelerator</title>
+    <updated>2016-06-03T10:37:41Z</updated>
+    <link href="https://arxiv.org/abs/1606.01037v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1606.01037v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>GRVI is an FPGA-efficient RISC-V RV32I soft processor. Phalanx is a parallel processor and accelerator array framework. Groups of processors and accelerators form shared memory clusters. Clusters are interconnected with each other and with extreme bandwidth I/O and memory devices by a 300- bit-wide Hoplite NOC. An example Kintex UltraScale KU040 system has 400 RISC-V cores, peak throughput of 100,000 MIPS, peak shared memory bandwidth of 600 GB/s, NOC bisection bandwidth of 700 Gbps, and uses 13 W.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-06-03T10:37:41Z</published>
+    <arxiv:comment>Presented at 2nd International Workshop on Overlay Architectures for FPGAs (OLAF 2016) arXiv:1605.08149</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Jan Gray</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1806.01683v1</id>
+    <title>Accelerating CNN inference on FPGAs: A Survey</title>
+    <updated>2018-05-26T12:24:49Z</updated>
+    <link href="https://arxiv.org/abs/1806.01683v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1806.01683v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Convolutional Neural Networks (CNNs) are currently adopted to solve an ever greater number of problems, ranging from speech recognition to image classification and segmentation. The large amount of processing required by CNNs calls for dedicated and tailored hardware support methods. Moreover, CNN workloads have a streaming nature, well suited to reconfigurable hardware architectures such as FPGAs. The amount and diversity of research on the subject of CNN FPGA acceleration within the last 3 years demonstrates the tremendous industrial and academic interest. This paper presents a state-of-the-art of CNN inference accelerators over FPGAs. The computational workloads, their parallelism and the involved memory accesses are analyzed. At the level of neurons, optimizations of the convolutional and fully connected layers are explained and the performances of the different methods compared. At the network level, approximate computing and datapath optimization methods are covered and state-of-the-art approaches compared. The methods and tools investigated in this survey represent the recent trends in FPGA CNN inference accelerators and will fuel the future advances on efficient hardware deep learning.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-05-26T12:24:49Z</published>
+    <arxiv:comment>Cloning our HAL submission in ArXiv, Technical Report - Universite Clermont Auvergne, January 2018</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Kamel Abdelouahab</name>
+    </author>
+    <author>
+      <name>Maxime Pelcat</name>
+    </author>
+    <author>
+      <name>Jocelyn Serot</name>
+    </author>
+    <author>
+      <name>François Berry</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.14381v2</id>
+    <title>AutoDSE: Enabling Software Programmers to Design Efficient FPGA Accelerators</title>
+    <updated>2021-08-31T06:44:27Z</updated>
+    <link href="https://arxiv.org/abs/2009.14381v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.14381v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Adopting FPGA as an accelerator in datacenters is becoming mainstream for customized computing, but the fact that FPGAs are hard to program creates a steep learning curve for software programmers. Even with the help of high-level synthesis (HLS), accelerator designers still have to manually perform code reconstruction and cumbersome parameter tuning to achieve the optimal performance. While many learning models have been leveraged by existing work to automate the design of efficient accelerators, the unpredictability of modern HLS tools becomes a major obstacle for them to maintain high accuracy. To address this problem, we propose an automated DSE framework-AutoDSE- that leverages a bottleneck-guided coordinate optimizer to systematically find a better design point. AutoDSE detects the bottleneck of the design in each step and focuses on high-impact parameters to overcome it. The experimental results show that AutoDSE is able to identify the design point that achieves, on the geometric mean, 19.9x speedup over one CPU core for Machsuite and Rodinia benchmarks. Compared to the manually optimized HLS vision kernels in Xilinx Vitis libraries, AutoDSE can reduce their optimization pragmas by 26.38x while achieving similar performance. With less than one optimization pragma per design on average, we are making progress towards democratizing customizable computing by enabling software programmers to design efficient FPGA accelerators.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-30T01:38:18Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Atefeh Sohrabizadeh</name>
+    </author>
+    <author>
+      <name>Cody Hao Yu</name>
+    </author>
+    <author>
+      <name>Min Gao</name>
+    </author>
+    <author>
+      <name>Jason Cong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.11424v1</id>
+    <title>LlamaF: An Efficient Llama2 Architecture Accelerator on Embedded FPGAs</title>
+    <updated>2024-09-12T17:53:37Z</updated>
+    <link href="https://arxiv.org/abs/2409.11424v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.11424v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have demonstrated remarkable abilities in natural language processing. However, their deployment on resource-constrained embedded devices remains difficult due to memory and computational demands. In this paper, we present an FPGA-based accelerator designed to improve LLM inference performance on embedded FPGAs. We employ post-training quantization to reduce model size and optimize for off-chip memory bandwidth. Our design features asynchronous computation and a fully pipelined accelerator for matrix-vector multiplication. Experiments of the TinyLlama 1.1B model on a Xilinx ZCU102 platform show a 14.3-15.8x speedup and a 6.1x power efficiency improvement over running exclusively on ZCU102 processing system (PS).</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-12T17:53:37Z</published>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Han Xu</name>
+    </author>
+    <author>
+      <name>Yutong Li</name>
+    </author>
+    <author>
+      <name>Shihao Ji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.11872v1</id>
+    <title>FAB: An FPGA-based Accelerator for Bootstrappable Fully Homomorphic Encryption</title>
+    <updated>2022-07-25T01:46:46Z</updated>
+    <link href="https://arxiv.org/abs/2207.11872v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.11872v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>FHE offers protection to private data on third-party cloud servers by allowing computations on the data in encrypted form. However, to support general-purpose encrypted computations, all existing FHE schemes require an expensive operation known as bootstrapping. Unfortunately, the computation cost and the memory bandwidth required for bootstrapping add significant overhead to FHE-based computations, limiting the practical use of FHE. In this work, we propose FAB, an FPGA-based accelerator for bootstrappable FHE. Prior FPGA-based FHE accelerators have proposed hardware acceleration of basic FHE primitives for impractical parameter sets without support for bootstrapping. FAB, for the first time ever, accelerates bootstrapping (along with basic FHE primitives) on an FPGA for a secure and practical parameter set. The key contribution of our work is to architect a balanced FAB design, which is not memory bound. To this end, we leverage recent algorithms for bootstrapping while being cognizant of the compute and memory constraints of our FPGA. We use a minimal number of functional units for computing, operate at a low frequency, leverage high data rates to and from main memory, utilize the limited on-chip memory effectively, and perform operation scheduling carefully. For bootstrapping a fully-packed ciphertext, while operating at 300 MHz, FAB outperforms existing state-of-the-art CPU and GPU implementations by 213x and 1.5x respectively. Our target FHE application is training a logistic regression model over encrypted data. For logistic regression model training scaled to 8 FPGAs on the cloud, FAB outperforms a CPU and GPU by 456x and 6.5x and provides competitive performance when compared to the state-of-the-art ASIC design at a fraction of the cost.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-25T01:46:46Z</published>
+    <arxiv:comment>14 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Rashmi Agrawal</name>
+    </author>
+    <author>
+      <name>Leo de Castro</name>
+    </author>
+    <author>
+      <name>Guowei Yang</name>
+    </author>
+    <author>
+      <name>Chiraag Juvekar</name>
+    </author>
+    <author>
+      <name>Rabia Yazicigil</name>
+    </author>
+    <author>
+      <name>Anantha Chandrakasan</name>
+    </author>
+    <author>
+      <name>Vinod Vaikuntanathan</name>
+    </author>
+    <author>
+      <name>Ajay Joshi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2107.04244v1</id>
+    <title>WinoCNN: Kernel Sharing Winograd Systolic Array for Efficient Convolutional Neural Network Acceleration on FPGAs</title>
+    <updated>2021-07-09T06:37:47Z</updated>
+    <link href="https://arxiv.org/abs/2107.04244v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.04244v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The combination of Winograd's algorithm and systolic array architecture has demonstrated the capability of improving DSP efficiency in accelerating convolutional neural networks (CNNs) on FPGA platforms. However, handling arbitrary convolution kernel sizes in FPGA-based Winograd processing elements and supporting efficient data access remain underexplored. In this work, we are the first to propose an optimized Winograd processing element (WinoPE), which can naturally support multiple convolution kernel sizes with the same amount of computing resources and maintains high runtime DSP efficiency. Using the proposed WinoPE, we construct a highly efficient systolic array accelerator, termed WinoCNN. We also propose a dedicated memory subsystem to optimize the data access. Based on the accelerator architecture, we build accurate resource and performance modeling to explore optimal accelerator configurations under different resource constraints. We implement our proposed accelerator on multiple FPGAs, which outperforms the state-of-the-art designs in terms of both throughput and DSP efficiency. Our implementation achieves DSP efficiency up to 1.33 GOPS/DSP and throughput up to 3.1 TOPS with the Xilinx ZCU102 FPGA. These are 29.1\% and 20.0\% better than the best solutions reported previously, respectively.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-09T06:37:47Z</published>
+    <arxiv:comment>Published in the proceedings of ASAP 2021</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Xinheng Liu</name>
+    </author>
+    <author>
+      <name>Yao Chen</name>
+    </author>
+    <author>
+      <name>Cong Hao</name>
+    </author>
+    <author>
+      <name>Ashutosh Dhar</name>
+    </author>
+    <author>
+      <name>Deming Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.05602v3</id>
+    <title>UbiMoE: A Ubiquitous Mixture-of-Experts Vision Transformer Accelerator With Hybrid Computation Pattern on FPGA</title>
+    <updated>2025-02-17T02:55:29Z</updated>
+    <link href="https://arxiv.org/abs/2502.05602v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.05602v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Compared to traditional Vision Transformers (ViT), Mixture-of-Experts Vision Transformers (MoE-ViT) are introduced to scale model size without a proportional increase in computational complexity, making them a new research focus. Given the high performance and reconfigurability, FPGA-based accelerators for MoE-ViT emerge, delivering substantial gains over general-purpose processors. However, existing accelerators often fall short of fully exploring the design space, leading to suboptimal trade-offs between resource utilization and performance. To overcome this problem, we introduce UbiMoE, a novel end-to-end FPGA accelerator tailored for MoE-ViT. Leveraging the unique computational and memory access patterns of MoE-ViTs, we develop a latency-optimized streaming attention kernel and a resource-efficient reusable linear kernel, effectively balancing performance and resource consumption. To further enhance design efficiency, we propose a two-stage heuristic search algorithm that optimally tunes hardware parameters for various FPGA resource constraints. Compared to state-of-the-art (SOTA) FPGA designs, UbiMoE achieves 1.34x and 3.35x throughput improvements for MoE-ViT on Xilinx ZCU102 and Alveo U280 platforms, respectively, while enhancing energy efficiency by 1.75x and 1.54x. Our implementation is available at https://github.com/DJ000011/UbiMoE.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-08T15:09:26Z</published>
+    <arxiv:comment>Accepted by ISCAS 2025 (oral)</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Jiale Dong</name>
+    </author>
+    <author>
+      <name>Wenqi Lou</name>
+    </author>
+    <author>
+      <name>Zhendong Zheng</name>
+    </author>
+    <author>
+      <name>Yunji Qin</name>
+    </author>
+    <author>
+      <name>Lei Gong</name>
+    </author>
+    <author>
+      <name>Chao Wang</name>
+    </author>
+    <author>
+      <name>Xuehai Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.09423v1</id>
+    <title>FPGA Acceleration of Fully Homomorphic Encryption with Adaptive Key Switching</title>
+    <updated>2026-09-08T20:24:21Z</updated>
+    <link href="https://arxiv.org/abs/2609.09423v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.09423v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fully Homomorphic Encryption (FHE) enables privacy-preserving cloud services but incurs substantial computation overhead, making hardware acceleration essential. Among FHE operations, key-switching is a major performance bottleneck. Recent cryptographic advances introduce a novel key-switching method (i.e., KLSS) that reduces certain operational complexity but demands higher computational precision than the traditional Hybrid Key Switching (HKS) method. This trade-off leads to distinct computation and memory requirements, making the relative latency of KLSS and HKS highly dependent on hardware parallelism, FHE security parameters, and available on-chip memory capacity, particularly on FPGA platforms, where memory resources and parallelism must be carefully balanced.
+  In this work, we first propose a memory-efficient KLSS datapath that eliminates off-chip ciphertext transfers. We then develop a performance model to analyze and compare the overheads of both KLSS and HKS. Our analysis reveals that an adaptive solution supporting both methods can achieve lower overall latency than a static method during FHE computation. Guided by the performance model, we design an adaptive FPGA-based FHE accelerator that dynamically selects between HKS and KLSS during computation. We implement the accelerator on an Alveo U280 and evaluate it across multiple FHE benchmarks. Experimental results demonstrate that our adaptive solution achieves a 1.84-3.31$\times$ speedup in bootstrapping latency and a 1.66-2.52$\times$ speedup in secure image classification compared to state-of-the-art FPGA accelerators.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-08T20:24:21Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zhihan Xu</name>
+    </author>
+    <author>
+      <name>Jayashree Adivarahan</name>
+    </author>
+    <author>
+      <name>Rajgopal Kannan</name>
+    </author>
+    <author>
+      <name>Viktor K. Prasanna</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.11754v2</id>
+    <title>ScalaBFS: A Scalable BFS Accelerator on HBM-Enhanced FPGAs</title>
+    <updated>2021-10-12T15:55:58Z</updated>
+    <link href="https://arxiv.org/abs/2105.11754v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.11754v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>High Bandwidth Memory (HBM) provides massive aggregated memory bandwidth by exposing multiple memory channels to the processing units. To achieve high performance, an accelerator built on top of an FPGA configured with HBM (i.e., FPGA-HBM platform) needs to scale its performance according to the available memory channels. In this paper, we propose an accelerator for BFS (Breadth-First Search) algorithm, named as ScalaBFS, that builds multiple processing elements to sufficiently exploit the high bandwidth of HBM to improve efficiency. We implement the prototype system of ScalaBFS and conduct BFS in both real-world and synthetic scale-free graphs on Xilinx Alveo U280 FPGA card real hardware. The experimental results show that ScalaBFS scales its performance almost linearly according to the available memory pseudo channels (PCs) from the HBM2 subsystem of U280. By fully using the 32 PCs and building 64 processing elements (PEs) on U280, ScalaBFS achieves a performance up to 19.7 GTEPS (Giga Traversed Edges Per Second). When conducting BFS in sparse real-world graphs, ScalaBFS achieves equivalent GTEPS to Gunrock running on the state-of-art Nvidia V100 GPU that features 64-PC HBM2 (twice memory bandwidth than U280).</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-25T08:43:22Z</published>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Kexin Li</name>
+    </author>
+    <author>
+      <name>Chenhao Liu</name>
+    </author>
+    <author>
+      <name>Zhiyuan Shao</name>
+    </author>
+    <author>
+      <name>Zeke Wang</name>
+    </author>
+    <author>
+      <name>Minkang Wu</name>
+    </author>
+    <author>
+      <name>Jiajie Chen</name>
+    </author>
+    <author>
+      <name>Xiaofei Liao</name>
+    </author>
+    <author>
+      <name>Hai Jin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.14023v3</id>
+    <title>FAMOUS: Flexible Accelerator for the Attention Mechanism of Transformer on UltraScale+ FPGAs</title>
+    <updated>2025-07-07T06:46:59Z</updated>
+    <link href="https://arxiv.org/abs/2409.14023v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.14023v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer neural networks (TNNs) are being applied across a widening range of application domains, including natural language processing (NLP), machine translation, and computer vision (CV). Their popularity is largely attributed to the exceptional performance of their multi-head self-attention blocks when analyzing sequential data and extracting features. To date, there are limited hardware accelerators tailored for this mechanism, which is the first step before designing an accelerator for a complete model. This paper proposes \textit{FAMOUS}, a flexible hardware accelerator for dense multi-head attention (MHA) computation of TNNs on field-programmable gate arrays (FPGAs). It is optimized for high utilization of processing elements and on-chip memories to improve parallelism and reduce latency. An efficient tiling of large matrices has been employed to distribute memory and computing resources across different modules on various FPGA platforms. The design is evaluated on Xilinx Alveo U55C and U200 data center cards containing Ultrascale+ FPGAs. Experimental results are presented that show that it can attain a maximum throughput, number of parallel attention heads, embedding dimension and tile size of 328 (giga operations/second (GOPS)), 8, 768 and 64 respectively on the U55C. Furthermore, it is 3.28$\times$ and 2.6$\times$ faster than the Intel Xeon Gold 5220R CPU and NVIDIA V100 GPU respectively. It is also 1.3$\times$ faster than the fastest state-of-the-art FPGA-based accelerator.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-21T05:25:46Z</published>
+    <arxiv:comment>arXiv admin note: text overlap with arXiv:2409.13975</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Ehsan Kabir</name>
+    </author>
+    <author>
+      <name>Md. Arafat Kabir</name>
+    </author>
+    <author>
+      <name>Austin R. J. Downey</name>
+    </author>
+    <author>
+      <name>Jason D. Bakos</name>
+    </author>
+    <author>
+      <name>David Andrews</name>
+    </author>
+    <author>
+      <name>Miaoqing Huang</name>
+    </author>
+    <arxiv:doi>10.1109/ICFPT64416.2024.11113430</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ICFPT64416.2024.11113430" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.00478v1</id>
+    <title>SECDA: Efficient Hardware/Software Co-Design of FPGA-based DNN Accelerators for Edge Inference</title>
+    <updated>2021-10-01T15:20:29Z</updated>
+    <link href="https://arxiv.org/abs/2110.00478v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.00478v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Edge computing devices inherently face tight resource constraints, which is especially apparent when deploying Deep Neural Networks (DNN) with high memory and compute demands. FPGAs are commonly available in edge devices. Since these reconfigurable circuits can achieve higher throughput and lower power consumption than general purpose processors, they are especially well-suited for DNN acceleration. However, existing solutions for designing FPGA-based DNN accelerators for edge devices come with high development overheads, given the cost of repeated FPGA synthesis passes, reimplementation in a Hardware Description Language (HDL) of the simulated design, and accelerator system integration.
+  In this paper we propose SECDA, a new hardware/software co-design methodology to reduce design time of optimized DNN inference accelerators on edge devices with FPGAs. SECDA combines cost-effective SystemC simulation with hardware execution, streamlining design space exploration and the development process via reduced design evaluation time. As a case study, we use SECDA to efficiently develop two different DNN accelerator designs on a PYNQ-Z1 board, a platform that includes an edge FPGA. We quickly and iteratively explore the system's hardware/software stack, while identifying and mitigating performance bottlenecks. We evaluate the two accelerator designs with four common DNN models, achieving an average performance speedup across models of up to 3.5$\times$ with a 2.9$\times$ reduction in energy consumption over CPU-only inference. Our code is available at https://github.com/gicLAB/SECDA</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-01T15:20:29Z</published>
+    <arxiv:comment>This paper is accepted to SBAC-PAD 2021</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Jude Haris</name>
+    </author>
+    <author>
+      <name>Perry Gibson</name>
+    </author>
+    <author>
+      <name>José Cano</name>
+    </author>
+    <author>
+      <name>Nicolas Bohm Agostini</name>
+    </author>
+    <author>
+      <name>David Kaeli</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.01587v1</id>
+    <title>SATAY: A Streaming Architecture Toolflow for Accelerating YOLO Models on FPGA Devices</title>
+    <updated>2023-09-04T13:15:01Z</updated>
+    <link href="https://arxiv.org/abs/2309.01587v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.01587v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI has led to significant advancements in computer vision and image processing tasks, enabling a wide range of applications in real-life scenarios, from autonomous vehicles to medical imaging. Many of those applications require efficient object detection algorithms and complementary real-time, low latency hardware to perform inference of these algorithms. The YOLO family of models is considered the most efficient for object detection, having only a single model pass. Despite this, the complexity and size of YOLO models can be too computationally demanding for current edge-based platforms. To address this, we present SATAY: a Streaming Architecture Toolflow for Accelerating YOLO. This work tackles the challenges of deploying stateof-the-art object detection models onto FPGA devices for ultralow latency applications, enabling real-time, edge-based object detection. We employ a streaming architecture design for our YOLO accelerators, implementing the complete model on-chip in a deeply pipelined fashion. These accelerators are generated using an automated toolflow, and can target a range of suitable FPGA devices. We introduce novel hardware components to support the operations of YOLO models in a dataflow manner, and off-chip memory buffering to address the limited on-chip memory resources. Our toolflow is able to generate accelerator designs which demonstrate competitive performance and energy characteristics to GPU devices, and which outperform current state-of-the-art FPGA accelerators.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-04T13:15:01Z</published>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Alexander Montgomerie-Corcoran</name>
+    </author>
+    <author>
+      <name>Petros Toupas</name>
+    </author>
+    <author>
+      <name>Zhewen Yu</name>
+    </author>
+    <author>
+      <name>Christos-Savvas Bouganis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.04520v1</id>
+    <title>An FPGA-based Solution for Convolution Operation Acceleration</title>
+    <updated>2022-06-09T14:12:30Z</updated>
+    <link href="https://arxiv.org/abs/2206.04520v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.04520v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hardware-based acceleration is an extensive attempt to facilitate many computationally-intensive mathematics operations. This paper proposes an FPGA-based architecture to accelerate the convolution operation - a complex and expensive computing step that appears in many Convolutional Neural Network models. We target the design to the standard convolution operation, intending to launch the product as an edge-AI solution. The project's purpose is to produce an FPGA IP core that can process a convolutional layer at a time. System developers can deploy the IP core with various FPGA families by using Verilog HDL as the primary design language for the architecture. The experimental results show that our single computing core synthesized on a simple edge computing FPGA board can offer 0.224 GOPS. When the board is fully utilized, 4.48 GOPS can be achieved.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-09T14:12:30Z</published>
+    <arxiv:comment>11 pages, 6 figures, accepted to The First International Conference on Intelligence of Things (ICIT 2022)</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <arxiv:journal_ref>Lecture Notes on Data Engineering and Communications Technologies, vol 148. Springer, 2022,</arxiv:journal_ref>
+    <author>
+      <name>Trung Dinh Pham</name>
+    </author>
+    <author>
+      <name>Bao Gia Bach</name>
+    </author>
+    <author>
+      <name>Lam Trinh Luu</name>
+    </author>
+    <author>
+      <name>Minh Dinh Nguyen</name>
+    </author>
+    <author>
+      <name>Hai Duc Pham</name>
+    </author>
+    <author>
+      <name>Khoa Bui Anh</name>
+    </author>
+    <author>
+      <name>Xuan Quang Nguyen</name>
+    </author>
+    <author>
+      <name>Cuong Pham Quoc</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-031-15063-0_26</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-031-15063-0_26" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.03308v2</id>
+    <title>Hummingbird: A Smaller and Faster Large Language Model Accelerator on Embedded FPGA</title>
+    <updated>2025-10-17T12:09:13Z</updated>
+    <link href="https://arxiv.org/abs/2507.03308v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.03308v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deploying large language models (LLMs) on embedded devices remains a significant research challenge due to the high computational and memory demands of LLMs and the limited hardware resources available in such environments. While embedded FPGAs have demonstrated performance and energy efficiency in traditional deep neural networks, their potential for LLM inference remains largely unexplored. Recent efforts to deploy LLMs on FPGAs have primarily relied on large, expensive cloud-grade hardware and have only shown promising results on relatively small LLMs, limiting their real-world applicability. In this work, we present Hummingbird, a novel FPGA accelerator designed specifically for LLM inference on embedded FPGAs. Hummingbird is smaller, targeting embedded FPGAs such as the KV260 and ZCU104 with 67% LUT, 39% DSP, and 42% power savings over existing research. Hummingbird is stronger, targeting LLaMA3-8B and supporting longer contexts, overcoming the typical 4GB memory constraint of embedded FPGAs through offloading strategies. Finally, Hummingbird is faste, achieving 4.8 tokens/s and 8.6 tokens/s for LLaMA3-8B on the KV260 and ZCU104 respectively, with 93-94% model bandwidth utilization, outperforming the prior 4.9 token/s for LLaMA2-7B with 84% bandwidth utilization baseline. We further demonstrate the viability of industrial applications by deploying Hummingbird on a cost-optimized Spartan UltraScale FPGA, paving the way for affordable LLM solutions at the edge.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-04T05:35:19Z</published>
+    <arxiv:comment>Accepted by ICCAD2025</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Jindong Li</name>
+    </author>
+    <author>
+      <name>Tenglong Li</name>
+    </author>
+    <author>
+      <name>Ruiqi Chen</name>
+    </author>
+    <author>
+      <name>Guobin Shen</name>
+    </author>
+    <author>
+      <name>Dongcheng Zhao</name>
+    </author>
+    <author>
+      <name>Qian Zhang</name>
+    </author>
+    <author>
+      <name>Yi Zeng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.03852v2</id>
+    <title>Low-latency machine learning FPGA accelerator for multi-qubit-state discrimination</title>
+    <updated>2024-08-14T18:00:57Z</updated>
+    <link href="https://arxiv.org/abs/2407.03852v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.03852v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Measuring a qubit state is a fundamental yet error-prone operation in quantum computing. These errors can arise from various sources, such as crosstalk, spontaneous state transitions, and excitations caused by the readout pulse. Here, we utilize an integrated approach to deploy neural networks onto field-programmable gate arrays (FPGA). We demonstrate that implementing a fully connected neural network accelerator for multi-qubit readout is advantageous, balancing computational complexity with low latency requirements without significant loss in accuracy. The neural network is implemented by quantizing weights, activation functions, and inputs. The hardware accelerator performs frequency-multiplexed readout of five superconducting qubits in less than 50 ns on a radio frequency system on chip (RFSoC) ZCU111 FPGA, marking the advent of RFSoC-based low-latency multi-qubit readout using neural networks. These modules can be implemented and integrated into existing quantum control and readout platforms, making the RFSoC ZCU111 ready for experimental deployment.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-04T11:34:43Z</published>
+    <arxiv:comment>10 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>HEART 2026: Proceedings of the 16th International Symposium on Highly Efficient Accelerators and Reconfigurable Technologies</arxiv:journal_ref>
+    <author>
+      <name>Pradeep Kumar Gautam</name>
+    </author>
+    <author>
+      <name>Shantharam Kalipatnapu</name>
+    </author>
+    <author>
+      <name>Shankaranarayanan H</name>
+    </author>
+    <author>
+      <name>Ujjawal Singhal</name>
+    </author>
+    <author>
+      <name>Benjamin Lienhard</name>
+    </author>
+    <author>
+      <name>Vibhor Singh</name>
+    </author>
+    <author>
+      <name>Chetan Singh Thakur</name>
+    </author>
+    <arxiv:doi>10.1145/3814576.3814580</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3814576.3814580" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2304.06831v1</id>
+    <title>DGNN-Booster: A Generic FPGA Accelerator Framework For Dynamic Graph Neural Network Inference</title>
+    <updated>2023-04-13T21:50:23Z</updated>
+    <link href="https://arxiv.org/abs/2304.06831v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.06831v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dynamic Graph Neural Networks (DGNNs) are becoming increasingly popular due to their effectiveness in analyzing and predicting the evolution of complex interconnected graph-based systems. However, hardware deployment of DGNNs still remains a challenge. First, DGNNs do not fully utilize hardware resources because temporal data dependencies cause low hardware parallelism. Additionally, there is currently a lack of generic DGNN hardware accelerator frameworks, and existing GNN accelerator frameworks have limited ability to handle dynamic graphs with changing topologies and node features. To address the aforementioned challenges, in this paper, we propose DGNN-Booster, which is a novel Field-Programmable Gate Array (FPGA) accelerator framework for real-time DGNN inference using High-Level Synthesis (HLS). It includes two different FPGA accelerator designs with different dataflows that can support the most widely used DGNNs. We showcase the effectiveness of our designs by implementing and evaluating two representative DGNN models on ZCU102 board and measuring the end-to-end performance. The experiment results demonstrate that DGNN-Booster can achieve a speedup of up to 5.6x compared to the CPU baseline (6226R), 8.4x compared to the GPU baseline (A6000) and 2.1x compared to the FPGA baseline without applying optimizations proposed in this paper. Moreover, DGNN-Booster can achieve over 100x and over 1000x runtime energy efficiency than the CPU and GPU baseline respectively. Our implementation code and on-board measurements are publicly available at https://github.com/sharc-lab/DGNN-Booster.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-13T21:50:23Z</published>
+    <arxiv:comment>This paper is accepted by FCCM 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Hanqiu Chen</name>
+    </author>
+    <author>
+      <name>Cong Hao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.20403v2</id>
+    <title>Accelerating PoT Quantization on Edge Devices</title>
+    <updated>2024-10-22T00:12:40Z</updated>
+    <link href="https://arxiv.org/abs/2409.20403v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.20403v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Non-uniform quantization, such as power-of-two (PoT) quantization, matches data distributions better than uniform quantization, which reduces the quantization error of Deep Neural Networks (DNNs). PoT quantization also allows bit-shift operations to replace multiplications, but there are limited studies on the efficiency of shift-based accelerators for PoT quantization. Furthermore, existing pipelines for accelerating PoT-quantized DNNs on edge devices are not open-source. In this paper, we first design shift-based processing elements (shift-PE) for different PoT quantization methods and evaluate their efficiency using synthetic benchmarks. Then we design a shift-based accelerator using our most efficient shift-PE and propose PoTAcc, an open-source pipeline for end-to-end acceleration of PoT-quantized DNNs on resource-constrained edge devices. Using PoTAcc, we evaluate the performance of our shift-based accelerator across three DNNs. On average, it achieves a 1.23x speedup and 1.24x energy reduction compared to a multiplier-based accelerator, and a 2.46x speedup and 1.83x energy reduction compared to CPU-only execution. Our code is available at https://github.com/gicLAB/PoTAcc</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T15:33:47Z</published>
+    <arxiv:comment>Accepted at 31st IEEE International Conference on Electronics, Circuits and Systems (ICECS), 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Rappy Saha</name>
+    </author>
+    <author>
+      <name>Jude Haris</name>
+    </author>
+    <author>
+      <name>José Cano</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.31938v1</id>
+    <title>FlexViT: A Flexible FPGA-based Accelerator for Edge Vision Transformers</title>
+    <updated>2026-06-30T16:43:02Z</updated>
+    <link href="https://arxiv.org/abs/2606.31938v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.31938v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deploying Vision Transformer (ViT) models on edge platforms remains challenging due to their high computational demands and the architectural heterogeneity of modern hybrid ViT models, which incorporate both fully connected and convolutional layers. This heterogeneity leads to significant variation in tensor shapes, requiring flexible and efficient FPGA-based acceleration. In this paper, we present FlexViT, a reconfigurable FPGA accelerator for efficient ViT inference on resource-constrained edge devices. Built on the SECDA-TFLite framework, FlexViT employs a hardware-software co-design approach that maps both fully connected and convolutional layers onto a unified high-throughput INT8 GEMM engine using a runtime im2col transformation. To efficiently support diverse layer configurations, we propose a dual-mode dataflow that dynamically switches between input and weight reuse by reconfiguring the compute array at runtime. We further introduce a depth-first tiling strategy that completes accumulation in a single pass, eliminating off-chip partial-sum transfers and reducing memory bandwidth requirements. We implement FlexViT on a PYNQ-Z2 FPGA and evaluate it across a representative set of ViT models. FlexViT achieves up to 2.74x speedup on accelerator-executed layers, translating into up to 1.40x end-to-end speedup compared to CPU-only execution. The code is available at: https://github.com/gicLAB/FlexViT</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-30T16:43:02Z</published>
+    <arxiv:comment>Accepted to 36th International Conference on Field-Programmable Logic and Applications (FPL) 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Hubert Dymarkowski</name>
+    </author>
+    <author>
+      <name>Xingjian Fu</name>
+    </author>
+    <author>
+      <name>Rappy Saha</name>
+    </author>
+    <author>
+      <name>Jude Haris</name>
+    </author>
+    <author>
+      <name>José Cano</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.07242v2</id>
+    <title>Neighbors From Hell: Voltage Attacks Against Deep Learning Accelerators on Multi-Tenant FPGAs</title>
+    <updated>2022-07-08T14:10:11Z</updated>
+    <link href="https://arxiv.org/abs/2012.07242v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.07242v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Field-programmable gate arrays (FPGAs) are becoming widely used accelerators for a myriad of datacenter applications due to their flexibility and energy efficiency. Among these applications, FPGAs have shown promising results in accelerating low-latency real-time deep learning (DL) inference, which is becoming an indispensable component of many end-user applications. With the emerging research direction towards virtualized cloud FPGAs that can be shared by multiple users, the security aspect of FPGA-based DL accelerators requires careful consideration. In this work, we evaluate the security of DL accelerators against voltage-based integrity attacks in a multitenant FPGA scenario. We first demonstrate the feasibility of such attacks on a state-of-the-art Stratix 10 card using different attacker circuits that are logically and physically isolated in a separate attacker role, and cannot be flagged as malicious circuits by conventional bitstream checkers. We show that aggressive clock gating, an effective power-saving technique, can also be a potential security threat in modern FPGAs. Then, we carry out the attack on a DL accelerator running ImageNet classification in the victim role to evaluate the inherent resilience of DL models against timing faults induced by the adversary. We find that even when using the strongest attacker circuit, the prediction accuracy of the DL accelerator is not compromised when running at its safe operating frequency. Furthermore, we can achieve 1.18-1.31x higher inference performance by over-clocking the DL accelerator without affecting its prediction accuracy.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-14T03:59:08Z</published>
+    <arxiv:comment>Published in the 2020 proceedings of the International Conference of Field-Programmable Technology (ICFPT)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Andrew Boutros</name>
+    </author>
+    <author>
+      <name>Mathew Hall</name>
+    </author>
+    <author>
+      <name>Nicolas Papernot</name>
+    </author>
+    <author>
+      <name>Vaughn Betz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.03325v1</id>
+    <title>End-to-End NTT on FPGA for FHE Acceleration</title>
+    <updated>2026-11-02T15:49:14Z</updated>
+    <link href="https://arxiv.org/abs/2611.03325v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.03325v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fully homomorphic encryption (FHE) enables privacy-preserving computation on encrypted data without decryption. Despite its strong security guarantees, FHE incurs substantial computational and memory overhead. In FHE-based deep learning inference, on average 63% of the CPU time is spent on the number theoretic transform (NTT) and its inverse (INTT), which reduce the complexity of polynomial multiplication from $O(N^2)$ to $O(N \log N)$. Prior FPGA works follow two approaches: accelerating entire FHE schemes, which yields significant speedups but ties them to specific parameters and algorithms, or accelerating only the NTT, which applies across schemes, algorithms, and libraries. Most FPGA NTT designs require interconnects that grow with parallelism and utilize significant resources, which complicates routing on multi-die FPGAs. Additionally, to the best of our knowledge, end-to-end NTT acceleration within an FHE context has so far been left unexplored. We design a fully unrolled, delay-commutator streaming NTT/INTT kernel, and floorplan it across the three dies of an AMD Alveo V80. At 400 MHz, the kernel transforms a polynomial of $2^{16}$ coefficients every 5.12 $μ$s, the highest throughput among FPGA designs at this size. Offloaded end to end, it is up to 22x faster than the CPU per transform. We integrate the kernel into the Lattigo FHE library and evaluate it end to end. With 128-bit secure parameters, it accelerates core FHE operations, such as key switching and bootstrapping, by 1.8-2.2x, and neural network inference by 1.8-2.1x.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-02T15:49:14Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Mohamed Allam</name>
+    </author>
+    <author>
+      <name>Thomas Spendlhofer</name>
+    </author>
+    <author>
+      <name>Hugo Sanz-González</name>
+    </author>
+    <author>
+      <name>Antonio J. Peña</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.17025v1</id>
+    <title>SWAT: Scalable and Efficient Window Attention-based Transformers Acceleration on FPGAs</title>
+    <updated>2024-05-27T10:25:08Z</updated>
+    <link href="https://arxiv.org/abs/2405.17025v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.17025v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Efficiently supporting long context length is crucial for Transformer models. The quadratic complexity of the self-attention computation plagues traditional Transformers. Sliding window-based static sparse attention mitigates the problem by limiting the attention scope of the input tokens, reducing the theoretical complexity from quadratic to linear. Although the sparsity induced by window attention is highly structured, it does not align perfectly with the microarchitecture of the conventional accelerators, leading to suboptimal implementation. In response, we propose a dataflow-aware FPGA-based accelerator design, SWAT, that efficiently leverages the sparsity to achieve scalable performance for long input. The proposed microarchitecture is based on a design that maximizes data reuse by using a combination of row-wise dataflow, kernel fusion optimization, and an input-stationary design considering the distributed memory and computation resources of FPGA. Consequently, it achieves up to 22$\times$ and 5.7$\times$ improvement in latency and energy efficiency compared to the baseline FPGA-based accelerator and 15$\times$ energy efficiency compared to GPU-based solution.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-27T10:25:08Z</published>
+    <arxiv:comment>Accepeted paper for DAC'22</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Zhenyu Bai</name>
+    </author>
+    <author>
+      <name>Pranav Dangi</name>
+    </author>
+    <author>
+      <name>Huize Li</name>
+    </author>
+    <author>
+      <name>Tulika Mitra</name>
+    </author>
+  </entry>
+</feed>

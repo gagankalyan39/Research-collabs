@@ -1,0 +1,36 @@
+{
+  "title": "Skewed target range strategy for multiperiod portfolio optimization using a two-stage least squares Monte Carlo method",
+  "title_overridden": true,
+  "authors": [
+    "Rongju Zhang",
+    "Nicolas Langrené",
+    "Yu Tian",
+    "Zili Zhu",
+    "Fima Klebaner",
+    "Kais Hamza"
+  ],
+  "abstract": "In this paper, we propose a novel investment strategy for portfolio optimization problems. The proposed strategy maximizes the expected portfolio value bounded within a targeted range, composed of a conservative lower target representing a need for capital protection and a desired upper target representing an investment goal. This strategy favorably shapes the entire probability distribution of returns, as it simultaneously seeks a desired expected return, cuts off downside risk and implicitly caps volatility and higher moments. To illustrate the effectiveness of this investment strategy, we study a multiperiod portfolio optimization problem with transaction costs and develop a two-stage regression approach that improves the classical least squares Monte Carlo (LSMC) algorithm when dealing with difficult payoffs, such as highly concave, abruptly changing or discontinuous functions. Our numerical results show substantial improvements over the classical LSMC algorithm for both the constant relative risk-aversion (CRRA) utility approach and the proposed skewed target range strategy (STRS). Our numerical results illustrate the ability of the STRS to contain the portfolio value within the targeted range. When compared with the CRRA utility approach, the STRS achieves a similar mean-variance efficient frontier while delivering a better downside risk-return trade-off.",
+  "venue": "Journal of Computational Finance 23(1) 97-127 (2019)",
+  "published_year": 2017,
+  "published_date": "2017-04-03",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1704.00416v4__Skewed_target_range_strategy_for_multiperiod_portfolio_o.pdf",
+  "doi": "10.21314/JCF.2019.368",
+  "arxiv_id": "1704.00416v4",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1704.00416v4",
+  "department": "ECO",
+  "topics": [
+    "q-fin.PM",
+    "q-fin.CP",
+    "q-fin.GN",
+    "q-fin.RM",
+    "causal inference",
+    "financial fraud detection"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "d160536bd2d71fb66f6785e693a326d7c5abd680eced2b73d4b898b677c13639",
+  "page_count": 25
+}

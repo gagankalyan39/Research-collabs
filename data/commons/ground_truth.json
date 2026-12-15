@@ -1,0 +1,821 @@
+{
+  "seed": 42,
+  "generated_at": "2026-11-26T12:00:00+00:00",
+  "span_days": 210,
+  "counts": {
+    "seed_papers": 576,
+    "departments": 8,
+    "members": 92,
+    "regular_members": 88,
+    "spam_accounts": 4,
+    "follows": 956,
+    "library_saves": 2805,
+    "posts": 996,
+    "comments": 2156,
+    "posts_and_comments_total": 3152,
+    "activity_events": 14565,
+    "rss_articles": 508,
+    "planted_duplicate_pairs": 30,
+    "planted_author_variant_groups": 35,
+    "planted_topic_spikes": 4
+  },
+  "duplicate_papers": [
+    {
+      "canonical_record_id": "ext_canon_0001",
+      "duplicate_record_id": "ext_dup_001",
+      "paper_sha256": "7d613df1c6b49ac5d4092410ea6ff4173973ffd0c8d2bc7685b876ccc5a61357",
+      "canonical_uid": "7d613df1c6b49ac5",
+      "title_canonical": "SHOWBEE Locking and Fault Tolerance Benchmark Report",
+      "title_duplicate": "showbee locking and fault tolerance benchmark report",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0002",
+      "duplicate_record_id": "ext_dup_002",
+      "paper_sha256": "c4f80e9bafd752dc14b5be4232dbddbbd3858d26d37f221772ee4eb3fb798a43",
+      "canonical_uid": "c4f80e9bafd752dc",
+      "title_canonical": "W4390961917  Curator Efficient Indexing for Multi-Tenant Vector Database",
+      "title_duplicate": "w4390961917  curator efficient indexing for multi tenant vector database",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0004",
+      "duplicate_record_id": "ext_dup_003",
+      "paper_sha256": "d8bfac087801211fa0c484cd1fae58577e79320f952822f74189c0e7535dcee2",
+      "canonical_uid": "W7124450903",
+      "title_canonical": "On the security and privacy of federated learning: A survey with attacks, defenses, frameworks, applications, and future directions",
+      "title_duplicate": "On the security and privacy of federated learning: A survey with attacks, defenses, frameworks, applications, and future directions [Preprint]",
+      "mutation_type": "cross_source_arxiv_preprint_suffix"
+    },
+    {
+      "canonical_record_id": "ext_canon_0005",
+      "duplicate_record_id": "ext_dup_004",
+      "paper_sha256": "640237c20b8c16662ccbff0f7d5b4f14184f467e6c0cb71127faf16f03f5814a",
+      "canonical_uid": "W4414014501",
+      "title_canonical": "Large Language Models for Information Retrieval: A Survey",
+      "title_duplicate": "Large Language Models for Information Retrieval",
+      "mutation_type": "subtitle_stripped_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0006",
+      "duplicate_record_id": "ext_dup_005",
+      "paper_sha256": "0b44ac690815e5f65a1cc410795eb7f2314a8b7355fa004ace3d597404cce57c",
+      "canonical_uid": "W4415090260",
+      "title_canonical": "Neural Network Quantization for Microcontrollers: A Comprehensive Survey of Methods, Platforms, and Applications",
+      "title_duplicate": "neural network quantization for microcontrollers: a comprehensive survey of methods, platforms, and applications",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0007",
+      "duplicate_record_id": "ext_dup_006",
+      "paper_sha256": "84e05a034dc9563a60d7eed1b1aa695a6407f70040840fc0761567ae051be193",
+      "canonical_uid": "W4376226279",
+      "title_canonical": "Multimodal Learning With Transformers: A Survey",
+      "title_duplicate": "Multimodal Learning With Transformers: A Survey [Preprint]",
+      "mutation_type": "cross_source_arxiv_preprint_suffix"
+    },
+    {
+      "canonical_record_id": "ext_canon_0008",
+      "duplicate_record_id": "ext_dup_007",
+      "paper_sha256": "0c945b3e60330bcdddcf43bd7cfc2e000c3d7263ee7862776f2b554450124b2c",
+      "canonical_uid": "W3092962901",
+      "title_canonical": "An Overview of End-to-End Entity Resolution for Big Data",
+      "title_duplicate": "an overview of end to end entity resolution for big data",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0009",
+      "duplicate_record_id": "ext_dup_008",
+      "paper_sha256": "56b8693f6592f7275c1ea6b3a08d9cd519a313ae21e4d1749b832229e0a624f1",
+      "canonical_uid": "W7137155252",
+      "title_canonical": "Differentially Private Federated Learning: A Systematic Review",
+      "title_duplicate": "differentially private federated learning: a systematic review",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0010",
+      "duplicate_record_id": "ext_dup_009",
+      "paper_sha256": "732ed7a6a646d4dcf2928ab1681578a2e35f5995c918f66f84a85d2f1128176d",
+      "canonical_uid": "W4287254789",
+      "title_canonical": "A Survey of Quantization Methods for Efficient Neural Network Inference",
+      "title_duplicate": "A Survey of Quantization Methods for Efficient Neural Network Inference [Preprint]",
+      "mutation_type": "cross_source_arxiv_preprint_suffix"
+    },
+    {
+      "canonical_record_id": "ext_canon_0011",
+      "duplicate_record_id": "ext_dup_010",
+      "paper_sha256": "ff0af25c638603ef0ee624313aeec7f28e4869cd9a2d9c67135bdc5a383c371b",
+      "canonical_uid": "W3184615727",
+      "title_canonical": "Protein–RNA interaction prediction with deep learning: structure matters",
+      "title_duplicate": "Protein–RNA interaction prediction with deep learning",
+      "mutation_type": "subtitle_stripped_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0012",
+      "duplicate_record_id": "ext_dup_011",
+      "paper_sha256": "5f7dd9e1e0390c10cd41f1353baea8f068d3bb7f24c22669623199f5902c16f0",
+      "canonical_uid": "W4417200385",
+      "title_canonical": "Blueprint for fault-tolerant quantum computation with topological qubit arrays",
+      "title_duplicate": "blueprint for fault tolerant quantum computation with topological qubit arrays",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0013",
+      "duplicate_record_id": "ext_dup_012",
+      "paper_sha256": "6e26e7a95b315a799f8ddb2a466c48615a931297cf256701b7fd3a3c4a3c814c",
+      "canonical_uid": "W3014295153",
+      "title_canonical": "Blocking and Filtering Techniques for Entity Resolution: A Survey",
+      "title_duplicate": "Blocking and Filtering Techniques for Entity Resolution: A Survey [Preprint]",
+      "mutation_type": "cross_source_arxiv_preprint_suffix"
+    },
+    {
+      "canonical_record_id": "ext_canon_0014",
+      "duplicate_record_id": "ext_dup_013",
+      "paper_sha256": "fcfdcf2d43e0037caf7fcc383bee89196ce21d67444aace45945e16b6e9b7c9b",
+      "canonical_uid": "W3187418919",
+      "title_canonical": "A Survey on Vision Transformer",
+      "title_duplicate": "a survey on vision transformer",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0015",
+      "duplicate_record_id": "ext_dup_014",
+      "paper_sha256": "2f6525f3e63d71f0aa834a62d30816a6e7b9f48cef7e015f257263b38ba6428b",
+      "canonical_uid": "W7128304085",
+      "title_canonical": "Safety in Graph Machine Learning: Threats and Safeguards",
+      "title_duplicate": "safety in graph machine learning: threats and safeguards",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0016",
+      "duplicate_record_id": "ext_dup_015",
+      "paper_sha256": "2da20d4941d610dfc77bd85c8f8ee517d97995c59d1a04d9ec12b8f1785d0769",
+      "canonical_uid": "W2962814013",
+      "title_canonical": "Convergence of Edge Computing and Deep Learning: A Comprehensive Survey",
+      "title_duplicate": "Convergence of Edge Computing and Deep Learning: A Comprehensive Survey [Preprint]",
+      "mutation_type": "cross_source_arxiv_preprint_suffix"
+    },
+    {
+      "canonical_record_id": "ext_canon_0017",
+      "duplicate_record_id": "ext_dup_016",
+      "paper_sha256": "f74177b27c833871a2d9e8780f2575f95e92d234872b6a17eca4dc50fc014930",
+      "canonical_uid": "W4385412220",
+      "title_canonical": "SoK: Pragmatic Assessment of Machine Learning for Network Intrusion Detection",
+      "title_duplicate": "SoK",
+      "mutation_type": "subtitle_stripped_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0018",
+      "duplicate_record_id": "ext_dup_017",
+      "paper_sha256": "82e16bdb629e8a16e7d8a84a9f3520db6b8b3e92b0e9519820a11e418da3af50",
+      "canonical_uid": "W4412875490",
+      "title_canonical": "Retrieval And Structuring Augmented Generation with Large Language Models",
+      "title_duplicate": "retrieval and structuring augmented generation with large language models",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0019",
+      "duplicate_record_id": "ext_dup_018",
+      "paper_sha256": "dfb58b9bf881c857f9a63c5b545d1559de04411815ac750b7a1c00960a39b14d",
+      "canonical_uid": "W7169668047",
+      "title_canonical": "Deep Learning for Proteins Notebook Series Teaches AI for Biomolecular Structure Prediction and Design",
+      "title_duplicate": "Deep Learning for Proteins Notebook Series Teaches AI for Biomolecular Structure Prediction and Design [Preprint]",
+      "mutation_type": "cross_source_arxiv_preprint_suffix"
+    },
+    {
+      "canonical_record_id": "ext_canon_0020",
+      "duplicate_record_id": "ext_dup_019",
+      "paper_sha256": "098814829c753d216ca9031c84dfdcb6dd4e10fdb0a2142d922af993e9264b54",
+      "canonical_uid": "W4225531941",
+      "title_canonical": "On the Security & Privacy in Federated Learning",
+      "title_duplicate": "on the security & privacy in federated learning",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0021",
+      "duplicate_record_id": "ext_dup_020",
+      "paper_sha256": "3f9e4ed020ea2ea3c33b1a3038bbadaf6b7f2df9d5b1d190a3da52cc0c713727",
+      "canonical_uid": "W4387800467",
+      "title_canonical": "A Comprehensive Survey on Vector Database: Storage and Retrieval Technique, Challenge",
+      "title_duplicate": "a comprehensive survey on vector database: storage and retrieval technique, challenge",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0022",
+      "duplicate_record_id": "ext_dup_021",
+      "paper_sha256": "10a93507b635488630eff1e800504052f39c6213e3934128f0548d803d570073",
+      "canonical_uid": "W3173537091",
+      "title_canonical": "A Construction Kit for Efficient Low Power Neural Network Accelerator Designs",
+      "title_duplicate": "A Construction Kit for Efficient Low Power Neural Network Accelerator Designs [Preprint]",
+      "mutation_type": "cross_source_arxiv_preprint_suffix"
+    },
+    {
+      "canonical_record_id": "ext_canon_0023",
+      "duplicate_record_id": "ext_dup_022",
+      "paper_sha256": "08183c43d28247bea16b275d03b167454cbe4b7b0ac8e02eb7afe9279a2af6b2",
+      "canonical_uid": "W4410393223",
+      "title_canonical": "Semantic Visual Simultaneous Localization and Mapping: A Survey",
+      "title_duplicate": "Semantic Visual Simultaneous Localization and Mapping",
+      "mutation_type": "subtitle_stripped_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0024",
+      "duplicate_record_id": "ext_dup_023",
+      "paper_sha256": "df97dd92e8183bd95806187e28b4fba8a6ba330ff69023a45b3b8796e0d06617",
+      "canonical_uid": "W2461937780",
+      "title_canonical": "Past, Present, and Future of Simultaneous Localization and Mapping: Toward the Robust-Perception Age",
+      "title_duplicate": "past, present, and future of simultaneous localization and mapping: toward the robust perception age",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0025",
+      "duplicate_record_id": "ext_dup_024",
+      "paper_sha256": "38345e49b9aa1ef21910a78c32de38040b05f6a437fee7c63192f24b8d8aa1cf",
+      "canonical_uid": "W2097527197",
+      "title_canonical": "Quantum error correction for beginners",
+      "title_duplicate": "Quantum error correction for beginners [Preprint]",
+      "mutation_type": "cross_source_arxiv_preprint_suffix"
+    },
+    {
+      "canonical_record_id": "ext_canon_0026",
+      "duplicate_record_id": "ext_dup_025",
+      "paper_sha256": "ff8ab7f7f08993f6a6b603e2dfde8d5f974b4806fdf029dbb667bcee48c1658b",
+      "canonical_uid": "W3155638005",
+      "title_canonical": "Neural Networks for Entity Matching: A Survey",
+      "title_duplicate": "Neural Networks for Entity Matching",
+      "mutation_type": "subtitle_stripped_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0027",
+      "duplicate_record_id": "ext_dup_026",
+      "paper_sha256": "997303ef1b74871cae782e6b522b209d070f892f65775f5f893d3585619bd6d3",
+      "canonical_uid": "W4391650579",
+      "title_canonical": "A survey on causal inference for recommendation",
+      "title_duplicate": "a survey on causal inference for recommendation",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0028",
+      "duplicate_record_id": "ext_dup_027",
+      "paper_sha256": "2acf1a34e3562c188ad220da26485e61b8cc795e94cb218eefa6f182ceeb0f3e",
+      "canonical_uid": "W4391462029",
+      "title_canonical": "Decentralized Federated Learning: A Survey on Security and Privacy",
+      "title_duplicate": "Decentralized Federated Learning: A Survey on Security and Privacy [Preprint]",
+      "mutation_type": "cross_source_arxiv_preprint_suffix"
+    },
+    {
+      "canonical_record_id": "ext_canon_0029",
+      "duplicate_record_id": "ext_dup_028",
+      "paper_sha256": "b61f77ec86e87f535cf4cc32dea8c8b3639cde7942751b1838c59793f88e776f",
+      "canonical_uid": "W7166834367",
+      "title_canonical": "Robustness of Robotic Manipulation: Foundations and Frontiers",
+      "title_duplicate": "Robustness of Robotic Manipulation",
+      "mutation_type": "subtitle_stripped_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0030",
+      "duplicate_record_id": "ext_dup_029",
+      "paper_sha256": "8991d9fd6227bd63b16b9f85467c324352e76363338b16b5b6c65f06420ceefe",
+      "canonical_uid": "W3119997354",
+      "title_canonical": "Transformers in Vision: A Survey",
+      "title_duplicate": "transformers in vision: a survey",
+      "mutation_type": "punctuation_and_case_variant"
+    },
+    {
+      "canonical_record_id": "ext_canon_0031",
+      "duplicate_record_id": "ext_dup_030",
+      "paper_sha256": "e88cabf31361aa7d332021d7375a92e66ed1b970f1c58d3e1a3be7ff9e684c46",
+      "canonical_uid": "W2985076077",
+      "title_canonical": "Multimodal Intelligence: Representation Learning, Information Fusion, and Applications",
+      "title_duplicate": "Multimodal Intelligence: Representation Learning, Information Fusion, and Applications [Preprint]",
+      "mutation_type": "cross_source_arxiv_preprint_suffix"
+    }
+  ],
+  "author_name_variants": [
+    {
+      "canonical_author": "Daniel M. Jimenez-Gutierrez",
+      "variant_group": "f53a9ff5cd",
+      "variants": [
+        "Daniel M. Jimenez-Gutierrez",
+        "D. M. Jimenez-Gutierrez",
+        "D. Jimenez-Gutierrez",
+        "Jimenez-Gutierrez, Daniel"
+      ],
+      "paper_sha256": "d8bfac087801211fa0c484cd1fae58577e79320f952822f74189c0e7535dcee2"
+    },
+    {
+      "canonical_author": "Yutao Zhu",
+      "variant_group": "c2fee1f700",
+      "variants": [
+        "Yutao Zhu",
+        "Y. Zhu",
+        "Zhu, Yutao",
+        "Zhu, Y."
+      ],
+      "paper_sha256": "640237c20b8c16662ccbff0f7d5b4f14184f467e6c0cb71127faf16f03f5814a"
+    },
+    {
+      "canonical_author": "Hamza A. Abushahla",
+      "variant_group": "5a7e046b99",
+      "variants": [
+        "Hamza A. Abushahla",
+        "H. A. Abushahla",
+        "H. Abushahla",
+        "Abushahla, Hamza"
+      ],
+      "paper_sha256": "0b44ac690815e5f65a1cc410795eb7f2314a8b7355fa004ace3d597404cce57c"
+    },
+    {
+      "canonical_author": "Peng Xu",
+      "variant_group": "dd624d8453",
+      "variants": [
+        "Peng Xu",
+        "P. Xu",
+        "Xu, Peng",
+        "Xu, P."
+      ],
+      "paper_sha256": "84e05a034dc9563a60d7eed1b1aa695a6407f70040840fc0761567ae051be193"
+    },
+    {
+      "canonical_author": "Vassilis Christophides",
+      "variant_group": "a7c093b8fd",
+      "variants": [
+        "Vassilis Christophides",
+        "V. Christophides",
+        "Christophides, Vassilis",
+        "Christophides, V."
+      ],
+      "paper_sha256": "0c945b3e60330bcdddcf43bd7cfc2e000c3d7263ee7862776f2b554450124b2c"
+    },
+    {
+      "canonical_author": "Jie Fu",
+      "variant_group": "6abe657b69",
+      "variants": [
+        "Jie Fu",
+        "J. Fu",
+        "Fu, Jie",
+        "Fu, J."
+      ],
+      "paper_sha256": "56b8693f6592f7275c1ea6b3a08d9cd519a313ae21e4d1749b832229e0a624f1"
+    },
+    {
+      "canonical_author": "Amir Gholami",
+      "variant_group": "cd7f105163",
+      "variants": [
+        "Amir Gholami",
+        "A. Gholami",
+        "Gholami, Amir",
+        "Gholami, A."
+      ],
+      "paper_sha256": "732ed7a6a646d4dcf2928ab1681578a2e35f5995c918f66f84a85d2f1128176d"
+    },
+    {
+      "canonical_author": "Junkang Wei",
+      "variant_group": "d094c093ad",
+      "variants": [
+        "Junkang Wei",
+        "J. Wei",
+        "Wei, Junkang",
+        "Wei, J."
+      ],
+      "paper_sha256": "ff0af25c638603ef0ee624313aeec7f28e4869cd9a2d9c67135bdc5a383c371b"
+    },
+    {
+      "canonical_author": "David Aasen",
+      "variant_group": "b88100a0c9",
+      "variants": [
+        "David Aasen",
+        "D. Aasen",
+        "Aasen, David",
+        "Aasen, D."
+      ],
+      "paper_sha256": "5f7dd9e1e0390c10cd41f1353baea8f068d3bb7f24c22669623199f5902c16f0"
+    },
+    {
+      "canonical_author": "George Papadakis",
+      "variant_group": "1f8b96ea51",
+      "variants": [
+        "George Papadakis",
+        "G. Papadakis",
+        "Papadakis, George",
+        "Papadakis, G."
+      ],
+      "paper_sha256": "6e26e7a95b315a799f8ddb2a466c48615a931297cf256701b7fd3a3c4a3c814c"
+    },
+    {
+      "canonical_author": "Kai Han",
+      "variant_group": "685e7a7e57",
+      "variants": [
+        "Kai Han",
+        "K. Han",
+        "Han, Kai",
+        "Han, K."
+      ],
+      "paper_sha256": "fcfdcf2d43e0037caf7fcc383bee89196ce21d67444aace45945e16b6e9b7c9b"
+    },
+    {
+      "canonical_author": "Song Wang",
+      "variant_group": "6af2188235",
+      "variants": [
+        "Song Wang",
+        "S. Wang",
+        "Wang, Song",
+        "Wang, S."
+      ],
+      "paper_sha256": "2f6525f3e63d71f0aa834a62d30816a6e7b9f48cef7e015f257263b38ba6428b"
+    },
+    {
+      "canonical_author": "Xiaofei Wang",
+      "variant_group": "31cefecd61",
+      "variants": [
+        "Xiaofei Wang",
+        "X. Wang",
+        "Wang, Xiaofei",
+        "Wang, X."
+      ],
+      "paper_sha256": "2da20d4941d610dfc77bd85c8f8ee517d97995c59d1a04d9ec12b8f1785d0769"
+    },
+    {
+      "canonical_author": "Giovanni Apruzzese",
+      "variant_group": "4ac3ea0a07",
+      "variants": [
+        "Giovanni Apruzzese",
+        "G. Apruzzese",
+        "Apruzzese, Giovanni",
+        "Apruzzese, G."
+      ],
+      "paper_sha256": "f74177b27c833871a2d9e8780f2575f95e92d234872b6a17eca4dc50fc014930"
+    },
+    {
+      "canonical_author": "Pengcheng Jiang",
+      "variant_group": "c1ce8886fd",
+      "variants": [
+        "Pengcheng Jiang",
+        "P. Jiang",
+        "Jiang, Pengcheng",
+        "Jiang, P."
+      ],
+      "paper_sha256": "82e16bdb629e8a16e7d8a84a9f3520db6b8b3e92b0e9519820a11e418da3af50"
+    },
+    {
+      "canonical_author": "Michael Chungyoun",
+      "variant_group": "0a37cbcb0d",
+      "variants": [
+        "Michael Chungyoun",
+        "M. Chungyoun",
+        "Chungyoun, Michael",
+        "Chungyoun, M."
+      ],
+      "paper_sha256": "dfb58b9bf881c857f9a63c5b545d1559de04411815ac750b7a1c00960a39b14d"
+    },
+    {
+      "canonical_author": "Gorka Abad",
+      "variant_group": "150435ebf1",
+      "variants": [
+        "Gorka Abad",
+        "G. Abad",
+        "Abad, Gorka",
+        "Abad, G."
+      ],
+      "paper_sha256": "098814829c753d216ca9031c84dfdcb6dd4e10fdb0a2142d922af993e9264b54"
+    },
+    {
+      "canonical_author": "Ma, Le",
+      "variant_group": "c302f5966e",
+      "variants": [
+        "Ma, Le",
+        "M. Le",
+        "Le, Ma,",
+        "Le, M."
+      ],
+      "paper_sha256": "3f9e4ed020ea2ea3c33b1a3038bbadaf6b7f2df9d5b1d190a3da52cc0c713727"
+    },
+    {
+      "canonical_author": "Petar Jokic",
+      "variant_group": "aa0113ac02",
+      "variants": [
+        "Petar Jokic",
+        "P. Jokic",
+        "Jokic, Petar",
+        "Jokic, P."
+      ],
+      "paper_sha256": "10a93507b635488630eff1e800504052f39c6213e3934128f0548d803d570073"
+    },
+    {
+      "canonical_author": "Kaiqi Chen",
+      "variant_group": "f4fb876d12",
+      "variants": [
+        "Kaiqi Chen",
+        "K. Chen",
+        "Chen, Kaiqi",
+        "Chen, K."
+      ],
+      "paper_sha256": "08183c43d28247bea16b275d03b167454cbe4b7b0ac8e02eb7afe9279a2af6b2"
+    },
+    {
+      "canonical_author": "César Cadena",
+      "variant_group": "ffd5716a48",
+      "variants": [
+        "César Cadena",
+        "C. Cadena",
+        "Cadena, César",
+        "Cadena, C."
+      ],
+      "paper_sha256": "df97dd92e8183bd95806187e28b4fba8a6ba330ff69023a45b3b8796e0d06617"
+    },
+    {
+      "canonical_author": "Simon J. Devitt",
+      "variant_group": "de62722d04",
+      "variants": [
+        "Simon J. Devitt",
+        "S. J. Devitt",
+        "S. Devitt",
+        "Devitt, Simon"
+      ],
+      "paper_sha256": "38345e49b9aa1ef21910a78c32de38040b05f6a437fee7c63192f24b8d8aa1cf"
+    },
+    {
+      "canonical_author": "Nils Barlaug",
+      "variant_group": "ec4bebfaba",
+      "variants": [
+        "Nils Barlaug",
+        "N. Barlaug",
+        "Barlaug, Nils",
+        "Barlaug, N."
+      ],
+      "paper_sha256": "ff8ab7f7f08993f6a6b603e2dfde8d5f974b4806fdf029dbb667bcee48c1658b"
+    },
+    {
+      "canonical_author": "Huishi Luo",
+      "variant_group": "a8d936e523",
+      "variants": [
+        "Huishi Luo",
+        "H. Luo",
+        "Luo, Huishi",
+        "Luo, H."
+      ],
+      "paper_sha256": "997303ef1b74871cae782e6b522b209d070f892f65775f5f893d3585619bd6d3"
+    },
+    {
+      "canonical_author": "Ehsan Hallaji",
+      "variant_group": "af451156dd",
+      "variants": [
+        "Ehsan Hallaji",
+        "E. Hallaji",
+        "Hallaji, Ehsan",
+        "Hallaji, E."
+      ],
+      "paper_sha256": "2acf1a34e3562c188ad220da26485e61b8cc795e94cb218eefa6f182ceeb0f3e"
+    },
+    {
+      "canonical_author": "Yifei Dong",
+      "variant_group": "6021e8234e",
+      "variants": [
+        "Yifei Dong",
+        "Y. Dong",
+        "Dong, Yifei",
+        "Dong, Y."
+      ],
+      "paper_sha256": "b61f77ec86e87f535cf4cc32dea8c8b3639cde7942751b1838c59793f88e776f"
+    },
+    {
+      "canonical_author": "Salman Hameed Khan",
+      "variant_group": "1b767096ca",
+      "variants": [
+        "Salman Hameed Khan",
+        "S. H. Khan",
+        "Salman H. Khan",
+        "S. Khan"
+      ],
+      "paper_sha256": "8991d9fd6227bd63b16b9f85467c324352e76363338b16b5b6c65f06420ceefe"
+    },
+    {
+      "canonical_author": "Chao Zhang",
+      "variant_group": "ccb978a616",
+      "variants": [
+        "Chao Zhang",
+        "C. Zhang",
+        "Zhang, Chao",
+        "Zhang, C."
+      ],
+      "paper_sha256": "e88cabf31361aa7d332021d7375a92e66ed1b970f1c58d3e1a3be7ff9e684c46"
+    },
+    {
+      "canonical_author": "Shixiong Zhang",
+      "variant_group": "95c5de69b4",
+      "variants": [
+        "Shixiong Zhang",
+        "S. Zhang",
+        "Zhang, Shixiong",
+        "Zhang, S."
+      ],
+      "paper_sha256": "57cad17884c2dabf195e24f23e7f766f3feb351f4993cd8c5957cfeadd3f35c8"
+    },
+    {
+      "canonical_author": "Mengzhao Wang",
+      "variant_group": "eee0e14dc7",
+      "variants": [
+        "Mengzhao Wang",
+        "M. Wang",
+        "Wang, Mengzhao",
+        "Wang, M."
+      ],
+      "paper_sha256": "d9a6f52d17107b182e567baedd3546f0d65bc5a01b547ba814ec7900b1e1c344"
+    },
+    {
+      "canonical_author": "Elike Hodo",
+      "variant_group": "502035c0ee",
+      "variants": [
+        "Elike Hodo",
+        "E. Hodo",
+        "Hodo, Elike",
+        "Hodo, E."
+      ],
+      "paper_sha256": "372f830b850806718ac3f14b84aa12363efd235b765c1ceb13ae1e9249babc4c"
+    },
+    {
+      "canonical_author": "Yuanzhe Liu",
+      "variant_group": "dfa5a4e905",
+      "variants": [
+        "Yuanzhe Liu",
+        "Y. Liu",
+        "Liu, Yuanzhe",
+        "Liu, Y."
+      ],
+      "paper_sha256": "d0353cc7f451b51b4882e86bc58ced8f20c2d82648b3fe20c119c9be61ec1840"
+    },
+    {
+      "canonical_author": "Poulami Das",
+      "variant_group": "13d9f639aa",
+      "variants": [
+        "Poulami Das",
+        "P. Das",
+        "Das, Poulami",
+        "Das, P."
+      ],
+      "paper_sha256": "1bff6b178f7f8aa7e2fef8e1fe3b210389ecdc25b3eacbd8531ff87cf4419a6c"
+    },
+    {
+      "canonical_author": "Kamilya Smagulova",
+      "variant_group": "3603580f39",
+      "variants": [
+        "Kamilya Smagulova",
+        "K. Smagulova",
+        "Smagulova, Kamilya",
+        "Smagulova, K."
+      ],
+      "paper_sha256": "f804cc5ce4d5c72d23f75bcff577c89cb04a0be2a3d34a80d19e3ba6d0ce28c7"
+    },
+    {
+      "canonical_author": "Yingrong Wang",
+      "variant_group": "68007e785d",
+      "variants": [
+        "Yingrong Wang",
+        "Y. Wang",
+        "Wang, Yingrong",
+        "Wang, Y."
+      ],
+      "paper_sha256": "4c94eee3e789c5941ee7a59a71a94771f59948ef6d86ec6c1e8684a9abffbd91"
+    }
+  ],
+  "spam_accounts": [
+    {
+      "member_id": 89,
+      "member_key": "cu_cse_089",
+      "name": "Kiran Deals",
+      "department": "CSE",
+      "pattern": "high_frequency_link_spam",
+      "post_ids": [
+        861,
+        862,
+        863,
+        864,
+        865,
+        866,
+        867,
+        868,
+        869,
+        870,
+        871,
+        872,
+        873,
+        874,
+        875,
+        876
+      ]
+    },
+    {
+      "member_id": 90,
+      "member_key": "cu_dmw_090",
+      "name": "FastPub Bot",
+      "department": "DMW",
+      "pattern": "duplicate_promo_flood",
+      "post_ids": [
+        877,
+        878,
+        879,
+        880,
+        881,
+        882,
+        883,
+        884,
+        885,
+        886,
+        887,
+        888,
+        889,
+        890,
+        891,
+        892
+      ]
+    },
+    {
+      "member_id": 91,
+      "member_key": "cu_eco_091",
+      "name": "CiteBoost Helper",
+      "department": "ECO",
+      "pattern": "excessive_follow_and_url_spam",
+      "post_ids": [
+        893,
+        894,
+        895,
+        896,
+        897,
+        898,
+        899,
+        900,
+        901,
+        902,
+        903,
+        904,
+        905,
+        906,
+        907,
+        908
+      ]
+    },
+    {
+      "member_id": 92,
+      "member_key": "cu_ece_092",
+      "name": "ExamVault Mirror",
+      "department": "ECE",
+      "pattern": "burst_phishing_posts",
+      "post_ids": [
+        909,
+        910,
+        911,
+        912,
+        913,
+        914,
+        915,
+        916,
+        917,
+        918,
+        919,
+        920,
+        921,
+        922,
+        923,
+        924
+      ]
+    }
+  ],
+  "topic_spikes": [
+    {
+      "topic": "retrieval-augmented generation",
+      "department": "CSE",
+      "window_start": "2026-11-12T12:00:00+00:00",
+      "window_end": "2026-11-16T12:00:00+00:00",
+      "injected_spike_events": 338,
+      "baseline_daily_rate": 1.12,
+      "spike_daily_rate": 84.5
+    },
+    {
+      "topic": "minhash deduplication",
+      "department": "DMW",
+      "window_start": "2026-10-22T12:00:00+00:00",
+      "window_end": "2026-10-26T12:00:00+00:00",
+      "injected_spike_events": 308,
+      "baseline_daily_rate": 1.24,
+      "spike_daily_rate": 77.0
+    },
+    {
+      "topic": "differential privacy",
+      "department": "CYB",
+      "window_start": "2026-09-25T12:00:00+00:00",
+      "window_end": "2026-09-29T12:00:00+00:00",
+      "injected_spike_events": 298,
+      "baseline_daily_rate": 1.28,
+      "spike_daily_rate": 74.5
+    },
+    {
+      "topic": "autonomous drone slam",
+      "department": "ROB",
+      "window_start": "2026-08-30T12:00:00+00:00",
+      "window_end": "2026-09-03T12:00:00+00:00",
+      "injected_spike_events": 288,
+      "baseline_daily_rate": 1.18,
+      "spike_daily_rate": 72.0
+    }
+  ]
+}

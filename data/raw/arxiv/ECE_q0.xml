@@ -1,0 +1,1992 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/SuVKGXV+JUtEfigbxOl+hFOG26o</id>
+  <title>arXiv Query: search_query=cat:eess.SP AND (all:signal OR all:processing OR all:wireless OR all:biomedical)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:01:12Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:eess.SP+AND+(all:signal+OR+(all:processing+OR+(all:wireless+OR+all:biomedical)))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>43825</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2501.07215v1</id>
+    <title>Microphone Array Signal Processing and Deep Learning for Speech Enhancement</title>
+    <updated>2025-01-13T11:13:47Z</updated>
+    <link href="https://arxiv.org/abs/2501.07215v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.07215v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-channel acoustic signal processing is a well-established and powerful tool to exploit the spatial diversity between a target signal and non-target or noise sources for signal enhancement. However, the textbook solutions for optimal data-dependent spatial filtering rest on the knowledge of second-order statistical moments of the signals, which have traditionally been difficult to acquire. In this contribution, we compare model-based, purely data-driven, and hybrid approaches to parameter estimation and filtering, where the latter tries to combine the benefits of model-based signal processing and data-driven deep learning to overcome their individual deficiencies. We illustrate the underlying design principles with examples from noise reduction, source separation, and dereverberation.</summary>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-13T11:13:47Z</published>
+    <arxiv:comment>Accepted for IEEE Signal Processing Magazine</arxiv:comment>
+    <arxiv:primary_category term="eess.AS"/>
+    <arxiv:journal_ref>IEEE Signal Processing Magazine, vol. 41, no. 6, pp. 12-23, Nov. 2024</arxiv:journal_ref>
+    <author>
+      <name>Reinhold Haeb-Umbach</name>
+    </author>
+    <author>
+      <name>Tomohiro Nakatani</name>
+    </author>
+    <author>
+      <name>Marc Delcroix</name>
+    </author>
+    <author>
+      <name>Christoph Boeddeker</name>
+    </author>
+    <author>
+      <name>Tsubasa Ochiai</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2024.3451653</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2024.3451653" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.11885v1</id>
+    <title>Towards Goal-Oriented Semantic Signal Processing: Applications and Future Challenges</title>
+    <updated>2021-09-24T11:12:24Z</updated>
+    <link href="https://arxiv.org/abs/2109.11885v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.11885v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Advances in machine learning technology have enabled real-time extraction of semantic information in signals which can revolutionize signal processing techniques and improve their performance significantly for the next generation of applications. With the objective of a concrete representation and efficient processing of the semantic information, we propose and demonstrate a formal graph-based semantic language and a goal filtering method that enables goal-oriented signal processing. The proposed semantic signal processing framework can easily be tailored for specific applications and goals in a diverse range of signal processing applications. To illustrate its wide range of applicability, we investigate several use cases and provide details on how the proposed goal-oriented semantic signal processing framework can be customized. We also investigate and propose techniques for communications where sensor data is semantically processed and semantic information is exchanged across a sensor network.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-24T11:12:24Z</published>
+    <arxiv:comment>44 pages, 29 figures, 3 tables. This preprint will be published in the Digital Signal Processing Journal's 30th anniversary issue on Future Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>Digital Signal Processing, 2021, 103134. ISSN 1051-2004</arxiv:journal_ref>
+    <author>
+      <name>Mert Kalfa</name>
+    </author>
+    <author>
+      <name>Mehmetcan Gok</name>
+    </author>
+    <author>
+      <name>Arda Atalik</name>
+    </author>
+    <author>
+      <name>Busra Tegin</name>
+    </author>
+    <author>
+      <name>Tolga M. Duman</name>
+    </author>
+    <author>
+      <name>Orhan Arikan</name>
+    </author>
+    <arxiv:doi>10.1016/j.dsp.2021.103134</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.dsp.2021.103134" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.00561v1</id>
+    <title>Teaching Digital Signal Processing by Partial Flipping, Active Learning and Visualization</title>
+    <updated>2021-01-31T23:30:06Z</updated>
+    <link href="https://arxiv.org/abs/2102.00561v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.00561v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Effectiveness of teaching digital signal processing can be enhanced by reducing lecture time devoted to theory, and increasing emphasis on applications, programming aspects, visualization and intuitive understanding. An integrated approach to teaching requires instructors to simultaneously teach theory and its applications in storage and processing of audio, speech and biomedical signals. Student engagement can be enhanced by engaging students to work in groups during the class where students can solve short problems and short programming assignments or take quizzes. These approaches will increase student interest in learning the subject and student engagement.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-31T23:30:06Z</published>
+    <arxiv:comment>IEEE Signal Processing Magazine, 38(3), 2021</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Signal Processing Magazine, 38(3), pp. 20-29, May 2021</arxiv:journal_ref>
+    <author>
+      <name>Keshab K. Parhi</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2021.3052487</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2021.3052487" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.00690v2</id>
+    <title>Toward Millimeter Wave Joint Radar-Communications: A Signal Processing Perspective</title>
+    <updated>2019-05-18T21:12:49Z</updated>
+    <link href="https://arxiv.org/abs/1905.00690v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.00690v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Synergistic design of communications and radar systems with common spectral and hardware resources is heralding a new era of efficiently utilizing a limited radio-frequency spectrum. Such a joint radar-communications (JRC) model has advantages of low-cost, compact size, less power consumption, spectrum sharing, improved performance, and safety due to enhanced information sharing. Today, millimeter-wave (mm-wave) communications have emerged as the preferred technology for short distance wireless links because they provide transmission bandwidth that is several gigahertz wide. This band is also promising for short-range radar applications, which benefit from the high-range resolution arising from large transmit signal bandwidths. Signal processing techniques are critical in implementation of mmWave JRC systems. Major challenges are joint waveform design and performance criteria that would optimally trade-off between communications and radar functionalities. Novel multiple-input-multiple-output (MIMO) signal processing techniques are required because mmWave JRC systems employ large antenna arrays. There are opportunities to exploit recent advances in cognition, compressed sensing, and machine learning to reduce required resources and dynamically allocate them with low overheads. This article provides a signal processing perspective of mmWave JRC systems with an emphasis on waveform design.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-02T12:14:58Z</published>
+    <arxiv:comment>24 pages, 6 figures, IEEE Signal Processing Magazine</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Signal Processing Magazine, vol. 36, no. 5, pp. 100-114, Sept. 2019</arxiv:journal_ref>
+    <author>
+      <name>Kumar Vijay Mishra</name>
+    </author>
+    <author>
+      <name>Bhavani Shankar M. R.</name>
+    </author>
+    <author>
+      <name>Visa Koivunen</name>
+    </author>
+    <author>
+      <name>Björn Ottersten</name>
+    </author>
+    <author>
+      <name>Sergiy A. Vorobyov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.28163v1</id>
+    <title>Sequential Inference for Gaussian Processes: A Signal Processing Perspective</title>
+    <updated>2026-04-30T17:48:09Z</updated>
+    <link href="https://arxiv.org/abs/2604.28163v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.28163v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The proliferation of capable and efficient machine learning (ML) models marks one of the strongest methodological shifts in signal processing (SP) in its nearly 100-year history. ML models support the development of SP systems that represent complex, nonlinear relationships with high predictive accuracy. Adapting these models often requires sequential inference, which differs both theoretically and methodologically from the usual paradigm of ML, where data are often assumed independent and identically distributed. Gaussian processes (GPs) are a flexible yet principled framework for modeling random functions, and they have become increasingly relevant to SP as statistical and ML methods assume a more prominent role. We provide a self-contained, tutorial-style overview of GPs, with a particular focus on recent methodological advances in sequential, incremental, or streaming inference. We introduce these techniques from a signal-processing perspective while bridging them to recent advances in ML. Many of the developments we survey have direct applications to state-space modeling, sequential regression and forecasting, anomaly detection in time series, sequential Bayesian optimization, adaptive and active sensing, and sequential detection and decision-making. By organizing these advances from a signal-processing perspective, we intend to equip practitioners with practical tools and a coherent roadmap for deploying sequential GP models in real-world systems.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-30T17:48:09Z</published>
+    <arxiv:comment>53 pages, 7 figures. Accepted to IEEE Signal Processing Magazine</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Signal Processing Magazine, vol. 43, no. 5, pp. 21-41, Sept. 2026</arxiv:journal_ref>
+    <author>
+      <name>Daniel Waxman</name>
+    </author>
+    <author>
+      <name>Fernando Llorente</name>
+    </author>
+    <author>
+      <name>Petar M. Djurić</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2026.3690245</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2026.3690245" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.07561v1</id>
+    <title>Min-Max Framework for Majorization-Minimization Algorithms in Signal Processing Applications: An Overview</title>
+    <updated>2024-11-12T05:30:04Z</updated>
+    <link href="https://arxiv.org/abs/2411.07561v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.07561v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This monograph presents a theoretical background and a broad introduction to the Min-Max Framework for Majorization-Minimization (MM4MM), an algorithmic methodology for solving minimization problems by formulating them as min-max problems and then employing majorization-minimization. The monograph lays out the mathematical basis of the approach used to reformulate a minimization problem as a min-max problem. With the prerequisites covered, including multiple illustrations of the formulations for convex and non-convex functions, this work serves as a guide for developing MM4MM-based algorithms for solving non-convex optimization problems in various areas of signal processing. As special cases, we discuss using the majorization-minimization technique to solve min-max problems encountered in signal processing applications and min-max problems formulated using the Lagrangian. Lastly, we present detailed examples of using MM4MM in ten signal processing applications such as phase retrieval, source localization, independent vector analysis, beamforming and optimal sensor placement in wireless sensor networks. The devised MM4MM algorithms are free of hyper-parameters and enjoy the advantages inherited from the use of the majorization-minimization technique such as monotonicity.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-12T05:30:04Z</published>
+    <arxiv:comment>84 pages, no figures, published in Foundations and Trends in Signal Processing: Vol. 18: No. 4, pp 310-389. http://dx.doi.org/10.1561/2000000129</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>Foundations and Trends in Signal Processing 2024: Vol. 18: No. 4, pp 310-389</arxiv:journal_ref>
+    <author>
+      <name>Astha Saini</name>
+    </author>
+    <author>
+      <name>Petre Stoica</name>
+    </author>
+    <author>
+      <name>Prabhu Babu</name>
+    </author>
+    <author>
+      <name>Aakash Arora</name>
+    </author>
+    <arxiv:doi>10.1561/2000000129</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1561/2000000129" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.00742v2</id>
+    <title>Reconfigurable Intelligent Surfaces: A Signal Processing Perspective With Wireless Applications</title>
+    <updated>2021-12-31T22:02:27Z</updated>
+    <link href="https://arxiv.org/abs/2102.00742v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.00742v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Antenna array technology enables directional transmission and reception of wireless signals, for communications, localization, and sensing purposes. The signal processing algorithms that underpin this technology began to be developed several decades ago [1], but it is first with the ongoing deployment of the fifth-generation (5G) wireless mobile networks that it becomes a mainstream technology [2]. The number of antenna elements in the arrays of the 5G base stations and user devices can be measured at the order of 100 and 10, respectively. As the networks shift towards using higher frequency bands, more antennas fit into a given aperture.
+  The 5G developments enhance the transmitter and receiver functionalities, but the wireless channel propagation remains an uncontrollable system. This is illustrated in Fig. 1(a) and its mathematical notation will be introduced later. Transmitted signals with three different frequencies are shown to illustrate the fact that attenuation can vary greatly across frequencies. Looking beyond 5G, the advent of electromagnetic components that can shape how they interact with wireless signals enables partial control of the propagation. A reconfigurable intelligent surface (RIS) is a two-dimensional surface of engineered material whose properties are reconfigurable rather than static [4].
+  This article provides a tutorial on the fundamental properties of the RIS technology from a signal processing perspective. It is meant as a complement to recent surveys of electromagnetic and hardware aspects [4], [7], [11], acoustics [12], communication theory [13], and localization [8]. We will provide the formulas and derivations that are required to understand and analyze RIS-aided systems using signal processing, and exemplify how they can be utilized for improved communication, localization, and sensing.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-01T10:14:06Z</published>
+    <arxiv:comment>To appear in IEEE Signal Processing Magazine, 43 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Emil Björnson</name>
+    </author>
+    <author>
+      <name>Henk Wymeersch</name>
+    </author>
+    <author>
+      <name>Bho Matthiesen</name>
+    </author>
+    <author>
+      <name>Petar Popovski</name>
+    </author>
+    <author>
+      <name>Luca Sanguinetti</name>
+    </author>
+    <author>
+      <name>Elisabeth de Carvalho</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2021.3130549</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2021.3130549" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.14213v2</id>
+    <title>Graph Signal Denoising Using Regularization by Denoising and Its Parameter Estimation</title>
+    <updated>2026-02-09T07:26:23Z</updated>
+    <link href="https://arxiv.org/abs/2512.14213v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.14213v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we propose an interpretable denoising method for graph signals using regularization by denoising (RED). RED is a technique developed for image restoration that uses an efficient (and sometimes black-box) denoiser in the regularization term of the optimization problem. By using RED, optimization problems can be designed with the explicit use of the denoiser, and the gradient of the regularization term can be easily computed under mild conditions. We adapt RED for denoising of graph signals beyond image processing. We show that many graph signal denoisers, including graph neural networks, theoretically or practically satisfy the conditions for RED. We also study the effectiveness of RED from a graph filter perspective. Furthermore, we propose supervised and unsupervised parameter estimation methods based on deep algorithm unrolling. These methods aim to enhance the algorithm applicability, particularly in the unsupervised setting. Denoising experiments for synthetic and real-world datasets show that our proposed method improves signal denoising accuracy in mean squared error compared to existing graph signal denoising methods.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-16T09:10:13Z</published>
+    <arxiv:comment>Submitted to APSIPA Transactions on Signal and Information Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>APSIPA Transactions on Signal and Information Processing, 2026</arxiv:journal_ref>
+    <author>
+      <name>Hayate Kojima</name>
+    </author>
+    <author>
+      <name>Hiroshi Higashi</name>
+    </author>
+    <author>
+      <name>Yuichi Tanaka</name>
+    </author>
+    <arxiv:doi>10.1108/ATSIP-12-2025-0110</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1108/ATSIP-12-2025-0110" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.11434v2</id>
+    <title>Near-Field Signal Processing: Unleashing the Power of Proximity</title>
+    <updated>2025-01-05T08:59:54Z</updated>
+    <link href="https://arxiv.org/abs/2408.11434v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.11434v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>After nearly a century of specialized applications in optics, remote sensing, and acoustics, the near-field (NF) electromagnetic propagation zone is experiencing a resurgence in research interest. This renewed attention is fueled by the emergence of promising applications in various fields such as wireless communications, holography, medical imaging, and quantum-inspired systems. Signal processing within NF sensing and wireless communications environments entails addressing issues related to extended scatterers, range-dependent beampatterns, spherical wavefronts, mutual coupling effects, and the presence of both reactive and radiative fields. Recent investigations have focused on these aspects in the context of extremely large arrays and wide bandwidths, giving rise to novel challenges in channel estimation, beamforming, beam training, sensing, and localization. While NF optics has a longstanding history, advancements in NF phase retrieval techniques and their applications have lately garnered significant research attention. Similarly, utilizing NF localization with acoustic arrays represents a contemporary extension of established principles in NF acoustic array signal processing. This article aims to provide an overview of state-of-the-art signal processing techniques within the NF domain, offering a comprehensive perspective on recent advances in diverse applications.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-21T08:44:21Z</published>
+    <arxiv:comment>Accepted Paper in IEEE Signal Processing Magazine</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Ahmet M. Elbir</name>
+    </author>
+    <author>
+      <name>Özlem Tuğfe Demir</name>
+    </author>
+    <author>
+      <name>Kumar Vijay Mishra</name>
+    </author>
+    <author>
+      <name>Symeon Chatzinotas</name>
+    </author>
+    <author>
+      <name>Martin Haardt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.02552v1</id>
+    <title>Joint Multi-User Communication and Sensing Exploiting Both Signal and Environment Sparsity</title>
+    <updated>2021-09-06T15:40:47Z</updated>
+    <link href="https://arxiv.org/abs/2109.02552v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.02552v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As a potential technology feature for 6G wireless networks, the idea of sensing-communication integration requires the system not only to complete reliable multi-user communication but also to achieve accurate environment sensing. In this paper, we consider such a joint communication and sensing (JCAS) scenario, in which multiple users use the sparse code multiple access (SCMA) scheme to communicate with the wireless access point (AP). Part of the user signals are scattered by the environment object and reflected by an intelligent reflective surface (IRS) before they arrive at the AP. We exploit the sparsity of both the structured user signals and the unstructured environment and propose an iterative and incremental joint multi-user communication and environment sensing scheme, in which the two processes, i.e., multi-user information detection and environment object detection, interweave with each other thanks to their intrinsic mutual dependence. The proposed algorithm is sliding-window based and also graph based, which can keep on sensing the environment as long as there are illuminating user signals. The trade-off relationship between the key system parameters is analyzed, and the simulation result validates the convergence and effectiveness of the proposed algorithm.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-06T15:40:47Z</published>
+    <arxiv:comment>Paper accepted for publication on IEEE Journal of Selected Topics in Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Journal of Selected Topics in Signal Processing, 2022</arxiv:journal_ref>
+    <author>
+      <name>Xin Tong</name>
+    </author>
+    <author>
+      <name>Zhaoyang Zhang</name>
+    </author>
+    <author>
+      <name>Jue Wang</name>
+    </author>
+    <author>
+      <name>Chongwen Huang</name>
+    </author>
+    <author>
+      <name>Merouane Debbah</name>
+    </author>
+    <arxiv:doi>10.1109/JSTSP.2021.3111432</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/JSTSP.2021.3111432" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.00586v1</id>
+    <title>Signal Processing on Directed Graphs</title>
+    <updated>2020-08-02T23:33:34Z</updated>
+    <link href="https://arxiv.org/abs/2008.00586v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.00586v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper provides an overview of the current landscape of signal processing (SP) on directed graphs (digraphs). Directionality is inherent to many real-world (information, transportation, biological) networks and it should play an integral role in processing and learning from network data. We thus lay out a comprehensive review of recent advances in SP on digraphs, offering insights through comparisons with results available for undirected graphs, discussing emerging directions, establishing links with related areas in machine learning and causal inference in statistics, as well as illustrating their practical relevance to timely applications. To this end, we begin by surveying (orthonormal) signal representations and their graph frequency interpretations based on novel measures of signal variation for digraphs. We then move on to filtering, a central component in deriving a comprehensive theory of SP on digraphs. Indeed, through the lens of filter-based generative signal models, we explore a unified framework to study inverse problems (e.g., sampling and deconvolution on networks), statistical analysis of random signals, and topology inference of digraphs from nodal observations.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-02T23:33:34Z</published>
+    <arxiv:comment>To be published in the IEEE Signal Processing Magazine Special Issue on Graph Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Antonio G. Marques</name>
+    </author>
+    <author>
+      <name>Santiago Segarra</name>
+    </author>
+    <author>
+      <name>Gonzalo Mateos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.09762v3</id>
+    <title>Digraph Signal Processing with Generalized Boundary Conditions</title>
+    <updated>2021-02-08T10:02:13Z</updated>
+    <link href="https://arxiv.org/abs/2005.09762v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.09762v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Signal processing on directed graphs (digraphs) is problematic, since the graph shift, and thus associated filters, are in general not diagonalizable. Furthermore, the Fourier transform in this case is now obtained from the Jordan decomposition, which may not be computable at all for large graphs. We propose a novel and general solution for this problem based on matrix perturbation theory: We design an algorithm that adds a small number of edges to a given digraph to destroy nontrivial Jordan blocks. The obtained digraph is then diagonalizable and yields, as we show, an approximate eigenbasis and Fourier transform for the original digraph. We explain why and how this construction can be viewed as generalized form of boundary conditions, a common practice in signal processing. Our experiments with random and real world graphs show that we can scale to graphs with a few thousands nodes, and obtain Fourier transforms that are close to orthogonal while still diagonalizing an intuitive notion of convolution. Our method works with adjacency and Laplacian shift and can be used as preprocessing step to enable further processing as we show with a prototypical Wiener filter application.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-19T21:26:30Z</published>
+    <arxiv:comment>13 pages, 22 figures; final version accepted for publication in IEEE Trans. Signal Proc</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Transactions on Signal Processing, Vol. 69, pp. 1422-1437, 2021</arxiv:journal_ref>
+    <author>
+      <name>Bastian Seifert</name>
+    </author>
+    <author>
+      <name>Markus Püschel</name>
+    </author>
+    <arxiv:doi>10.1109/TSP.2021.3051267</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSP.2021.3051267" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.14634v4</id>
+    <title>Generalized Graph Signal Sampling by Difference-of-Convex Optimization</title>
+    <updated>2026-10-29T09:51:54Z</updated>
+    <link href="https://arxiv.org/abs/2306.14634v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.14634v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a comprehensive framework for the generalized sampling and recovery of graph signals by leveraging difference-of-convex (DC) optimization. A fundamental challenge in graph signal processing is sampling, especially for graph signals that are not bandlimited. To accurately capture complex real-world phenomena, it is essential to handle beyond bandlimited graph signals, moving past traditional bandlimited assumptions. Consequently, extending the generalized sampling theory to graph signals has been studied, enabling the best possible recovery for a wide range of signals by assuming signal priors. However, achieving the best possible recovery requires handling inherently non-convex and computationally intractable constraints such as the full rank constraint. As a result, existing methods have relied on either aggressive convex relaxations that sacrifice accuracy or greedy algorithms that risk falling into poor suboptimal solutions, facing a fundamental dilemma between modeling accuracy and optimization tractability. To overcome this dilemma, we propose a DC optimization-based method for designing an aggregation sampling operator for beyond bandlimited graph signals that comprehensively handles arbitrary signal priors assumed in the generalized sampling theory. Specifically, the intractable full rank constraint is relaxed using the nuclear norm, reformulating the design problem into a DC optimization problem. We develop a solver based on the general double-proximal gradient DC algorithm, which theoretically guarantees convergence to a critical point. Experimental results on synthetic and real-world data demonstrate the superiority of our method in sampling and recovering beyond bandlimited graph signals compared to existing approaches (see https://www.mdi.comp.isct.ac.jp).</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-26T12:13:12Z</published>
+    <arxiv:comment>15 pages, 4 figures, 9 tables. Published in IEEE Transactions on Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Transactions on Signal Processing, vol. 74, pp. 4653-4667, 2026</arxiv:journal_ref>
+    <author>
+      <name>Keitaro Yamashita</name>
+    </author>
+    <author>
+      <name>Kazuki Naganuma</name>
+    </author>
+    <author>
+      <name>Shunsuke Ono</name>
+    </author>
+    <arxiv:doi>10.1109/TSP.2026.3741113</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSP.2026.3741113" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.10375v1</id>
+    <title>Community-Aware Graph Signal Processing</title>
+    <updated>2020-08-24T12:35:59Z</updated>
+    <link href="https://arxiv.org/abs/2008.10375v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.10375v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The emerging field of graph signal processing (GSP) allows to transpose classical signal processing operations (e.g., filtering) to signals on graphs. The GSP framework is generally built upon the graph Laplacian, which plays a crucial role to study graph properties and measure graph signal smoothness. Here instead, we propose the graph modularity matrix as the centerpiece of GSP, in order to incorporate knowledge about graph community structure when processing signals on the graph, but without the need for community detection. We study this approach in several generic settings such as filtering, optimal sampling and reconstruction, surrogate data generation, and denoising. Feasibility is illustrated by a small-scale example and a transportation network dataset, as well as one application in human neuroimaging where community-aware GSP reveals relationships between behavior and brain features that are not shown by Laplacian-based GSP. This work demonstrates how concepts from network science can lead to new meaningful operations on graph signals.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-24T12:35:59Z</published>
+    <arxiv:comment>21 pages, 4 figures, Accepted to Signal Processing Magazine: Special Issue on Graph Signal Processing: Foundations and Emerging Directions</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Miljan Petrovic</name>
+    </author>
+    <author>
+      <name>Raphael Liegeois</name>
+    </author>
+    <author>
+      <name>Thomas A. W. Bolton</name>
+    </author>
+    <author>
+      <name>Dimitri Van De Ville</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2020.3018087</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2020.3018087" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.02043v1</id>
+    <title>Large Graph Signal Denoising with Application to Differential Privacy</title>
+    <updated>2022-09-05T16:32:54Z</updated>
+    <link href="https://arxiv.org/abs/2209.02043v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.02043v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Over the last decade, signal processing on graphs has become a very active area of research. Specifically, the number of applications, for instance in statistical or deep learning, using frames built from graphs, such as wavelets on graphs, has increased significantly. We consider in particular the case of signal denoising on graphs via a data-driven wavelet tight frame methodology. This adaptive approach is based on a threshold calibrated using Stein's unbiased risk estimate adapted to a tight-frame representation. We make it scalable to large graphs using Chebyshev-Jackson polynomial approximations, which allow fast computation of the wavelet coefficients, without the need to compute the Laplacian eigendecomposition. However, the overcomplete nature of the tight-frame, transforms a white noise into a correlated one. As a result, the covariance of the transformed noise appears in the divergence term of the SURE, thus requiring the computation and storage of the frame, which leads to an impractical calculation for large graphs. To estimate such covariance, we develop and analyze a Monte-Carlo strategy, based on the fast transformation of zero mean and unit variance random variables. This new data-driven denoising methodology finds a natural application in differential privacy. A comprehensive performance analysis is carried out on graphs of varying size, from real and simulated data.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-05T16:32:54Z</published>
+    <arxiv:comment>Accepted in IEEE Transactions on Signal and Information Processing over Networks</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Transactions on Signal and Information Processing over Networks, vol. 8, pp. 788-798, 2022</arxiv:journal_ref>
+    <author>
+      <name>Elie Chedemail</name>
+    </author>
+    <author>
+      <name>Basile de Loynes</name>
+    </author>
+    <author>
+      <name>Fabien Navarro</name>
+    </author>
+    <author>
+      <name>Baptiste Olivier</name>
+    </author>
+    <arxiv:doi>10.1109/TSIPN.2022.3205555</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSIPN.2022.3205555" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.08488v1</id>
+    <title>Robust Graph Filter Identification and Graph Denoising from Signal Observations</title>
+    <updated>2022-10-16T08:50:25Z</updated>
+    <link href="https://arxiv.org/abs/2210.08488v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.08488v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>When facing graph signal processing tasks, the workhorse assumption is that the graph describing the support of the signals is known. However, in many relevant applications the available graph suffers from observation errors and perturbations. As a result, any method relying on the graph topology may yield suboptimal results if those imperfections are ignored. Motivated by this, we propose a novel approach for handling perturbations on the links of the graph and apply it to the problem of robust graph filter (GF) identification from input-output observations. Different from existing works, we formulate a non-convex optimization problem that operates in the vertex domain and jointly performs GF identification and graph denoising. As a result, on top of learning the desired GF, an estimate of the graph is obtained as a byproduct. To handle the resulting bi-convex problem, we design an algorithm that blends techniques from alternating optimization and majorization minimization, showing its convergence to a stationary point. The second part of the paper i) generalizes the design to a robust setup where several GFs are jointly estimated, and ii) introduces an alternative algorithmic implementation that reduces the computational complexity. Finally, the detrimental influence of the perturbations and the benefits resulting from the robust approach are numerically analyzed over synthetic and real-world datasets, comparing them with other state-of-the-art alternatives.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-16T08:50:25Z</published>
+    <arxiv:comment>Currently under review for publication in the IEEE Transactions on Signal Processing journal</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Transactions on Signal Processing, vol. 71, pp. 3651-3666, 2023</arxiv:journal_ref>
+    <author>
+      <name>Samuel Rey</name>
+    </author>
+    <author>
+      <name>Victor M. Tenorio</name>
+    </author>
+    <author>
+      <name>Antonio G. Marques</name>
+    </author>
+    <arxiv:doi>10.1109/TSP.2023.3300632</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSP.2023.3300632" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2304.02677v1</id>
+    <title>25 Years of Signal Processing Advances for Multiantenna Communications</title>
+    <updated>2023-04-05T18:11:36Z</updated>
+    <link href="https://arxiv.org/abs/2304.02677v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.02677v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wireless communication technology has progressed dramatically over the past 25 years, in terms of societal adoption as well as technical sophistication. In 1998, mobile phones were still in the process of becoming compact and affordable devices that could be widely utilized in both developed and developing countries. There were "only" 300 million mobile subscribers in the world [1]. Cellular networks were among the first privatized telecommunication markets, and competition turned the devices into fashion accessories with attractive designs that could be individualized. The service was circumscribed to telephony and text messaging, but it was groundbreaking in that, for the first time, telecommunication was between people rather than locations.
+  Wireless networks have changed dramatically over the past few decades, enabling this revolution in service provisioning and making it possible to accommodate the ensuing dramatic growth in traffic. There are many contributing components, including new air interfaces for faster transmission, channel coding for enhanced reliability, improved source compression to remove redundancies, and leaner protocols to reduce overheads. Signal processing is at the core of these improvements, but nowhere has it played a bigger role than in the development of multiantenna communication. This article tells the story of how major signal processing advances have transformed the early multiantenna concepts into mainstream technology over the past 25 years. The story therefore begins somewhat arbitrarily in 1998. A broad account of the state-of-the-art signal processing techniques for wireless systems by 1998 can be found in [2], and its contrast with recent textbooks such as [3]-[5] reveals the dramatic leap forward that has taken place in the interim.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-05T18:11:36Z</published>
+    <arxiv:comment>To appear in IEEE Signal Processing Magazine, 21 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Emil Björnson</name>
+    </author>
+    <author>
+      <name>Yonina C. Eldar</name>
+    </author>
+    <author>
+      <name>Erik G. Larsson</name>
+    </author>
+    <author>
+      <name>Angel Lozano</name>
+    </author>
+    <author>
+      <name>H. Vincent Poor</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2023.3261505</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2023.3261505" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1907.11577v2</id>
+    <title>Topological Signal Processing over Simplicial Complexes</title>
+    <updated>2020-03-13T13:48:55Z</updated>
+    <link href="https://arxiv.org/abs/1907.11577v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1907.11577v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The goal of this paper is to establish the fundamental tools to analyze signals defined over a topological space, i.e. a set of points along with a set of neighborhood relations. This setup does not require the definition of a metric and then it is especially useful to deal with signals defined over non-metric spaces. We focus on signals defined over simplicial complexes. Graph Signal Processing (GSP) represents a special case of Topological Signal Processing (TSP), referring to the situation where the signals are associated only with the vertices of a graph. Even though the theory can be applied to signals of any order, we focus on signals defined over the edges of a graph and show how building a simplicial complex of order two, i.e. including triangles, yields benefits in the analysis of edge signals. After reviewing the basic principles of algebraic topology, we derive a sampling theory for signals of any order and emphasize the interplay between signals of different order. Then we propose a method to infer the topology of a simplicial complex from data. We conclude with applications to real edge signals and to the analysis of discrete vector fields to illustrate the benefits of the proposed methodologies.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-07-26T13:50:01Z</published>
+    <arxiv:comment>To appear in IEEE Transactions on Signal Processing, March 2020</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Sergio Barbarossa</name>
+    </author>
+    <author>
+      <name>Stefania Sardellitti</name>
+    </author>
+    <arxiv:doi>10.1109/TSP.2020.2981920</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSP.2020.2981920" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.00041v2</id>
+    <title>Multi-way Graph Signal Processing on Tensors: Integrative analysis of irregular geometries</title>
+    <updated>2020-07-27T13:43:07Z</updated>
+    <link href="https://arxiv.org/abs/2007.00041v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.00041v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graph signal processing (GSP) is an important methodology for studying data residing on irregular structures. As acquired data is increasingly taking the form of multi-way tensors, new signal processing tools are needed to maximally utilize the multi-way structure within the data. In this paper, we review modern signal processing frameworks generalizing GSP to multi-way data, starting from graph signals coupled to familiar regular axes such as time in sensor networks, and then extending to general graphs across all tensor modes. This widely applicable paradigm motivates reformulating and improving upon classical problems and approaches to creatively address the challenges in tensor-based data. We synthesize common themes arising from current efforts to combine GSP with tensor analysis and highlight future directions in extending GSP to the multi-way paradigm.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-30T18:15:17Z</published>
+    <arxiv:comment>In review for IEEE Signal Processing Magazine</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Jay S. Stanley</name>
+    </author>
+    <author>
+      <name>Eric C. Chi</name>
+    </author>
+    <author>
+      <name>Gal Mishne</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2020.3013555</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2020.3013555" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.21412v1</id>
+    <title>Sampling Theory of Jointly Bandlimited Time-vertex Graph Signals</title>
+    <updated>2025-08-29T08:33:32Z</updated>
+    <link href="https://arxiv.org/abs/2508.21412v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.21412v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Time-vertex graph signal (TVGS) models describe time-varying data with irregular structures. The bandlimitedness in the joint time-vertex Fourier spectral domain reflects smoothness in both temporal and graph topology. In this paper, we study the critical sampling of three types of TVGS including continuous-time signals, infinite-length sequences, and finite-length sequences in the time domain for each vertex on the graph. For a jointly bandlimited TVGS, we prove a lower bound on sampling density or sampling ratio, which depends on the measure of the spectral support in the joint time-vertex Fourier spectral domain. We also provide a lower bound on the sampling density or sampling ratio of each vertex on sampling sets for perfect recovery. To demonstrate that critical sampling is achievable, we propose the sampling and reconstruction procedures for the different types of TVGS. Finally, we show how the proposed sampling schemes can be applied to numerical as well as real datasets.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-29T08:33:32Z</published>
+    <arxiv:comment>This paper was published in Signal Processing, Elsevier</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>Signal Processing, 2024, 222: 109522</arxiv:journal_ref>
+    <author>
+      <name>Hang Sheng</name>
+    </author>
+    <author>
+      <name>Hui Feng</name>
+    </author>
+    <author>
+      <name>Junhao Yu</name>
+    </author>
+    <author>
+      <name>Feng Ji</name>
+    </author>
+    <author>
+      <name>Bo Hu</name>
+    </author>
+    <arxiv:doi>10.1016/j.sigpro.2024.109522</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.sigpro.2024.109522" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.05657v2</id>
+    <title>Hardware Implementation of Deep Network Accelerators Towards Healthcare and Biomedical Applications</title>
+    <updated>2021-04-28T05:45:00Z</updated>
+    <link href="https://arxiv.org/abs/2007.05657v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.05657v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The advent of dedicated Deep Learning (DL) accelerators and neuromorphic processors has brought on new opportunities for applying both Deep and Spiking Neural Network (SNN) algorithms to healthcare and biomedical applications at the edge. This can facilitate the advancement of medical Internet of Things (IoT) systems and Point of Care (PoC) devices. In this paper, we provide a tutorial describing how various technologies including emerging memristive devices, Field Programmable Gate Arrays (FPGAs), and Complementary Metal Oxide Semiconductor (CMOS) can be used to develop efficient DL accelerators to solve a wide variety of diagnostic, pattern recognition, and signal processing problems in healthcare. Furthermore, we explore how spiking neuromorphic processors can complement their DL counterparts for processing biomedical signals. The tutorial is augmented with case studies of the vast literature on neural network and neuromorphic hardware as applied to the healthcare domain. We benchmark various hardware platforms by performing a sensor fusion signal processing task combining electromyography (EMG) signals with computer vision. Comparisons are made between dedicated neuromorphic processors and embedded AI accelerators in terms of inference latency and energy. Finally, we provide our analysis of the field and share a perspective on the advantages, disadvantages, challenges, and opportunities that various accelerators and neuromorphic processors introduce to healthcare and biomedical domains.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-11T01:14:08Z</published>
+    <arxiv:comment>Accepted by IEEE Transactions on Biomedical Circuits and Systems (21 pages, 10 figures, 5 tables)</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <arxiv:journal_ref>IEEE Transactions on Biomedical Circuits and Systems, 2020</arxiv:journal_ref>
+    <author>
+      <name>Mostafa Rahimi Azghadi</name>
+    </author>
+    <author>
+      <name>Corey Lammie</name>
+    </author>
+    <author>
+      <name>Jason K. Eshraghian</name>
+    </author>
+    <author>
+      <name>Melika Payvand</name>
+    </author>
+    <author>
+      <name>Elisa Donati</name>
+    </author>
+    <author>
+      <name>Bernabe Linares-Barranco</name>
+    </author>
+    <author>
+      <name>Giacomo Indiveri</name>
+    </author>
+    <arxiv:doi>10.1109/TBCAS.2020.3036081</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TBCAS.2020.3036081" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.05175v2</id>
+    <title>Graph Signal Diffusion Models for Wireless Resource Allocation</title>
+    <updated>2026-07-28T19:06:16Z</updated>
+    <link href="https://arxiv.org/abs/2604.05175v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.05175v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider constrained ergodic resource optimization in wireless networks with graph-structured interference. We train a diffusion model policy to match expert conditional distributions over resource allocations. By leveraging a primal-dual (expert) algorithm, we generate primal iterates that serve as draws from the corresponding expert conditionals for each training network instance. We view the allocations as stochastic graph signals supported on known channel state graphs. We implement the diffusion model architecture as a U-Net hierarchy of graph neural network (GNN) blocks, conditioned on the channel states and additional node states. At inference, the learned generative model amortizes the iterative expert policy by directly sampling allocation vectors from the near-optimal conditional distributions. In a power-control case study, we show that time-sharing the generated power allocations achieves near-optimal ergodic sum-rate utility and near-feasible ergodic minimum-rates, with strong generalization and transferability across network states.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-06T21:12:25Z</published>
+    <arxiv:comment>Accepted for presentation at 2026 IEEE SPAWC (Signal Processing Advances in Wireless Communications)</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Yigit Berkay Uslu</name>
+    </author>
+    <author>
+      <name>Samar Hadou</name>
+    </author>
+    <author>
+      <name>Shirin Saeedi Bidokhti</name>
+    </author>
+    <author>
+      <name>Alejandro Ribeiro</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.18476v1</id>
+    <title>Multicarrier ISAC: Advances in Waveform Design, Signal Processing and Learning under Non-Idealities</title>
+    <updated>2024-06-26T16:36:17Z</updated>
+    <link href="https://arxiv.org/abs/2406.18476v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.18476v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper addresses the topic of integrated sensing and communications (ISAC) in 5G and emerging 6G wireless networks. ISAC systems operate within shared, congested or even contested spectrum, aiming to deliver high performance in both wireless communications and radio frequency (RF) sensing. The expected benefits include more efficient utilization of spectrum, power, hardware (HW) and antenna resources. Focusing on multicarrier (MC) systems, which represent the most widely used communication waveforms, it explores the co-design and optimization of waveforms alongside multiantenna transceiver signal processing for communications and both monostatic and bistatic sensing applications of ISAC. Moreover, techniques of high practical relevance for overcoming and even harnessing challenges posed by non-idealities in actual transceiver implementations are considered. To operate in highly dynamic radio environments and target scenarios, both model-based structured optimization and learning-based methodologies for ISAC systems are covered, assessing their adaptability and learning capabilities under real-world conditions. The paper presents trade-offs in communication-centric and radar-sensing-centric approaches, aiming for an optimized balance in densely used spectrum.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-26T16:36:17Z</published>
+    <arxiv:comment>To appear in IEEE Signal Processing Magazine</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Visa Koivunen</name>
+    </author>
+    <author>
+      <name>Musa Furkan Keskin</name>
+    </author>
+    <author>
+      <name>Henk Wymeersch</name>
+    </author>
+    <author>
+      <name>Mikko Valkama</name>
+    </author>
+    <author>
+      <name>Nuria González-Prelcic</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.10767v2</id>
+    <title>Defining Fundamental Frequency for Almost Harmonic Signals</title>
+    <updated>2020-10-30T11:44:23Z</updated>
+    <link href="https://arxiv.org/abs/2003.10767v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.10767v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we consider the modeling of signals that are almost, but not quite, harmonic, i.e., composed of sinusoids whose frequencies are close to being integer multiples of a common frequency. Typically, in applications, such signals are treated as perfectly harmonic, allowing for the estimation of their fundamental frequency, despite the signals not actually being periodic. Herein, we provide three different definitions of a concept of fundamental frequency for such inharmonic signals and study the implications of the different choices for modeling and estimation. We show that one of the definitions corresponds to a misspecified modeling scenario, and provides a theoretical benchmark for analyzing the behavior of estimators derived under a perfectly harmonic assumption. The second definition stems from optimal mass transport theory and yields a robust and easily interpretable concept of fundamental frequency based on the signals' spectral properties. The third definition interprets the inharmonic signal as an observation of a randomly perturbed harmonic signal. This allows for computing a hybrid information theoretical bound on estimation performance, as well as for finding an estimator attaining the bound. The theoretical findings are illustrated using numerical examples.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-24T11:01:57Z</published>
+    <arxiv:comment>Accepted for publication in IEEE Transactions on Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Transactions on Signal Processing, 2020, volume 68, pages 6453 - 6466</arxiv:journal_ref>
+    <author>
+      <name>Filip Elvander</name>
+    </author>
+    <author>
+      <name>Andreas Jakobsson</name>
+    </author>
+    <arxiv:doi>10.1109/TSP.2020.3035466</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSP.2020.3035466" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.07247v1</id>
+    <title>BiLSTM and Attention-Based Modulation Classification of Realistic Wireless Signals</title>
+    <updated>2024-08-14T01:17:19Z</updated>
+    <link href="https://arxiv.org/abs/2408.07247v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.07247v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work proposes a novel and efficient quadstream BiLSTM-Attention network, abbreviated as QSLA network, for robust automatic modulation classification (AMC) of wireless signals. The proposed model exploits multiple representations of the wireless signal as inputs to the network and the feature extraction process combines convolutional and BiLSTM layers for processing the spatial and temporal features of the signal, respectively. An attention layer is used after the BiLSTM layer to emphasize the important temporal features. The experimental results on the recent and realistic RML22 dataset demonstrate the superior performance of the proposed model with an accuracy up to around 99%. The model is compared with other benchmark models in the literature in terms of classification accuracy, computational complexity, memory usage, and training time to show the effectiveness of our proposed approach.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-14T01:17:19Z</published>
+    <arxiv:comment>Accepted at the IEEE International Conference on Signal Processing and Communications (SPCOM) 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Rohit Udaiwal</name>
+    </author>
+    <author>
+      <name>Nayan Baishya</name>
+    </author>
+    <author>
+      <name>Yash Gupta</name>
+    </author>
+    <author>
+      <name>B. R. Manoj</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.09656v2</id>
+    <title>Distributed Detection of Sparse Stochastic Signals via Fusion of 1-bit Local Likelihood Ratios</title>
+    <updated>2019-11-05T01:31:50Z</updated>
+    <link href="https://arxiv.org/abs/1908.09656v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.09656v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this letter, we consider the detection of sparse stochastic signals with sensor networks (SNs), where the fusion center (FC) collects 1-bit data from the local sensors and then performs global detection. For this problem, a newly developed 1-bit locally most powerful test (LMPT) detector requires 3.3Q sensors to asymptotically achieve the same detection performance as the centralized LMPT (cLMPT) detector with Q sensors. This 1-bit LMPT detector is based on 1-bit quantized observations without any additional processing at the local sensors. However, direct quantization of observations is not the most efficient processing strategy at the sensors since it incurs unnecessary information loss. In this letter, we propose an improved-1-bit LMPT (Im-1-bit LMPT) detector that fuses local 1-bit quantized likelihood ratios (LRs) instead of directly quantized local observations. In addition, we design the quantization thresholds at the local sensors to ensure asymptotically optimal detection performance of the proposed detector. It is shown theoretically and numerically that, with the designed quantization thresholds, the proposed Im-1-bit LMPT detector for the detection of sparse signals requires less number of sensor nodes to compensate for the performance loss caused by 1-bit quantization.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-26T13:01:45Z</published>
+    <arxiv:comment>5 pages,2 figures, published in IEEE Signal Processing Letters (SPL)</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Signal Processing Letters, vol. 26, no. 12, pp. 1738-1742, Dec. 2019</arxiv:journal_ref>
+    <author>
+      <name>Chengxi Li</name>
+    </author>
+    <author>
+      <name>You He</name>
+    </author>
+    <author>
+      <name>Xueqian Wang</name>
+    </author>
+    <author>
+      <name>Gang Li</name>
+    </author>
+    <author>
+      <name>Pramod K. Varshney</name>
+    </author>
+    <arxiv:doi>10.1109/LSP.2019.2945193</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/LSP.2019.2945193" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.10378v1</id>
+    <title>An Algorithm for Grant-Free Random Access in Cell-Free Massive MIMO</title>
+    <updated>2021-05-21T14:38:32Z</updated>
+    <link href="https://arxiv.org/abs/2105.10378v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.10378v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Massive access is one of the main use cases of beyond 5G (B5G) wireless networks and massive MIMO is a key technology for supporting it. Prior works studied massive access in the co-located massive MIMO framework. In this paper, we investigate the activity detection in grant-free random access for massive machine type communications (mMTC) in cell-free massive MIMO network. Each active device transmits a pre-assigned non-orthogonal pilot sequence to the APs and the APs send the received signals to a central processing unit (CPU) for joint activity detection. We formulate the maximum likelihood device activity detection problem and provide an algorithm based on coordinate descent method having affordable complexity. We show that the cell-free massive MIMO network can support low-powered mMTC devices and provide a broad coverage.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-21T14:38:32Z</published>
+    <arxiv:comment>5 pages, 4 figures, published in 2020 IEEE 21st International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <arxiv:journal_ref>2020 IEEE 21st International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)</arxiv:journal_ref>
+    <author>
+      <name>Unnikrishnan Kunnath Ganesan</name>
+    </author>
+    <author>
+      <name>Emil Björnson</name>
+    </author>
+    <author>
+      <name>Erik G. Larsson</name>
+    </author>
+    <arxiv:doi>10.1109/SPAWC48557.2020.9154288</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/SPAWC48557.2020.9154288" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.09139v1</id>
+    <title>Topological Signal Processing Over Cell MultiComplexes Via Cross-Laplacian Operators</title>
+    <updated>2025-10-10T08:38:17Z</updated>
+    <link href="https://arxiv.org/abs/2510.09139v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.09139v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One of the key challenges in many research fields is uncovering how different interconnected systems interact within complex networks, typically represented as multi-layer networks. Capturing the intra- and cross-layer interactions among different domains for analysis and processing calls for topological algebraic descriptors capable of localizing the homologies of different domains, at different scales, according to the learning task. Our first contribution in this paper is to introduce the Cell MultiComplexes (CMCs), which are novel topological spaces that enable the representation of higher-order interactions among interconnected cell complexes. We introduce cross-Laplacian operators as powerful algebraic descriptors of CMC spaces able to capture different topological invariants, whether global or local, at different resolutions. Using the eigenvectors of these operators as bases for the signal representation, we develop topological signal processing tools for signals defined over CMCs. Then, we focus on the signal spectral representation and on the filtering of noisy flows observed over the cross-edges between different layers of CMCs. We show that a local signal representation based on cross-Laplacians yields a better sparsity/accuracy trade-off compared to monocomplex representations, which provide overcomplete representation of local signals. Finally, we illustrate a topology learning strategy designed to infer second-order cross-cells between layers, with applications to brain networks for encoding inter-module connectivity patterns.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-10T08:38:17Z</published>
+    <arxiv:comment>Submitted to IEEE Transactions on Signal Processing, August 2025</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Stefania Sardellitti</name>
+    </author>
+    <author>
+      <name>Breno C. Bispo</name>
+    </author>
+    <author>
+      <name>Fernando A. N. Santos</name>
+    </author>
+    <author>
+      <name>Juliano B. Lima</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.08993v2</id>
+    <title>Topological Signal Processing over Generalized Cell Complexes</title>
+    <updated>2023-10-08T19:38:26Z</updated>
+    <link href="https://arxiv.org/abs/2201.08993v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.08993v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Topological Signal Processing (TSP) over simplicial complexes is a framework that has been recently proposed, as a generalization of graph signal processing (GSP), to extend GSP to analyzing signals defined over sets of any order (i.e., not only vertices of a graph) and to capture multiway relations of any order among the data. However, simplicial complexes are required to satisfy the so-called inclusion property, according to which, if a set belongs to the complex, then all its subsets must also belong to the complex. In some applications, this is a severe limitation. To overcome this limit, in this paper we extend TSP to deal with signals defined over cell complexes and we also generalize the concept of cell complexes to include hollow cells. We show that, even if the algebraic formulation does not change significantly, the extension to the generalized cell complexes considerably broadens the number of applications. Most important, the new representation provides a much better trade-off between the complexity of the representation and its accuracy. In addition, we propose a method to infer the structure of the cell complex from data and we propose distributed filtering strategies, including a method to retrieve the sparsest representation of the harmonic component. We quantify the advantages of using cell complexes instead of simplicial complexes, in terms of the complexity/accuracy trade-off, for different applications such image segmentation and recovering of real flows measured on data traffic and transportation networks.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-22T08:29:39Z</published>
+    <arxiv:comment>Submitted to IEEE Transactions on Signal Processing, October 2023</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Stefania Sardellitti</name>
+    </author>
+    <author>
+      <name>Sergio Barbarossa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.01247v1</id>
+    <title>Graph Signal Processing and Deep Learning: Convolution, Pooling, and Topology</title>
+    <updated>2020-08-04T00:03:23Z</updated>
+    <link href="https://arxiv.org/abs/2008.01247v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.01247v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep learning, particularly convolutional neural networks (CNNs), have yielded rapid, significant improvements in computer vision and related domains. But conventional deep learning architectures perform poorly when data have an underlying graph structure, as in social, biological, and many other domains. This paper explores 1)how graph signal processing (GSP) can be used to extend CNN components to graphs in order to improve model performance; and 2)how to design the graph CNN architecture based on the topology or structure of the data graph.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-04T00:03:23Z</published>
+    <arxiv:comment>To be published on IEEE Signal Processing Magazine</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Mark Cheung</name>
+    </author>
+    <author>
+      <name>John Shi</name>
+    </author>
+    <author>
+      <name>Oren Wright</name>
+    </author>
+    <author>
+      <name>Lavender Y. Jiang</name>
+    </author>
+    <author>
+      <name>Xujin Liu</name>
+    </author>
+    <author>
+      <name>José M. F. Moura</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2020.3014594</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2020.3014594" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.05686v2</id>
+    <title>Event-based Signal Processing for Radioisotope Identification</title>
+    <updated>2020-10-02T09:32:30Z</updated>
+    <link href="https://arxiv.org/abs/2007.05686v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.05686v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper identifies the problem of unnecessary high power overhead of the conventional frame-based radioisotope identification process and proposes an event-based signal processing process to address the problem established. It also presents the design flow of the neuromorphic processor.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-11T05:33:58Z</published>
+    <arxiv:comment>4 pages, 7 figures, sixth international conference of Event-Based Control, Communication and Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Xiaoyu Huang</name>
+    </author>
+    <author>
+      <name>Edward Jones</name>
+    </author>
+    <author>
+      <name>Siru Zhang</name>
+    </author>
+    <author>
+      <name>Steve Furber</name>
+    </author>
+    <author>
+      <name>Yannis Goulermas</name>
+    </author>
+    <author>
+      <name>Edward Marsden</name>
+    </author>
+    <author>
+      <name>Ian Baistow</name>
+    </author>
+    <author>
+      <name>Srinjoy Mitra</name>
+    </author>
+    <author>
+      <name>Alister Hamilton</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.16306v1</id>
+    <title>Graph Diffusion-Advection Operator for Directed Graph Signal Processing</title>
+    <updated>2026-06-15T07:10:24Z</updated>
+    <link href="https://arxiv.org/abs/2606.16306v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.16306v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graph signal processing (GSP) provides a framework for analyzing data on irregular domains, with applications in neuroscience, finance, chemistry, and social sciences. Classical GSP primarily models symmetric relationships using undirected graphs, yet many real-world systems exhibit asymmetric interactions, motivating extensions to directed graphs. Central to directed GSP is the graph shift operator, typically defined via the directed graph Laplacian. Building on the well-known link between the undirected graph Laplacian and the diffusion operator, we establish a correspondence between the directed graph Laplacian and the diffusion-advection operator. This perspective opens new avenues for addressing crucial points such as frequency ordering, smoothness definition, and the design of spectral and graph filters. Specifically, we introduce two new orderings of frequencies based on the modulus and argument of the eigenvalues, naturally leading to new definitions of smoothness. Then we present two kernels reflecting diffusive and advective processes, namely the heat and transport kernels, respectively. Finally, we propose novel graph filters obtained by composing diffusive and advective parts, which approximate ideal spectral filters accurately and characterize the evolution of graph signals in richer ways. All aforementioned developments are illustrated on both synthetic and real graphs, including an application to temperature graph and signals.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-15T07:10:24Z</published>
+    <arxiv:comment>Submitted to IEEE Transactions on Signal and Information Processing over Networks</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>CHM. Chan</name>
+    </author>
+    <author>
+      <name>A. Cionca</name>
+    </author>
+    <author>
+      <name>V. Škultéty</name>
+    </author>
+    <author>
+      <name>D. Van De Ville</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.06224v2</id>
+    <title>A Primer on Zeroth-Order Optimization in Signal Processing and Machine Learning</title>
+    <updated>2020-06-21T06:40:13Z</updated>
+    <link href="https://arxiv.org/abs/2006.06224v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.06224v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Zeroth-order (ZO) optimization is a subset of gradient-free optimization that emerges in many signal processing and machine learning applications. It is used for solving optimization problems similarly to gradient-based methods. However, it does not require the gradient, using only function evaluations. Specifically, ZO optimization iteratively performs three major steps: gradient estimation, descent direction computation, and solution update. In this paper, we provide a comprehensive review of ZO optimization, with an emphasis on showing the underlying intuition, optimization principles and recent advances in convergence analysis. Moreover, we demonstrate promising applications of ZO optimization, such as evaluating robustness and generating explanations from black-box deep learning models, and efficient online sensor management.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-11T06:50:35Z</published>
+    <arxiv:comment>IEEE Signal Processing Magazine</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sijia Liu</name>
+    </author>
+    <author>
+      <name>Pin-Yu Chen</name>
+    </author>
+    <author>
+      <name>Bhavya Kailkhura</name>
+    </author>
+    <author>
+      <name>Gaoyuan Zhang</name>
+    </author>
+    <author>
+      <name>Alfred Hero</name>
+    </author>
+    <author>
+      <name>Pramod K. Varshney</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.17065v1</id>
+    <title>Signal processing on large networks with group symmetries</title>
+    <updated>2023-03-29T23:48:14Z</updated>
+    <link href="https://arxiv.org/abs/2303.17065v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.17065v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Current methods of graph signal processing rely heavily on the specific structure of the underlying network: the shift operator and the graph Fourier transform are both derived directly from a specific graph. In many cases, the network is subject to error or natural changes over time. This motivated a new perspective on GSP, where the signal processing framework is developed for an entire class of graphs with similar structures. This approach can be formalized via the theory of graph limits, where graphs are considered as random samples from a distribution represented by a graphon.
+  When the network under consideration has underlying symmetries, they may be modeled as samples from Cayley graphons. In Cayley graphons, vertices are sampled from a group, and the link probability between two vertices is determined by a function of the two corresponding group elements. Infinite groups such as the 1-dimensional torus can be used to model networks with an underlying spatial reality. Cayley graphons on finite groups give rise to a Stochastic Block Model, where the link probabilities between blocks form a (edge-weighted) Cayley graph. This manuscript summarizes some work on graph signal processing on large networks, in particular samples of Cayley graphons.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-29T23:48:14Z</published>
+    <arxiv:comment>2 pages. This work was accepted to be presented at the Graph Signal Processing Workshop 2023</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Kathryn Beck</name>
+    </author>
+    <author>
+      <name>Mahya Ghandehari</name>
+    </author>
+    <author>
+      <name>Jeannette Janssen</name>
+    </author>
+    <author>
+      <name>Nauzer Kalyaniwalla</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.00580v2</id>
+    <title>Brain Foundation Models: A Survey on Advancements in Neural Signal Processing and Brain Discovery</title>
+    <updated>2025-07-19T09:40:27Z</updated>
+    <link href="https://arxiv.org/abs/2503.00580v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.00580v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Brain foundation models (BFMs) have emerged as a transformative paradigm in computational neuroscience, offering a revolutionary framework for processing diverse neural signals across different brain-related tasks. These models leverage large-scale pre-training techniques, allowing them to generalize effectively across multiple scenarios, tasks, and modalities, thus overcoming the traditional limitations faced by conventional artificial intelligence (AI) approaches in understanding complex brain data. By tapping into the power of pretrained models, BFMs provide a means to process neural data in a more unified manner, enabling advanced analysis and discovery in the field of neuroscience. In this survey, we define BFMs for the first time, providing a clear and concise framework for constructing and utilizing these models in various applications. We also examine the key principles and methodologies for developing these models, shedding light on how they transform the landscape of neural signal processing. This survey presents a comprehensive review of the latest advancements in BFMs, covering the most recent methodological innovations, novel views of application areas, and challenges in the field. Notably, we highlight the future directions and key challenges that need to be addressed to fully realize the potential of BFMs. These challenges include improving the quality of brain data, optimizing model architecture for better generalization, increasing training efficiency, and enhancing the interpretability and robustness of BFMs in real-world applications.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-01T18:12:50Z</published>
+    <arxiv:comment>IEEE Signal Processing Magazine</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Xinliang Zhou</name>
+    </author>
+    <author>
+      <name>Chenyu Liu</name>
+    </author>
+    <author>
+      <name>Zhisheng Chen</name>
+    </author>
+    <author>
+      <name>Kun Wang</name>
+    </author>
+    <author>
+      <name>Yi Ding</name>
+    </author>
+    <author>
+      <name>Ziyu Jia</name>
+    </author>
+    <author>
+      <name>Qingsong Wen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.10432v1</id>
+    <title>EEG Signal Dimensionality Reduction and Classification using Tensor Decomposition and Deep Convolutional Neural Networks</title>
+    <updated>2019-08-27T19:44:38Z</updated>
+    <link href="https://arxiv.org/abs/1908.10432v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.10432v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A new deep learning-based electroencephalography (EEG) signal analysis framework is proposed. While deep neural networks, specifically convolutional neural networks (CNNs), have gained remarkable attention recently, they still suffer from high dimensionality of the training data. Two-dimensional input images of CNNs are more vulnerable to be redundant versus one-dimensional input time-series of conventional neural networks. In this study, we propose a new dimensionality reduction framework for reducing the dimension of CNN inputs based on the tensor decomposition of the time-frequency representation of EEG signals. The proposed tensor decomposition-based dimensionality reduction algorithm transforms a large set of slices of the input tensor to a concise set of slices which are called super-slices. Employing super-slices not only handles the artifacts and redundancies of the EEG data but also reduces the dimension of the CNNs training inputs. We also consider different time-frequency representation methods for EEG image generation and provide a comprehensive comparison among them. We test our proposed framework on HCB-MIT data and as results show our approach outperforms other previous studies.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-27T19:44:38Z</published>
+    <arxiv:comment>2019 IEEE International Workshop on Machine Learning for Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>2019 IEEE International Workshop on Machine Learning for Signal Processing</arxiv:journal_ref>
+    <author>
+      <name>Mojtaba Taherisadr</name>
+    </author>
+    <author>
+      <name>Mohsen Joneidi</name>
+    </author>
+    <author>
+      <name>Nazanin Rahnavard</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.19636v1</id>
+    <title>Topological Signal Processing for 3D Point Cloud Data</title>
+    <updated>2026-02-23T09:29:19Z</updated>
+    <link href="https://arxiv.org/abs/2602.19636v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.19636v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Our goal in this paper is to apply the topological signal processing (TSP) framework to the analysis of 3D Point Clouds (PCs) represented on simplicial complexes. Building on Discrete Exterior Calculus (DEC) theory for vector fields, we introduce higher-order Laplacian operators that enable the processing of signals over triangular meshes. Unlike traditional approaches, the proposed approach allows us to characterize both color attributes, modeled as 3D vectors on nodes, and geometry, modeled as 3D vectors on the barycenter of each triangle. Then, we show as TSP tools may efficiently be used to sample, recover and filter PCs attributes treating them as edge signals. Numerical results on synthetic PCs demonstrate accurate color reconstruction with robustness to sparse data and geometry refinement in the case of noisy PC coordinates. The proposed approach provides a topology-based representation to characterize the geometry and attributes of PCs.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-23T09:29:19Z</published>
+    <arxiv:comment>ACCEPTED PAPER TO ICASSP 2026 (IEEE International Conference on Acoustics, Speech, and Signal Processing)</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Tiziana Cattai</name>
+    </author>
+    <author>
+      <name>Stefania Sardellitti</name>
+    </author>
+    <author>
+      <name>Stefania Colonnese</name>
+    </author>
+    <author>
+      <name>Sergio Barbarossa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.02099v1</id>
+    <title>Graphon Filters: Graph Signal Processing in the Limit</title>
+    <updated>2020-03-04T14:32:01Z</updated>
+    <link href="https://arxiv.org/abs/2003.02099v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.02099v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graph signal processing is an emerging field which aims to model processes that exist on the nodes of a network and are explained through diffusion over this structure. Graph signal processing works have heretofore assumed knowledge of the graph shift operator. Our approach is to investigate the question of graph filtering on a graph about which we only know a model. To do this we leverage the theory of graphons proposed by L. Lovasz and B. Szegedy. We make three key contributions to the emerging field of graph signal processing. We show first that filters defined over the scaled adjacency matrix of a random graph drawn from a graphon converge to filters defined over the Fredholm integral operator with the graphon as its kernel. Second, leveraging classical findings from the theory of the numerical solution of Fredholm integral equations, we define the Fourier-Galerkin shift operator. Lastly, using the Fourier-Galerkin shift operator, we derive a graph filter design algorithm which only depends on the graphon, and thus depends only on the probabilistic structure of the graph instead of the particular graph itself. The derived graphon filtering algorithm is verified through simulations on a variety of random graph models.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-04T14:32:01Z</published>
+    <arxiv:comment>13 pages, 14 figures, submitted to Transactions on Signal Processing January 30th 2020</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Matthew W. Morency</name>
+    </author>
+    <author>
+      <name>Geert Leus</name>
+    </author>
+    <arxiv:doi>10.1109/TSP.2021.3061575</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSP.2021.3061575" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.06068v1</id>
+    <title>Grid-Graph Signal Processing (Grid-GSP): A Graph Signal Processing Framework for the Power Grid</title>
+    <updated>2021-03-10T14:14:45Z</updated>
+    <link href="https://arxiv.org/abs/2103.06068v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.06068v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The underlying theme of this paper is to explore the various facets of power systems data through the lens of graph signal processing (GSP), laying down the foundations of the Grid-GSP framework. Grid-GSP provides an interpretation for the spatio-temporal properties of voltage phasor measurements, by showing how the well-known power systems modeling supports a generative low-pass graph filter model for the state variables, namely the voltage phasors. Using the model we formalize the empirical observation that voltage phasor measurement data lie in a low-dimensional subspace and tie their spatio-temporal structure to generator voltage dynamics. The Grid-GSP generative model is then successfully employed to investigate the problems pertaining to the grid of data sampling and interpolation, network inference, detection of anomalies and data compression. Numerical results on a large synthetic grid that mimics the real-grid of the state of Texas, ACTIVSg2000, and on real-world measurements from ISO-New England verify the efficacy of applying Grid-GSP methods to electric grid data.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-10T14:14:45Z</published>
+    <arxiv:comment>15 Pages, under review in IEEE Transactions on Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Raksha Ramakrishna</name>
+    </author>
+    <author>
+      <name>Anna Scaglione</name>
+    </author>
+    <arxiv:doi>10.1109/TSP.2021.3075145</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSP.2021.3075145" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1802.03070v1</id>
+    <title>Iterative Sparse Asymptotic Minimum Variance Based Approaches for Array Processing</title>
+    <updated>2018-02-08T23:03:53Z</updated>
+    <link href="https://arxiv.org/abs/1802.03070v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1802.03070v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a series of user parameter-free iterative Sparse Asymptotic Minimum Variance (SAMV) approaches for array processing applications based on the asymptotically minimum variance (AMV) criterion. With the assumption of abundant snapshots in the direction-of-arrival (DOA) estimation problem, the signal powers and noise variance are jointly estimated by the proposed iterative AMV approach, which is later proved to coincide with the Maximum Likelihood (ML) estimator. We then propose a series of power-based iterative SAMV approaches, which are robust against insufficient snapshots, coherent sources and arbitrary array geometries. Moreover, to overcome the direction grid limitation on the estimation accuracy, the SAMV-Stochastic ML (SAMV-SML) approaches are derived by explicitly minimizing a closed form stochastic ML cost function with respect to one scalar parameter, eliminating the need of any additional grid refinement techniques. To assist the performance evaluation, approximate solutions to the SAMV approaches are also provided at high signal-to-noise ratio (SNR) and low SNR, respectively. Finally, numerical examples are generated to compare the performance of the proposed approaches with existing approaches.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-02-08T23:03:53Z</published>
+    <arxiv:comment>Abeida Habti, Qilin Zhang, Jian Li, and Nadjim Merabtine. "Iterative sparse asymptotic minimum variance based approaches for array processing." IEEE Transactions on Signal Processing 61, no. 4 (2013): 933-944</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Transactions on Signal Processing 61, no. 4 (2013): 933-944</arxiv:journal_ref>
+    <author>
+      <name>Habti Abeida</name>
+    </author>
+    <author>
+      <name>Qilin Zhang</name>
+    </author>
+    <author>
+      <name>Jian Li</name>
+    </author>
+    <author>
+      <name>Nadjim Merabtine</name>
+    </author>
+    <arxiv:doi>10.1109/TSP.2012.2231676</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSP.2012.2231676" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.04752v1</id>
+    <title>Differentiable Signal Processing With Black-Box Audio Effects</title>
+    <updated>2021-05-11T02:20:22Z</updated>
+    <link href="https://arxiv.org/abs/2105.04752v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.04752v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a data-driven approach to automate audio signal processing by incorporating stateful third-party, audio effects as layers within a deep neural network. We then train a deep encoder to analyze input audio and control effect parameters to perform the desired signal manipulation, requiring only input-target paired audio data as supervision. To train our network with non-differentiable black-box effects layers, we use a fast, parallel stochastic gradient approximation scheme within a standard auto differentiation graph, yielding efficient end-to-end backpropagation. We demonstrate the power of our approach with three separate automatic audio production applications: tube amplifier emulation, automatic removal of breaths and pops from voice recordings, and automatic music mastering. We validate our results with a subjective listening test, showing our approach not only can enable new automatic audio effects tasks, but can yield results comparable to a specialized, state-of-the-art commercial solution for music mastering.</summary>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-11T02:20:22Z</published>
+    <arxiv:comment>Presented at the IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), June 2021. Source code, demo and audio examples: https://mchijmma.github.io/DeepAFx/</arxiv:comment>
+    <arxiv:primary_category term="eess.AS"/>
+    <author>
+      <name>Marco A. Martínez Ramírez</name>
+    </author>
+    <author>
+      <name>Oliver Wang</name>
+    </author>
+    <author>
+      <name>Paris Smaragdis</name>
+    </author>
+    <author>
+      <name>Nicholas J. Bryan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.08950v1</id>
+    <title>Deploying AI for Signal Processing education: Selected challenges and intriguing opportunities</title>
+    <updated>2025-09-10T19:19:26Z</updated>
+    <link href="https://arxiv.org/abs/2509.08950v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.08950v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Powerful artificial intelligence (AI) tools that have emerged in recent years -- including large language models, automated coding assistants, and advanced image and speech generation technologies -- are the result of monumental human achievements. These breakthroughs reflect mastery across multiple technical disciplines and the resolution of significant technological challenges. However, some of the most profound challenges may still lie ahead. These challenges are not purely technical but pertain to the fair and responsible use of AI in ways that genuinely improve the global human condition. This article explores one promising application aligned with that vision: the use of AI tools to facilitate and enhance education, with a specific focus on signal processing (SP). It presents two interrelated perspectives: identifying and addressing technical limitations, and applying AI tools in practice to improve educational experiences. Primers are provided on several core technical issues that arise when using AI in educational settings, including how to ensure fairness and inclusivity, handle hallucinated outputs, and achieve efficient use of resources. These and other considerations -- such as transparency, explainability, and trustworthiness -- are illustrated through the development of an immersive, structured, and reliable "smart textbook." The article serves as a resource for researchers and educators seeking to advance AI's role in engineering education.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-10T19:19:26Z</published>
+    <arxiv:comment>Accepted to the IEEE Signal Processing Magazine Special Issue on Artificial Intelligence for Education: A Signal Processing Perspective</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Jarvis Haupt</name>
+    </author>
+    <author>
+      <name>Qin Lu</name>
+    </author>
+    <author>
+      <name>Yanning Shen</name>
+    </author>
+    <author>
+      <name>Jia Chen</name>
+    </author>
+    <author>
+      <name>Yue Dong</name>
+    </author>
+    <author>
+      <name>Dan McCreary</name>
+    </author>
+    <author>
+      <name>Mehmet Akçakaya</name>
+    </author>
+    <author>
+      <name>Georgios B. Giannakis</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2025.3600846</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2025.3600846" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.07671v1</id>
+    <title>Cross-Laplacians Based Topological Signal Processing over Cell MultiComplexes</title>
+    <updated>2025-04-10T11:42:58Z</updated>
+    <link href="https://arxiv.org/abs/2504.07671v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.07671v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The study of the interactions among different types of interconnected systems in complex networks has attracted significant interest across many research fields. However, effective signal processing over layered networks requires topological descriptors of the intra- and cross-layers relationships that are able to disentangle the homologies of different domains, at different scales, according to the specific learning task. In this paper, we present Cell MultiComplex (CMC) spaces, which are novel topological domains for representing multiple higher-order relationships among interconnected complexes. We introduce cross-Laplacians matrices, which are algebraic descriptors of CMCs enabling the extraction of topological invariants at different scales, whether global or local, inter-layer or intra-layer. Using the eigenvectors of these cross-Laplacians as signal bases, we develop topological signal processing tools for CMC spaces. In this first study, we focus on the representation and filtering of noisy flows observed over cross-edges between different layers of CMCs to identify cross-layer hubs, i.e., key nodes on one layer controlling the others.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-10T11:42:58Z</published>
+    <arxiv:comment>Submitted to the 33rd European Signal Processing Conference (EUSIPCO) 2025, 5 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Stefania Sardellitti</name>
+    </author>
+    <author>
+      <name>Breno C. Bispo</name>
+    </author>
+    <author>
+      <name>Fernando A. N. Santos</name>
+    </author>
+    <author>
+      <name>Juliano B. Lima</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.04723v1</id>
+    <title>Graph Signal Processing: Vertex Multiplication</title>
+    <updated>2020-07-09T11:51:19Z</updated>
+    <link href="https://arxiv.org/abs/2007.04723v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.04723v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>On the Euclidean domains of classical signal processing, linking of signal samples to the underlying coordinate structure is straightforward. While graph adjacency matrices totally define the quantitative associations among the underlying graph vertices, a major problem in graph signal processing is the lack of explicit association of vertices with an underlying quantitative coordinate structure. To make this link, we propose an operation, called the vertex multiplication, which is defined for graphs and can operate on graph signals. Vertex multiplication, which generalizes the coordinate multiplication operation in time series signals, can be interpreted as an operator which assigns a coordinate structure to a graph. By using the graph domain extension of differentiation and graph Fourier transform (GFT), vertex multiplication is defined such that it shows Fourier duality, which states that differentiation and coordinate multiplication operations are duals of each other under Fourier transformation (FT). The proposed definition is shown to reduce to coordinate multiplication for graphs corresponding to time series. Numerical examples are also presented.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-09T11:51:19Z</published>
+    <arxiv:comment>9 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Signal Processing Letters 2021</arxiv:journal_ref>
+    <author>
+      <name>Aykut Koç</name>
+    </author>
+    <author>
+      <name>Yigit E. Bayiz</name>
+    </author>
+    <arxiv:doi>10.1109/LSP.2021.3086391</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/LSP.2021.3086391" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.07560v1</id>
+    <title>Physics-Informed Topological Signal Processing for Water Distribution Network Monitoring</title>
+    <updated>2025-05-12T13:43:05Z</updated>
+    <link href="https://arxiv.org/abs/2505.07560v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.07560v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Water management is one of the most critical aspects of our society, together with population increase and climate change. Water scarcity requires a better characterization and monitoring of Water Distribution Networks (WDNs). This paper presents a novel framework for monitoring Water Distribution Networks (WDNs) by integrating physics-informed modeling of the nonlinear interactions between pressure and flow data with Topological Signal Processing (TSP) techniques. We represent pressure and flow data as signals defined over a second-order cell complex, enabling accurate estimation of water pressures and flows throughout the entire network from sparse sensor measurements. By formalizing hydraulic conservation laws through the TSP framework, we provide a comprehensive representation of nodal pressures and edge flows that incorporate higher-order interactions captured through the formalism of cell complexes. This provides a principled way to decompose the water flows in WDNs in three orthogonal signal components (irrotational, solenoidal and harmonic). The spectral representations of these components inherently reflect the conservation laws governing the water pressures and flows. Sparse representation in the spectral domain enable topology-based sampling and reconstruction of nodal pressures and water flows from sparse measurements. Our results demonstrate that employing cell complex-based signal representations enhances the accuracy of edge signal reconstruction, due to proper modeling of both conservative and non-conservative flows along the polygonal cells.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-12T13:43:05Z</published>
+    <arxiv:comment>This paper has been sumbmitted to IEEE Transactions on Signal and Information Processing over Networks</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Tiziana Cattai</name>
+    </author>
+    <author>
+      <name>Stefania Sardellitti</name>
+    </author>
+    <author>
+      <name>Stefania Colonnese</name>
+    </author>
+    <author>
+      <name>Francesca Cuomo</name>
+    </author>
+    <author>
+      <name>Sergio Barbarossa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.18445v3</id>
+    <title>Asymptotic Analysis of Synchronous Signal Processing</title>
+    <updated>2025-11-14T11:27:25Z</updated>
+    <link href="https://arxiv.org/abs/2403.18445v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.18445v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper extends various theoretical results from stationary data processing to cyclostationary (CS) processes under a unified framework. We first derive their asymptotic eigenbasis, which provides a link between their Fourier and Karhunen-Loève (KL) expansions, through a unitary transformation dictated by the cyclic spectrum. By exploiting this connection and the optimalities offered by the KL representation, we study the asymptotic performance of smoothing, filtering and prediction of CS processes, without the need for deriving explicit implementations. We obtain minimum mean squared error expressions that depend on the cyclic spectrum and include classical limits based on the power spectral density as particular cases. We conclude this work by applying the results to a practical scenario, in order to quantify the achievable gains of synchronous signal processing.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-27T11:01:15Z</published>
+    <arxiv:comment>14 pages, 7 figures, accepted version of the article published in IEEE Transactions on Signal Processing, 2025. DOI: 10.1109/TSP.2025.3627779</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Marc Vilà-Insa</name>
+    </author>
+    <author>
+      <name>Jaume Riba</name>
+    </author>
+    <arxiv:doi>10.1109/TSP.2025.3627779</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSP.2025.3627779" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.13420v1</id>
+    <title>From Nodes to Edges: Edge-Based Laplacians for Brain Signal Processing</title>
+    <updated>2025-12-15T15:13:35Z</updated>
+    <link href="https://arxiv.org/abs/2512.13420v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.13420v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traditional graph signal processing (GSP) methods applied to brain networks focus on signals defined on the nodes. Thus, they are unable to capture potentially important dynamics occurring on the edges. In this work, we adopt an edge-centric GSP approach to analyze edge signals constructed from 100 unrelated subjects of the Human Connectome Project. Specifically, we describe structural connectivity through the lens of the 1-dimensional Hodge Laplacian, processing signals defined on edges to capture co-fluctuation information between brain regions. We demonstrate that edge-based approaches achieve superior task decoding accuracy in static and dynamic scenarios compared to conventional node-based techniques, thereby unveiling unique aspects of brain functional organization. These findings underscore the promise of edge-focused GSP strategies for deepening our understanding of brain connectivity and functional dynamics.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-15T15:13:35Z</published>
+    <arxiv:comment>6 pages, 3 figures, Accepted at the 33rd European Signal Processing Conference (EUSIPCO 2025)</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Andrea Santoro</name>
+    </author>
+    <author>
+      <name>Marco Nurisso</name>
+    </author>
+    <author>
+      <name>Giovanni Petri</name>
+    </author>
+    <arxiv:doi>10.23919/EUSIPCO63237.2025.11226642</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.23919/EUSIPCO63237.2025.11226642" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.00728v1</id>
+    <title>Learning Laplacian Forms for Graph Signal Processing via the Deformed Laplacian</title>
+    <updated>2026-04-01T10:40:56Z</updated>
+    <link href="https://arxiv.org/abs/2604.00728v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.00728v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Learning the graph Laplacian from observed data is one of the most investigated and fundamental tasks in Graph Signal Processing (GSP). Different variants of the Laplacian, such as the combinatorial, signless or signed Laplacians have been considered depending on the type of features to be extracted from the data. The main contribution of this paper is the introduction of a parametric Laplacian, called the deformed Laplacian, defined as a quadratic matrix polynomial that provides a parametric dictionary for graph signal processing. The deformed Laplacian can be interpreted as the generator of a parametric linear reaction-diffusion dynamics on graphs, capturing the interplay between diffusive coupling and nodal reaction effects. It is a parametric polynomial matrix that enables the design of novel topological operators tailored to both the underlying graph structure and the observed signals. Interestingly, we show that several Laplacian variants proposed in the literature arise as special cases of the deformed Laplacian. We then develop a method to jointly learn the deformed Laplacian and the graph signals from data, showing how its use improves signal representation across a broad class of graphs compared to standard Laplacian forms. Through extensive numerical experiments on both synthetic and real-world datasets, including financial and communication networks, we assess the benefits of the proposed method in terms of graph signal reconstruction error and sparsity of the representation.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-01T10:40:56Z</published>
+    <arxiv:comment>Submitted to IEEE Transactions on Signal and Information Processing over Networks, 11 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Stefania Sardellitti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.12763v1</id>
+    <title>Disentangling Neurodegeneration with Brain Age Gap Prediction Models: A Graph Signal Processing Perspective</title>
+    <updated>2025-10-14T17:44:45Z</updated>
+    <link href="https://arxiv.org/abs/2510.12763v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.12763v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Neurodegeneration, characterized by the progressive loss of neuronal structure or function, is commonly assessed in clinical practice through reductions in cortical thickness or brain volume, as visualized by structural MRI. While informative, these conventional approaches lack the statistical sophistication required to fully capture the spatially correlated and heterogeneous nature of neurodegeneration, which manifests both in healthy aging and in neurological disorders. To address these limitations, brain age gap has emerged as a promising data-driven biomarker of brain health. The brain age gap prediction (BAGP) models estimate the difference between a person's predicted brain age from neuroimaging data and their chronological age. The resulting brain age gap serves as a compact biomarker of brain health, with recent studies demonstrating its predictive utility for disease progression and severity. However, practical adoption of BAGP models is hindered by their methodological obscurities and limited generalizability across diverse clinical populations. This tutorial article provides an overview of BAGP and introduces a principled framework for this application based on recent advancements in graph signal processing (GSP). In particular, we focus on graph neural networks (GNNs) and introduce the coVariance neural network (VNN), which leverages the anatomical covariance matrices derived from structural MRI. VNNs offer strong theoretical grounding and operational interpretability, enabling robust estimation of brain age gap predictions. By integrating perspectives from GSP, machine learning, and network neuroscience, this work clarifies the path forward for reliable and interpretable BAGP models and outlines future research directions in personalized medicine.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-14T17:44:45Z</published>
+    <arxiv:comment>Accepted for publication in IEEE Signal Processing Magazine</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Saurabh Sihag</name>
+    </author>
+    <author>
+      <name>Gonzalo Mateos</name>
+    </author>
+    <author>
+      <name>Alejandro Ribeiro</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.04832v2</id>
+    <title>Fast and Accurate Amplitude Demodulation of Wideband Signals</title>
+    <updated>2021-06-07T17:07:10Z</updated>
+    <link href="https://arxiv.org/abs/2102.04832v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.04832v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Amplitude demodulation is a classical operation used in signal processing. For a long time, its effective applications in practice have been limited to narrowband signals. In this work, we generalize amplitude demodulation to wideband signals. We pose demodulation as a recovery problem of an oversampled corrupted signal and introduce special iterative schemes belonging to the family of alternating projection algorithms to solve it. Sensibly chosen structural assumptions on the demodulation outputs allow us to reveal the high inferential accuracy of the method over a rich set of relevant signals. This new approach surpasses current state-of-the-art demodulation techniques apt to wideband signals in computational efficiency by up to many orders of magnitude with no sacrifice in quality. Such performance opens the door for applications of the amplitude demodulation procedure in new contexts. In particular, the new method makes online and large-scale offline data processing feasible, including the calculation of modulator-carrier pairs in higher dimensions and poor sampling conditions, independent of the signal bandwidth. We illustrate the utility and specifics of applications of the new method in practice by using natural speech and synthetic signals.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-09T14:06:29Z</published>
+    <arxiv:comment>Accepted for publication in IEEE Transactions on Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Mantas Gabrielaitis</name>
+    </author>
+    <arxiv:doi>10.1121/10.0004762</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1121/10.0004762" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1904.05166v1</id>
+    <title>Audio-noise Power Spectral Density Estimation Using Long Short-term Memory</title>
+    <updated>2019-04-10T13:14:11Z</updated>
+    <link href="https://arxiv.org/abs/1904.05166v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1904.05166v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a method using a long short-term memory (LSTM) network to estimate the noise power spectral density (PSD) of single-channel audio signals represented in the short time Fourier transform (STFT) domain. An LSTM network common to all frequency bands is trained, which processes each frequency band individually by mapping the noisy STFT magnitude sequence to its corresponding noise PSD sequence. Unlike deep-learning-based speech enhancement methods that learn the full-band spectral structure of speech segments, the proposed method exploits the sub-band STFT magnitude evolution of noise with a long time dependency, in the spirit of the unsupervised noise estimators described in the literature. Speaker- and speech-independent experiments with different types of noise show that the proposed method outperforms the unsupervised estimators, and generalizes well to noise types that are not present in the training set.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-04-10T13:14:11Z</published>
+    <arxiv:comment>Submitted to IEEE Signal Processing Letters</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Signal Processing Letters, 2019, 26 (6), 918-922</arxiv:journal_ref>
+    <author>
+      <name>Xiaofei Li</name>
+    </author>
+    <author>
+      <name>Simon Leglaive</name>
+    </author>
+    <author>
+      <name>Laurent Girin</name>
+    </author>
+    <author>
+      <name>Radu Horaud</name>
+    </author>
+    <arxiv:doi>10.1109/LSP.2019.2911879</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/LSP.2019.2911879" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.13425v1</id>
+    <title>A signal processing interpretation of noise-reduction convolutional neural networks</title>
+    <updated>2023-07-25T11:45:28Z</updated>
+    <link href="https://arxiv.org/abs/2307.13425v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.13425v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Encoding-decoding CNNs play a central role in data-driven noise reduction and can be found within numerous deep-learning algorithms. However, the development of these CNN architectures is often done in ad-hoc fashion and theoretical underpinnings for important design choices is generally lacking. Up to this moment there are different existing relevant works that strive to explain the internal operation of these CNNs. Still, these ideas are either scattered and/or may require significant expertise to be accessible for a bigger audience. In order to open up this exciting field, this article builds intuition on the theory of deep convolutional framelets and explains diverse ED CNN architectures in a unified theoretical framework. By connecting basic principles from signal processing to the field of deep learning, this self-contained material offers significant guidance for designing robust and efficient novel CNN architectures.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-25T11:45:28Z</published>
+    <arxiv:comment>This article is currently accepted in IEEE Signal Processing Magazine (SPM)</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Luis A. Zavala-Mondragón</name>
+    </author>
+    <author>
+      <name>Peter H. N. de With</name>
+    </author>
+    <author>
+      <name>Fons van der Sommen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.07695v1</id>
+    <title>Learning Higher-Order Interactions in Brain Networks via Topological Signal Processing</title>
+    <updated>2025-04-10T12:28:10Z</updated>
+    <link href="https://arxiv.org/abs/2504.07695v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.07695v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Our goal in this paper is to leverage the potential of the topological signal processing (TSP) framework for analyzing brain networks. Representing brain data as signals over simplicial complexes allows us to capture higher-order relationships within brain regions of interest (ROIs). Here, we focus on learning the underlying brain topology from observed neural signals using two distinct inference strategies. The first method relies on higher-order statistical metrics to infer multiway relationships among ROIs. The second method jointly learns the brain topology and sparse signal representations, of both the solenoidal and harmonic components of the signals, by minimizing the total variation along triangles and the data-fitting errors. Leveraging the properties of solenoidal and irrotational signals, and their physical interpretations, we extract functional connectivity features from brain topologies and uncover new insights into functional organization patterns. This allows us to associate brain functional connectivity (FC) patterns of conservative signals with well-known functional segregation and integration properties. Our findings align with recent neuroscience research, suggesting that our approach may offer a promising pathway for characterizing the higher-order brain functional connectivities.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-10T12:28:10Z</published>
+    <arxiv:comment>Submitted to the 33rd European Signal Processing Conference (EUSIPCO 2025), 5 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Breno C. Bispo</name>
+    </author>
+    <author>
+      <name>Stefania Sardellitti</name>
+    </author>
+    <author>
+      <name>Fernando A. N. Santos</name>
+    </author>
+    <author>
+      <name>Juliano B. Lima</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.12780v1</id>
+    <title>An Overview of Signal Processing Techniques for Joint Communication and Radar Sensing</title>
+    <updated>2021-02-25T10:55:02Z</updated>
+    <link href="https://arxiv.org/abs/2102.12780v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.12780v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Joint communication and radar sensing (JCR) represents an emerging research field aiming to integrate the above two functionalities into a single system, sharing a majority of hardware and signal processing modules and, in a typical case, sharing a single transmitted signal. It is recognised as a key approach in significantly improving spectrum efficiency, reducing device size, cost and power consumption, and improving performance thanks to potential close cooperation of the two functions. Advanced signal processing techniques are critical for making the integration efficient, from transmission signal design to receiver processing. This paper provides a comprehensive overview of JCR systems from the signal processing perspective, with a focus on state-of-the-art. A balanced coverage on both transmitter and receiver is provided for three types of JCR systems, communication-centric, radar-centric, and joint design and optimization.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-25T10:55:02Z</published>
+    <arxiv:comment>18 pages, 3 figures, journal</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Journal of Selected Topics in Signal Processing, 2021</arxiv:journal_ref>
+    <author>
+      <name>J. Andrew Zhang</name>
+    </author>
+    <author>
+      <name>Fan Liu</name>
+    </author>
+    <author>
+      <name>Christos Masouros</name>
+    </author>
+    <author>
+      <name>Robert W. Heath</name>
+    </author>
+    <author>
+      <name>Zhiyong Feng</name>
+    </author>
+    <author>
+      <name>Le Zheng</name>
+    </author>
+    <author>
+      <name>Athina Petropulu</name>
+    </author>
+    <arxiv:doi>10.1109/JSTSP.2021.3113120</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/JSTSP.2021.3113120" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.06408v1</id>
+    <title>Pulse Processing -- Overview and Challenges</title>
+    <updated>2025-03-09T02:54:28Z</updated>
+    <link href="https://arxiv.org/abs/2503.06408v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.06408v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The detection of irregularly spaced pulses of non-negligible width is a fascinating yet under-explored topic in signal processing. It sits adjacent to other core topics such as radar and symbol detection yet has its own distinctive challenges. Even modern techniques such as compressed sensing perform worse than may be expected on pulse processing problems. Real-world applications include nuclear spectroscopy, flow cytometry, seismic signal processing and neural spike sorting, and these in turn have applications to environmental radiation monitoring, surveying, diagnostic medicine, industrial imaging, biomedical imaging, top-down proteomics, and security screening, to name just a few. This overview paper endeavours to position the pulse processing problem in the context of signal processing. It also describes some current challenges in the field.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-09T02:54:28Z</published>
+    <arxiv:comment>Accepted by Elsevier's Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Jonathan H. Manton</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2304.06516v2</id>
+    <title>Denoising of discrete-time chaotic signals using echo state networks</title>
+    <updated>2023-09-19T17:40:45Z</updated>
+    <link href="https://arxiv.org/abs/2304.06516v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.06516v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Noise reduction is a relevant topic when considering the application of chaotic signals in practical problems, such as communication systems or modeling biomedical signals. In this paper an echo state network (ESN) is employed to denoise a discrete-time chaotic signal corrupted by additive white Gaussian noise. The choice for applying ESNs in this context is motivated by their successful exploitation for separation and prediction of chaotic signals. The results show that the processing gain of ESN is higher than that of the Wiener filter, especially when the power spectral density of the chaotic signals is white.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.CD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-03T17:22:53Z</published>
+    <arxiv:comment>Accepted for publication in Signal Processing - Elsevier</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>André L. O. Duarte</name>
+    </author>
+    <author>
+      <name>Marcio Eisencraft</name>
+    </author>
+    <arxiv:doi>10.1016/j.sigpro.2023.109252</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.sigpro.2023.109252" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.12127v1</id>
+    <title>Semi-supervised Stacked Label Consistent Autoencoder for Reconstruction and Analysis of Biomedical Signals</title>
+    <updated>2019-12-11T12:22:06Z</updated>
+    <link href="https://arxiv.org/abs/1912.12127v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.12127v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work we propose an autoencoder based framework for simultaneous reconstruction and classification of biomedical signals. Previously these two tasks, reconstruction and classification were treated as separate problems. This is the first work to propose a combined framework to address the issue in a holistic fashion. Reconstruction techniques for biomedical signals for tele-monitoring are largely based on compressed sensing (CS) based method, these are designed techniques where the reconstruction formulation is based on some assumption regarding the signal. In this work, we propose a new paradigm for reconstruction we learn to reconstruct. An autoencoder can be trained for the same. But since the final goal is to analyze classify the signal we learn a linear classification map inside the autoencoder. The ensuing optimization problem is solved using the Split Bregman technique. Experiments have been carried out on reconstruction and classification of ECG arrhythmia classification and EEG seizure classification signals. Our proposed tool is capable of operating in a semi-supervised fashion. We show that our proposed method is better and more than an order magnitude faster in reconstruction than CS based methods; it is capable of real-time operation. Our method is also better than recently proposed classification methods. Significance: This is the first work offering an alternative to CS based reconstruction. It also shows that representation learning can yield better results than hand-crafted features for signal analysis.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-11T12:22:06Z</published>
+    <arxiv:comment>Final version accepted at IEEE Transactions on Biomedical Engineering</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Anupriya Gogna</name>
+    </author>
+    <author>
+      <name>Angshul Majumdar</name>
+    </author>
+    <author>
+      <name>Rabab Ward</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.14836v2</id>
+    <title>Sampling Method for Generalized Graph Signals With Pre-Selected Vertices via DC Optimization</title>
+    <updated>2026-10-29T13:49:53Z</updated>
+    <link href="https://arxiv.org/abs/2509.14836v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.14836v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes a method for vertex-wise aggregation sampling of a broad class of graph signals, designed to attain the best possible recovery based on the generalized sampling theory. This is achieved by designing a sampling operator by an optimization problem, which is inherently non-convex, as the best possible recovery imposes a rank constraint. An existing method for vertex-wise aggregation sampling is able to control the number of active vertices but cannot incorporate prior knowledge of mandatory or avoided vertices. To address these challenges, we formulate the operator design as a problem that handles a constraint on the number of active vertices and prior knowledge on specific vertices for sampling, mandatory inclusion or exclusion. We transformed this constrained problem into a difference-of-convex (DC) optimization problem by using the nuclear norm and a DC penalty for vertex selection. To solve this, we develop a convergent solver based on the general double-proximal gradient DC algorithm. The effectiveness of our method is demonstrated through experiments on various graph signal models, including real-world data, showing superior performance in the recovery accuracy compared to existing methods.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-18T10:57:52Z</published>
+    <arxiv:comment>10 pages, 4 figures, 7 tables. Published in IEEE Open Journal of Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Open Journal of Signal Processing, vol. 7, pp. 314-323, 2026</arxiv:journal_ref>
+    <author>
+      <name>Keitaro Yamashita</name>
+    </author>
+    <author>
+      <name>Kazuki Naganuma</name>
+    </author>
+    <author>
+      <name>Shunsuke Ono</name>
+    </author>
+    <arxiv:doi>10.1109/OJSP.2026.3664335</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/OJSP.2026.3664335" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.08790v1</id>
+    <title>Experimental Investigation of Deep Learning for Digital Signal Processing in Short Reach Optical Fiber Communications</title>
+    <updated>2020-05-18T15:09:41Z</updated>
+    <link href="https://arxiv.org/abs/2005.08790v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.08790v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate methods for experimental performance enhancement of auto-encoders based on a recurrent neural network (RNN) for communication over dispersive nonlinear channels. In particular, our focus is on the recently proposed sliding window bidirectional RNN (SBRNN) optical fiber autoencoder. We show that adjusting the processing window in the sequence estimation algorithm at the receiver improves the reach of simple systems trained on a channel model and applied "as is" to the transmission link. Moreover, the collected experimental data was used to optimize the receiver neural network parameters, allowing to transmit 42 Gb/s with bit-error rate (BER) below the 6.7% hard-decision forward error correction threshold at distances up to 70km as well as 84 Gb/s at 20 km. The investigation of digital signal processing (DSP) optimized on experimental data is extended to pulse amplitude modulation with receivers performing sliding window sequence estimation using a feed-forward or a recurrent neural network as well as classical nonlinear Volterra equalization. Our results show that, for fixed algorithm memory, the DSP based on deep learning achieves an improved BER performance, allowing to increase the reach of the system.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-18T15:09:41Z</published>
+    <arxiv:comment>Invited paper at the IEEE International Workshop on Signal Processing Systems (SiPS) 2020</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Boris Karanov</name>
+    </author>
+    <author>
+      <name>Mathieu Chagnon</name>
+    </author>
+    <author>
+      <name>Vahid Aref</name>
+    </author>
+    <author>
+      <name>Filipe Ferreira</name>
+    </author>
+    <author>
+      <name>Domanic Lavery</name>
+    </author>
+    <author>
+      <name>Polina Bayvel</name>
+    </author>
+    <author>
+      <name>Laurent Schmalen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.02262v2</id>
+    <title>Stochastic Geometry Analysis and Design of Wireless Powered MTC Networks</title>
+    <updated>2020-04-27T12:00:45Z</updated>
+    <link href="https://arxiv.org/abs/2004.02262v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.02262v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Machine-type-communications (MTC) are being crucial in the development of next generation mobile networks. Given that MTC devices are usually battery constrained, wireless power transfer (WPT) and energy harvesting (EH) have emerged as feasible options to enlarge the lifetime of the devices, leading to wireless powered networks. In that sense, we consider a setup where groups of sensors are served by a base station (BS), which is responsible for the WPT. Additionally, EH is used to collect energy from the wireless signals transmitted by other sensors. To characterize the energy obtained from both procedures, we model the sporadic activity of sensors as Bernoulli random variables and their positions with repulsive Matérn cluster processes. This way, the random activity and spatial distribution of sensors are introduced in the analysis of the energy statistics. This analysis can be useful for system design aspects such as energy allocation schemes or optimization of idle-active periods, among others. As an example of use of the developed analysis, we include the design of a WPT scheme under a proportional fair policy.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-05T17:38:46Z</published>
+    <arxiv:comment>This work has been accepted at the 2020 21st IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC 2020). Copyright held by IEEE</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Sergi Liesegang</name>
+    </author>
+    <author>
+      <name>Olga Muñoz-Medina</name>
+    </author>
+    <author>
+      <name>Antonio Pascual-Iserte</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.04084v1</id>
+    <title>Uncertainty Principle for Vertex-Time Graph Signal Processing</title>
+    <updated>2026-02-03T23:38:20Z</updated>
+    <link href="https://arxiv.org/abs/2602.04084v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.04084v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present an uncertainty principle for graph signals in the vertex-time domain, unifying the classical time-frequency and graph uncertainty principles within a single framework. By defining vertex-time and spectral-frequency spreads, we quantify signal localization across these domains. Our framework identifies a class of signals that achieve maximum concentration in both the spatial and temporal domains. These signals serve as fundamental atoms for a new vertex-time dictionary, enhancing signal reconstruction under practical constraints, such as intermittent data commonly encountered in sensor and social networks. Furthermore, we introduce a novel graph topology inference method leveraging the uncertainty principle. Numerical experiments on synthetic and real datasets validate the effectiveness of our approach, demonstrating improved reconstruction accuracy, greater robustness to noise, and enhanced graph learning performance compared to existing methods.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-03T23:38:20Z</published>
+    <arxiv:comment>Submitted to IEEE Transactions on Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Yanan Zhao</name>
+    </author>
+    <author>
+      <name>Xingchao Jian</name>
+    </author>
+    <author>
+      <name>Feng Ji</name>
+    </author>
+    <author>
+      <name>Wee Peng Tay</name>
+    </author>
+    <author>
+      <name>Antonio Ortega</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.17462v2</id>
+    <title>ORIX: Orchestration of RIS with xApps for Smart Wireless Factory Environments</title>
+    <updated>2026-06-05T06:12:31Z</updated>
+    <link href="https://arxiv.org/abs/2510.17462v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.17462v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The vision of a smart wireless factory (SWF) demands highly flexible, low-latency, and reliable connectivity that goes beyond conventional wireless solutions. Reconfigurable intelligent surface (RIS)-empowered communications, when integrated with the open radio access network (O-RAN) architectures, have emerged as a promising enabler to meet these challenging requirements. This article introduces the methodology for the orchestration of RIS with xApps (ORIX), bringing the RIS technology into the O-RAN ecosystem through xApp-based control for SWF environments. ORIX features three key components: an O-RAN-compliant RIS service model for dynamic configuration, an RIS channel simulator that supports 3GPP indoor factory models with multiple industrial scenarios, and practical RIS optimization strategies with finite-resolution control. Together, these elements provide a realistic end-to-end emulation platform for evaluating RIS placement, control, and performance in SWF environments prior to deployment. The presented case study demonstrates how ORIX enables the evaluation of achievable performance gains, exploration of trade-offs among key RIS design parameters, and identification of deployment strategies that balance system performance with practical implementation constraints. By bridging theoretical advances with industrial feasibility, ORIX lays the groundwork for RIS-assisted O-RAN networks to power next-generation wireless communication in industrial scenarios.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-20T11:56:02Z</published>
+    <arxiv:comment>Accepted in IEEE Wireless Communications, Copyright IEEE</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Wireless Communications, 2026</arxiv:journal_ref>
+    <author>
+      <name>Sefa Kayraklik</name>
+    </author>
+    <author>
+      <name>Ali Fuat Sahin</name>
+    </author>
+    <author>
+      <name>Onur Salan</name>
+    </author>
+    <author>
+      <name>Recep A. Tasci</name>
+    </author>
+    <author>
+      <name>Recep Vural</name>
+    </author>
+    <author>
+      <name>Yusuf Islam Tek</name>
+    </author>
+    <author>
+      <name>Ertugrul Basar</name>
+    </author>
+    <author>
+      <name>Ibrahim Hokelek</name>
+    </author>
+    <author>
+      <name>Ali Gorcin</name>
+    </author>
+    <author>
+      <name>Karim Boutiba</name>
+    </author>
+    <author>
+      <name>Adlen Ksentini</name>
+    </author>
+    <arxiv:doi>10.1109/MWC.2026.3701653</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MWC.2026.3701653" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.02346v1</id>
+    <title>STAR-RIS Transceivers: Integrated Sensing and Communication with Pulsed Signals</title>
+    <updated>2025-07-03T06:16:39Z</updated>
+    <link href="https://arxiv.org/abs/2507.02346v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.02346v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study examines an integrated sensing and communication (ISAC) transceiver featuring a simultaneous transmitting and reflecting reconfigurable intelligent surface (STAR-RIS) and a receiver equipped with a passive electronically scanned array (PESA) and a single digital channel. By utilizing a periodic pulsed signal emitted by a feeder, we introduce at the STAR-RIS a space modulation to illuminate two angular directions observed by the radar receiver, one in each half-space, and a time modulation to distinguish the corresponding echoes from prospective moving targets and embed communication messages. The proposed time modulation employs orthogonal binary codebooks with different trade-offs in transmission and error rates, while having minimal impact on the radar performance, evaluated by probability of detection and root mean square error in the radial velocity estimation.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-03T06:16:39Z</published>
+    <arxiv:comment>Accepted to the 33rd European Signal Processing Conference (EUSIPCO 2025), Isola delle Femmine, Palermo, Italy</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>Proc. of the 33rd European Signal Processing Conference, Palermo, Italy, 8-12 September 2025</arxiv:journal_ref>
+    <author>
+      <name>Hedieh Taremizadeh</name>
+    </author>
+    <author>
+      <name>Emanuele Grossi</name>
+    </author>
+    <author>
+      <name>Luca Venturino</name>
+    </author>
+    <arxiv:doi>10.23919/EUSIPCO63237.2025.11226036</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.23919/EUSIPCO63237.2025.11226036" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30567v1</id>
+    <title>Low-Latency Coded Tensor--Matrix Multiplication for Distributed Signal Processing Systems</title>
+    <updated>2026-09-24T21:22:43Z</updated>
+    <link href="https://arxiv.org/abs/2609.30567v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30567v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large-scale signal processing systems, including aeronautical and aerospace platforms, increasingly rely on tensor operations, whose distributed execution is constrained by communication, memory, and latency bottlenecks. In this paper, we propose a tensor-aware coded computation framework for distributed mode-1 tensor--matrix multiplication that operates directly on tensor subtensors, avoiding explicit unfolding and preserving multi-dimensional structure. For a fixed partitioning configuration, the proposed tensor-PolyDot scheme achieves the same recovery threshold, communication cost, worker-side computation, and memory requirements as conventional matrix-based PolyDot schemes. However, by leveraging multivariate encoding, it replaces high-degree univariate interpolation at the fusion node with structured low-dimensional decoding. This leads to a substantial reduction in decoding complexity and latency, without affecting any other system metric. Additionally, the tensor-based approach improves memory locality and enables parallel decoding across tensor modes, making it well-suited to modern hardware architectures. Numerical results show decoding speedups proportional to the tensor partitioning factor, reaching up to an order-of-magnitude improvement in practical settings. These advantages make the proposed framework particularly relevant to latency-critical aeronautical and aerospace distributed signal processing systems.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T21:22:43Z</published>
+    <arxiv:comment>To appear in Proceedings, IEEE International Workshop on Signal Processing Systems (SiPS), November 2nd-4th, 2026, Bordeaux, France</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Ahmad Tanha</name>
+    </author>
+    <author>
+      <name>Ali Khalesi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.14729v2</id>
+    <title>Toward Mixed Analog-Digital Quantum Signal Processing: Quantum AD/DA Conversion and the Fourier Transform</title>
+    <updated>2025-05-16T20:34:23Z</updated>
+    <link href="https://arxiv.org/abs/2408.14729v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.14729v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Signal processing stands as a pillar of classical computation and modern information technology, applicable to both analog and digital signals. Recently, advancements in quantum information science have suggested that quantum signal processing (QSP) can enable more powerful signal processing capabilities. However, the developments in QSP have primarily leveraged \emph{digital} quantum resources, such as discrete-variable (DV) systems like qubits, rather than \emph{analog} quantum resources, such as continuous-variable (CV) systems like quantum oscillators. Consequently, there remains a gap in understanding how signal processing can be performed on hybrid CV-DV quantum computers. Here we address this gap by developing a new paradigm of mixed analog-digital QSP. We demonstrate the utility of this paradigm by showcasing how it naturally enables analog-digital conversion of quantum signals -- specifically, the transfer of states between DV and CV quantum systems. We then show that such quantum analog-digital conversion enables new implementations of quantum algorithms on CV-DV hardware. This is exemplified by realizing the quantum Fourier transform of a state encoded on qubits via the free-evolution of a quantum oscillator, albeit with a runtime exponential in the number of qubits due to information theoretic arguments. Collectively, this work marks a significant step forward in hybrid CV-DV quantum computation, providing a foundation for scalable analog-digital signal processing on quantum processors.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-27T01:53:57Z</published>
+    <arxiv:comment>16 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE TRANSACTIONS ON SIGNAL PROCESSING, VOL. 73, 2025</arxiv:journal_ref>
+    <author>
+      <name>Yuan Liu</name>
+    </author>
+    <author>
+      <name>John M. Martyn</name>
+    </author>
+    <author>
+      <name>Jasmine Sinanan-Singh</name>
+    </author>
+    <author>
+      <name>Kevin C. Smith</name>
+    </author>
+    <author>
+      <name>Steven M. Girvin</name>
+    </author>
+    <author>
+      <name>Isaac L. Chuang</name>
+    </author>
+    <arxiv:doi>10.1109/TSP.2025.3599462</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TSP.2025.3599462" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2211.02165v3</id>
+    <title>Twenty-Five Years of Advances in Beamforming: From Convex and Nonconvex Optimization to Learning Techniques</title>
+    <updated>2023-03-22T07:54:34Z</updated>
+    <link href="https://arxiv.org/abs/2211.02165v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2211.02165v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Beamforming is a signal processing technique to steer, shape, and focus an electromagnetic wave using an array of sensors toward a desired direction. It has been used in several engineering applications such as radar, sonar, acoustics, astronomy, seismology, medical imaging, and communications. With the advances in multi-antenna technologies largely for radar and communications, there has been a great interest on beamformer design mostly relying on convex/nonconvex optimization. Recently, machine learning is being leveraged for obtaining attractive solutions to more complex beamforming problems. This article captures the evolution of beamforming in the last twenty-five years from convex-to-nonconvex optimization and optimization-to-learning approaches. It provides a glimpse of this important signal processing technique into a variety of transmit-receive architectures, propagation zones, paths, and conventional/emerging applications.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-11-03T22:34:01Z</published>
+    <arxiv:comment>Accepted Paper in IEEE Signal Processing Magazine Special Issue on the 75th Anniversary of IEEE Signal Processing Society</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Signal Processing Magazine 2023 Volume 40 , Issue 4</arxiv:journal_ref>
+    <author>
+      <name>Ahmet M. Elbir</name>
+    </author>
+    <author>
+      <name>Kumar Vijay Mishra</name>
+    </author>
+    <author>
+      <name>Sergiy A. Vorobyov</name>
+    </author>
+    <author>
+      <name>Robert W. Heath</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2023.3262366</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2023.3262366" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1711.07421v3</id>
+    <title>On the Signal Processing Operations in LIGO signals</title>
+    <updated>2018-03-12T15:57:25Z</updated>
+    <link href="https://arxiv.org/abs/1711.07421v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1711.07421v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article analyzes the data for the five gravitational wave (GW) events detected in Hanford(H1), Livingston(L1) and Virgo(V1) detectors by the LIGO collaboration. It is shown that GW170814, GW170817, GW151226 and GW170104 are very weak signals whose amplitude does not rise significantly during the GW event, and they are indistinguishable from non-stationary detector noise. LIGO software implements cross-correlation funcion(CCF) of H1/L1 signals with the template reference signal, in frequency domain, in a matched filter, using 32 second windows. It is shown that this matched filter misfires with high SNR/CCF peaks, even for very low-amplitude, short bursts of sine wave signals and additive white gaussian noise(AWGN), all the time. It is shown that this erratic behaviour of the matched filter, is due to the error in signal processing operations, such as lack of cyclic prefix necessary to account for circular convolution. It is also shown that normalized CCF method implemented in time domain using short windows, does not have false CCF peaks for sine wave and noise bursts. It is shown that the normalized CCF for GW151226 and GW170104, when correlating H1/L1 and template, is indistinguishable from correlating detector noise and the template. It is also shown that the normalized CCF for GW151226 and GW170104, when correlating H1/L1 and template, is indistinguishable from correlating H1/L1 and bogus chirp templates which are frequency modulated(FM) waveforms which differ significantly from ideal templates. Similar results are shown with LIGO matched filter, which misfires with high Signal to Noise Ratio(SNR) for bogus chirp templates.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-11-20T17:24:10Z</published>
+    <arxiv:comment>Corrected typographical errors, updated names, references and acknowledgement section. Added a subsection on an improved whitening procedure</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>2018 IEEE Global Conference on Signal and Information Processing (GlobalSIP). https://ieeexplore.ieee.org/document/8646464</arxiv:journal_ref>
+    <author>
+      <name>Akhila Raman</name>
+    </author>
+    <arxiv:doi>10.1109/GlobalSIP.2018.8646464</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/GlobalSIP.2018.8646464" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.25112v1</id>
+    <title>A Framework for Directed Hypergraph Signal Processing via tensor t-SVD</title>
+    <updated>2026-06-23T19:40:32Z</updated>
+    <link href="https://arxiv.org/abs/2606.25112v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.25112v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce Directed Hypergraph Signal Processing (DHGSP), a unified framework that extends graph signal processing to accommodate both higher-order (polyadic) and asymmetric (directional) relationships simultaneously. Using the tensor singular value decomposition (t-SVD) within the t-product algebra, we define a novel adjacency tensor for directed hypergraphs, a topologically faithful shift operator, and a lossless Directed Hypergraph Fourier Transform (t-DHGFT). Experiments on real traffic networks demonstrate that DHGSP outperforms matrix-based (graph and digraph) and undirected tensor-based (hypergraph) baselines in denoising tasks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-23T19:40:32Z</published>
+    <arxiv:comment>4 pages, 6 figures. Presented as an oral presentation at the 9th Graph Signal Processing Workshop (GSP 2026), June 8-10, 2026, Madrid, Spain</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Carlos Mundo-Levano</name>
+    </author>
+    <author>
+      <name>Nicolás Bello</name>
+    </author>
+    <author>
+      <name>Daniel L. Lau</name>
+    </author>
+    <author>
+      <name>Gonzalo R. Arce</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.05614v2</id>
+    <title>Signal Processing on Cell Complexes</title>
+    <updated>2022-02-20T12:27:11Z</updated>
+    <link href="https://arxiv.org/abs/2110.05614v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.05614v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The processing of signals supported on non-Euclidean domains has attracted large interest recently. Thus far, such non-Euclidean domains have been abstracted primarily as graphs with signals supported on the nodes, though the processing of signals on more general structures such as simplicial complexes has also been considered. In this paper, we give an introduction to signal processing on (abstract) regular cell complexes, which provide a unifying framework encompassing graphs, simplicial complexes, cubical complexes and various meshes as special cases. We discuss how appropriate Hodge Laplacians for these cell complexes can be derived. These Hodge Laplacians enable the construction of convolutional filters, which can be employed in linear filtering and non-linear filtering via neural networks defined on cell complexes.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-11T21:11:59Z</published>
+    <arxiv:comment>5 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</arxiv:journal_ref>
+    <author>
+      <name>T. Mitchell Roddenberry</name>
+    </author>
+    <author>
+      <name>Michael T. Schaub</name>
+    </author>
+    <author>
+      <name>Mustafa Hajij</name>
+    </author>
+    <arxiv:doi>10.1109/ICASSP43922.2022.9747233</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ICASSP43922.2022.9747233" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.16121v2</id>
+    <title>Distributed Signal Processing for Extremely Large-Scale Antenna Array Systems: State-of-the-Art and Future Directions</title>
+    <updated>2025-02-07T02:50:06Z</updated>
+    <link href="https://arxiv.org/abs/2407.16121v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.16121v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Extremely large-scale antenna arrays (ELAA) play a critical role in enabling the functionalities of next generation wireless communication systems. However, as the number of antennas increases, ELAA systems face significant bottlenecks, such as excessive interconnection costs and high computational complexity. Efficient distributed signal processing (SP) algorithms show great promise in overcoming these challenges. In this paper, we provide a comprehensive overview of distributed SP algorithms for ELAA systems, tailored to address these bottlenecks. We start by presenting three representative forms of ELAA systems: single-base station ELAA systems, coordinated distributed antenna systems, and ELAA systems integrated with emerging technologies. For each form, we review the associated distributed SP algorithms in the literature. Additionally, we outline several important future research directions that are essential for improving the performance and practicality of ELAA systems.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-23T02:04:10Z</published>
+    <arxiv:comment>Accepted by IEEE JSTSP special issue on "Distributed Signal Processing for Extremely Large-Scale Antenna Array Systems"</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Yanqing Xu</name>
+    </author>
+    <author>
+      <name>Erik G. Larsson</name>
+    </author>
+    <author>
+      <name>Eduard A. Jorswieck</name>
+    </author>
+    <author>
+      <name>Xiao Li</name>
+    </author>
+    <author>
+      <name>Shi Jin</name>
+    </author>
+    <author>
+      <name>Tsung-Hui Chang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.06833v1</id>
+    <title>Generative Diffusion Models of Stochastic Graph Signals</title>
+    <updated>2026-07-07T22:02:13Z</updated>
+    <link href="https://arxiv.org/abs/2607.06833v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.06833v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sampling stochastic signals supported on a graph underlies many graph machine learning tasks, including recommender systems, forecasting in financial markets, and wireless network optimization. In these settings, the target signals are realizations of unknown conditional distributions. However, prevailing approaches rely mostly on intricate, application-tailored designs that often regress to a conditional mean instead of sampling from the conditional law. This paper unifies such problems as conditional graph signal generative modeling and tackles them with a single denoising diffusion framework. We learn a reverse diffusion process, parametrized by graph neural networks (GNNs), that draws graph signals conditioned directly on the graph topology and on node-feature side information. The reverse process is realized by a novel architecture, the U-Graph Neural Network (U-GNN), which generalizes the image-convolutional U-Net to graph-structured signals. The U-GNN performs multi-resolution encoder--decoder processing in which pooling and unpooling reduce to a learned node selection, expressed by nested selection matrices, and a zero-padded lifting of coarse signals back to the full node set. The graph convolutions are carried out on the original graph, with a stride that sets their hop reach, so the U-GNN bypasses explicit graph coarsening at every resolution. We demonstrate our method on two generative tasks: stock price forecasting and optimal wireless resource allocation, with extensive numerical results in both domains.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-07T22:02:13Z</published>
+    <arxiv:comment>Submitted to and under review by IEEE Transactions on Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yiğit Berkay Uslu</name>
+    </author>
+    <author>
+      <name>Samar Hadou</name>
+    </author>
+    <author>
+      <name>Sergio Rozada</name>
+    </author>
+    <author>
+      <name>Shirin Saeedi Bidokhti</name>
+    </author>
+    <author>
+      <name>Alejandro Ribeiro</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2104.06309v2</id>
+    <title>Signal Processing and Machine Learning Techniques for Terahertz Sensing: An Overview</title>
+    <updated>2022-09-02T22:58:58Z</updated>
+    <link href="https://arxiv.org/abs/2104.06309v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2104.06309v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Following the recent progress in Terahertz (THz) signal generation and radiation methods, joint THz communications and sensing applications are shaping the future of wireless systems. Towards this end, THz spectroscopy is expected to be carried over user equipment devices to identify material and gaseous components of interest. THz-specific signal processing techniques should complement this re-surged interest in THz sensing for efficient utilization of the THz band. In this paper, we present an overview of these techniques, with an emphasis on signal pre-processing (standard normal variate normalization, min-max normalization, and Savitzky-Golay filtering), feature extraction (principal component analysis, partial least squares, t-distributed stochastic neighbor embedding, and nonnegative matrix factorization), and classification techniques (support vector machines, k-nearest neighbor, discriminant analysis, and naive Bayes). We also address the effectiveness of deep learning techniques by exploring their promising sensing capabilities at the THz band. Lastly, we investigate the performance and complexity trade-offs of the studied methods in the context of joint communications and sensing; we motivate the corresponding use-cases, and we present few future research directions in the field.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-04-09T01:38:34Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Signal Processing Magazine, vol. 39, no. 5, pp. 42-62, Sept. 2022</arxiv:journal_ref>
+    <author>
+      <name>Sara Helal</name>
+    </author>
+    <author>
+      <name>Hadi Sarieddeen</name>
+    </author>
+    <author>
+      <name>Hayssam Dahrouj</name>
+    </author>
+    <author>
+      <name>Tareq Y. Al-Naffouri</name>
+    </author>
+    <author>
+      <name>Mohamed Slim Alouini</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2022.3183808</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2022.3183808" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.28318v1</id>
+    <title>Stabilizing Filters for Graph Signal Generation</title>
+    <updated>2026-10-20T14:54:30Z</updated>
+    <link href="https://arxiv.org/abs/2610.28318v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.28318v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generating graph signals is an important task in machine learning, and incorporating the underlying graph into a generative model enables structurally-informed distribution modeling. However, said graph is often noisy or imperfectly estimated, and structural errors can affect the generative process and the resulting signal distribution. While recent work has established stability guarantees for graph neural ordinary differential equations, the robustness of graph-aware reference dynamics, as used in topological Schrödinger bridge models, remains largely unexplored. Here, we investigate the structural stability of continuous-time generative models whose dynamics combine a graph filter with a learned graph neural network. We first derive a Wasserstein stability bound that quantifies the effect of graph perturbations on the generated signal distributions. Informed by this analysis, we then propose a principled framework for designing graph filters that balance structural stability with induced signal smoothing. We characterize the optimal filter design and provide an explicit family of polynomial filters with provable stability guarantees. Experiments on synthetic graphs and real-world fMRI signals support our theoretical findings, illustrating the enhanced structural stability of the proposed filters while preserving generative performance.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-20T14:54:30Z</published>
+    <arxiv:comment>Submitted to the IEEE Transactions on Signal Processing</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Martin Schmidt</name>
+    </author>
+    <author>
+      <name>Gonzalo Mateos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.00404v2</id>
+    <title>Single-Pixel Compressive Imaging in Shift-Invariant Spaces via Exact Wavelet Frames</title>
+    <updated>2022-03-31T09:46:49Z</updated>
+    <link href="https://arxiv.org/abs/2106.00404v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.00404v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces a novel framework for single-pixel imaging via compressive sensing (CS) in shift-invariant (SI) spaces by exploiting the sparsity property of a wavelet representation. We reinterpret the acquisition procedure of a single-pixel camera as filtering of the observed signal with continuous-domain functions that lie in an SI subspace spanned by the integer shifts of the box function. The signal is modeled by an arbitrary SI generator whose special case is the box function, which, as we show in the paper, is conventionally used in single-pixel imaging. We propose to use separable B-spline generators which are intuitively complemented by sparsity-inducing spline wavelets. The SI models of the acquisition and the underlying signal lead to an exact discretization of an inherently continuous-domain inverse problem to a finite-dimensional problem of CS type. By solving the CS optimization problem, a parametric representation of the signal is obtained. Such a representation offers many practical advantages in image processing applications. We propose an efficient matrix-free implementation of the framework and conduct it on the standard test images and real-world measurement data. Experimental results show that the proposed framework achieves a significant improvement of the reconstruction quality relative to the conventional discretization in CS setups. MATLAB implementation of the method described in this paper has been made publicly available on https://github.com/retiro/compressive_imaging_in_si_spaces.</summary>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-01T11:30:50Z</published>
+    <arxiv:comment>16 pages, 12 figures, has been accepted for publication in Signal Processing: Image Communication</arxiv:comment>
+    <arxiv:primary_category term="eess.IV"/>
+    <arxiv:journal_ref>Signal Processing. Image Communication, vol. 105, article no. 116702, July 2022</arxiv:journal_ref>
+    <author>
+      <name>Tin Vlašić</name>
+    </author>
+    <author>
+      <name>Damir Seršić</name>
+    </author>
+    <arxiv:doi>10.1016/j.image.2022.116702</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.image.2022.116702" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1907.04655v1</id>
+    <title>Audio-Based Search and Rescue with a Drone: Highlights from the IEEE Signal Processing Cup 2019 Student Competition</title>
+    <updated>2019-07-03T09:04:50Z</updated>
+    <link href="https://arxiv.org/abs/1907.04655v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1907.04655v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unmanned aerial vehicles (UAV), commonly referred to as drones, have raised increasing interest in recent years. Search and rescue scenarios where humans in emergency situations need to be quickly found in areas difficult to access constitute an important field of application for this technology. While research efforts have mostly focused on developing video-based solutions for this task \cite{lopez2017cvemergency}, UAV-embedded audio-based localization has received relatively less attention. Though, UAVs equipped with a microphone array could be of critical help to localize people in emergency situations, in particular when video sensors are limited by a lack of visual feedback due to bad lighting conditions or obstacles limiting the field of view. This motivated the topic of the 6th edition of the IEEE Signal Processing Cup (SP Cup): a UAV-embedded sound source localization challenge for search and rescue. In this article, we share an overview of the IEEE SP Cup experience including the competition tasks, participating teams, technical approaches and statistics.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-07-03T09:04:50Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <arxiv:journal_ref>IEEE Signal Processing Magazine, Institute of Electrical and Electronics Engineers, In press</arxiv:journal_ref>
+    <author>
+      <name>Antoine Deleforge</name>
+    </author>
+    <author>
+      <name>Diego Di Carlo</name>
+    </author>
+    <author>
+      <name>Martin Strauss</name>
+    </author>
+    <author>
+      <name>Romain Serizel</name>
+    </author>
+    <author>
+      <name>Lucio Marcenaro</name>
+    </author>
+    <arxiv:doi>10.1109/MSP.2019.2924687</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MSP.2019.2924687" title="doi"/>
+  </entry>
+</feed>

@@ -1,0 +1,32 @@
+{
+  "title": "Forecasting of volatility and risk premia in electricity markets",
+  "title_overridden": true,
+  "authors": [
+    "Thomas K. Kloster",
+    "Fred Espen Benth"
+  ],
+  "abstract": "We study forecasting of the realized covariation in electricity markets. The realized covariation in this context is a matrix-valued representation of the latent infinite-dimensional covariance operator and a parsimonious matrix-HAR type model is constructed to facilitate estimation. We test the model on one-week ahead forecasts of the weekly realized covariation and find that the inclusion of longer time horizons and renewable generation information adds important predictive power. We also investigate the prediction of risk premia in electricity forward markets and find that our variance forecasts provide substantially improved forecasts of spread risk premia compared to standard methods relying on backward looking volatility.",
+  "venue": "arXiv",
+  "published_year": 2026,
+  "published_date": "2026-06-04",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2606.05991v1__Forecasting_of_volatility_and_risk_premia_in_electricity.pdf",
+  "doi": null,
+  "arxiv_id": "2606.05991v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2606.05991v1",
+  "department": "ECO",
+  "topics": [
+    "q-fin.GN",
+    "econ.EM",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting",
+    "credit risk modeling"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "b16438ceb20191cb4abc37b983453e2a1f4fca97743b723bcd9aeb605d7accf9",
+  "page_count": 19
+}

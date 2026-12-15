@@ -1,0 +1,35 @@
+{
+  "title": "DiffDock: Diffusion Steps, Twists, and Turns for Molecular Docking",
+  "title_overridden": true,
+  "authors": [
+    "Gabriele Corso",
+    "Hannes Stärk",
+    "Bowen Jing",
+    "Regina Barzilay",
+    "Tommi Jaakkola"
+  ],
+  "abstract": "Predicting the binding structure of a small molecule ligand to a protein -- a task known as molecular docking -- is critical to drug design. Recent deep learning methods that treat docking as a regression problem have decreased runtime compared to traditional search-based methods but have yet to offer substantial improvements in accuracy. We instead frame molecular docking as a generative modeling problem and develop DiffDock, a diffusion generative model over the non-Euclidean manifold of ligand poses. To do so, we map this manifold to the product space of the degrees of freedom (translational, rotational, and torsional) involved in docking and develop an efficient diffusion process on this space. Empirically, DiffDock obtains a 38% top-1 success rate (RMSD<2A) on PDBBind, significantly outperforming the previous state-of-the-art of traditional docking (23%) and deep learning (20%) methods. Moreover, while previous methods are not able to dock on computationally folded structures (maximum accuracy 10.4%), DiffDock maintains significantly higher precision (21.7%). Finally, DiffDock has fast inference times and provides confidence estimates with high selective accuracy.",
+  "venue": "arXiv",
+  "published_year": 2022,
+  "published_date": "2022-10-04",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2210.01776v2__DiffDock_Diffusion_Steps_Twists_and_Turns_for_Molecular.pdf",
+  "doi": null,
+  "arxiv_id": "2210.01776v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2210.01776v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.LG",
+    "physics.bio-ph",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "a240c4346b6c3af07bd02ade3ad26125c09e9c1fb8165a772f865fe63252c17f",
+  "page_count": 33
+}

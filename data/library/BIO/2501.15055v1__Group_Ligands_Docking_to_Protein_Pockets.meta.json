@@ -1,0 +1,38 @@
+{
+  "title": "Group Ligands Docking to Protein Pockets",
+  "title_overridden": true,
+  "authors": [
+    "Jiaqi Guan",
+    "Jiahan Li",
+    "Xiangxin Zhou",
+    "Xingang Peng",
+    "Sheng Wang",
+    "Yunan Luo",
+    "Jian Peng",
+    "Jianzhu Ma"
+  ],
+  "abstract": "Molecular docking is a key task in computational biology that has attracted increasing interest from the machine learning community. While existing methods have achieved success, they generally treat each protein-ligand pair in isolation. Inspired by the biochemical observation that ligands binding to the same target protein tend to adopt similar poses, we propose \\textsc{GroupBind}, a novel molecular docking framework that simultaneously considers multiple ligands docking to a protein. This is achieved by introducing an interaction layer for the group of ligands and a triangle attention module for embedding protein-ligand and group-ligand pairs. By integrating our approach with diffusion-based docking model, we set a new S performance on the PDBBind blind docking benchmark, demonstrating the effectiveness of our proposed molecular docking paradigm.",
+  "venue": "arXiv",
+  "published_year": 2025,
+  "published_date": "2025-01-25",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2501.15055v1__Group_Ligands_Docking_to_Protein_Pockets.pdf",
+  "doi": null,
+  "arxiv_id": "2501.15055v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2501.15055v1",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.AI",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "3bcc7d0ba0ca65d175853b73f91520d9311820ada8cc448beb334d91ba69af61",
+  "page_count": 18
+}

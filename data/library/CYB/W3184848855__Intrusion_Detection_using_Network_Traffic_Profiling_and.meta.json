@@ -1,0 +1,48 @@
+{
+  "title": "Intrusion Detection using Network Traffic Profiling and Machine Learning for IoT",
+  "title_overridden": true,
+  "authors": [
+    "Joseph R Rose",
+    "Matthew Swann",
+    "Gueltoum Bendiab",
+    "Stavros N. Shiaeles",
+    "Nicholas Kolokotronis"
+  ],
+  "abstract": "The rapid increase in the use of IoT devices brings many benefits to the digital society, ranging from improved efficiency to higher productivity. However, the limited resources and the open nature of these devices make them vulnerable to various cyber threats. A single compromised device can have an impact on the whole network and lead to major security and physical damages. This paper explores the potential of using network profiling and machine learning to secure IoT against cyber attacks. The proposed anomaly-based intrusion detection solution dynamically and actively profiles and monitors all networked devices for the detection of IoT device tampering attempts as well as suspicious network transactions. Any deviation from the defined profile is considered to be an attack and is subject to further analysis. Raw traffic is also passed on to the machine learning classifier for examination and identification of potential attacks. Performance assessment of the proposed methodology is conducted on the Cyber-Trust testbed using normal and malicious network traffic. The experimental results show that the proposed anomaly detection system delivers promising results with an overall accuracy of 98.35% and 0.98% of false-positive alarms.",
+  "venue": "IEEE International Conference on Network Softwarization (NetSoft)",
+  "published_year": 2021,
+  "published_date": "2021-06-28",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W3184848855__Intrusion_Detection_using_Network_Traffic_Profiling_and.pdf",
+  "doi": "10.1109/netsoft51509.2021.9492685",
+  "arxiv_id": "2109.02544",
+  "openalex_id": "W3184848855",
+  "source_url": "https://arxiv.org/pdf/2109.02544.pdf",
+  "department": "CYB",
+  "topics": [
+    "Network Security and Intrusion Detection",
+    "Internet Traffic Analysis and Secure E-voting",
+    "Network Packet Processing and Optimization",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning"
+  ],
+  "cited_by_count": 63,
+  "referenced_works": [
+    "W1196375415",
+    "W1977415353",
+    "W2000618265",
+    "W2122196204",
+    "W2291639412",
+    "W2905984885",
+    "W2945884086",
+    "W2972542656",
+    "W2991140181",
+    "W3049465447",
+    "W3090510669",
+    "W6888539097"
+  ],
+  "sha256": "7956d1b0122d4130e7d571d97281889375ead6a3669ea0819d6f331acdfd0efa",
+  "page_count": 11
+}

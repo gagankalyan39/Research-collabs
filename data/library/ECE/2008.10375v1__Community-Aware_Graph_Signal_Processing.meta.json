@@ -1,0 +1,34 @@
+{
+  "title": "Community-Aware Graph Signal Processing",
+  "title_overridden": true,
+  "authors": [
+    "Miljan Petrovic",
+    "Raphael Liegeois",
+    "Thomas A. W. Bolton",
+    "Dimitri Van De Ville"
+  ],
+  "abstract": "The emerging field of graph signal processing (GSP) allows to transpose classical signal processing operations (e.g., filtering) to signals on graphs. The GSP framework is generally built upon the graph Laplacian, which plays a crucial role to study graph properties and measure graph signal smoothness. Here instead, we propose the graph modularity matrix as the centerpiece of GSP, in order to incorporate knowledge about graph community structure when processing signals on the graph, but without the need for community detection. We study this approach in several generic settings such as filtering, optimal sampling and reconstruction, surrogate data generation, and denoising. Feasibility is illustrated by a small-scale example and a transportation network dataset, as well as one application in human neuroimaging where community-aware GSP reveals relationships between behavior and brain features that are not shown by Laplacian-based GSP. This work demonstrates how concepts from network science can lead to new meaningful operations on graph signals.",
+  "venue": "arXiv",
+  "published_year": 2020,
+  "published_date": "2020-08-24",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2008.10375v1__Community-Aware_Graph_Signal_Processing.pdf",
+  "doi": "10.1109/MSP.2020.3018087",
+  "arxiv_id": "2008.10375v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2008.10375v1",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks",
+    "biomedical signals",
+    "wireless communications"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "9836d032a0604db08d9fcf9747ac5eef4e37bb9fe8e5c2770917ace3110e967e",
+  "page_count": 21
+}

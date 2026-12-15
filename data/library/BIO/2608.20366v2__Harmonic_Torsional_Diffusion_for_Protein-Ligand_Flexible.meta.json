@@ -1,0 +1,33 @@
+{
+  "title": "Harmonic Torsional Diffusion for Protein-Ligand Flexible Docking",
+  "title_overridden": true,
+  "authors": [
+    "Maksim Zhdanov",
+    "Pavel Strashnov",
+    "Vladislav Kurenkov"
+  ],
+  "abstract": "Molecular docking requires reasoning jointly about ligand pose and protein flexibility. Most diffusion-based docking models predict torsional updates with generic Euclidean heads that ignore the periodic geometry of angular variables. This mismatch is especially limiting in flexible docking, where ligand conformations and pocket side chains co-adapt to form the bound complex. Here, we introduce Harmony, a harmonic torsional diffusion framework for flexible protein-ligand docking. Harmony parameterizes ligand and side-chain torsional score fields as derivatives of learned harmonic potentials on the circle, which are noised mode by mode in the Fourier basis owing to the properties of variance-exploding diffusion on the torus. This construction makes periodicity explicit and gives the model a frequency-aware inductive bias over rotameric motion. On the PDBBind benchmark, Harmony improves ligand pose accuracy and pocket all-atom reconstruction over recent flexible docking methods. On PoseBusters, it improves the physical validity of generated complexes. Case studies on EBNA1 and KRAS G12D illustrate the method's behavior on a polar and a shallow binding site, respectively. Together, these results indicate that aligning the score parameterization with the geometry of the diffusion process is a simple and effective lever for improving flexible docking.",
+  "venue": "arXiv",
+  "published_year": 2026,
+  "published_date": "2026-06-18",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2608.20366v2__Harmonic_Torsional_Diffusion_for_Protein-Ligand_Flexible.pdf",
+  "doi": null,
+  "arxiv_id": "2608.20366v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2608.20366v2",
+  "department": "BIO",
+  "topics": [
+    "q-bio.BM",
+    "cs.LG",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs",
+    "drug discovery"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "4b46efff3877b75d780338ce67e069c6522215a6bb2dbb0363facca298a13082",
+  "page_count": 33
+}

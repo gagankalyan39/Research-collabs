@@ -1,0 +1,33 @@
+{
+  "title": "Privacy-Enhancing Context Authentication from Location-Sensitive Data",
+  "title_overridden": true,
+  "authors": [
+    "Pradip Mainali",
+    "Carlton Shepherd",
+    "Fabien A. P. Petitcolas"
+  ],
+  "abstract": "This paper proposes a new privacy-enhancing, context-aware user authentication system, ConSec, which uses a transformation of general location-sensitive data, such as GPS location, barometric altitude and noise levels, collected from the user's device, into a representation based on locality-sensitive hashing (LSH). The resulting hashes provide a dimensionality reduction of the underlying data, which we leverage to model users' behaviour for authentication using machine learning. We present how ConSec supports learning from categorical and numerical data, while addressing a number of on-device and network-based threats. ConSec is implemented subsequently for the Android platform and evaluated using data collected from 35 users, which is followed by a security and privacy analysis. We demonstrate that LSH presents a useful approach for context authentication from location-sensitive data without directly utilising plain measurements.",
+  "venue": "arXiv",
+  "published_year": 2019,
+  "published_date": "2019-04-18",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1904.08800v2__Privacy-Enhancing_Context_Authentication_from_Location-S.pdf",
+  "doi": null,
+  "arxiv_id": "1904.08800v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1904.08800v2",
+  "department": "CYB",
+  "topics": [
+    "cs.CR",
+    "cs.LG",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "cd553265c2226b18cc8aa45c3cc73994cd4fa82c979506fafbfc5f523a8c1da6",
+  "page_count": 10
+}

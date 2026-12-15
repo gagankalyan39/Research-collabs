@@ -1,0 +1,32 @@
+{
+  "title": "Simultaneous quantum identity authentication scheme utilizing entanglement swapping with secret key preservation",
+  "title_overridden": true,
+  "authors": [
+    "Arindam Dutta",
+    "Anirban Pathak"
+  ],
+  "abstract": "Unconditional security in quantum key distribution (QKD) relies on authenticating the identities of users involved in key distribution. While classical identity authentication schemes were initially utilized in QKD implementations, concerns regarding their vulnerability have prompted the exploration of quantum identity authentication (QIA) protocols. In this study, we introduce a new protocol for QIA, derived from the concept of controlled secure direct quantum communication. Our proposed scheme facilitates simultaneous authentication between two users, Alice and Bob, leveraging Bell states with the assistance of a third party, Charlie. Through rigorous security analysis, we demonstrate that the proposed protocol withstands various known attacks, including impersonation, intercept and resend and impersonated fraudulent attacks. Additionally, we establish the relevance of the proposed protocol by comparing it with the existing protocols of similar type.",
+  "venue": "Modern Physics Letters A (2024) 2450196",
+  "published_year": 2024,
+  "published_date": "2024-05-23",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2405.14987v2__Simultaneous_quantum_identity_authentication_scheme_util.pdf",
+  "doi": "10.1142/S0217732324501967",
+  "arxiv_id": "2405.14987v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2405.14987v2",
+  "department": "CYB",
+  "topics": [
+    "quant-ph",
+    "cs.CR",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning",
+    "distributed consensus"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "33e406cb0a52cc369287f237eb4dfc878ae890118f1396be6ca50324e3f70619",
+  "page_count": 15
+}

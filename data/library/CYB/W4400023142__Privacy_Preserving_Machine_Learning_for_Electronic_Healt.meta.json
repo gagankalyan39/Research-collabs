@@ -1,0 +1,35 @@
+{
+  "title": "Privacy Preserving Machine Learning for Electronic Health Records using Federated Learning and Differential Privacy",
+  "title_overridden": true,
+  "authors": [
+    "Naif A. Ganadily",
+    "Han J. Xia"
+  ],
+  "abstract": "An Electronic Health Record (EHR) is an electronic database used by healthcare providers to store patients' medical records which may include diagnoses, treatments, costs, and other personal information. Machine learning (ML) algorithms can be used to extract and analyze patient data to improve patient care. Patient records contain highly sensitive information, such as social security numbers (SSNs) and residential addresses, which introduces a need to apply privacy-preserving techniques for these ML models using federated learning and differential privacy.",
+  "venue": "arXiv",
+  "published_year": 2024,
+  "published_date": "2024-06-23",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W4400023142__Privacy_Preserving_Machine_Learning_for_Electronic_Healt.pdf",
+  "doi": "10.48550/arxiv.2406.15962",
+  "arxiv_id": "2406.15962",
+  "openalex_id": "W4400023142",
+  "source_url": "https://arxiv.org/pdf/2406.15962.pdf",
+  "department": "CYB",
+  "topics": [
+    "Privacy-Preserving Technologies in Data",
+    "Machine Learning in Healthcare",
+    "Thoreau and American Literature",
+    "differential privacy",
+    "anomaly detection",
+    "federated learning"
+  ],
+  "cited_by_count": 12,
+  "referenced_works": [
+    "W2168240305",
+    "W2751687090"
+  ],
+  "sha256": "774c44b99bde04b95c18ab297d82d2e936411d137abc196394e9b7628a710016",
+  "page_count": 5
+}

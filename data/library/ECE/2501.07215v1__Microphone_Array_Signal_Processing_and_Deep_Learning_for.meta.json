@@ -1,0 +1,35 @@
+{
+  "title": "Microphone Array Signal Processing and Deep Learning for Speech Enhancement",
+  "title_overridden": true,
+  "authors": [
+    "Reinhold Haeb-Umbach",
+    "Tomohiro Nakatani",
+    "Marc Delcroix",
+    "Christoph Boeddeker",
+    "Tsubasa Ochiai"
+  ],
+  "abstract": "Multi-channel acoustic signal processing is a well-established and powerful tool to exploit the spatial diversity between a target signal and non-target or noise sources for signal enhancement. However, the textbook solutions for optimal data-dependent spatial filtering rest on the knowledge of second-order statistical moments of the signals, which have traditionally been difficult to acquire. In this contribution, we compare model-based, purely data-driven, and hybrid approaches to parameter estimation and filtering, where the latter tries to combine the benefits of model-based signal processing and data-driven deep learning to overcome their individual deficiencies. We illustrate the underlying design principles with examples from noise reduction, source separation, and dereverberation.",
+  "venue": "IEEE Signal Processing Magazine, vol. 41, no. 6, pp. 12-23, Nov. 2024",
+  "published_year": 2025,
+  "published_date": "2025-01-13",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2501.07215v1__Microphone_Array_Signal_Processing_and_Deep_Learning_for.pdf",
+  "doi": "10.1109/MSP.2024.3451653",
+  "arxiv_id": "2501.07215v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2501.07215v1",
+  "department": "ECE",
+  "topics": [
+    "eess.AS",
+    "cs.SD",
+    "eess.SP",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "8ee4b25c060e8669d308211b5aad4da8c253ac94f67a736ecd70644b5ded9881",
+  "page_count": 24
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Signal Processing on Directed Graphs",
+  "title_overridden": true,
+  "authors": [
+    "Antonio G. Marques",
+    "Santiago Segarra",
+    "Gonzalo Mateos"
+  ],
+  "abstract": "This paper provides an overview of the current landscape of signal processing (SP) on directed graphs (digraphs). Directionality is inherent to many real-world (information, transportation, biological) networks and it should play an integral role in processing and learning from network data. We thus lay out a comprehensive review of recent advances in SP on digraphs, offering insights through comparisons with results available for undirected graphs, discussing emerging directions, establishing links with related areas in machine learning and causal inference in statistics, as well as illustrating their practical relevance to timely applications. To this end, we begin by surveying (orthonormal) signal representations and their graph frequency interpretations based on novel measures of signal variation for digraphs. We then move on to filtering, a central component in deriving a comprehensive theory of SP on digraphs. Indeed, through the lens of filter-based generative signal models, we explore a unified framework to study inverse problems (e.g., sampling and deconvolution on networks), statistical analysis of random signals, and topology inference of digraphs from nodal observations.",
+  "venue": "arXiv",
+  "published_year": 2020,
+  "published_date": "2020-08-02",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2008.00586v1__Signal_Processing_on_Directed_Graphs.pdf",
+  "doi": null,
+  "arxiv_id": "2008.00586v1",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2008.00586v1",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks",
+    "biomedical signals",
+    "wireless communications"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "7e237d14a3f7eb79da652f82f5dffb812d1e6ed112b037c1ed662cf427b0d5a8",
+  "page_count": 14
+}

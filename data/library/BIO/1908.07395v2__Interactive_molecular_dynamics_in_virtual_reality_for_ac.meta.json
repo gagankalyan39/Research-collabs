@@ -1,0 +1,36 @@
+{
+  "title": "Interactive molecular dynamics in virtual reality for accurate flexible protein-ligand docking",
+  "title_overridden": true,
+  "authors": [
+    "Helen M. Deeks",
+    "Rebecca K. Walters",
+    "Stephanie R. Hare",
+    "Michael B. O'Connor",
+    "Adrian J. Mulholland",
+    "David R. Glowacki"
+  ],
+  "abstract": "Simulating drug binding and unbinding is a challenge, as the rugged energy landscapes that separate bound and unbound states require extensive sampling that consumes significant computational resources. Here, we describe the use of interactive molecular dynamics in virtual reality (iMD-VR) as an accurate low-cost strategy for flexible protein-ligand docking. We outline an experimental protocol which enables expert iMD-VR users to guide ligands into and out of the binding pockets of trypsin, neuraminidase, and HIV-1 protease, and recreate their respective crystallographic protein-ligand binding poses within 5 - 10 minutes. Following a brief training phase, our studies shown that iMD-VR novices were able to generate unbinding and rebinding pathways on similar timescales as iMD-VR experts, with the majority able to recover binding poses within 2.15 Angstrom RMSD of the crystallographic binding pose. These results indicate that iMD-VR affords sufficient control for users to carry out the detailed atomic manipulations required to dock flexible ligands into dynamic enzyme active sites and recover crystallographic poses, offering an interesting new approach for simulating drug docking and generating binding hypotheses.",
+  "venue": "arXiv",
+  "published_year": 2019,
+  "published_date": "2019-08-20",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "1908.07395v2__Interactive_molecular_dynamics_in_virtual_reality_for_ac.pdf",
+  "doi": "10.1371/journal.pone.0228461",
+  "arxiv_id": "1908.07395v2",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/1908.07395v2",
+  "department": "BIO",
+  "topics": [
+    "physics.bio-ph",
+    "physics.comp-ph",
+    "q-bio.BM",
+    "protein folding",
+    "single-cell genomics",
+    "molecular graphs"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "0ff94eba6c289e59e610d77be2ca3cfd62a1b5123817ce8c8a76f4b7ecda0157",
+  "page_count": 26
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Generalized Graph Signal Sampling by Difference-of-Convex Optimization",
+  "title_overridden": true,
+  "authors": [
+    "Keitaro Yamashita",
+    "Kazuki Naganuma",
+    "Shunsuke Ono"
+  ],
+  "abstract": "We propose a comprehensive framework for the generalized sampling and recovery of graph signals by leveraging difference-of-convex (DC) optimization. A fundamental challenge in graph signal processing is sampling, especially for graph signals that are not bandlimited. To accurately capture complex real-world phenomena, it is essential to handle beyond bandlimited graph signals, moving past traditional bandlimited assumptions. Consequently, extending the generalized sampling theory to graph signals has been studied, enabling the best possible recovery for a wide range of signals by assuming signal priors. However, achieving the best possible recovery requires handling inherently non-convex and computationally intractable constraints such as the full rank constraint. As a result, existing methods have relied on either aggressive convex relaxations that sacrifice accuracy or greedy algorithms that risk falling into poor suboptimal solutions, facing a fundamental dilemma between modeling accuracy and optimization tractability. To overcome this dilemma, we propose a DC optimization-based method for designing an aggregation sampling operator for beyond bandlimited graph signals that comprehensively handles arbitrary signal priors assumed in the generalized sampling theory. Specifically, the intractable full rank constraint is relaxed using the nuclear norm, reformulating the design problem into a DC optimization problem. We develop a solver based on the general double-proximal gradient DC algorithm, which theoretically guarantees convergence to a critical point. Experimental results on synthetic and real-world data demonstrate the superiority of our method in sampling and recovering beyond bandlimited graph signals compared to existing approaches (see https://www.mdi.comp.isct.ac.jp).",
+  "venue": "IEEE Transactions on Signal Processing, vol. 74, pp. 4653-4667, 2026",
+  "published_year": 2023,
+  "published_date": "2023-06-26",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2306.14634v4__Generalized_Graph_Signal_Sampling_by_Difference-of-Conve.pdf",
+  "doi": "10.1109/TSP.2026.3741113",
+  "arxiv_id": "2306.14634v4",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2306.14634v4",
+  "department": "ECE",
+  "topics": [
+    "eess.SP",
+    "edge AI accelerators",
+    "model quantization",
+    "IoT sensor networks",
+    "biomedical signals",
+    "wireless communications"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "1c3fb593ef3e8cba5099ebe4315a678e03f76aa8e36a53b2f853aacb6dbd74d1",
+  "page_count": 15
+}

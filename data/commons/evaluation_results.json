@@ -1,0 +1,136 @@
+{
+  "evaluated_at": "2026-11-28T05:12:28.162403+00:00",
+  "dataset": {
+    "seed_papers": 576,
+    "departments": 8,
+    "members": 92,
+    "regular_members": 88,
+    "spam_accounts": 4,
+    "follows": 956,
+    "library_saves": 2805,
+    "posts": 996,
+    "comments": 2156,
+    "posts_and_comments_total": 3152,
+    "activity_events": 14565,
+    "rss_articles": 508,
+    "planted_duplicate_pairs": 30,
+    "planted_author_variant_groups": 35,
+    "planted_topic_spikes": 4
+  },
+  "search": {
+    "queries_evaluated": 10,
+    "public_papers_indexed": 573,
+    "baseline_keyword": {
+      "precision_at_5": 0.66,
+      "recall_at_5": 0.0903,
+      "mrr": 0.95,
+      "ndcg_at_5": 0.7145
+    },
+    "baseline_semantic": {
+      "precision_at_5": 0.86,
+      "recall_at_5": 0.1252,
+      "mrr": 1.0,
+      "ndcg_at_5": 0.8892
+    },
+    "hybrid_with_pagerank": {
+      "precision_at_5": 0.88,
+      "recall_at_5": 0.1958,
+      "mrr": 1.0,
+      "ndcg_at_5": 0.9047
+    }
+  },
+  "deduplication": {
+    "planted_duplicate_pairs": 30,
+    "external_records_evaluated": 606,
+    "baseline_exact_match": {
+      "precision": 1.0,
+      "recall": 0.5333,
+      "f1": 0.6957,
+      "tp": 16,
+      "fp": 0,
+      "fn": 14
+    },
+    "minhash_lsh_plus_identifiers": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 30,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "author_and_researcher_matching": {
+    "author_entity_resolution": {
+      "variant_groups_evaluated": 35,
+      "clusters_merged_cleanly": 34,
+      "cluster_recall": 0.9714,
+      "negative_non_collision_passed": true
+    },
+    "researcher_matching": {
+      "members_evaluated": 30,
+      "baseline_popularity": {
+        "precision_at_5": 0.22,
+        "recall_at_5": 0.1231
+      },
+      "affinity_matching": {
+        "precision_at_5": 0.58,
+        "recall_at_5": 0.3298
+      }
+    }
+  },
+  "recommendations": {
+    "active_users_evaluated": 88,
+    "baseline_popularity": {
+      "precision_at_5": 0.0136,
+      "recall_at_5": 0.0105,
+      "ndcg_at_5": 0.015
+    },
+    "personalized_cosave_cf": {
+      "precision_at_5": 0.0932,
+      "recall_at_5": 0.0674,
+      "ndcg_at_5": 0.0985
+    }
+  },
+  "trends_and_spam": {
+    "trend_spike_detection": {
+      "planted_spikes": [
+        "autonomous drone slam",
+        "differential privacy",
+        "minhash deduplication",
+        "retrieval-augmented generation"
+      ],
+      "detected_spikes": [
+        "autonomous drone slam",
+        "differential privacy",
+        "minhash deduplication",
+        "retrieval-augmented generation"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "spam_detection": {
+      "planted_spam_accounts": 4,
+      "detected_spam_accounts": 5,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.8889,
+      "tp": 4,
+      "fp": 1,
+      "fn": 0
+    }
+  },
+  "pdf_assistant": {
+    "intent_classification_accuracy": 1.0,
+    "intent_cases_passed": "12/12",
+    "retrieval_recall_at_5": 1.0,
+    "retrieval_papers_tested": 10,
+    "citation_integrity_verified": true,
+    "note": "Live LLM answer correctness depends on LM Studio / Gemini reachability; retrieval, intent, and citation verification are deterministic."
+  },
+  "limitations": [
+    "Recommendation holdout splits synthetic campus timestamps when organic user saves are below threshold.",
+    "External OpenAlex/arXiv live queries depend on external network availability during refresh; search benchmark runs deterministically against local PostgreSQL + pgvector indexed records.",
+    "End-to-end generative fluency requires LM Studio or GEMINI_API_KEY configured; deterministic RAG evaluation isolates intent routing, vector/lexical retrieval Recall@5, and regex citation enforcement."
+  ]
+}

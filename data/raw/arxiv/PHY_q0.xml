@@ -1,0 +1,1992 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api//zhOhhHWruuY5J1FdCbWkW4dyO0</id>
+  <title>arXiv Query: search_query=cat:physics.comp-ph AND (all:neural OR all:simulation OR all:fluid)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:01:23Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:physics.comp-ph+AND+(all:neural+OR+(all:simulation+OR+all:fluid))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>17359</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1812.02837v1</id>
+    <title>Modelling fluid deformable surfaces with an emphasis on biological interfaces</title>
+    <updated>2018-12-06T22:33:05Z</updated>
+    <link href="https://arxiv.org/abs/1812.02837v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1812.02837v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fluid deformable surfaces are ubiquitous in cell and tissue biology, including lipid bilayers, the actomyosin cortex, or epithelial cell sheets. These interfaces exhibit a complex interplay between elasticity, low Reynolds number interfacial hydrodynamics, chemistry, and geometry, and govern important biological processes such as cellular traffic, division, migration, or tissue morphogenesis. To address the modelling challenges posed by this class of problems, in which interfacial phenomena tightly interact with the shape and dynamics of the surface, we develop a general continuum mechanics and computational framework for fluid deformable surfaces. The dual solid-fluid nature of fluid deformable surfaces challenges classical Lagrangian or Eulerian descriptions of deforming bodies. Here, we extend the notion of Arbitrarily Lagrangian-Eulerian (ALE) formulations, well-established for bulk media, to deforming surfaces. To systematically develop models for fluid deformable surfaces, which consistently treat all couplings between fields and geometry, we follow a nonlinear Onsager formalism according to which the dynamics minimize a Rayleighian functional where dissipation, power input and energy release rate compete. Finally, we propose new computational methods, which build on Onsager's formalism and our ALE formulation, to deal with the resulting stiff system of higher-order of partial differential equations. We apply our theoretical and computational methodology to classical models for lipid bilayers and the cell cortex. The methods developed here allow us to formulate/simulate these models for the first time in their full three-dimensional generality, accounting for finite curvatures and finite shape changes.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-12-06T22:33:05Z</published>
+    <arxiv:comment>58 pages, 21 figures, submitted for publication to the Journal of Fluid Mechanics</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Journal of Fluid Mechanics, 872, 218-271 (2019)</arxiv:journal_ref>
+    <author>
+      <name>Alejandro Torres-Sánchez</name>
+    </author>
+    <author>
+      <name>Daniel Millán</name>
+    </author>
+    <author>
+      <name>Marino Arroyo</name>
+    </author>
+    <arxiv:doi>10.1017/jfm.2019.341</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/jfm.2019.341" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0906.2118v1</id>
+    <title>Two-fluid barotropic models for powder-snow avalanche flows</title>
+    <updated>2009-06-11T14:27:30Z</updated>
+    <link href="https://arxiv.org/abs/0906.2118v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0906.2118v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In the present study we discuss several modeling issues of powder-snow avalanche flows. We take a two-fluid modeling paradigm. For the sake of simplicity, we will restrict our attention to barotropic equations. We begin the exposition by a compressible model with two velocities for each fluid. However, this model may become non-hyperbolic and thus, represents serious challenges for numerical methods. To overcome these issues, we derive a single velocity model as a result of a relaxation process. This model can be easily shown to be hyperbolic for any reasonable equation of state. Finally, an incompressible limit of this model is derived.</summary>
+    <category term="physics.class-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.geo-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-06-11T14:27:30Z</published>
+    <arxiv:comment>14 pages, 1 figure. Accepted to Springer series "Notes on Numerical Fluid Mechanics and Multidisciplinary Design". Other authors papers can be downloaded at http://www.lama.univ-savoie.fr/~dutykh/</arxiv:comment>
+    <arxiv:primary_category term="physics.class-ph"/>
+    <arxiv:journal_ref>In: Krause E. et al. (Eds) Computational Science and High Performance Computing IV. Notes on Numerical Fluid Mechanics and Multidisciplinary Design, Vol 115. Springer, Berlin, Heidelberg (2011)</arxiv:journal_ref>
+    <author>
+      <name>Yannick Meyapin</name>
+      <arxiv:affiliation>LAMA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Denys Dutykh</name>
+      <arxiv:affiliation>LAMA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Marguerite Gisclon</name>
+      <arxiv:affiliation>LAMA</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1007/978-3-642-17770-5_17</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-642-17770-5_17" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/physics/0304041v1</id>
+    <title>Message Passing Fluids: molecules as processes in parallel computational fluids</title>
+    <updated>2003-04-10T17:23:11Z</updated>
+    <link href="https://arxiv.org/abs/physics/0304041v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/physics/0304041v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this paper we present the concept of MPF, Message Passing Fluid, an abstract fluid where the molecules move by mean of the informations that they exchange each other, on the basis of rules and methods of a generalized Cellular Automaton. The model is intended for its simulation by mean of message passing libraries on the field of parallel computing. We present a critical analysis of the necessary computational effort in a possible implementation of such an object.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-04-10T17:23:11Z</published>
+    <arxiv:comment>6 pages; Computational Fluid Dynamics, Message Passing, Parallel Computing</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Recent Advances in Parallel Virtual Machine and Message Passing Interface: 10th European PVM/MPI Users' Group Meeting, Venice, Italy, September 29 - October 2, 2003. Proceedings, LNCS 2840, Springer-Verlag, 2003, pg. 550-554</arxiv:journal_ref>
+    <author>
+      <name>Gianluca Argentini</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.12619v1</id>
+    <title>Fluid Simulation System Based on Graph Neural Network</title>
+    <updated>2022-02-25T11:12:36Z</updated>
+    <link href="https://arxiv.org/abs/2202.12619v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.12619v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traditional computational fluid dynamics calculates the physical information of the flow field by solving partial differential equations, which takes a long time to calculate and consumes a lot of computational resources. We build a fluid simulation simulator based on the graph neural network architecture. The simulator has fast computing speed and low consumption of computing resources. We regard the computational domain as a structural graph, and the computational nodes in the structural graph determine neighbor nodes through adaptive sampling. Building deep learning architectures with attention graph neural networks. The fluid simulation simulator is trained according to the simulation results of the flow field around the cylinder with different Reynolds numbers. The trained fluid simulation simulator not only has a very high accuracy for the prediction of the flow field in the training set, but also can extrapolate the flow field outside the training set. Compared to traditional CFD solvers, the fluid simulation simulator achieves a speedup of 2-3 orders of magnitude. The fluid simulation simulator provides new ideas for the rapid optimization and design of fluid mechanics models and the real-time control of intelligent fluid mechanisms.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-25T11:12:36Z</published>
+    <arxiv:comment>27page</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Qiang Liu</name>
+    </author>
+    <author>
+      <name>Wei Zhu</name>
+    </author>
+    <author>
+      <name>Xiyu Jia</name>
+    </author>
+    <author>
+      <name>Feng Ma</name>
+    </author>
+    <author>
+      <name>Yu Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0910.2580v1</id>
+    <title>A Numerical Simulation of a Plunging Breaking Wave</title>
+    <updated>2009-10-14T19:21:12Z</updated>
+    <link href="https://arxiv.org/abs/0910.2580v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0910.2580v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  This article describes the fluid dynamics video, "A Numerical Simulation of a Plunging Breaking Wave", which was submitted to the gallery of fluid motion at the 2009 APS/DFD conference. The simulation was of a deep-water plunging breaking wave. It was a two-phase calculation which used a Volume of Fluid (VOF) method to simulate the interface between the two immiscible fluids. Surface tension and viscous effects were not considered. The initial wave was generated by applying a spatio-temporal pressure forcing on the free surface. The video shows the 50% isocontour of the volume fraction from several different perspectives. Significant air entrainment is observed as well as the presence of stream-wise vortex structures.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.ao-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-10-14T19:21:12Z</published>
+    <arxiv:comment>Article to accompany the fluid dynamics video, "A Numerical Simulation of a Plunging Breaking Wave", which was submitted to the gallery of fluid motion at the 2009 APS/DFD conference</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Paul Adams</name>
+    </author>
+    <author>
+      <name>Kevin George</name>
+    </author>
+    <author>
+      <name>Mike Stephens</name>
+    </author>
+    <author>
+      <name>Kyle A. Brucker</name>
+    </author>
+    <author>
+      <name>Thomas O'Shea</name>
+    </author>
+    <author>
+      <name>Douglas Dommermuth</name>
+    </author>
+    <arxiv:doi>10.1063/1.3487758</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1063/1.3487758" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.11911v2</id>
+    <title>Generalization techniques of neural networks for fluid flow estimation</title>
+    <updated>2021-10-14T05:15:55Z</updated>
+    <link href="https://arxiv.org/abs/2011.11911v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.11911v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We demonstrate several techniques to encourage practical uses of neural networks for fluid flow estimation. In the present paper, three perspectives which are remaining challenges for applications of machine learning to fluid dynamics are considered: 1. interpretability of machine-learned results, 2. bulking out of training data, and 3. generalizability of neural networks. For the interpretability, we first demonstrate two methods to observe the internal procedure of neural networks, i.e., visualization of hidden layers and application of gradient-weighted class activation mapping (Grad-CAM), applied to canonical fluid flow estimation problems -- $(1)$ drag coefficient estimation of a cylinder wake and $(2)$ velocity estimation from particle images. It is exemplified that both approaches can successfully tell us evidences of the great capability of machine learning-based estimations. We then utilize some techniques to bulk out training data for super-resolution analysis and temporal prediction for cylinder wake and NOAA sea surface temperature data to demonstrate that sufficient training of neural networks with limited amount of training data can be achieved for fluid flow problems. The generalizability of machine learning model is also discussed by accounting for the perspectives of inter/extrapolation of training data, considering super-resolution of wakes behind two parallel cylinders. We find that various flow patterns generated by complex interaction between two cylinders can be reconstructed well, even for the test configurations regarding the distance factor. The present paper can be a significant step toward practical uses of neural networks for both laminar and turbulent flow problems.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-24T06:16:21Z</published>
+    <arxiv:comment>24 pages, 24 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Neural Comput. Appl. 34, 3647-3669 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Masaki Morimoto</name>
+    </author>
+    <author>
+      <name>Kai Fukami</name>
+    </author>
+    <author>
+      <name>Kai Zhang</name>
+    </author>
+    <author>
+      <name>Koji Fukagata</name>
+    </author>
+    <arxiv:doi>10.1007/s00521-021-06633-z</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00521-021-06633-z" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.02361v3</id>
+    <title>Optimizing Neural Networks via Koopman Operator Theory</title>
+    <updated>2020-10-22T03:48:46Z</updated>
+    <link href="https://arxiv.org/abs/2006.02361v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.02361v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Koopman operator theory, a powerful framework for discovering the underlying dynamics of nonlinear dynamical systems, was recently shown to be intimately connected with neural network training. In this work, we take the first steps in making use of this connection. As Koopman operator theory is a linear theory, a successful implementation of it in evolving network weights and biases offers the promise of accelerated training, especially in the context of deep networks, where optimization is inherently a non-convex problem. We show that Koopman operator theoretic methods allow for accurate predictions of weights and biases of feedforward, fully connected deep networks over a non-trivial range of training time. During this window, we find that our approach is &gt;10x faster than various gradient descent based methods (e.g. Adam, Adadelta, Adagrad), in line with our complexity analysis. We end by highlighting open questions in this exciting intersection between dynamical systems and neural network theory. We highlight additional methods by which our results could be expanded to broader classes of networks and larger training intervals, which shall be the focus of future work.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-03T16:23:07Z</published>
+    <arxiv:comment>11 main content pages (7 supplementary pages), 3 main content figures (3 supplementary figures), 2 main content Tables (5 supplementary Tables). 34th Conference on Neural Information Processing Systems (NeurIPS 2020), Vancouver, Canada</arxiv:comment>
+    <arxiv:primary_category term="cs.NE"/>
+    <arxiv:journal_ref>Advances in Neural Information Processing Systems 33, 2087-2097 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Akshunna S. Dogra</name>
+    </author>
+    <author>
+      <name>William T Redman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.11832v1</id>
+    <title>Adaptive Neural Network-Based Approximation to Accelerate Eulerian Fluid Simulation</title>
+    <updated>2020-08-26T21:44:44Z</updated>
+    <link href="https://arxiv.org/abs/2008.11832v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.11832v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Eulerian fluid simulation is an important HPC application. The neural network has been applied to accelerate it. The current methods that accelerate the fluid simulation with neural networks lack flexibility and generalization. In this paper, we tackle the above limitation and aim to enhance the applicability of neural networks in the Eulerian fluid simulation. We introduce Smartfluidnet, a framework that automates model generation and application. Given an existing neural network as input, Smartfluidnet generates multiple neural networks before the simulation to meet the execution time and simulation quality requirement. During the simulation, Smartfluidnet dynamically switches the neural networks to make the best efforts to reach the user requirement on simulation quality. Evaluating with 20,480 input problems, we show that Smartfluidnet achieves 1.46x and 590x speedup comparing with a state-of-the-art neural network model and the original fluid simulation respectively on an NVIDIA Titan X Pascal GPU, while providing better simulation quality than the state-of-the-art model.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-26T21:44:44Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Wenqian Dong</name>
+    </author>
+    <author>
+      <name>Jie Liu</name>
+    </author>
+    <author>
+      <name>Zhen Xie</name>
+    </author>
+    <author>
+      <name>Dong Li</name>
+    </author>
+    <arxiv:doi>10.1145/3295500.3356147</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3295500.3356147" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1711.06237v2</id>
+    <title>A strategy to interface isogeometric analysis with Lagrangian finite elements - application to fluid-structure interaction problems</title>
+    <updated>2017-11-29T17:37:38Z</updated>
+    <link href="https://arxiv.org/abs/1711.06237v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1711.06237v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Isogeometrically enriched finite elements offer efficient localized isogeometric analysis (IGA) enrichment for numerical simulations involving large computational domains. This is achieved by employing surface enriched elements to interface isogeometric elements with classical Langrangian finite elements. In this paper, we explore their applicability and merits for fluid-structure interaction (FSI) analysis. The implemented approach not only offers an enrichment of the finite element space, but also offers a framework for discretizing and analyzing fluid and structure with different finite element approaches, namely, classical Lagrange finite elements and IGA. In this context, a monolithic solution approach with an explicit grid update mechanism is implemented for FSI. The applicability and the impact of the isogeometric enrichment approach on the accuracy of the numerical solution is assessed by comparing the obtained results with existing reference solutions of FSI benchmark examples involving two- and three-dimensional incompressible fluid flow past hyper-elastic solids.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-11-16T18:34:10Z</published>
+    <arxiv:comment>FSI benchmarking, fluid-structure interaction, isogeometric analysis, isogeometric enrichment, monolithic solver, nonlinear finite elements</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Raheel Rasool</name>
+    </author>
+    <author>
+      <name>Maximilian Harmel</name>
+    </author>
+    <author>
+      <name>Roger A. Sauer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0806.0783v2</id>
+    <title>Phase-field model for the Rayleigh--Taylor instability of immiscible fluids</title>
+    <updated>2008-06-05T14:50:46Z</updated>
+    <link href="https://arxiv.org/abs/0806.0783v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0806.0783v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The Rayleigh--Taylor instability of two immiscible fluids in the limit of small Atwood numbers is studied by means of a phase-field description. In this method the sharp fluid interface is replaced by a thin, yet finite, transition layer where the interfacial forces vary smoothly. This is achieved by introducing an order parameter (the phase field) whose variation is continuous across the interfacial layers and is uniform in the bulk region. The phase field model obeys a Cahn--Hilliard equation and is two-way coupled to the standard Navier--Stokes equations. Starting from this system of equations we have first performed a linear analysis from which we have analytically rederived the known gravity-capillary dispersion relation in the limit of vanishing mixing energy density and capillary width. We have performed numerical simulations and identified a region of parameters in which the known properties of the linear phase (both stable and unstable) are reproduced in a very accurate way. This has been done both in the case of negligible viscosity and in the case of nonzero viscosity. In the latter situation only upper and lower bounds for the perturbation growth-rate are known. Finally, we have also investigated the weakly-nonlinear stage of the perturbation evolution and identified a regime characterized by a constant terminal velocity of bubbles/spikes. The measured value of the terminal velocity is in perfect agreement with available theoretical prediction. The phase-field approach thus appears to be a valuable tecnhique for the dynamical description of the stages where hydrodynamic turbulence and wave-turbulence enter into play.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-06-04T14:17:38Z</published>
+    <arxiv:comment>18 pages, 11 figures, submitted to Journal of Fluid Mechanics; Changes: corrected typos, corrected acknowledgements</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Antonio Celani</name>
+    </author>
+    <author>
+      <name>Andrea Mazzino</name>
+    </author>
+    <author>
+      <name>Paolo Muratore-Ginanneschi</name>
+    </author>
+    <author>
+      <name>Lara Vozella</name>
+    </author>
+    <arxiv:doi>10.1017/S0022112008005120</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/S0022112008005120" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1806.02071v2</id>
+    <title>Deep Fluids: A Generative Network for Parameterized Fluid Simulations</title>
+    <updated>2019-02-01T14:44:57Z</updated>
+    <link href="https://arxiv.org/abs/1806.02071v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1806.02071v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a novel generative model to synthesize fluid simulations from a set of reduced parameters. A convolutional neural network is trained on a collection of discrete, parameterizable fluid simulation velocity fields. Due to the capability of deep learning architectures to learn representative features of the data, our generative model is able to accurately approximate the training data set, while providing plausible interpolated in-betweens. The proposed generative model is optimized for fluids by a novel loss function that guarantees divergence-free velocity fields at all times. In addition, we demonstrate that we can handle complex parameterizations in reduced spaces, and advance simulations in time by integrating in the latent space with a second network. Our method models a wide variety of fluid behaviors, thus enabling applications such as fast construction of simulations, interpolation of fluids with different parameters, time re-sampling, latent space simulations, and compression of fluid simulation data. Reconstructed velocity fields are generated up to 700x faster than re-simulating the data with the underlying CPU solver, while achieving compression rates of up to 1300x.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-06-06T08:57:18Z</published>
+    <arxiv:comment>Computer Graphics Forum (Proceedings of EUROGRAPHICS 2019), additional materials: http://www.byungsoo.me/project/deep-fluids/</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>Computer Graphics Forum (Proc. Eurographics), 38, 2 (2019), 59-70</arxiv:journal_ref>
+    <author>
+      <name>Byungsoo Kim</name>
+    </author>
+    <author>
+      <name>Vinicius C. Azevedo</name>
+    </author>
+    <author>
+      <name>Nils Thuerey</name>
+    </author>
+    <author>
+      <name>Theodore Kim</name>
+    </author>
+    <author>
+      <name>Markus Gross</name>
+    </author>
+    <author>
+      <name>Barbara Solenthaler</name>
+    </author>
+    <arxiv:doi>10.1111/cgf.13619</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1111/cgf.13619" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.05541v2</id>
+    <title>Interpreted machine learning in fluid dynamics: Explaining relaminarisation events in wall-bounded shear flows</title>
+    <updated>2022-05-19T10:41:51Z</updated>
+    <link href="https://arxiv.org/abs/2102.05541v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.05541v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Machine Learning (ML) is becoming increasingly popular in fluid dynamics. Powerful ML algorithms such as neural networks or ensemble methods are notoriously difficult to interpret. Here, we introduce the novel Shapley Additive Explanations (SHAP) algorithm (Lundberg &amp; Lee, 2017), a game-theoretic approach that explains the output of a given ML model, in the fluid dynamics context. We give a proof of concept concerning SHAP as an explainable AI method providing useful and human-interpretable insight for fluid dynamics. To show that the feature importance ranking provided by SHAP can be interpreted physically, we first consider data from an established low-dimensional model based on the self-sustaining process (SSP) in wall-bounded shear flows, where each data feature has a clear physical and dynamical interpretation in terms of known representative features of the near-wall dynamics, i.e. streamwise vortices, streaks and linear streak instabilities. SHAP determines consistently that only the laminar profile, the streamwise vortex, and a specific streak instability play a major role in the prediction. We demonstrate that the method can be applied to larger fluid dynamics datasets by a SHAP evaluation on plane Couette flow in a minimal flow unit focussing on the relevance of streaks and their instabilities for the prediction of relaminarisation events. Here, we find that the prediction is based on proxies for streak modulations corresponding to linear streak instabilities within the SSP. That is, the SHAP analysis suggests that the break-up of the self-sustaining cycle is connected with a suppression of streak instabilities.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.CD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.data-an" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-10T16:27:54Z</published>
+    <arxiv:comment>29 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Journal of Fluid Mechanics, 942, A2</arxiv:journal_ref>
+    <author>
+      <name>Martin Lellep</name>
+    </author>
+    <author>
+      <name>Jonathan Prexl</name>
+    </author>
+    <author>
+      <name>Bruno Eckhardt</name>
+    </author>
+    <author>
+      <name>Moritz Linkmann</name>
+    </author>
+    <arxiv:doi>10.1017/jfm.2022.307</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/jfm.2022.307" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1808.00913v1</id>
+    <title>On the Determination of the Yield Surface within the Flow of Yield Stress Fluids using Computational Fluid Dynamics</title>
+    <updated>2018-08-01T12:30:28Z</updated>
+    <link href="https://arxiv.org/abs/1808.00913v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1808.00913v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A part of non-Newtonian fluids are yield stress fluids. They require a minimum stress to flow. Below this minimum value, yield stress fluids remain solid. To date, 1D and 2D numerical models have been used predominantly to study free surface flows. However, some phenomena have three-dimensional behaviour such as the appearance of the limit between the liquid regime and the solid regime. Here the aim is to use a Computational Fluid Dynamics (CFD) to reproduce the properties of the free surface flow of yield stress fluids in an open channel. Modelling the behaviour of the yield stress fluid is also expected. The numerical study is driven with the software OpenFOAM. Numerical outcomes are compared with experimental results from model experiment and theorical predictions based on the rheological constitutive law. The 3D model is validated by evaluating its capacity to reproduce reliably flow patterns. The depth, the local velocity and the stress are quantified for different numerical configurations (grid level, rheological parameters). Then numerical results are used to detect the presence of rigid and sheared zones within the flow.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-01T12:30:28Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Journal of Applied Fluid Mechanics, Elsevier, 2018, 11, pp.971 - 982</arxiv:journal_ref>
+    <author>
+      <name>N Schaer</name>
+      <arxiv:affiliation>ENGEES</arxiv:affiliation>
+    </author>
+    <author>
+      <name>J. Vazquez</name>
+      <arxiv:affiliation>ENGEES</arxiv:affiliation>
+    </author>
+    <author>
+      <name>M. Dufresne</name>
+      <arxiv:affiliation>ENGEES</arxiv:affiliation>
+    </author>
+    <author>
+      <name>G Isenmann</name>
+    </author>
+    <author>
+      <name>J. Wertel</name>
+    </author>
+    <arxiv:doi>10.18869/acadpub.jafm.73.247.27981</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.18869/acadpub.jafm.73.247.27981" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.06284v2</id>
+    <title>Efficient Generation of Multimodal Fluid Simulation Data</title>
+    <updated>2024-03-08T09:03:04Z</updated>
+    <link href="https://arxiv.org/abs/2311.06284v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.06284v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we introduce an efficient generation procedure to produce synthetic multi-modal datasets of fluid simulations. The procedure can reproduce the dynamics of fluid flows and allows for exploring and learning various properties of their complex behavior, from distinct perspectives and modalities. We employ our framework to generate a set of thoughtfully designed training datasets, which attempt to span specific fluid simulation scenarios in a meaningful way. The properties of our contributions are demonstrated by evaluating recently published algorithms for the neural fluid simulation and fluid inverse rendering tasks using our benchmark datasets. Our contribution aims to fulfill the community's need for standardized training data, fostering more reproducibile and robust research.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-30T10:05:11Z</published>
+    <arxiv:comment>10 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <author>
+      <name>Daniele Baieri</name>
+    </author>
+    <author>
+      <name>Donato Crisostomi</name>
+    </author>
+    <author>
+      <name>Stefano Esposito</name>
+    </author>
+    <author>
+      <name>Filippo Maggioli</name>
+    </author>
+    <author>
+      <name>Emanuele Rodolà</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0905.1997v2</id>
+    <title>Multiscale Lagrangian Fluid Dynamics Simulation for Polymeric Fluid</title>
+    <updated>2009-12-10T03:14:01Z</updated>
+    <link href="https://arxiv.org/abs/0905.1997v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0905.1997v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We have developed a simulation technique of multiscale Lagrangian fluid dynamics to tackle hierarchical problems relating to historical dependency of polymeric fluid. We investigate flow dynamics of dilute polymeric fluid by using the multiscale simulation approach incorporating Lagrangian particle fluid dynamics technique (the modified smoothed particle hydrodynamics) with stochastic coarse-grained polymer simulators (the dumbbell model). We have confirmed that our approach is nicely in agreement with the macroscopic results obtained by a constitutive equation corresponding to the dumbbell model, and observed microscopic thermal fluctuation appears in macroscopic fluid dynamics as dispersion phenomena.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-05-13T01:43:25Z</published>
+    <arxiv:comment>20 pages, 5 figures, Journal of Polymer Science Part B: Polymer Physics (accepted)</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>Journal of Polymer Science:Part B: Polymer Physics, Vol. 48, 886-893 (2010)</arxiv:journal_ref>
+    <author>
+      <name>Takahiro Murashima</name>
+    </author>
+    <author>
+      <name>Takashi Taniguchi</name>
+    </author>
+    <arxiv:doi>10.1002/polb.21975</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/polb.21975" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/physics/0609097v1</id>
+    <title>F.A.S.T. - Floor field- and Agent-based Simulation Tool</title>
+    <updated>2006-09-12T08:37:20Z</updated>
+    <link href="https://arxiv.org/abs/physics/0609097v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/physics/0609097v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this paper a model of pedestrian motion is presented. As application its parameters are fitted to one run in a primary school evacuation exercise. Simulations with these parameters are compared to further runs during the same exercise.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-09-12T08:37:20Z</published>
+    <arxiv:comment>This is the corresponding paper to a talk held at the "International Symposium of Transport Simulation" (ISTS06) in Lausanne</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>in Transport Simulation: Beyond Traditional Approaches, pp. 125-135 (2009)</arxiv:journal_ref>
+    <author>
+      <name>Tobias Kretz</name>
+    </author>
+    <author>
+      <name>Michael Schreckenberg</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1604.02880v3</id>
+    <title>A framework for computing effective boundary conditions at the interface between free fluid and a porous medium</title>
+    <updated>2016-11-08T06:25:00Z</updated>
+    <link href="https://arxiv.org/abs/1604.02880v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1604.02880v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Interfacial boundary conditions determined from empirical or ad-hoc models remain the standard approach to model fluid flows over porous media, even in situations where the topology of the porous medium is known. We propose a non-empirical and accurate method to compute the effective boundary conditions at the interface between a porous surface and an overlying flow. Using multiscale expansion (homogenization) approach, we derive a tensorial generalized version of the empirical condition suggested by Beavers &amp; Joseph (1967). The components of the tensors determining the effective slip velocity at the interface are obtained by solving a set of Stokes equations in a small computational domain near the interface containing both free flow and porous medium. Using the lid-driven cavity flow with a porous bed, we demonstrate that the derived boundary condition is accurate and robust by comparing an effective model to direct numerical simulations. Finally, we provide an open source code that solves the microscale problems and computes the velocity boundary condition without free parameters over any porous bed.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-04-11T10:51:24Z</published>
+    <arxiv:comment>23 pages, 6 figures, 2 tables, under consideration for publication in Journal of Fluid Mechanics</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Uǧis Lācis</name>
+    </author>
+    <author>
+      <name>Shervin Bagheri</name>
+    </author>
+    <arxiv:doi>10.1017/jfm.2016.838</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/jfm.2016.838" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.14870v1</id>
+    <title>Multi-Fidelity Machine Learning Applied to Steady Fluid Flows</title>
+    <updated>2025-01-24T19:00:24Z</updated>
+    <link href="https://arxiv.org/abs/2501.14870v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.14870v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A machine learning method to predict steady external fluid flows using elliptic input features is introduced. Using data from as few as one high-fidelity simulation, the proposed method produces models generalizable under changes to boundary geometry by using solutions to elliptic boundary value problems over the flow domain as the model input, instead of Cartesian coordinates of the domain. Training data is generated through pointwise evaluation of flow features at points selected through a quad-tree adaptive sampling method to concentrate training points in areas with large field gradients. Models are trained within a training window around the body, while predictions are smoothly extended to freestream conditions using a Partition-of-Unity extension. Predictive capabilities of the machine learning model are demonstrated in steady-state flow of incompressible fluid around a cylinder and a Joukowski airfoil. The predicted flow field is used to warm-start CFD simulations to achieve acceleration in solver convergence.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-24T19:00:24Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>International Journal of Computational Fluid Dynamics, 36(7), 618-640 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Kazuko W. Fuchi</name>
+    </author>
+    <author>
+      <name>Eric M. Wolf</name>
+    </author>
+    <author>
+      <name>David S. Makhija</name>
+    </author>
+    <author>
+      <name>Christopher R. Schrock</name>
+    </author>
+    <author>
+      <name>Philip S. Beran</name>
+    </author>
+    <arxiv:doi>10.1080/10618562.2022.2154758</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/10618562.2022.2154758" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/physics/0603162v1</id>
+    <title>Simplified Variational Principles for Barotropic Fluid Dynamics</title>
+    <updated>2006-03-20T14:46:24Z</updated>
+    <link href="https://arxiv.org/abs/physics/0603162v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/physics/0603162v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We introduce a three independent functions variational formalism for stationary and non-stationary barotropic flows. This is less than the four variables which appear in the standard equations of fluid dynamics which are the velocity field $\vec v$ and the density $ρ$. It will be shown how in terms of our new variable the Euler and continuity equations can be integrated in the stationary case.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-03-20T14:46:24Z</published>
+    <arxiv:comment>24 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Geophysical &amp; Astrophysical Fluid Dynamics. 11/2014; 108(6)</arxiv:journal_ref>
+    <author>
+      <name>Asher Yahalom</name>
+    </author>
+    <author>
+      <name>Donald Lynden-Bell</name>
+    </author>
+    <arxiv:doi>10.1080/03091929.2014.952725</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/03091929.2014.952725" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0906.1709v1</id>
+    <title>A molecular simulation study of shear and bulk viscosity and thermal conductivity of simple real fluids</title>
+    <updated>2009-06-09T12:20:01Z</updated>
+    <link href="https://arxiv.org/abs/0906.1709v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0906.1709v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Shear and bulk viscosity and thermal conductivity for argon, krypton, xenon, and methane and the binary mixtures argon+krypton and argon+methane were determined by equilibrium molecular dynamics with the Green-Kubo method. The fluids were modeled by spherical Lennard-Jones pair-potentials with parameters adjusted to experimental vapor liquid-equilibria data alone. Good agreement between the predictions from simulation and experimental data is found for shear viscosity and thermal conductivity of the pure fluids and binary mixtures. The simulation results for the bulk viscosity show only poor agreement with experimental data for most fluids, despite good agreement with other simulations data from the literature. This indicates that presently available experimental data for the bulk viscosity, a property which is difficult to measure, are inaccurate.</summary>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-06-09T12:20:01Z</published>
+    <arxiv:primary_category term="physics.chem-ph"/>
+    <arxiv:journal_ref>Fluid Phase Equilibria 221: 157-163 (2004)</arxiv:journal_ref>
+    <author>
+      <name>G. A. Fernandez</name>
+    </author>
+    <author>
+      <name>J. Vrabec</name>
+    </author>
+    <author>
+      <name>H. Hasse</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1904.05206v1</id>
+    <title>MolMod: An open access database of force fields for molecular simulations of fluids</title>
+    <updated>2019-04-09T09:18:24Z</updated>
+    <link href="https://arxiv.org/abs/1904.05206v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1904.05206v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The MolMod database is presented, which is openly accessible at http://molmod.boltzmann-zuse.de/ and contains presently intermolecular force fields for over 150 pure fluids. It was developed and is maintained by the Boltzmann-Zuse Society for Computational Molecular Engineering (BZS). The set of molecular models in the MolMod database provides a coherent framework for molecular simulations of fluids. The molecular models in the MolMod database consist of Lennard-Jones interaction sites, point charges, and point dipoles and quadrupoles, which can be equivalently represented by multiple point charges. The force fields can be exported as input files for the simulation programs ms2 and ls1 mardyn, Gromacs, and LAMMPS. To characterise the semantics associated with the numerical database content, a force-field nomenclature is introduced that can also be used in other contexts in materials modelling at the atomistic and mesoscopic levels. The models of the pure substances that are included in the data base were generally optimised such as to yield good representations of experimental data of the vapour-liquid equilibrium with a focus on the vapour pressure and the saturated liquid density. In many cases, the models also yield good predictions of caloric, transport, and interfacial properties of the pure fluids. For all models, references to the original works in which they were developed are provided. The models can be used straightforwardly for predictions of properties of fluid mixtures using established combination rules. Input errors are a major source of errors in simulations. The MolMod database contributes to reducing such errors.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-04-09T09:18:24Z</published>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>Molecular Simulation, doi: 10.1080/08927022.2019.1601191, 2019</arxiv:journal_ref>
+    <author>
+      <name>Simon Stephan</name>
+    </author>
+    <author>
+      <name>Martin Thomas Horsch</name>
+    </author>
+    <author>
+      <name>Jadran Vrabec</name>
+    </author>
+    <author>
+      <name>Hans Hasse</name>
+    </author>
+    <arxiv:doi>10.1080/08927022.2019.1601191</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/08927022.2019.1601191" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1107.3435v1</id>
+    <title>Quasi-static magnetohydrodynamic turbulence at high Reynolds number</title>
+    <updated>2011-07-18T13:36:05Z</updated>
+    <link href="https://arxiv.org/abs/1107.3435v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1107.3435v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analyse the anisotropy of homogeneous turbulence in an electrically conducting fluid submitted to a uniform magnetic field, for low magnetic Reynolds number, in the quasi- static approximation. We interpret disagreeing previous predictions between linearized theory and simulations: in the linear limit, the kinetic energy of transverse velocity components, normal to the magnetic field, decays faster than the kinetic energy of the axial component, along the magnetic field (Moffatt (1967)); whereas many numerical studies predict a final state characterised by dominant energy of transverse velocity components. We investigate the corresponding nonlinear phenomenon using Direct Numerical Simulations of freely-decaying turbulence, and a two-point statistical spectral closure based on the Eddy Damped Quasi-Normal Markovian model. The transition from the three-dimensional turbulent flow to a "two-and-a-half-dimensional" flow (Montgomery &amp; Turner (1982)) is a result of the combined effects of short-time linear Joule dissipation and longer time nonlinear creation of polarisation anisotropy. It is this combination of linear and nonlinear effects which explains the disagreement between predictions from linearized theory and results from numerical simulations. The transition is characterized by the elongation of turbulent structures along the applied magnetic field, and by the strong anisotropy of directional two-point correlation spectra, in agreement with experimental evidence. Inertial equatorial transfers in both DNS and the model are presented to describe in detail the most important equilibrium dynamics. Spectral scalings are maintained in high Reynolds number turbulence attainable only with the EDQNM model, which also provides simplified modelling of the asymptotic state of quasi-static MHD turbulence.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-07-18T13:36:05Z</published>
+    <arxiv:comment>Journal of Fluid Mechanics, 2011</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Journal of Fluid Mechanics 25 August 2011 681 : pp 434-461</arxiv:journal_ref>
+    <author>
+      <name>B. F. N. Favier</name>
+    </author>
+    <author>
+      <name>F. S. Godeferd</name>
+    </author>
+    <author>
+      <name>C. Cambon</name>
+    </author>
+    <author>
+      <name>A. Delache</name>
+    </author>
+    <author>
+      <name>W. J. T. Bos</name>
+    </author>
+    <arxiv:doi>10.1017/jfm.2011.207</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/jfm.2011.207" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1208.2539v2</id>
+    <title>Numerical simulations of complex fluid-fluid interface dynamics</title>
+    <updated>2013-03-28T07:49:05Z</updated>
+    <link href="https://arxiv.org/abs/1208.2539v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1208.2539v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Interfaces between two fluids are ubiquitous and of special importance for industrial applications, e.g., stabilisation of emulsions. The dynamics of fluid-fluid interfaces is difficult to study because these interfaces are usually deformable and their shapes are not known a priori. Since experiments do not provide access to all observables of interest, computer simulations pose attractive alternatives to gain insight into the physics of interfaces. In the present article, we restrict ourselves to systems with dimensions comparable to the lateral interface extensions. We provide a critical discussion of three numerical schemes coupled to the lattice Boltzmann method as a solver for the hydrodynamics of the problem: (a) the immersed boundary method for the simulation of vesicles and capsules, the Shan-Chen pseudopotential approach for multi-component fluids in combination with (b) an additional advection-diffusion component for surfactant modelling and (c) a molecular dynamics algorithm for the simulation of nanoparticles acting as emulsifiers.</summary>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-08-13T10:18:03Z</published>
+    <arxiv:comment>24 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.soft"/>
+    <author>
+      <name>Timm Krüger</name>
+    </author>
+    <author>
+      <name>Stefan Frijters</name>
+    </author>
+    <author>
+      <name>Florian Günther</name>
+    </author>
+    <author>
+      <name>Badr Kaoui</name>
+    </author>
+    <author>
+      <name>Jens Harting</name>
+    </author>
+    <arxiv:doi>10.1140/epjst/e2013-01834-y</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1140/epjst/e2013-01834-y" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.10278v1</id>
+    <title>A Viscous and Heat Conducting Ghost Fluid Method for Multi-Fluid Simulations</title>
+    <updated>2023-05-17T15:09:47Z</updated>
+    <link href="https://arxiv.org/abs/2305.10278v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.10278v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The ghost fluid method allows a propagating interface to remain sharp during a numerical simulation. The solution of the Riemann problem at the interface provides proper information to determine interfacial fluxes as well as the velocity of the phase boundary. Then considering two-material problems, the initial states of the Riemann problem belong to different fluids, which may have different equations of states. In the inviscid case, the solution of the multi-fluid Riemann problem is an extension of the classical Riemann problem for a single fluid. The jump of the initial states between different fluids generates waves in both fluids and induces a movement of the interface, similar to a contact discontinuity. More subtle is the extension to viscous and heat conduction terms which is the main focus of this paper. We account for the discontinuous coefficients of viscosity and heat conduction at the multi-fluid interface and derive solutions of the Riemann problem for these parabolic terms, from which we can derive parabolic, interfacial fluxes.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-17T15:09:47Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Steven Jöns</name>
+    </author>
+    <author>
+      <name>Christoph Müller</name>
+    </author>
+    <author>
+      <name>Johanna Hintz</name>
+    </author>
+    <author>
+      <name>Andrea Beck</name>
+    </author>
+    <author>
+      <name>Claus-Dieter Munz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.09736v1</id>
+    <title>Simulating fluid flows with quantum computing</title>
+    <updated>2024-09-15T13:58:13Z</updated>
+    <link href="https://arxiv.org/abs/2409.09736v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.09736v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The applications and impact of high fidelity simulation of fluid flows are far-reaching. They include settling some long-standing and fundamental questions in turbulence. However, the computational resources required for such efforts are extensive. Here, we explore the possibility of employing the recent computing paradigm of quantum computing to simulate fluid flows. The lure of this new paradigm is the potentially exponential advantage in memory and speed, in comparison with classical computing. This field has recently witnessed a considerable uptick in excitement and contributions. In this work, we give a succinct discussion of the progress made so far, with focus on fluid flows, accompanied by an enumeration of challenges that require sustained efforts for progress. Quantum computing of fluid flows has a promising future, but the inherently nonlinear nature of flows requires serious efforts on resolving various bottlenecks, and on synthesising progress on theoretical, numerical and experimental fronts. We present certain critical details that have not yet attracted adequate attention.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.app-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-15T13:58:13Z</published>
+    <arxiv:comment>17 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Sachin S. Bharadwaj</name>
+    </author>
+    <author>
+      <name>Katepalli R. Sreenivasan</name>
+    </author>
+    <arxiv:doi>10.1007/s12046-024-02660-3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s12046-024-02660-3" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.10709v1</id>
+    <title>Machine learning of hidden variables in multiscale fluid simulation</title>
+    <updated>2023-06-19T06:02:53Z</updated>
+    <link href="https://arxiv.org/abs/2306.10709v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.10709v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Solving fluid dynamics equations often requires the use of closure relations that account for missing microphysics. For example, when solving equations related to fluid dynamics for systems with a large Reynolds number, sub-grid effects become important and a turbulence closure is required, and in systems with a large Knudsen number, kinetic effects become important and a kinetic closure is required. By adding an equation governing the growth and transport of the quantity requiring the closure relation, it becomes possible to capture microphysics through the introduction of ``hidden variables'' that are non-local in space and time. The behavior of the ``hidden variables'' in response to the fluid conditions can be learned from a higher fidelity or ab-initio model that contains all the microphysics. In our study, a partial differential equation simulator that is end-to-end differentiable is used to train judiciously placed neural networks against ground-truth simulations. We show that this method enables an Euler equation based approach to reproduce non-linear, large Knudsen number plasma physics that can otherwise only be modeled using Boltzmann-like equation simulators such as Vlasov or Particle-In-Cell modeling.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.plasm-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-19T06:02:53Z</published>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <author>
+      <name>Archis S. Joglekar</name>
+    </author>
+    <author>
+      <name>Alexander G. R. Thomas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.03342v1</id>
+    <title>Non-singular boundary integral methods for fluid mechanics applications</title>
+    <updated>2019-02-09T00:56:17Z</updated>
+    <link href="https://arxiv.org/abs/1902.03342v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.03342v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A formulation of the boundary integral method for solving partial differential equations has been developed whereby the usual weakly singular integral and the Cauchy principal value integral can be removed analytically. The broad applicability of the approach is illustrated with a number of problems of practical interest to fluid and continuum mechanics including the solution of the Laplace equation for potential flow, the Helmholtz equation as well as the equations for Stokes flow and linear elasticity.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.class-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-09T00:56:17Z</published>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>J. Fluid Mech. (2012), vol. 696, pp. 468</arxiv:journal_ref>
+    <author>
+      <name>E. Klaseboer</name>
+    </author>
+    <author>
+      <name>Q. Sun</name>
+    </author>
+    <author>
+      <name>D. Y. C. Chan</name>
+    </author>
+    <arxiv:doi>10.1017/jfm.2012.71</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/jfm.2012.71" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.08807v3</id>
+    <title>Fluid Dynamics Beyond the Continuum -- A Physical Perspective on Large Eddy Simulation</title>
+    <updated>2021-09-09T08:03:25Z</updated>
+    <link href="https://arxiv.org/abs/2106.08807v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.08807v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we will present a physically consistent theory to derive the governing equations of the Large Eddy Simulation (LES) framework based on first principles rather than the motivation to conduct computationally affordable simulations of turbulent flows. Therefore, we assume that a coarse-grained fluid element, subsequently called super fluid element, can be locally defined comprising a large number of smaller elementary fluid elements. Then, similar to non-equilibrium molecular dynamics (NEMD), in which the transport equations of an elementary fluid element can be consistently reconstructed from the local, collective dynamics of molecules, the transport equations of a super fluid element can be derived from the local, collective dynamics of elementary fluid elements. Interestingly, we find: (a) Favre filtering is a physical consistency condition, (b) why Boussinesq's hypothesis in conjunction with eddy viscosity models is commonly employed in LES and (c) that the LES framework might be more than a numerical turbulence model for computational fluid dynamics (CFD).</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-16T14:16:04Z</published>
+    <arxiv:comment>v2: Included section about 'Mathematical Notation' &amp; Modifications of some passages; v3: Correction of minor typos &amp; Difference to the usual LES approach is more emphasized</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Phys. Rev. Fluids 6, 102601 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Max Okraschevski</name>
+    </author>
+    <author>
+      <name>Sven Hoffmann</name>
+    </author>
+    <author>
+      <name>Katharina Stichling</name>
+    </author>
+    <author>
+      <name>Rainer Koch</name>
+    </author>
+    <author>
+      <name>Hans-Joerg Bauer</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevFluids.6.L102601</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevFluids.6.L102601" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.03755v1</id>
+    <title>Particle-level Simulation of Magnetorheological Fluids: A Fully-Resolved Solver</title>
+    <updated>2022-12-24T00:56:56Z</updated>
+    <link href="https://arxiv.org/abs/2302.03755v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.03755v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Magnetorheological fluids (MRFs) are smart materials consisting of micro-scale magnetizable particles suspended in a carrier fluid. The rheological properties of a MRF can be changed from a fluid-state to a solid-state upon the application of an external magnetic field. This study reports the development of a particle-level simulation code for magnetic solid spheres moving through an incompressible Newtonian carrier fluid. The numerical algorithm is implemented within an open-source finite-volume solver coupled with an immersed boundary method (FVM-IBM) to perform fully-resolved simulations. The particulate phase of the MRF is modeled using the discrete element method (DEM). The resultant force acting on the particles due to the external magnetic field is computed based on the Clausius-Mossotti relationship. The fixed and mutual dipole magnetic models are then used to account for the magnetic (MAG) interactions between particles. Several benchmark flows were simulated using the newly-developed FVM-IBM-DEM-MAG algorithm to assess the accuracy and robustness of the calculations.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-24T00:56:56Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>C. Fernandes</name>
+    </author>
+    <author>
+      <name>Salah A. Faroughi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.17489v1</id>
+    <title>Approximate Hamiltonian Simulation Algorithm for Efficient Fluid Quantum Simulations</title>
+    <updated>2026-04-19T15:26:25Z</updated>
+    <link href="https://arxiv.org/abs/2604.17489v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.17489v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work aims to address the bottleneck issues of hardware resource limitation and decoherence error in the Hamiltonian simulation of quantum fluids, which are caused by the standard quantum Fourier transform and the evolution of momentum operators, resulting in excessively deep circuits and excessive two-qubit gates. We propose an approximate operator optimization scheme aimed at reducing the circuit depth in Hamiltonian evolution. The proposed scheme successfully reduces the depth of analog circuits from $O(n^2)$ to $O(nlogn)$ or even $O(n)$ by eliminating $O(n^2)$ redundant two-qubit entangling gates. In this work, the numerical experiments are implemented on a supercomputing-oriented quantum simulator, simulating two-dimensional unsteady divergent flow. Experimental results demonstrate that although the truncation of high-frequency qubit coupling terms introduces deterministic theoretical errors, scaling at $O(n)$ for AQFT and $O(n^2)$ for momentum truncation, the optimized simulations successfully preserve the inherent macroscopic temporal evolution characteristics of the fluid in a 10-qubit simulation, achieving high correlation coefficients of $r$=0.933, $r$=0.941, and $r$=0.977 for density, X-momentum, and Y-momentum distributions respectively. Furthermore, we also analyzed the relationship between the algorithm truncation error and the hardware cumulative noise when the qubit number is extended to a higher level. This study proves that rationally adjusting truncation thresholds can establish an equilibrium point, preventing the hardware cumulative error from rapidly approaching 100% at the 20-30 qubit scale, providing a feasible engineering pathway for simulating complex fluid systems on real quantum devices in the future.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-19T15:26:25Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Zhiyuan Zhang</name>
+    </author>
+    <author>
+      <name>Bolin Zhang</name>
+    </author>
+    <author>
+      <name>Yongguang Lv</name>
+    </author>
+    <author>
+      <name>Ruiqing He</name>
+    </author>
+    <author>
+      <name>Hengliang Guo</name>
+    </author>
+    <author>
+      <name>Jiandong Shang</name>
+    </author>
+    <author>
+      <name>Qiang Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1003.2102v4</id>
+    <title>Dynamics of reorientations and reversals of large scale flow in Rayleigh-Benard convection</title>
+    <updated>2010-08-26T08:15:23Z</updated>
+    <link href="https://arxiv.org/abs/1003.2102v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1003.2102v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a numerical study of the reversals and reorientations of the large scale circulation (LSC) of convective fluid in a cylindrical container of aspect ratio one. We take Prandtl number to be 0.7 and Rayleigh numbers in the range from $6\times10^5$ to $3\times10^7$. It is observed that the reversals of the LSC are induced by its reorientation along the azimuthal direction, which are quantified using the phases of the first Fourier mode of the vertical velocity measured near the lateral surface in the mid plane. During a ``complete reversal'', the above phase changes by around $180^0$ leading to reversals of the vertical velocity at all the probes. On the contrary, the vertical velocity reverses only at some of the probes during a ``partial reversal'' with phase change other than $180^0$. Numerically we observe rotation-led and cessation-led reorientations, in agreement with earlier experimental results. The ratio of the amplitude of the second Fourier mode and the first Fourier mode rises sharply during the cessation-led reorientations. This observation is consistent with the quadrupolar dominant temperature profile observed during the cessations. We also observe reorientations involving double cessation.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-03-10T13:03:28Z</published>
+    <arxiv:comment>Accepted for publication in Journal of Fluid Mechanics (2010)</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Journal of Fluid Mechanics, Vol. 668, pp. 480-499, (2011)</arxiv:journal_ref>
+    <author>
+      <name>Pankaj Kumar Mishra</name>
+    </author>
+    <author>
+      <name>Arnab De</name>
+    </author>
+    <author>
+      <name>Mahendra K. Verma</name>
+    </author>
+    <author>
+      <name>V. Eswaran</name>
+    </author>
+    <arxiv:doi>10.1017/S0022112010004830</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/S0022112010004830" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.01669v1</id>
+    <title>Multiscale Simulation of Fluids: Coupling Molecular and Continuum</title>
+    <updated>2023-08-03T10:13:50Z</updated>
+    <link href="https://arxiv.org/abs/2308.01669v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.01669v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Computer simulation is an important tool for scientific progress, especially when lab experiments are either extremely costly and difficult or lack the required resolution. However, all of the simulation methods come with limitations. In molecular dynamics (MD) simulation, the length and time scales that can be captured are limited, while computational fluid dynamics (CFD) methods are built on a range of assumptions, from the continuum hypothesis itself, to a variety of closure assumptions. To address these issues, the coupling of different methodologies provides a way to retain the best of both methods. Here, we provide a perspective on multiscale simulation based on the coupling of MD and CFD with each a distinct part of the simulation domain. This style of coupling allows molecular detail to be present only where it is needed, so CFD can model larger scales than possible with MD alone. We present a unified perspective of the literature, showing the links between state and flux coupling and discuss the various assumptions required for both. A unique challenge in such coupled simulation is obtaining averages and constraining local parts of a molecular simulation. We highlight that incorrect localisation has resulted in an error in the literature for both pressure tensor and coupling constraints. We then finish with some applications, focused on the simulation of fluids. Thus, we hope to motivate further research in this exciting area with applications across the spectrum of scientific disciplines.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-03T10:13:50Z</published>
+    <arxiv:comment>21 pages, 8 figures perspective paper submitted to Physical Chemistry Chemical Physics (PCCP)</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Edward R. Smith</name>
+    </author>
+    <author>
+      <name>Panagiotis E. Theodorakis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/physics/0305130v1</id>
+    <title>Molecular dynamic simulation of the fluid concentration fluctuations in twodimensional porous medium</title>
+    <updated>2003-05-30T09:08:34Z</updated>
+    <link href="https://arxiv.org/abs/physics/0305130v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/physics/0305130v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The filtration of fluid in 2D porous medium is simulated by the molecular dynamics technique. The high concentration of fluid is created at the initial point in time and the number of fluid particles is investigated in all porous. The concentration of particles pores and parameters of interaction potentials is varied. In all cases the particles concentration decay is well described by exponential functions. The decreasing of the interpore channels leads to the increasing of the relaxation time and does not depend on the system size. This phenomenon is observed in real filtration processes.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-05-30T09:08:34Z</published>
+    <arxiv:comment>4 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Marat N. Ovchinnikov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1409.1276v2</id>
+    <title>A volume of fluid method for simulating fluid/fluid interfaces in contact with solid boundaries</title>
+    <updated>2015-06-13T21:45:28Z</updated>
+    <link href="https://arxiv.org/abs/1409.1276v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1409.1276v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we present a novel approach to model the fluid/solid interaction forces in a direct solver of the Navier-Stokes equations based on the volume of fluid interface tracking method. The key ingredient of the model is the explicit inclusion of the fluid/solid interaction forces into the governing equations. We show that the interaction forces lead to a partial wetting condition and in particular to a natural definition of the equilibrium contact angle. We present two numerical methods to discretize the interaction forces that enter the model; these two approaches differ in complexity and convergence. To validate the computational framework, we consider the application of these models to simulate two-dimensional drops at equilibrium, as well as drop spreading. We demonstrate that the model, by including the underlying physics, captures contact line dynamics for arbitrary contact angles. More generally, the approach permits novel means to study contact lines, as well as a diverse range of phenomena that previously could not be addressed in direct simulations.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-09-03T21:59:07Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Journal of Computational Physics 294 (2015) 243-257</arxiv:journal_ref>
+    <author>
+      <name>Kyle Mahady</name>
+    </author>
+    <author>
+      <name>Shahriar Afkhami</name>
+    </author>
+    <author>
+      <name>Lou Kondic</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcp.2015.03.051</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcp.2015.03.051" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.09323v1</id>
+    <title>Numerical study of extreme mechanical force exerted by a turbulent flow on a bluff body by direct and rare-event sampling techniques</title>
+    <updated>2020-05-19T09:42:13Z</updated>
+    <link href="https://arxiv.org/abs/2005.09323v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.09323v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study investigates, by means of numerical simulations, extreme mechanical force exerted by a turbulent flow impinging on a bluff body, and examines the relevance of two distinct rare-event algorithms to efficiently sample these events. The drag experienced by a square obstacle placed in a turbulent channel flow (in two dimensions) is taken as a representative case study. Direct sampling shows that extreme fluctuations are closely related to the presence of a strong vortex blocked in the near wake of the obstacle. This vortex is responsible for a significant pressure drop between the forebody and the base of the obstacle, thus yielding a very high value of the drag. Two algorithms are then considered to speed up the sampling of such flow scenarii, namely the AMS and the GKTL algorithms. The general idea behind these algorithms is to replace a long simulation by a set of much shorter ones, running in parallel, with dynamics that are replicated or pruned, according to some specific rules designed to sample large-amplitude events more frequently. These algorithms have been shown to be relevant for a wide range of problems in statistical physics, computer science, biochemistry. The present study is the first application to a fluid-structure interaction problem. Practical evidence is given that the fast sweeping time of turbulent fluid structures past the obstacle has a strong influence on the efficiency of the rare-event algorithm. While the AMS algorithm does not yield significant run-time savings as compared to direct sampling, the GKTL algorithm appears to be effective to sample very efficiently extreme fluctuations of the time-averaged drag and estimate related statistics such as return times.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-19T09:42:13Z</published>
+    <arxiv:comment>Published in Journal of Fluid Mechanics, Volume 895 (Received 19 October 2019; revised 4 April 2020; accepted 8 April 2020)</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>Journal of Fluid Mechanics, 895, A19 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Thibault Lestang</name>
+    </author>
+    <author>
+      <name>Freddy Bouchet</name>
+    </author>
+    <author>
+      <name>Emmanuel Lévêque</name>
+    </author>
+    <arxiv:doi>10.1017/jfm.2020.293</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/jfm.2020.293" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.24694v1</id>
+    <title>Encoding strategies for quantum enhanced fluid simulations: opportunities and challenges</title>
+    <updated>2026-04-27T16:54:46Z</updated>
+    <link href="https://arxiv.org/abs/2604.24694v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.24694v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum computing has emerged as a powerful potential accelerator for computational fluid dynamics (CFD), but whether this promise can be realized in practice depends on how fluid information is encoded on quantum hardware. This review provides an architecture-agnostic assessment of encoding strategies for quantum-enhanced fluid simulation, focusing on the trade-offs they impose on state preparation, measurement, boundary treatment, nonlinear dynamics, and temporal evolution. We examine the principal encoding paradigms used in the literature and relate them to representative quantum algorithms for fluid simulation. Through these examples, we show that encoding choices fundamentally shape both the algorithm itself and also the practical feasibility of quantum CFD. For example, highly compact encodings can offer attractive asymptotic advantages but might introduce severe bottlenecks in readout, state preparation, and nonlinear processing, whereas less compact representations may simplify interactions and improve compatibility with analog and near-term hardware. No single encoding is universally optimal, rather the most suitable choice depends strongly on the structure of the fluid problem, the computational objective and the constraints of the target quantum platform. We therefore argue that encoding should be treated as a primary design variable in quantum CFD and revisited iteratively throughout the design pipeline, as different algorithmic components interact and influence one another.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-27T16:54:46Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>2026 Quantum Sci. Technol. 11 043003</arxiv:journal_ref>
+    <author>
+      <name>Omer Rathore</name>
+    </author>
+    <author>
+      <name>Alastair Basden</name>
+    </author>
+    <author>
+      <name>Nicholas Chancellor</name>
+    </author>
+    <author>
+      <name>Halim Kusumaatmaja</name>
+    </author>
+    <arxiv:doi>10.1088/2058-9565/aea01c</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/2058-9565/aea01c" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/physics/0409104v1</id>
+    <title>Possibilities of Simulation of Fluid Flows Using the Modern CFD Software Tools</title>
+    <updated>2004-09-20T20:06:47Z</updated>
+    <link href="https://arxiv.org/abs/physics/0409104v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/physics/0409104v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The article reviews fluid flow models implemented in the leading CFD software tools and designed for simulation of multi-component and multi-phase flows, compressible flows, flows with heat transfer, cavitation and other phenomena. The article shows that these software tools (CFX, Fluent, STAR-CD, etc.) allow for adequate simulation of complex physical effects of different nature, even for problems where performing of physical experiment is extremely difficult.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.ed-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-09-20T20:06:47Z</published>
+    <arxiv:comment>PDF, 12 pages, no figures</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Alexey N. Kochevsky</name>
+      <arxiv:affiliation>Sumy State University</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.16568v1</id>
+    <title>Quantum lattice Boltzmann method for simulating nonlinear fluid dynamics</title>
+    <updated>2025-02-23T13:25:35Z</updated>
+    <link href="https://arxiv.org/abs/2502.16568v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.16568v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum computing holds great promise to accelerate scientific computations in fluid dynamics and other classical physical systems. While various quantum algorithms have been proposed for linear flows, developing quantum algorithms for nonlinear problems remains a significant challenge. We introduce a novel node-level ensemble description of lattice gas for simulating nonlinear fluid dynamics on a quantum computer. This approach combines the advantages of the lattice Boltzmann method, which offers low-dimensional representation, and lattice gas cellular automata, which provide linear collision treatment. Building on this framework, we propose a quantum lattice Boltzmann method that relies on linear operations with medium dimensionality. We validated the algorithm through comprehensive simulations of benchmark cases, including vortex-pair merging and decaying turbulence on $2048^2$ computational grid points. The results demonstrate remarkable agreement with direct numerical simulation, effectively capturing the essential nonlinear mechanisms of fluid dynamics. This work offers valuable insights into developing quantum algorithms for other nonlinear problems, and potentially advances the application of quantum computing across various transport phenomena in engineering.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-23T13:25:35Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Boyuan Wang</name>
+    </author>
+    <author>
+      <name>Zhaoyuan Meng</name>
+    </author>
+    <author>
+      <name>Yaomin Zhao</name>
+    </author>
+    <author>
+      <name>Yue Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0904.4293v1</id>
+    <title>Parameter dependences of convection driven dynamos in rotating spherical fluid shells</title>
+    <updated>2009-04-28T01:55:13Z</updated>
+    <link href="https://arxiv.org/abs/0904.4293v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0904.4293v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  For the understanding of planetary and stellar dynamos an overview of the major parameter dependences of convection driven dynamos in rotating spherical fluid shells is desirable. Although the computationally accessible parameter space is limited, earlier work is extended with emphasis on higher Prandtl numbers and uniform heat flux condition at the outer boundary. The transition from dynamos dominated by non-axisymmetric components of the magnetic field to those dominated by the axisymmetric components depends on the magnetic Prandtl number as well as on the ordinary Prandtl number for higher values of the rotation parameter $τ$. The dependence of the transition on the latter parameter is also discussed. A variety of oscillating dynamos is presented and interpreted in terms of dynamo waves, standing oscillation or modified relaxation oscillations.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.geo-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.space-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-04-28T01:55:13Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Geophys. Astrophys. Fluid Dyn., 100(4-5), pp. 341-361, 2006</arxiv:journal_ref>
+    <author>
+      <name>F. H. Busse</name>
+    </author>
+    <author>
+      <name>R. D. Simitev</name>
+    </author>
+    <arxiv:doi>10.1080/03091920600784873</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/03091920600784873" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1904.11386v3</id>
+    <title>Mesoscale simulation of soft particles with tunable contact angle in multi-component fluids</title>
+    <updated>2019-08-30T12:51:46Z</updated>
+    <link href="https://arxiv.org/abs/1904.11386v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1904.11386v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Soft particles at fluid interfaces play an important role in many aspects of our daily life, such as the food industry, paints and coatings, and medical applications. Analytical methods are not capable of describing the emergent effects of the complex dynamics of suspensions of many soft particles, whereas experiments typically either only capture bulk properties or require invasive methods. Computational methods are therefore a great tool to complement experimental work. However, an efficient and versatile numerical method is needed to model dense suspensions of many soft particles. In this article we propose a method to simulate soft particles in a multi-component fluid, both at and near fluid-fluid interfaces, based on the lattice Boltzmann method, and characterize the error stemming from the fluid-structure coupling for the particle equilibrium shape when adsorbed onto a fluid-fluid interface. Furthermore, we characterize the influence of the preferential contact angle of the particle surface and the particle softness on the vertical displacement of the center of mass relative to the fluid interface. Finally, we demonstrate the capability of our model by simulating a soft capsule adsorbing onto a fluid-fluid interface with a shear flow parallel to the interface, and the covering of a droplet suspended in another fluid by soft particles with different wettability.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-04-25T14:41:17Z</published>
+    <arxiv:comment>16 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>Phys. Rev. E 100, 033309 (2019)</arxiv:journal_ref>
+    <author>
+      <name>Maarten Wouters</name>
+    </author>
+    <author>
+      <name>Othmane Aouane</name>
+    </author>
+    <author>
+      <name>Timm Krueger</name>
+    </author>
+    <author>
+      <name>Jens Harting</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevE.100.033309</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevE.100.033309" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1909.13412v2</id>
+    <title>Numerical simulation method for Brownian particles dispersed in incompressible fluids</title>
+    <updated>2019-10-29T02:10:07Z</updated>
+    <link href="https://arxiv.org/abs/1909.13412v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1909.13412v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a numerical scheme for simulating the dynamics of Brownian particles suspended in a fluid. The motion of the particles is tracked by the Langevin equation, whereas the host fluid flow is analyzed by using the lattice Boltzmann method. The friction force between a particle and the fluid is evaluated correctly based on the velocity difference at the position of the particle. The coupling method accurately reproduces the long-time tail observed in the velocity auto-correlation function. We also show that the fluctuation-dissipation relation holds between the relaxation of a single particle and the velocity autocorrelation function of fluctuating particles.</summary>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-09-30T00:58:36Z</published>
+    <arxiv:comment>5 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.mes-hall"/>
+    <arxiv:journal_ref>Chemical Physics Letters, 737, 136809 (2019)</arxiv:journal_ref>
+    <author>
+      <name>Hiroaki Yoshida</name>
+    </author>
+    <author>
+      <name>Tomoyuki Kinjo</name>
+    </author>
+    <author>
+      <name>Hitoshi Washizu</name>
+    </author>
+    <arxiv:doi>10.1016/j.cplett.2019.136809</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cplett.2019.136809" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.12971v2</id>
+    <title>Differentiability in Unrolled Training of Neural Physics Simulators on Transient Dynamics</title>
+    <updated>2024-10-10T16:27:52Z</updated>
+    <link href="https://arxiv.org/abs/2402.12971v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.12971v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unrolling training trajectories over time strongly influences the inference accuracy of neural network-augmented physics simulators. We analyze this in three variants of training neural time-steppers. In addition to one-step setups and fully differentiable unrolling, we include a third, less widely used variant: unrolling without temporal gradients. Comparing networks trained with these three modalities disentangles the two dominant effects of unrolling, training distribution shift and long-term gradients. We present detailed study across physical systems, network sizes and architectures, training setups, and test scenarios. It also encompasses two simulation modes: In prediction setups, we rely solely on neural networks to compute a trajectory. In contrast, correction setups include a numerical solver that is supported by a neural network. Spanning these variations, our study provides the empirical basis for our main findings: Non-differentiable but unrolled training with a numerical solver in a correction setup can yield substantial improvements over a fully differentiable prediction setup not utilizing this solver. The accuracy of models trained in a fully differentiable setup differs compared to their non-differentiable counterparts. Differentiable ones perform best in a comparison among correction networks as well as among prediction setups. For both, the accuracy of non-differentiable unrolling comes close. Furthermore, we show that these behaviors are invariant to the physical system, the network architecture and size, and the numerical scheme. These results motivate integrating non-differentiable numerical simulators into training setups even if full differentiability is unavailable. We show the convergence rate of common architectures to be low compared to numerical algorithms. This motivates correction setups combining neural and numerical parts which utilize benefits of both.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-20T12:40:31Z</published>
+    <arxiv:comment>Project Page: https://ge.in.tum.de/publications/how-temporal-unrolling-supports-neural-physics-simulators/ , Github Page: https://github.com/tum-pbs/unrolling</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <author>
+      <name>Bjoern List</name>
+    </author>
+    <author>
+      <name>Li-Wei Chen</name>
+    </author>
+    <author>
+      <name>Kartik Bali</name>
+    </author>
+    <author>
+      <name>Nils Thuerey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1701.05610v2</id>
+    <title>PATCHWORK: A Multipatch Infrastructure for Multiphysics/Multiscale/Multiframe Fluid Simulations</title>
+    <updated>2018-05-14T15:12:12Z</updated>
+    <link href="https://arxiv.org/abs/1701.05610v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1701.05610v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a "multipatch" infrastructure for numerical simulation of fluid problems in which sub-regions require different gridscales, different grid geometries, different physical equations, or different reference frames. Its key element is a sophisticated client-router-server framework for efficiently linking processors supporting different regions ("patches") that must exchange boundary data. This infrastructure may be used with a wide variety of fluid dynamics codes; the only requirement is that their primary dependent variables be the same in all patches, e.g., fluid mass density, internal energy density, and velocity. Its structure can accommodate either Newtonian or relativistic dynamics. The overhead imposed by this system is both problem- and computer cluster architecture-dependent. Compared to a conventional simulation using the same number of cells and processors, the increase in runtime can be anywhere from negligible to a factor of a few; however, one of the infrastructure's advantages is that it can lead to a very large reduction in the total number of zone-updates.</summary>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-01-19T21:39:43Z</published>
+    <arxiv:comment>24 pages, 15 figures, accepted for publication in ApJ</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.IM"/>
+    <author>
+      <name>Hotaka Shiokawa</name>
+    </author>
+    <author>
+      <name>Roseanne M. Cheng</name>
+    </author>
+    <author>
+      <name>Scott C. Noble</name>
+    </author>
+    <author>
+      <name>Julian H. Krolik</name>
+    </author>
+    <arxiv:doi>10.3847/1538-4357/aac2dd</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3847/1538-4357/aac2dd" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.11384v2</id>
+    <title>Classical Density Functional Theory Reveals Structural Information of H2 and CH4 Fluids Adsorbed in MOF-5</title>
+    <updated>2023-07-05T11:39:07Z</updated>
+    <link href="https://arxiv.org/abs/2303.11384v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.11384v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study employs classical Density Functional Theory (cDFT) to investigate the adsorption isotherms and structural information of H2 and CH4 fluids inside MOF-5. The results indicate that the adsorption of both fluids is highly dependent on the fluid temperature and the shape of the MOF-5 structure. Specifically, the CH4 molecules exhibit stronger interactions with the MOF-5 framework, resulting in a greater adsorbed quantity compared to H2. Additionally, the cDFT calculations reveal that the adsorption process is influenced by the fluid-fluid spatial correlations between the fluid molecules and the external potential produced by the MOF-5 solid atoms. These findings are supported by comparison with experimental data of adsorbed amount and the structure factor of the adsorbed fluid inside the MOF-5. We demonstrate the importance of choosing the appropriate grid size in calculating the adsorption isotherm and the fluid structure factors within the MOF-5. Overall, this work provides valuable insights into the adsorption mechanism of H2 and CH4 in MOF-5, emphasizing the importance of considering the structural properties of the adsorbed fluids in MOFs for predicting and designing their gas storage capacity at different thermodynamic conditions.</summary>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-20T18:35:40Z</published>
+    <arxiv:comment>13 pages, 11 figures, 2 supplementary movies, Published in Fluid Phase Equilibria Journal</arxiv:comment>
+    <arxiv:primary_category term="physics.chem-ph"/>
+    <author>
+      <name>Elvis do A. Soares</name>
+    </author>
+    <author>
+      <name>Amaro G. Barreto</name>
+    </author>
+    <author>
+      <name>Frederico W. Tavares</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1806.00378v1</id>
+    <title>High-Order Computational Fluid Dynamics Simulations of a Spinning Golf Ball</title>
+    <updated>2018-05-29T23:02:48Z</updated>
+    <link href="https://arxiv.org/abs/1806.00378v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1806.00378v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents the first high-order computational fluid dynamics (CFD) simulations of static and spinning golf balls at realistic flow conditions. The present results are shown to capture the complex fluid dynamics inside the dimples which lead to drag reduction versus a smooth sphere, and compare well to previous experimental and computational studies. The high--order Flux Reconstruction method has been paired with the Artificial Boundary overset method to enable simplified mesh generation and grid motion. The compressible Navier--Stokes equations are modeled using a scale--resolving Large Eddy Simulation (LES) approach with no sub--grid models. The codes implementing these methods have been implemented for NVIDIA Graphical Processing Units (GPUs), enabling large speedups over traditional computer hardware. The new method allows for the simulation of golf balls, and other objects at similar moderate Reynolds numbers, to be simulated in a matter of days on large computing clusters. The use of CFD for the design of objects such as golf balls and other sports balls is now within reach.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-05-29T23:02:48Z</published>
+    <arxiv:comment>Preprint submitted to Sports Engineering. arXiv admin note: substantial text overlap with arXiv:1711.07663</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Jacob Crabill</name>
+    </author>
+    <author>
+      <name>Freddie Witherden</name>
+    </author>
+    <author>
+      <name>Antony Jameson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2304.05410v1</id>
+    <title>Ensemble Fluid Simulations on Quantum Computers</title>
+    <updated>2023-04-11T16:51:02Z</updated>
+    <link href="https://arxiv.org/abs/2304.05410v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.05410v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We discuss the viability of ensemble simulations of fluid flows on quantum computers. The basic idea is to formulate a functional Liouville equation for the probability distribution of the flow field configuration and recognize that, due to its linearity, such an equation is in principle more amenable to quantum computing than the equations of fluid motion. After suitable marginalization and associated closure, the Liouville approach is shown to require several hundreds of logical qubits, hence calling for a major thrust in current noise correction and mitigation techniques.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-11T16:51:02Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Sauro Succi</name>
+    </author>
+    <author>
+      <name>Wael Itani</name>
+    </author>
+    <author>
+      <name>Katepalli R. Sreenivasan</name>
+    </author>
+    <author>
+      <name>Rene Steijl</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.10208v4</id>
+    <title>The Neural Particle Method -- An Updated Lagrangian Physics Informed Neural Network for Computational Fluid Dynamics</title>
+    <updated>2020-06-03T09:50:56Z</updated>
+    <link href="https://arxiv.org/abs/2003.10208v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.10208v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Numerical simulation is indispensable in industrial design processes. It can replace expensive experiments and even reduce the need for prototypes. While products designed with the aid of numerical simulation undergo continuous improvement, this must also be true for numerical simulation itself. Up to date, no general purpose numerical method is available which can accurately resolve a variety of physics ranging from fluid to solid mechanics including large deformations and free surface flow phenomena. These complex multi-physics problems occur for example in Additive Manufacturing processes. In this sense, the recent developments in Machine Learning display promise for numerical simulation. It has recently been shown that instead of solving a system of equations as in standard numerical methods, a neural network can be trained solely based on initial and boundary conditions. Neural networks are smooth, differentiable functions that can be used as a global ansatz for Partial Differential Equations (PDEs). While this idea dates back to more than 20 years ago [Lagaris et al., 1998], it is only recently that an approach for the solution of time dependent problems has been developed [Raissi et al., 2019]. With the latter, implicit Runge Kutta schemes with unprecedented high order have been constructed to solve scalar-valued PDEs. We build on the aforementioned work in order to develop an Updated Lagrangian method for the solution of incompressible free surface flow subject to the inviscid Euler equations. The method is easy to implement and does not require any specific algorithmic treatment which is usually necessary to accurately resolve the incompressibility constraint. Due to its meshfree character, we will name it the Neural Particle Method (NPM). It will be demonstrated that the NPM remains stable and accurate even if the location of discretization points is highly irregular.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-18T21:42:52Z</published>
+    <arxiv:comment>In review by Computer Methods in Applied Mechanics and Engineering</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Henning Wessels</name>
+    </author>
+    <author>
+      <name>Christian Weißenfels</name>
+    </author>
+    <author>
+      <name>Peter Wriggers</name>
+    </author>
+    <arxiv:doi>10.1016/j.cma.2020.113127</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cma.2020.113127" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2101.11856v1</id>
+    <title>GPU Optimization for High-Quality Kinetic Fluid Simulation</title>
+    <updated>2021-01-28T08:02:15Z</updated>
+    <link href="https://arxiv.org/abs/2101.11856v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.11856v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fluid simulations are often performed using the incompressible Navier-Stokes equations (INSE), leading to sparse linear systems which are difficult to solve efficiently in parallel. Recently, kinetic methods based on the adaptive-central-moment multiple-relaxation-time (ACM-MRT) model have demonstrated impressive capabilities to simulate both laminar and turbulent flows, with quality matching or surpassing that of state-of-the-art INSE solvers. Furthermore, due to its local formulation, this method presents the opportunity for highly scalable implementations on parallel systems such as GPUs. However, an efficient ACM-MRT-based kinetic solver needs to overcome a number of computational challenges, especially when dealing with complex solids inside the fluid domain. In this paper, we present multiple novel GPU optimization techniques to efficiently implement high-quality ACM-MRT-based kinetic fluid simulations in domains containing complex solids. Our techniques include a new communication-efficient data layout, a load-balanced immersed-boundary method, a multi-kernel launch method using a simplified formulation of ACM-MRT calculations to enable greater parallelism, and the integration of these techniques into a parametric cost model to enable automated parameter search to achieve optimal execution performance. We also extended our method to multi-GPU systems to enable large-scale simulations. To demonstrate the state-of-the-art performance and high visual quality of our solver, we present extensive experimental results and comparisons to other solvers.</summary>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-28T08:02:15Z</published>
+    <arxiv:comment>16 pages, 25 figures, accepted by IEEE Transactions on Visualization and Computer Graphics</arxiv:comment>
+    <arxiv:primary_category term="cs.GR"/>
+    <author>
+      <name>Yixin Chen</name>
+    </author>
+    <author>
+      <name>Wei Li</name>
+    </author>
+    <author>
+      <name>Rui Fan</name>
+    </author>
+    <author>
+      <name>Xiaopei Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0802.3013v2</id>
+    <title>Simulation of Free Surface Compressible Flows Via a Two Fluid Model</title>
+    <updated>2008-03-14T10:03:43Z</updated>
+    <link href="https://arxiv.org/abs/0802.3013v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0802.3013v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The purpose of this communication is to discuss the simulation of a free surface compressible flow between two fluids, typically air and water. We use a two fluid model with the same velocity, pressure and temperature for both phases. In such a numerical model, the free surface becomes a thin three dimensional zone. The present method has at least three advantages: (i) the free-surface treatment is completely implicit; (ii) it can naturally handle wave breaking and other topological changes in the flow; (iii) one can easily vary the Equation of States (EOS) of each fluid (in principle, one can even consider tabulated EOS). Moreover, our model is unconditionally hyperbolic for reasonable EOS.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.ao-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-02-21T10:44:49Z</published>
+    <arxiv:comment>8 pages, 10 figures; OMAE2008, 27th International Conference on Offshore Mechanics and Arctic Engineering. Other authors papers and animations related to this work can be downloaded from: http://www.cmla.ens-cachan.fr/fileadmin/Membres/dutykh/ The paper was slightly modified according to referees comments</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>OMAE2008-57060, pp. 43-50; 8 pages</arxiv:journal_ref>
+    <author>
+      <name>Frederic Dias</name>
+      <arxiv:affiliation>CMLA, ENS de Cachan</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Denys Dutykh</name>
+      <arxiv:affiliation>CMLA, ENS de Cachan</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jean-Michel Ghidaglia</name>
+      <arxiv:affiliation>CMLA, ENS de Cachan</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1115/OMAE2008-57060</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1115/OMAE2008-57060" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.04647v1</id>
+    <title>Fluid-structure coupled simulation framework for lightweight explosion containment structures under large deformations</title>
+    <updated>2024-12-05T22:39:47Z</updated>
+    <link href="https://arxiv.org/abs/2412.04647v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.04647v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Lightweight, single-use explosion containment structures provide an effective solution for neutralizing rogue explosives, combining affordability with ease of transport. This paper introduces a three-stage simulation framework that captures the distinct physical processes and time scales involved in detonation, shock propagation, and large, plastic structural deformations. The hypothesis is that as the structure becomes lighter and more flexible, its dynamic interaction with the gaseous explosion products becomes increasingly significant. Unlike previous studies that rely on empirical models to approximate pressure loads, this framework employs a partitioned procedure to couple a finite volume compressible fluid dynamics solver with a finite element structural dynamics solver. The level set and embedded boundary methods are utilized to track the fluid-fluid and fluid-structure interfaces. The interfacial mass, momentum, and energy fluxes are computed by locally constructing and solving one-dimensional bi-material Riemann problems. A case study is presented involving a thin-walled steel chamber subjected to an internal explosion of $250~\text{g}$ TNT. The result shows a $30\%$ increase in the chamber volume due to plastic deformation, with its strains remaining below the fracture limit. Although the incident shock pulse carries the highest pressure, the subsequent pulses from wave reflections also contribute significantly to structural deformation. The high energy and compressibility of the explosion products lead to highly nonlinear fluid dynamics, with shock speeds varying across both space and time. Comparisons with simpler simulation methods reveal that decoupling the fluid and structural dynamics overestimates the plastic strain by $43.75\%$, while modeling the fluid dynamics as a transient pressure load fitted to the first shock pulse underestimates the plastic strain by $31.25\%$.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-05T22:39:47Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Aditya Narkhede</name>
+    </author>
+    <author>
+      <name>Shafquat Islam</name>
+    </author>
+    <author>
+      <name>Xingsheng Sun</name>
+    </author>
+    <author>
+      <name>Kevin Wang</name>
+    </author>
+    <arxiv:doi>10.1016/j.ijimpeng.2025.105238</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ijimpeng.2025.105238" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.04485v1</id>
+    <title>CFDNet: a deep learning-based accelerator for fluid simulations</title>
+    <updated>2020-05-09T18:06:09Z</updated>
+    <link href="https://arxiv.org/abs/2005.04485v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.04485v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>CFD is widely used in physical system design and optimization, where it is used to predict engineering quantities of interest, such as the lift on a plane wing or the drag on a motor vehicle. However, many systems of interest are prohibitively expensive for design optimization, due to the expense of evaluating CFD simulations. To render the computation tractable, reduced-order or surrogate models are used to accelerate simulations while respecting the convergence constraints provided by the higher-fidelity solution. This paper introduces CFDNet -- a physical simulation and deep learning coupled framework, for accelerating the convergence of Reynolds Averaged Navier-Stokes simulations. CFDNet is designed to predict the primary physical properties of the fluid including velocity, pressure, and eddy viscosity using a single convolutional neural network at its core. We evaluate CFDNet on a variety of use-cases, both extrapolative and interpolative, where test geometries are observed/not-observed during training. Our results show that CFDNet meets the convergence constraints of the domain-specific physics solver while outperforming it by 1.9 - 7.4x on both steady laminar and turbulent flows. Moreover, we demonstrate the generalization capacity of CFDNet by testing its prediction on new geometries unseen during training. In this case, the approach meets the CFD convergence criterion while still providing significant speedups over traditional domain-only models.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-09T18:06:09Z</published>
+    <arxiv:comment>It has been accepted and almost published in the International Conference in Supercomputing (ICS) 2020</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Octavi Obiols-Sales</name>
+    </author>
+    <author>
+      <name>Abhinav Vishnu</name>
+    </author>
+    <author>
+      <name>Nicholas Malaya</name>
+    </author>
+    <author>
+      <name>Aparna Chandramowlishwaran</name>
+    </author>
+    <arxiv:doi>10.1145/3392717.3392772</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3392717.3392772" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.00836v1</id>
+    <title>A level set-based solver for two-phase incompressible flows: Extension to magnetic fluids</title>
+    <updated>2024-06-02T19:05:11Z</updated>
+    <link href="https://arxiv.org/abs/2406.00836v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.00836v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Development of a two-phase incompressible solver for magnetic flows in the magnetostatic case is presented. The proposed numerical toolkit couples the Navier-Stokes equations of hydrodynamics with Maxwell's equations of electromagnetism to model the behaviour of magnetic flows in the presence of a magnetic field. To this end, a rigorous implementation of a second-order two-phase solver for incompressible nonmagnetic flows is introduced first. This solver is implemented in the finite-difference framework, where a fifth-order conservative level set method is employed to capture the evolution of the interface, along with an incompressible solver based on the projection scheme to model the fluids. The solver demonstrates excellent performance even with high density ratios across the interface (Atwood number $\approx 1$), while effectively preserving the mass conservation property. Subsequently, the numerical discretization of Maxwell's equations under the magnetostatic assumption is described in detail, utilizing the vector potential formulation. The primary second-order solver for two-phase flows is extended to the case of magnetic flows, by incorporating the Lorentz force into the momentum equation, accounting for high magnetic permeability ratios across the interface. The implemented solver is then utilized for examining the deformation of ferrofluid droplets in both quiescent and shear flow regimes across various susceptibility values of the droplets. The results suggest that increasing the susceptibility value of the ferrofluid droplet can affect its deformation and rotation in low capillary regimes. In higher capillary flows, increasing the magnetic permeability jump across the interface can further lead to droplet breakup as well. The effect of this property is also investigated for the Rayleigh-Taylor instability growth in magnetic fluids.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-02T19:05:11Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>International Journal of Computational Fluid Dynamics 37, 565-606, 2023</arxiv:journal_ref>
+    <author>
+      <name>Paria Makaremi-Esfarjani</name>
+    </author>
+    <author>
+      <name>Andrew J. Higgins</name>
+    </author>
+    <author>
+      <name>Alireza Najafi-Yazdi</name>
+    </author>
+    <arxiv:doi>10.1080/10618562.2024.2334073</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/10618562.2024.2334073" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/comp-gas/9905002v1</id>
+    <title>Construction of Molecular Dynamics Like Cellular Automata Models for Simulation of Compressible Fluid Dynamic Systems</title>
+    <updated>1999-05-13T22:19:54Z</updated>
+    <link href="https://arxiv.org/abs/comp-gas/9905002v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/comp-gas/9905002v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  This study aims at finding a method for constructing molecular dynamics like models using the formalism of cellular automata for fast simulation of fluid dynamic systems (including compressible phenomena). In as much as the results indicate, the attempt is successful. A systematic method for constructing cellular automata models of fluid dynamic systems is discovered and proposed following a review of the existing developments. The considerations required for constructing such models for fluid dynamic systems consisting of particles with arbitrary interaction potentials and existing over arbitrary spatial lattices are outlined. The method is illustrated by constructing a model for simulation of systems of particles moving with unit speed along the links of an underlying square spatial lattice. Using this model, two two-dimensional systems are simulated and studied for a number of model and system parameters. For almost all the model and system parameters, the results are found to be in complete agreement with the available theoretical predictions. For some model parameters, results show (expected) departure from theoretical predictions which is explained.</summary>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1999-05-13T22:19:54Z</published>
+    <arxiv:comment>Ph.D. thesis. Approximately 300 pages including 11 abbreviations, 23 tables and 97 figures. LaTeX source with included style files. (Source distribution is withheld on the request of the author.) Presently at Department of Theoretical Physics, Tata Institute of Fundamantal Research, Mumbai, India</arxiv:comment>
+    <arxiv:primary_category term="nlin.CG"/>
+    <author>
+      <name>Himanshu Agrawal</name>
+      <arxiv:affiliation>Department of Aerospace Engineering, Indian Institute of Technology, Kanpur, India</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1803.00417v5</id>
+    <title>Highly parallelisable simulations of time-dependent viscoplastic fluid flow simulations with structured adaptive mesh refinement</title>
+    <updated>2018-08-20T11:33:25Z</updated>
+    <link href="https://arxiv.org/abs/1803.00417v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1803.00417v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present the extension of an efficient and highly parallelisable framework for incompressible fluid flow simulations to viscoplastic fluids. The system is governed by incompressible conservation of mass, the Cauchy momentum equation and a generalised Newtonian constitutive law. In order to simulate a wide range of viscoplastic fluids, we employ the Herschel-Bulkley model for yield-stress fluids with nonlinear stress-strain dependency above the yield limit. We utilise Papanastasiou regularisation in our algorithm to deal with the singularity in apparent viscosity. The resulting system of partial differential equations is solved using the IAMR code (Incompressible Adaptive Mesh Refinement), which uses second-order Godunov methodology for the advective terms and semi-implicit diffusion in the context of an approximate projection method to solve on adaptively refined meshes. By augmenting the IAMR code with the ability to simulate regularised Herschel-Bulkley fluids, we obtain efficient numerical software for time-dependent viscoplastic flow in three dimensions, which can be used to investigate systems not considered previously due to computational expense. We validate results from simulations using this new capability against previously published data for Bingham plastics and power-law fluids in the two-dimensional lid-driven cavity. In doing so, we expand the range of Bingham and Reynolds numbers which have been considered in the benchmark tests. Moreover, extensions to time-dependent flow of Herschel-Bulkley fluids and three spatial dimensions offer new insights into the flow of viscoplastic fluids in this test case, and we provide missing benchmark results for these extensions.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-03-01T15:00:37Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Physics of Fluids 30 (2018) 093102</arxiv:journal_ref>
+    <author>
+      <name>Knut Sverdrup</name>
+    </author>
+    <author>
+      <name>Nikolaos Nikiforakis</name>
+    </author>
+    <author>
+      <name>Ann Almgren</name>
+    </author>
+    <arxiv:doi>10.1063/1.5049202</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1063/1.5049202" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.14229v2</id>
+    <title>Investigating the migration of immiscible contaminant fluid flow in homogeneous and heterogeneous aquifers with high-precision numerical simulations</title>
+    <updated>2022-03-28T10:11:57Z</updated>
+    <link href="https://arxiv.org/abs/2112.14229v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.14229v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Numerical modeling of the migration of three-phase immiscible fluid flow in variably saturated zones is challenging due to the different behavior of the system between unsaturated and saturated zones. This behavior results in the use of different numerical methods for the numerical simulation of the fluid flow depending on whether it is in the unsaturated or saturated zones. This paper shows that using a high-resolution shock-capturing conservative method to resolve the nonlinear governing coupled partial differential equations of a three-phase immiscible fluid flow allows the numerical simulation of the system through both zones providing a unitary vision (and resolution) of the migration of an immiscible contaminant problem within a porous medium. In particular, using different initial scenarios (including impermeable 'lenses' in heterogeneous aquifers), three-dimensional numerical simulation results are presented on the temporal evolution of the contaminant migration following the saturation profiles of the three-phases fluids flow in variably saturated zones. It is considered either light nonaqueous phase liquid with a density less than the water, or dense nonaqueous phase liquid, which has densities greater than the water initially released in unsaturated dry soil. Our study shows that the fate of the migration of immiscible contaminants in variably saturated zones can be accurately described, using a unique mathematical conservative model, with different evolution depending on the value of the system's physical parameters, including the contaminant density, and accurately tracking the evolution of the sharp (shock) contaminant front.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-28T17:26:30Z</published>
+    <arxiv:comment>37 pages, 18 figures. Typos corrected. References added. Results unchanged. Accepted for publication in PLOS ONE</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>PLoS ONE 2022; 17(4): e0266486</arxiv:journal_ref>
+    <author>
+      <name>Alessandra Feo</name>
+    </author>
+    <author>
+      <name>Fulvio Celico</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pone.0266486</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pone.0266486" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.04335v2</id>
+    <title>GPU-Accelerated Simulations of Moving Boundary Problems and Fluid-Structure Interaction at Extreme Scales</title>
+    <updated>2026-06-24T04:20:07Z</updated>
+    <link href="https://arxiv.org/abs/2605.04335v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.04335v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Computational fluid dynamics and fluid-structure interaction simulations involving moving and deforming bodies is extremely hard. In this work, we present a graphical processing unit (GPU) optimized implementation of the sharp-interface immersed boundary method. The method allows performing simulation around complex stationary as well as moving bodies on a Cartesian grid. We base our implementation on the ViCar3D framework and make use of OpenACC, CUDA, NCCL and MPI. We test the implementation across grid sizes ranging from O(10million) to O(1billion) points and achieved a 20X speedup compared to existing CPU implementation. We next present our multi-GPU implementation by utilizing CUDA streams and NCCL communicators. This enables us to obtain a &gt;90% strong and weak scaling efficiencies. Next we demonstrate the capability of the developed software to simulate a turbulent fluid flow and coupled fluid-structure interaction in flapping bat wing in flight at Re=5000.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-05T22:41:54Z</published>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <author>
+      <name>Sushrut Kumar</name>
+    </author>
+    <author>
+      <name>Joshua Romero</name>
+    </author>
+    <author>
+      <name>Jung-Hee Seo</name>
+    </author>
+    <author>
+      <name>Massimiliano Fatica</name>
+    </author>
+    <author>
+      <name>Rajat Mittal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.05396v2</id>
+    <title>Cascaded Lattice Boltzmann Modeling and Simulations of Three-Dimensional Non-Newtonian Fluid Flows</title>
+    <updated>2021-01-26T19:15:06Z</updated>
+    <link href="https://arxiv.org/abs/1908.05396v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.05396v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Non-Newtonian fluid flows, especially in three dimensions (3D), arise in numerous settings of interest to physics. Prior studies using the lattice Boltzmann method (LBM) of such flows have so far been limited to mainly to two dimensions and used less robust collision models. In this paper, we develop a new 3D cascaded LBM based on central moments and multiple relaxation times on a three-dimensional, nineteen velocity (D3Q19) lattice for simulation of generalized Newtonian (power law) fluid flows. The relaxation times of the second order moments are varied locally based on the local shear rate and parameterized by the consistency coefficient and the power law index of the nonlinear constitutive relation of the power law fluid. Numerical validation study of the 3D cascaded LBM for various benchmark problems, including the complex 3D non-Newtonian flow in a cubic cavity at different Reynolds numbers and power law index magnitudes encompassing shear thinning and shear thickening fluids, are presented. Furthermore, numerical stability comparisons of the proposed advanced LBM scheme against the LBM based on other collision models, such as the SRT model and MRT model based on raw moments, are made. Numerical results demonstrate the accuracy, second order grid convergence and significant improvements in stability of the 3D cascaded LBM for simulation of 3D non-Newtonian flows of power law fluids.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-15T02:30:30Z</published>
+    <arxiv:comment>41 pages, 14 figures, To appear in Computer Physics Communications</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>Computer Physics Communications, 2021</arxiv:journal_ref>
+    <author>
+      <name>Saad Adam</name>
+    </author>
+    <author>
+      <name>Farzaneh Hajabdollahi</name>
+    </author>
+    <author>
+      <name>Kannan Premnath</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.02121v1</id>
+    <title>Non-invasive imaging assisted CFD simulation of 4D multi-modal fluid flow using In-situ adaptor</title>
+    <updated>2024-08-04T19:28:28Z</updated>
+    <link href="https://arxiv.org/abs/2408.02121v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.02121v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>X-ray Computed Tomography (CT) is used to recover the true surfaces of fluid channels and fed to simulation tool (ANSYS) to create accurate cyber environment. The simulation tool also receives CT-assisted multiphase fluid profiles (belonging to the instance just before the flow starts) as an initial condition.
+  This unique methodology is made possible by using a novel in-situ compact adaptor design is used to create fluid channels that can be placed inside any industrial X-ray CT and fulfill the above objective. It is integrated with an android based App to control the flow once placed inside CT. It is portable and compact enough: (a) to be placed inside various experimental environments, and (b) modular enough to be mounted with multi-modal systems simultaneously.
+  Two key parameters, (a) spatial distribution and (b) the air volume fraction, are measured using two different non-invasive imaging modalities: (a) Electrical Impedance Tomography (EIT) and (d) X-ray Computed Tomography (CT). Simulated outcomes are correlated with the experimental outcomes from both EIT and X-ray CT, showing an agreement of 85 to 98 percent, respectively. Time-averaged electrically conductive fluid flow profile obtained by EIT shows a match with mass mass-attenuated fluid profile obtained by X-ray CT, justifying the utility of an in-situ adaptor. CT assistance for CFD studies can be replaced by EIT assistance as former techniques: (a) scanning time may be relatively slower than the latter, (b) it does not require rotations, (c) economical, and (d) fluid channels need not be placed inside of shielded compartment thus improving practicality. The data of analysis is shared in this work.
+  Multimodal non-invasive imaging provides multiphase flow information, it also differentiates conductive, and mass-attenuated multiphase profiles at common cross-sections.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.app-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-04T19:28:28Z</published>
+    <arxiv:comment>11 Pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Vaishali Sharma</name>
+    </author>
+    <author>
+      <name>Arpit Kumar</name>
+    </author>
+    <author>
+      <name>Snehlata Shakya</name>
+    </author>
+    <author>
+      <name>Mayank Goswami</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.07369v2</id>
+    <title>Lattice Boltzmann simulation of deformable fluid-filled bodies: progress and perspectives</title>
+    <updated>2024-03-15T10:13:24Z</updated>
+    <link href="https://arxiv.org/abs/2312.07369v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.07369v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the rapid development of studies involving droplet microfluidics, drug delivery, cell detection, and microparticle synthesis, among others, many scientists have invested significant efforts to model the flow of these fluid-filled bodies. Motivated by the intricate coupling between hydrodynamics and the interactions of fluid-filled bodies, several methods have been developed. The objective of this review is to present a compact foundation of the methods used in the literature in the context of lattice Boltzmann methods. For hydrodynamics, we focus on the lattice-Boltzmann method due to its specific ability to treat time and spatial-dependent boundary conditions and to incorporate new physical models in a computationally efficient way. We split the existing methods into two groups with regard to the interfacial boundary: fluid-structure and fluid-fluid methods. The fluid-structure methods are characterised by the coupling between fluid dynamics and mechanics of the flowing body, often used in applications involving membranes and similar flexible solid boundaries. We further divide fluid-structure-based methods into two subcategories, those which treat the fluid-structure boundary as a continuum medium and those that treat it as a discrete collection of individual springs and particles. Next, we discuss the fluid-fluid methods, particularly useful for the simulations of fluid-fluid interfaces. We focus on models for immiscible droplets and their interaction in a suspending fluid and describe benchmark tests to validate the models for fluid-filled bodies.</summary>
+    <category term="cond-mat.soft" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-12T15:37:29Z</published>
+    <arxiv:primary_category term="cond-mat.soft"/>
+    <arxiv:journal_ref>Soft Matter,20, 2419-2441(2024)</arxiv:journal_ref>
+    <author>
+      <name>Danilo P. F. Silva</name>
+    </author>
+    <author>
+      <name>Rodrigo C. V. Coelho</name>
+    </author>
+    <author>
+      <name>Ignacio Pagonabarraga</name>
+    </author>
+    <author>
+      <name>Sauro Succi</name>
+    </author>
+    <author>
+      <name>Margarida M. Telo da Gama</name>
+    </author>
+    <author>
+      <name>Nuno A. M. Araújo</name>
+    </author>
+    <arxiv:doi>10.1039/D3SM01648J</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1039/D3SM01648J" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2101.02535v2</id>
+    <title>Convolutional neural networks for fluid flow analysis: toward effective metamodeling and low-dimensionalization</title>
+    <updated>2021-07-22T05:50:32Z</updated>
+    <link href="https://arxiv.org/abs/2101.02535v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.02535v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We focus on a convolutional neural network (CNN), which has recently been utilized for fluid flow analyses, from the perspective on the influence of various operations inside it by considering some canonical regression problems with fluid flow data. We consider two types of CNN-based fluid flow analyses; 1. CNN metamodeling and 2. CNN autoencoder. For the first type of CNN with additional scalar inputs, which is one of the common forms of CNN for fluid flow analysis, we investigate the influence of input placements in the CNN training pipeline. As an example, estimation of force coefficients of an inclined flat plate and two side-by-side cylinders in laminar flows is considered. We find that care should be taken for the placement of additional scalar inputs depending on the problem setting and the complexity of flows that users handle. We then discuss the influence of various parameters and operations on the CNN performance, with the utilization of autoencoder (AE). A two-dimensional turbulence is considered for the demonstration of AE. The results of AE highly rely on the decaying nature. Investigation on the influence of padding operation at a convolutional layer is also performed. The zero padding shows reasonable ability compared to other methods which account for the boundary conditions assumed in the numerical data. Moreover, the effect of the dimensional reduction/extension methods inside CNN is also examined. The CNN model is robust against the difference in dimension reduction operations, while it is sensitive to the dimensional extension methods. The findings of this paper will help us better design a CNN architecture for practical fluid flow analysis</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-07T13:40:51Z</published>
+    <arxiv:comment>24 pages, 20 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Masaki Morimoto</name>
+    </author>
+    <author>
+      <name>Kai Fukami</name>
+    </author>
+    <author>
+      <name>Kai Zhang</name>
+    </author>
+    <author>
+      <name>Aditya G. Nair</name>
+    </author>
+    <author>
+      <name>Koji Fukagata</name>
+    </author>
+    <arxiv:doi>10.1007/s00162-021-00580-0</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00162-021-00580-0" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1707.08900v1</id>
+    <title>Methods for compressible fluid simulation on GPUs using high-order finite differences</title>
+    <updated>2017-07-27T15:05:10Z</updated>
+    <link href="https://arxiv.org/abs/1707.08900v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1707.08900v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We focus on implementing and optimizing a sixth-order finite-difference solver for simulating compressible fluids on a GPU using third-order Runge-Kutta integration. Since graphics processing units perform well in data-parallel tasks, this makes them an attractive platform for fluid simulation. However, high-order stencil computation is memory-intensive with respect to both main memory and the caches of the GPU. We present two approaches for simulating compressible fluids using 55-point and 19-point stencils. We seek to reduce the requirements for memory bandwidth and cache size in our methods by using cache blocking and decomposing a latency-bound kernel into several bandwidth-bound kernels. Our fastest implementation is bandwidth-bound and integrates $343$ million grid points per second on a Tesla K40t GPU, achieving a $3.6 \times$ speedup over a comparable hydrodynamics solver benchmarked on two Intel Xeon E5-2690v3 processors. Our alternative GPU implementation is latency-bound and achieves the rate of $168$ million updates per second.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-07-27T15:05:10Z</published>
+    <arxiv:comment>14 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>Computer Physics Communications, Volume 217, August 2017, Pages 11-22</arxiv:journal_ref>
+    <author>
+      <name>Johannes Pekkilä</name>
+      <arxiv:affiliation>ReSoLVE Center of Excellence, Aalto</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Miikka S. Väisälä</name>
+      <arxiv:affiliation>Department of Physics, University of Helsinki</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Maarit J. Käpylä</name>
+      <arxiv:affiliation>Max-Planck-Institut für Sonnensystemforschung</arxiv:affiliation>
+      <arxiv:affiliation>ReSoLVE Center of Excellence, Aalto</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Petri J. Käpylä</name>
+      <arxiv:affiliation>AIP</arxiv:affiliation>
+      <arxiv:affiliation>ReSoLVE Center of Excellence, Aalto</arxiv:affiliation>
+      <arxiv:affiliation>Max-Planck-Institut für Sonnensystemforschung</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Omer Anjum</name>
+      <arxiv:affiliation>Nokia Solutions and Networks, Finland</arxiv:affiliation>
+      <arxiv:affiliation>ReSoLVE Center of Excellence, Aalto</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1016/j.cpc.2017.03.011</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cpc.2017.03.011" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.08719v1</id>
+    <title>Probabilistic neural network-based reduced-order surrogate for fluid flows</title>
+    <updated>2020-12-16T03:23:48Z</updated>
+    <link href="https://arxiv.org/abs/2012.08719v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.08719v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, there have been a surge in applications of neural networks (NNs) in physical sciences. Although various algorithmic advances have been proposed, there are, thus far, limited number of studies that assess the interpretability of neural networks. This has contributed to the hasty characterization of most NN methods as "black boxes" and hindering wider acceptance of more powerful machine learning algorithms for physics. In an effort to address such issues in fluid flow modeling, we use a probabilistic neural network (PNN) that provide confidence intervals for its predictions in a computationally effective manner. The model is first assessed considering the estimation of proper orthogonal decomposition (POD) coefficients from local sensor measurements of solution of the shallow water equation. We find that the present model outperforms a well-known linear method with regard to estimation. This model is then applied to the estimation of the temporal evolution of POD coefficients with considering the wake of a NACA0012 airfoil with a Gurney flap and the NOAA sea surface temperature. The present model can accurately estimate the POD coefficients over time in addition to providing confidence intervals thereby quantifying the uncertainty in the output given a particular training data set.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.data-an" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-16T03:23:48Z</published>
+    <arxiv:comment>Accepted paper in Third Workshop on Machine Learning and the Physical Sciences (NeurIPS 2020)</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Kai Fukami</name>
+    </author>
+    <author>
+      <name>Romit Maulik</name>
+    </author>
+    <author>
+      <name>Nesar Ramachandra</name>
+    </author>
+    <author>
+      <name>Koji Fukagata</name>
+    </author>
+    <author>
+      <name>Kunihiko Taira</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.03854v1</id>
+    <title>Surrogate Modeling of Fluid Dynamics with a Multigrid Inspired Neural Network Architecture</title>
+    <updated>2021-05-09T07:04:30Z</updated>
+    <link href="https://arxiv.org/abs/2105.03854v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.03854v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Algebraic or geometric multigrid methods are commonly used in numerical solvers as they are a multi-resolution method able to handle problems with multiple scales. In this work, we propose a modification to the commonly-used U-Net neural network architecture that is inspired by the principles of multigrid methods, referred to here as U-Net-MG. We then demonstrate that this proposed U-Net-MG architecture can successfully reduce the test prediction errors relative to the conventional U-Net architecture when modeling a set of fluid dynamic problems. In total, we demonstrate an improvement in the prediction of velocity and pressure fields for the canonical fluid dynamics cases of flow past a stationary cylinder, flow past 2 cylinders in out-of-phase motion, and flow past an oscillating airfoil in both the propulsion and energy harvesting modes. In general, while both the U-Net and U-Net-MG models can model the systems well with test RMSEs of less than 1%, the use of the U-Net-MG architecture can further reduce RMSEs by between 20% and 70%.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-09T07:04:30Z</published>
+    <arxiv:comment>22 pages, 15 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Quang Tuyen Le</name>
+    </author>
+    <author>
+      <name>Chin Chun Ooi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.08361v2</id>
+    <title>A conservative and non-dissipative Eulerian formulation for the simulation of soft solids in fluids</title>
+    <updated>2019-09-16T07:33:49Z</updated>
+    <link href="https://arxiv.org/abs/1902.08361v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.08361v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Soft solids in fluids find wide range of applications in science and engineering, especially in the study of biological tissues and membranes. In this study, an Eulerian finite volume approach has been developed to simulate fully resolved incompressible hyperelastic solids immersed in a fluid. We have adopted the recently developed reference map technique (RMT) by Valkov et. al (J. Appl. Mech., 82, 2015) and assessed multiple improvements for this approach.These modifications maintain the numerical robustness of the solver and allow the simulations without any artificial viscosity in the solid regions (to stabilize the solver). This has also resulted in eliminating the striations ("wrinkles") of the fluid-solid interface that was seen before and hence obviates the need for any additional routines to achieve a smooth interface. An approximate projection method has been used to project the velocity field onto a divergence free field. Cost and accuracy improvements of the modifications on the method have also been discussed.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-22T04:37:40Z</published>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>Journal of Computational Physics 2019</arxiv:journal_ref>
+    <author>
+      <name>Suhas S. Jain</name>
+    </author>
+    <author>
+      <name>Ken Kamrin</name>
+    </author>
+    <author>
+      <name>Ali Mani</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcp.2019.108922</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcp.2019.108922" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/physics/9905001v2</id>
+    <title>Finite Element Simulation of the Motion of a Rigid Body in a Fluid with Free Surface</title>
+    <updated>1999-08-06T20:29:26Z</updated>
+    <link href="https://arxiv.org/abs/physics/9905001v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/physics/9905001v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this work a finite element simulation of the motion of a rigid body in a fluid, with free surface, is described. A completely general referential description (of which both Lagrangian and Eulerian descriptions are special cases) of an incompressible, Newtonian fluid is used. Such a description enables a distorting finite element mesh to be used for the deforming fluid domain.
+  A new scheme for the linearised approximation of the convective term is proposed and the improved, second order accuracy of this scheme is proved. A second theorem, which provides a guideline for the artificial adjustment of the Reynolds number when applying a continuation technique, is also proved. The most effective means of eliminating pressure as a variable and enforcing incompressibility are reviewed. A somewhat novel method to generate finite element meshes automatically about included rigid bodies, and which involves finite element mappings, is described.
+  The approach taken when approximating the free surface, is that it may be treated as a material entity, that is, the material derivative of the free surface is assumed zero. Euler's equations and conservation of linear momentum are used to determine the motion of the rigid body. A predictor-corrector method is used to solve the combined sub-problems. The resulting model is tested in the context of a driven cavity flow, a driven cavity flow with various, included rigid bodies, a die-swell problem, and a Stokes second order wave.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.ao-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1999-05-01T17:03:02Z</published>
+    <arxiv:comment>34 pages, 19 figures, corrected typos</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Computer Methods in Applied Mechanics and Engineering, 175:99-120, 1999</arxiv:journal_ref>
+    <author>
+      <name>S. J. Childs</name>
+    </author>
+    <author>
+      <name>B. D. Reddy</name>
+    </author>
+    <arxiv:doi>10.1016/S0045-7825(98)00322-3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/S0045-7825(98)00322-3" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2108.11076v3</id>
+    <title>A TensorFlow Simulation Framework for Scientific Computing of Fluid Flows on Tensor Processing Units</title>
+    <updated>2022-01-18T18:49:15Z</updated>
+    <link href="https://arxiv.org/abs/2108.11076v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.11076v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A computational fluid dynamics (CFD) simulation framework for fluid-flow prediction is developed on the Tensor Processing Unit (TPU) platform. The TPU architecture is featured with accelerated dense matrix multiplication, large high bandwidth memory, and a fast inter-chip interconnect, making it attractive for high-performance scientific computing. The CFD framework solves the variable-density Navier-Stokes equation using a low-Mach approximation, and the governing equations are discretized by a finite-difference method on a collocated structured mesh. It uses the graph-based TensorFlow as the programming paradigm. The accuracy and performance of this framework is studied both numerically and analytically, specifically focusing on effects of TPU-native single precision floating point arithmetic. The algorithm and implementation are validated with canonical 2D and 3D Taylor-Green vortex simulations. To demonstrate the capability for simulating turbulent flows, simulations are conducted for two configurations, namely decaying homogeneous isotropic turbulence and a turbulent planar jet. Both simulations show good statistical agreement with reference solutions. The performance analysis shows a linear weak scaling and a superlinear strong scaling up to a full TPU v3 pod with 2048 cores.</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-08-25T06:43:45Z</published>
+    <arxiv:comment>Submitted to Computer Physics Communications</arxiv:comment>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <author>
+      <name>Qing Wang</name>
+    </author>
+    <author>
+      <name>Matthias Ihme</name>
+    </author>
+    <author>
+      <name>Yi-Fan Chen</name>
+    </author>
+    <author>
+      <name>John Anderson</name>
+    </author>
+    <arxiv:doi>10.1016/j.cpc.2022.108292</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cpc.2022.108292" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.09330v1</id>
+    <title>WellPINN: Accurate Well Representation for Transient Fluid Pressure Diffusion in Subsurface Reservoirs with Physics-Informed Neural Networks</title>
+    <updated>2025-07-12T16:14:03Z</updated>
+    <link href="https://arxiv.org/abs/2507.09330v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.09330v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurate representation of wells is essential for reliable reservoir characterization and simulation of operational scenarios in subsurface flow models. Physics-informed neural networks (PINNs) have recently emerged as a promising method for reservoir modeling, offering seamless integration of monitoring data and governing physical equations. However, existing PINN-based studies face major challenges in capturing fluid pressure near wells, particularly during the early stage after injection begins. To address this, we propose WellPINN, a modeling workflow that combines the outputs of multiple sequentially trained PINN models to accurately represent wells. This workflow iteratively approximates the radius of the equivalent well to match the actual well dimensions by decomposing the domain into stepwise shrinking subdomains with a simultaneously reducing equivalent well radius. Our results demonstrate that sequential training of superimposing networks around the pumping well is the first workflow that focuses on accurate inference of fluid pressure from pumping rates throughout the entire injection period, significantly advancing the potential of PINNs for inverse modeling and operational scenario simulations. All data and code for this paper will be made openly available at https://github.com/linuswalter/WellPINN.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-12T16:14:03Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Linus Walter</name>
+      <arxiv:affiliation>Global Change Research Group</arxiv:affiliation>
+      <arxiv:affiliation>Department of Civil and Environmental Engineering</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Qingkai Kong</name>
+      <arxiv:affiliation>Lawrence Livermore National Laboratory, Livermore, USA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sara Hanson-Hedgecock</name>
+      <arxiv:affiliation>Global Change Research Group</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Víctor Vilarrasa</name>
+      <arxiv:affiliation>Global Change Research Group</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1029/2025WR041404</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1029/2025WR041404" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.08206v1</id>
+    <title>Lattice Boltzmann methods for simulating non-Newtonian fluids: A comprehensive review</title>
+    <updated>2026-01-13T04:19:44Z</updated>
+    <link href="https://arxiv.org/abs/2601.08206v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.08206v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Non-Newtonian fluids encompass a large family of fluids with additional nonlinear material properties, contributing to non-trivial flow behaviour that cannot be captured through a single constant viscosity term. Common non-Newtonian characteristics include shear-thinning, shear-thickening, viscoplasticity, and viscoelasticity, commonly encountered in everyday fluids, such as ketchup, blood, toothpaste, mud, etc., as well as practical applications involving porous media, cosmetics, food processing, and pharmaceuticals. Due to the complex nature of these fluids, accurate computational fluid dynamics simulations are essential for predicting their behaviour under various flow conditions. Recent advancements have highlighted the growing trend of using the lattice Boltzmann method to solve such complex flows, owing to its ability to handle intricate boundary conditions, ease of including additional multiphysics, and providing computationally efficient parallel simulations. Since the initial review over a decade ago [Phillips &amp; Roberts, IMA J. Appl. Math. 76, 790-816 (2011)], significant advancements have been made to the lattice Boltzmann method to simulate non-Newtonian fluids. Here, we present a comprehensive review of different lattice Boltzmann techniques used to solve non-Newtonian fluid systems, specifically dealing with shear-dependent viscosity, viscoplasticity, and viscoelasticity. In addition, we discuss various benchmark cases that validate these approaches and highlight their growing application to realistic and challenging complex flow problems. We further address outstanding issues in current lattice Boltzmann models, as well as future directions for numerical advancement and application.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-13T04:19:44Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Vedad Dzanic</name>
+    </author>
+    <author>
+      <name>Qiuxiang Huang</name>
+    </author>
+    <author>
+      <name>Christopher S. From</name>
+    </author>
+    <author>
+      <name>Emilie Sauret</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1408.3660v1</id>
+    <title>Physical Formulation and Numerical Algorithm for Simulating N Immiscible Incompressible Fluids Involving General Order Parameters</title>
+    <updated>2014-08-15T21:44:12Z</updated>
+    <link href="https://arxiv.org/abs/1408.3660v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1408.3660v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a physical formulation, and a numerical algorithm, based on a class of general order parameters for simulating the motion of a mixture of $N$ ($N\geqslant 2$) immiscible incompressible fluids with given densities, dynamic viscosities, and pairwise surface tensions. The introduction of general order parameters leads to a more strongly coupled system of phase field equations, in contrast to that with certain special choice of the order parameters. However, the general form enables one to compute the N-phase mixing energy density coefficients in an explicit fashion in terms of the pairwise surface tensions. From the simulation perspective, the increased complexity in the form of the phase field equations with general order parameters in actuality does not cause essential computational difficulties. Our numerical algorithm reformulates the ($N-1$) strongly-coupled phase field equations for general order parameters into $2(N-1)$ Helmholtz-type equations that are completely de-coupled from one another, leading to a computational complexity essentially the same as that of the simpler phase field equations associated with special choice of order parameters. We demonstrate the capabilities of the method developed herein using several test problems involving multiple fluid phases and large contrasts in densities and viscosities among the multitude of fluids. In particular, by comparing simulation results with the Langmuir-de Gennes theory of floating liquid lenses we show that the method produces physically accurate results for multiple fluid phases.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-08-15T21:44:12Z</published>
+    <arxiv:comment>38 pages, 9 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Journal of Computational Physics, 283, 98-128, 2015</arxiv:journal_ref>
+    <author>
+      <name>Suchuan Dong</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcp.2014.11.039</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcp.2014.11.039" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.17823v1</id>
+    <title>Quantum-Inspired Fluid Simulation of 2D Turbulence with GPU Acceleration</title>
+    <updated>2024-06-25T10:31:20Z</updated>
+    <link href="https://arxiv.org/abs/2406.17823v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.17823v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tensor network algorithms can efficiently simulate complex quantum many-body systems by utilizing knowledge of their structure and entanglement. These methodologies have been adapted recently for solving the Navier-Stokes equations, which describe a spectrum of fluid phenomena, from the aerodynamics of vehicles to weather patterns. Within this quantum-inspired paradigm, velocity is encoded as matrix product states (MPS), effectively harnessing the analogy between interscale correlations of fluid dynamics and entanglement in quantum many-body physics. This particular tensor structure is also called quantics tensor train (QTT). By utilizing NVIDIA's cuQuantum library to perform parallel tensor computations on GPUs, our adaptation speeds up simulations by up to 12.1 times. This allows us to study the algorithm in terms of its applicability, scalability, and performance. By simulating two qualitatively different but commonly encountered 2D flow problems at high Reynolds numbers up to $1\times10^7$ using a fourth-order time stepping scheme, we find that the algorithm has a potential advantage over direct numerical simulations in the turbulent regime as the requirements for grid resolution increase drastically. In addition, we derive the scaling $χ=\mathcal{O}(\text{poly}(1/ε))$ for the maximum bond dimension $χ$ of MPS representing turbulent flow fields, with an error $ε$, based on the spectral distribution of turbulent kinetic energy. Our findings motivate further exploration of related quantum algorithms and other tensor network methods.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-25T10:31:20Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Phys. Rev. Research 7 (2025) 013112</arxiv:journal_ref>
+    <author>
+      <name>Leonhard Hölscher</name>
+    </author>
+    <author>
+      <name>Pooja Rao</name>
+    </author>
+    <author>
+      <name>Lukas Müller</name>
+    </author>
+    <author>
+      <name>Johannes Klepsch</name>
+    </author>
+    <author>
+      <name>Andre Luckow</name>
+    </author>
+    <author>
+      <name>Tobias Stollenwerk</name>
+    </author>
+    <author>
+      <name>Frank K. Wilhelm</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevResearch.7.013112</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevResearch.7.013112" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1702.04910v1</id>
+    <title>A comparative study of fluid-particle coupling methods for fully resolved lattice Boltzmann simulations</title>
+    <updated>2017-02-16T10:14:24Z</updated>
+    <link href="https://arxiv.org/abs/1702.04910v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1702.04910v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The direct numerical simulation of particulate systems offers a unique approach to study the dynamics of fluid-solid suspensions by fully resolving the submerged particles and without introducing empirical models. For the lattice Boltzmann method, different variants exist to incorporate the fluid-particle interaction into the simulation. This paper provides a detailed and systematic comparison of two different methods, namely the momentum exchange method and the partially saturated cells method by Noble and Torczynski. Three subvariants of each method are used in the benchmark scenario of a single heavy sphere settling in ambient fluid to study their characteristics and accuracy for particle Reynolds numbers from 185 up to 365. The sphere must be resolved with at least 24 computational cells per diameter to achieve velocity errors below 5%. The momentum exchange method is found to be more accurate in predicting the streamwise velocity component whereas the partially saturated cells method is more accurate in the spanwise components. The study reveals that the resolution should be chosen with respect to the coupling dynamics, and not only based on the flow properties, to avoid large errors in the fluid-particle interaction.</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-02-16T10:14:24Z</published>
+    <arxiv:comment>29 pages, 13 figures, 4 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CE"/>
+    <author>
+      <name>Christoph Rettinger</name>
+    </author>
+    <author>
+      <name>Ulrich Rüde</name>
+    </author>
+    <arxiv:doi>10.1016/j.compfluid.2017.05.033</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.compfluid.2017.05.033" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.13867v1</id>
+    <title>OpenLB-UQ: An Uncertainty Quantification Framework for Incompressible Fluid Flow Simulations</title>
+    <updated>2025-08-19T14:32:10Z</updated>
+    <link href="https://arxiv.org/abs/2508.13867v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.13867v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Uncertainty quantification (UQ) is crucial in computational fluid dynamics to assess the reliability and robustness of simulations, given the uncertainties in input parameters. OpenLB is an open-source lattice Boltzmann method library designed for efficient and extensible simulations of complex fluid dynamics on high-performance computers. In this work, we leverage the efficiency of OpenLB for large-scale flow sampling with a dedicated and integrated UQ module. To this end, we focus on non-intrusive stochastic collocation methods based on generalized polynomial chaos and Monte Carlo sampling. The OpenLB-UQ framework is extensively validated in convergence tests with respect to statistical metrics and sample efficiency using selected benchmark cases, including two-dimensional Taylor--Green vortex flows with up to four-dimensional uncertainty and a flow past a cylinder. Our results confirm the expected convergence rates and show promising scalability, demonstrating robust statistical accuracy as well as computational efficiency. OpenLB-UQ enhances the capability of the OpenLB library, offering researchers a scalable framework for UQ in incompressible fluid flow simulations and beyond.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-19T14:32:10Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Mingliang Zhong</name>
+    </author>
+    <author>
+      <name>Adrian Kummerländer</name>
+    </author>
+    <author>
+      <name>Shota Ito</name>
+    </author>
+    <author>
+      <name>Mathias J. Krause</name>
+    </author>
+    <author>
+      <name>Martin Frank</name>
+    </author>
+    <author>
+      <name>Stephan Simonis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.10865v1</id>
+    <title>Simulating fluid-fluid displacement in a soft capillary tube: How compliance delays interfacial instability and bubble pinch-off</title>
+    <updated>2025-05-16T05:07:50Z</updated>
+    <link href="https://arxiv.org/abs/2505.10865v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.10865v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The displacement of a more viscous fluid by a less viscous immiscible fluid in confined geometries is a fundamental problem in multiphase flows. Recent experiments have shown that such fluid-fluid displacement in micro-capillary tubes can lead to interfacial instabilities and, eventually, bubble pinch-off. A critical yet often overlooked aspect of this system is the effect of the tube's deformability on the onset of interfacial instability and bubble pinch-off. Here, we present a computational fluid-structure interaction model and an algorithm to simulate this fluid-fluid displacement problem in a soft capillary tube. We use a phase-field model for the fluids and a nonlinear hyperelastic model for the solid. Our fluid-structure interaction formulation uses a boundary-fitted approach and we use isogeometric analysis for the spatial discretization. Using this computational framework, we study the effects of inlet capillary number and tube stiffness on the control of interfacial instabilities in a soft capillary tube for both imbibition and drainage. We find that tube compliance delays or even suppresses interfacial instability and bubble pinch-off, a finding that has important implications for flow in soft porous media, bio-microfluidics, and manufacturing processes.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-16T05:07:50Z</published>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>CMAME 448 (2026) 118430</arxiv:journal_ref>
+    <author>
+      <name>Sthavishtha R. Bhopalam</name>
+    </author>
+    <author>
+      <name>Ruben Juanes</name>
+    </author>
+    <author>
+      <name>Hector Gomez</name>
+    </author>
+    <arxiv:doi>10.1016/j.cma.2025.118430</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cma.2025.118430" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.01677v2</id>
+    <title>A fluid simulation system based on the MPS method</title>
+    <updated>2021-08-19T04:21:29Z</updated>
+    <link href="https://arxiv.org/abs/2105.01677v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.01677v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fluid flow simulation is a highly active area with applications in a wide range of engineering problems and interactive systems. Meshless methods like the Moving Particle Semi-implicit (MPS) are a great alternative to deal efficiently with large deformations and free-surface flow. However, mesh-based approaches can achieve higher numerical precision than particle-based techniques with a performance cost. This paper presents a numerically stable and parallelized system that benefits from advances in the literature and parallel computing to obtain an adaptable MPS method. The proposed technique can simulate liquids using different approaches, such as two ways to calculate the particles' pressure, turbulent flow, and multiphase interaction. The method is evaluated under traditional test cases presenting comparable results to recent techniques. This work integrates the previously mentioned advances into a single solution, which can switch on improvements, such as better momentum conservation and less spurious pressure oscillations, through a graphical interface. The code is entirely open-source under the GPLv3 free software license. The GPU-accelerated code reached speedups ranging from 3 to 43 times, depending on the total number of particles. The simulation runs at one fps for a case with approximately 200,000 particles. Code: https://github.com/andreluizbvs/VoxarMPS</summary>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-04T18:00:15Z</published>
+    <arxiv:primary_category term="physics.comp-ph"/>
+    <arxiv:journal_ref>Computer Physics Communications 258 (2021): 107572</arxiv:journal_ref>
+    <author>
+      <name>André Luiz Buarque Vieira-e-Silva</name>
+    </author>
+    <author>
+      <name>Caio José dos Santos Brito</name>
+    </author>
+    <author>
+      <name>Francisco Paulo Magalhães Simões</name>
+    </author>
+    <author>
+      <name>Veronica Teichrieb</name>
+    </author>
+    <arxiv:doi>10.1016/j.cpc.2020.107572</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cpc.2020.107572" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.05799v1</id>
+    <title>Hybrid Fourier Neural Operator-Plasma Fluid Model for Fast and Accurate Multiscale Simulations of High Power Microwave Breakdown</title>
+    <updated>2025-09-06T18:24:33Z</updated>
+    <link href="https://arxiv.org/abs/2509.05799v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.05799v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modeling and simulation of High Power Microwave (HPM) breakdown, a multiscale phenomenon, is computationally expensive and requires solving Maxwell's equations (EM solver) coupled with a plasma continuity equation (plasma solver). In this work, we present a hybrid modeling approach that combines the accuracy of a differential equation-based plasma fluid solver with the computational efficiency of FNO (Fourier Neural Operator) based EM solver. Trained on data from an in-house FDTD-based plasma-fluid solver, the FNO replaces computationally expensive EM field updates, while the plasma solver governs the dynamic plasma response. The hybrid model is validated on microwave streamer formation, due to diffusion ionization mechanism, in a 2D scenario for unseen incident electric fields corresponding to entirely new plasma streamer simulations not included in model training, showing excellent agreement with FDTD based fluid simulations in terms of streamer shape, velocity, and temporal evolution. This hybrid FNO based strategy delivers significant acceleration of the order of 60X compared to traditional simulations for the specified problem size and offers an efficient alternative for computationally demanding multiscale and multiphysics simulations involved in HPM breakdown. Our work also demonstrate how such hybrid pipelines can be used to seamlessly to integrate existing C-based simulation codes with Python-based machine learning frameworks for simulations of plasma science and engineering problems.</summary>
+    <category term="physics.plasm-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-06T18:24:33Z</published>
+    <arxiv:primary_category term="physics.plasm-ph"/>
+    <arxiv:journal_ref>Engineering Applications of Artificial Intelligence, Volume 167, Part 2, 1 March 2026, 113889</arxiv:journal_ref>
+    <author>
+      <name>Kalp Pandya</name>
+    </author>
+    <author>
+      <name>Pratik Ghosh</name>
+    </author>
+    <author>
+      <name>Ajeya Mandikal</name>
+    </author>
+    <author>
+      <name>Shivam Gandha</name>
+    </author>
+    <author>
+      <name>Bhaskar Chaudhury</name>
+    </author>
+    <arxiv:doi>10.1016/j.engappai.2026.113889</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.engappai.2026.113889" title="doi"/>
+  </entry>
+</feed>

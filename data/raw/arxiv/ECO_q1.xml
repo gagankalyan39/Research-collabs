@@ -1,0 +1,1590 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Nq1OOqwA26YC69LVXSm5X9mw5vs</id>
+  <title>arXiv Query: search_query=cat:econ.EM AND (all:causal OR all:inference OR all:econometrics)&amp;id_list=&amp;start=0&amp;max_results=75</title>
+  <updated>2026-11-26T20:01:32Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:econ.EM+AND+(all:causal+OR+(all:inference+OR+all:econometrics))&amp;start=0&amp;max_results=75&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>75</opensearch:itemsPerPage>
+  <opensearch:totalResults>6206</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1912.09104v4</id>
+    <title>Causal Inference and Data Fusion in Econometrics</title>
+    <updated>2023-03-02T17:00:20Z</updated>
+    <link href="https://arxiv.org/abs/1912.09104v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.09104v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Learning about cause and effect is arguably the main goal in applied econometrics. In practice, the validity of these causal inferences is contingent on a number of critical assumptions regarding the type of data that has been collected and the substantive knowledge that is available. For instance, unobserved confounding factors threaten the internal validity of estimates, data availability is often limited to non-random, selection-biased samples, causal effects need to be learned from surrogate experiments with imperfect compliance, and causal knowledge has to be extrapolated across structurally heterogeneous populations. A powerful causal inference framework is required to tackle these challenges, which plague most data analysis to varying degrees. Building on the structural approach to causality introduced by Haavelmo (1943) and the graph-theoretic framework proposed by Pearl (1995), the artificial intelligence (AI) literature has developed a wide array of techniques for causal learning that allow to leverage information from various imperfect, heterogeneous, and biased data sources (Bareinboim and Pearl, 2016). In this paper, we discuss recent advances in this literature that have the potential to contribute to econometric methodology along three dimensions. First, they provide a unified and comprehensive framework for causal inference, in which the aforementioned problems can be addressed in full generality. Second, due to their origin in AI, they come together with sound, efficient, and complete algorithmic criteria for automatization of the corresponding identification task. And third, because of the nonparametric description of structural models that graph-theoretic approaches build on, they combine the strengths of both structural econometrics as well as the potential outcomes framework, and thus offer an effective middle ground between these two literature streams.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-19T10:24:04Z</published>
+    <arxiv:comment>Final accepted version</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Paul Hünermund</name>
+      <arxiv:affiliation>Copenhagen Business School</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Elias Bareinboim</name>
+      <arxiv:affiliation>Columbia University</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1201.0220v1</id>
+    <title>Inference for High-Dimensional Sparse Econometric Models</title>
+    <updated>2011-12-31T04:31:00Z</updated>
+    <link href="https://arxiv.org/abs/1201.0220v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1201.0220v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article is about estimation and inference methods for high dimensional sparse (HDS) regression models in econometrics. High dimensional sparse models arise in situations where many regressors (or series terms) are available and the regression function is well-approximated by a parsimonious, yet unknown set of regressors. The latter condition makes it possible to estimate the entire regression function effectively by searching for approximately the right set of regressors. We discuss methods for identifying this set of regressors and estimating their coefficients based on $\ell_1$-penalization and describe key theoretical results. In order to capture realistic practical situations, we expressly allow for imperfect selection of regressors and study the impact of this imperfect selection on estimation and inference results. We focus the main part of the article on the use of HDS models and methods in the instrumental variables model and the partially linear model. We present a set of novel inference results for these models and illustrate their use with applications to returns to schooling and growth regression.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-12-31T04:31:00Z</published>
+    <arxiv:primary_category term="stat.ME"/>
+    <arxiv:journal_ref>Advances in Economics and Econometrics, 10th World Congress of Econometric Society, 2011</arxiv:journal_ref>
+    <author>
+      <name>Alexandre Belloni</name>
+    </author>
+    <author>
+      <name>Victor Chernozhukov</name>
+    </author>
+    <author>
+      <name>Christian Hansen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.08071v1</id>
+    <title>Vibe Econometrics and the Analysis Contract</title>
+    <updated>2026-05-08T17:54:47Z</updated>
+    <link href="https://arxiv.org/abs/2605.08071v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.08071v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>"Vibe coding" and "vibe analytics" have been framed as a democratization of technical capability. This paper argues that AI-assisted methodology more broadly, or what I call "vibe methodology," also democratizes the failure modes specific to each domain. When AI assists with methods whose validity depends on assumptions that cannot be verified from the output alone (a class I call "vibe inference"), the failure surface is structurally different: the output does not reliably signal invalidity, and when it does, recognizing the signal requires the expertise the workflow bypasses. I focus on "vibe econometrics," the subset of AI-assisted causal analysis where identification can be named faster than it can be audited. The claim of this paper is not that AI invents inferential failures that did not previously exist, but that it changes their incidence, observability, and persuasive force enough to create a practically distinct governance problem. This results in three failure modes: method-data mismatch, where AI bypasses expertise at execution; confidence laundering, where AI amplifies the credibility of formatted output; and invisible forking, which spans both. What is new is not the failure modes but AI's industrialization of their packaging. The barrier between naming a method and executing it has collapsed, and weak foundations, dressed as rigorous analysis, now reach audiences at a scale, speed, and polish that previously required expertise. I propose the Analysis Contract, a pre-commitment framework that adapts the logic of pre-analysis plans and the Causal Roadmap to the AI-assisted setting. The contract imposes three conditions before a causal claim is made: a method-data contract, a data audit, and a pre-commitment statement defining what would count as a disconfirming result. The framework generalizes across domains of vibe inference through domain-specific instantiation.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-08T17:54:47Z</published>
+    <arxiv:comment>20 pages, 2 figures. Appendices A-C (fillable templates) provided as ancillary file. Companion materials: https://github.com/lydiaashton/vibe-econometrics-supp . Also posted on SSRN: https://doi.org/10.2139/ssrn.6699999</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Lydia Ashton</name>
+      <arxiv:affiliation>University of Wisconsin-Madison</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.13398v6</id>
+    <title>Long Story Short: Omitted Variable Bias in Causal Machine Learning</title>
+    <updated>2026-09-21T06:34:49Z</updated>
+    <link href="https://arxiv.org/abs/2112.13398v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.13398v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a general theory of omitted variable bias for a wide range of common causal parameters, including (but not limited to) averages of potential outcomes, average treatment effects, average causal derivatives, and policy effects from covariate shifts. Our theory applies to nonparametric models, while naturally allowing for (semi-)parametric restrictions (such as partial linearity) when such assumptions are made. We show how simple plausibility judgments on the maximum explanatory power of omitted variables are sufficient to bound the magnitude of the bias, thus facilitating sensitivity analysis in otherwise complex, nonlinear models. Finally, we provide flexible and efficient statistical inference methods for the bounds, which can leverage modern machine learning algorithms for estimation. These results allow empirical researchers to perform sensitivity analyses in a flexible class of machine-learned causal models using very simple, and interpretable, tools. We demonstrate the utility of our approach with two empirical examples.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-26T15:38:23Z</published>
+    <arxiv:comment>This is an extended version of the paper was prepared for the NeurIPS-2021 Workshop "Causal Inference &amp; Machine Learning: Why now?"; 55 pages; 10 figures</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <arxiv:journal_ref>Victor Chernozhukov, Carlos Cinelli, Whitney K. Newey, Amit Sharma, Vasilis Syrgkanis. Long Story Short: Omitted Variable Bias in Causal Machine Learning. The Review of Economics and Statistics, 2026</arxiv:journal_ref>
+    <author>
+      <name>Victor Chernozhukov</name>
+    </author>
+    <author>
+      <name>Carlos Cinelli</name>
+    </author>
+    <author>
+      <name>Whitney Newey</name>
+    </author>
+    <author>
+      <name>Amit Sharma</name>
+    </author>
+    <author>
+      <name>Vasilis Syrgkanis</name>
+    </author>
+    <arxiv:doi>10.1162/REST.a.1705</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1162/REST.a.1705" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1607.00699v1</id>
+    <title>The State of Applied Econometrics - Causality and Policy Evaluation</title>
+    <updated>2016-07-03T23:08:26Z</updated>
+    <link href="https://arxiv.org/abs/1607.00699v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1607.00699v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we discuss recent developments in econometrics that we view as important for empirical researchers working on policy evaluation questions. We focus on three main areas, where in each case we highlight recommendations for applied work. First, we discuss new research on identification strategies in program evaluation, with particular focus on synthetic control methods, regression discontinuity, external validity, and the causal interpretation of regression methods. Second, we discuss various forms of supplementary analyses to make the identification strategies more credible. These include placebo analyses as well as sensitivity and robustness analyses. Third, we discuss recent advances in machine learning methods for causal effects. These advances include methods to adjust for differences between treated and control units in high-dimensional settings, and methods for identifying and estimating heterogeneous treatment effects.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-07-03T23:08:26Z</published>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Susan Athey</name>
+    </author>
+    <author>
+      <name>Guido Imbens</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1901.02991v3</id>
+    <title>Estimating population average treatment effects from experiments with noncompliance</title>
+    <updated>2020-08-08T14:42:38Z</updated>
+    <link href="https://arxiv.org/abs/1901.02991v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1901.02991v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Randomized control trials (RCTs) are the gold standard for estimating causal effects, but often use samples that are non-representative of the actual population of interest. We propose a reweighting method for estimating population average treatment effects in settings with noncompliance. Simulations show the proposed compliance-adjusted population estimator outperforms its unadjusted counterpart when compliance is relatively low and can be predicted by observed covariates. We apply the method to evaluate the effect of Medicaid coverage on health care use for a target population of adults who may benefit from expansions to the Medicaid program. We draw RCT data from the Oregon Health Insurance Experiment, where less than one-third of those randomly selected to receive Medicaid benefits actually enrolled.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-01-10T01:35:38Z</published>
+    <arxiv:comment>Forthcoming, Journal of Causal Inference</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <arxiv:journal_ref>Journal of Causal Inference, 8(1), 108-130 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Kellie Ottoboni</name>
+    </author>
+    <author>
+      <name>Jason Poulos</name>
+    </author>
+    <arxiv:doi>10.1515/jci-2018-0035</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1515/jci-2018-0035" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.05922v1</id>
+    <title>Predicting Market Troughs: A Machine Learning Approach with Causal Interpretation</title>
+    <updated>2025-09-07T04:38:40Z</updated>
+    <link href="https://arxiv.org/abs/2509.05922v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.05922v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper provides robust, new evidence on the causal drivers of market troughs. We demonstrate that conclusions about these triggers are critically sensitive to model specification, moving beyond restrictive linear models with a flexible DML average partial effect causal machine learning framework. Our robust estimates identify the volatility of options-implied risk appetite and market liquidity as key causal drivers, relationships misrepresented or obscured by simpler models. These findings provide high-frequency empirical support for intermediary asset pricing theories. This causal analysis is enabled by a high-performance nowcasting model that accurately identifies capitulation events in real-time.</summary>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-07T04:38:40Z</published>
+    <arxiv:comment>Working Paper. 68 pages, 10 figures, 16 tables. Keywords: Causal Inference, Machine Learning, Financial Econometrics, Market Microstructure, Asset Pricing</arxiv:comment>
+    <arxiv:primary_category term="q-fin.ST"/>
+    <author>
+      <name>Peilin Rao</name>
+    </author>
+    <author>
+      <name>Randall R. Rojas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.03285v1</id>
+    <title>Cluster-Robust Inference: A Guide to Empirical Practice</title>
+    <updated>2022-05-06T15:13:28Z</updated>
+    <link href="https://arxiv.org/abs/2205.03285v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.03285v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Methods for cluster-robust inference are routinely used in economics and many other disciplines. However, it is only recently that theoretical foundations for the use of these methods in many empirically relevant situations have been developed. In this paper, we use these theoretical results to provide a guide to empirical practice. We do not attempt to present a comprehensive survey of the (very large) literature. Instead, we bridge theory and practice by providing a thorough guide on what to do and why, based on recently available econometric theory and simulation evidence. To practice what we preach, we include an empirical analysis of the effects of the minimum wage on labor supply of teenagers using individual data.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-06T15:13:28Z</published>
+    <arxiv:comment>Accepted at Journal of Econometrics</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>James G. MacKinnon</name>
+    </author>
+    <author>
+      <name>Morten Ørregaard Nielsen</name>
+    </author>
+    <author>
+      <name>Matthew D. Webb</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.04016v1</id>
+    <title>Bootstrap Methods in Econometrics</title>
+    <updated>2018-09-11T16:39:03Z</updated>
+    <link href="https://arxiv.org/abs/1809.04016v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.04016v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The bootstrap is a method for estimating the distribution of an estimator or test statistic by re-sampling the data or a model estimated from the data. Under conditions that hold in a wide variety of econometric applications, the bootstrap provides approximations to distributions of statistics, coverage probabilities of confidence intervals, and rejection probabilities of hypothesis tests that are more accurate than the approximations of first-order asymptotic distribution theory. The reductions in the differences between true and nominal coverage or rejection probabilities can be very large. In addition, the bootstrap provides a way to carry out inference in certain settings where obtaining analytic distributional approximations is difficult or impossible. This article explains the usefulness and limitations of the bootstrap in contexts of interest in econometrics. The presentation is informal and expository. It provides an intuitive understanding of how the bootstrap works. Mathematical details are available in references that are cited.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-09-11T16:39:03Z</published>
+    <arxiv:comment>63 pages</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Joel L. Horowitz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.10419v2</id>
+    <title>Principal component analysis in econometrics: a selective inference perspective</title>
+    <updated>2025-12-11T16:05:43Z</updated>
+    <link href="https://arxiv.org/abs/2511.10419v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.10419v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the long-standing problem of determining the number of principal components in econometric applications from a selective inference perspective. We consider i.i.d. observations from a $p$-dimensional random vector with $p&lt;n$ and define the ``true'' dimensionality as the rank of the population covariance matrix. Building on the sequential testing viewpoint, we propose a data-driven procedure that estimates $\rank(Σ_X)$ using a statistic that depends on the eigenvalues of the sample covariance matrix. While the test statistic shares the functional form of its fixed design counterpart Choi et al. (2017), our analysis departs from the non-stochastic setting by treating the design as random and by avoiding parametric Gaussian assumptions. Under a locally defined null hypothesis, we establish asymptotically exact type~I error controls in the sequential testing procedure, with simulation results indicating empirical validity of the proposed method.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-13T15:40:38Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Yasuyuki Matsumura</name>
+    </author>
+    <author>
+      <name>Chisato Tachibana</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.36206v1</id>
+    <title>Indirect inference in incomplete and partially identified econometric models</title>
+    <updated>2026-10-26T19:42:05Z</updated>
+    <link href="https://arxiv.org/abs/2610.36206v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.36206v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We extend the indirect inference principle to structural econometric models that are incomplete, in the sense that a single value of the structural parameter may be compatible with multiple distributions of the observed endogenous variables, so that the structural parameter is typically only partially identified. We define the binding function as the smallest norm of the auxiliary estimating equations over the set of data generating processes compatible with the structural model. Hence, we obtain a confidence region by inverting a test of the hypothesis that the binding function vanishes at the pseudo-true value. A dual characterization based on random set theory makes the binding function computationally tractable. We define the auxiliary model conditionally on the covariates to remove its dependence on the unknown covariate distribution and we show that the binding function is Lipschitz and Hadamard directionally differentiable, so that the numerical delta method delivers valid critical values. We show that the method provides significant computational advantages without relinquishing informativeness in a simulation experiment based on an entry game with 100 potential entrants.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-26T19:42:05Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Lixiong Li</name>
+    </author>
+    <author>
+      <name>Marc Henry</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.00856v3</id>
+    <title>Can AI Master Econometrics? Evidence from Econometrics AI Agent on Expert-Level Tasks</title>
+    <updated>2026-01-28T05:23:02Z</updated>
+    <link href="https://arxiv.org/abs/2506.00856v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.00856v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Can AI effectively perform complex econometric analysis traditionally requiring human expertise? This paper evaluates AI agents' capability to master econometrics, focusing on empirical analysis performance. We develop ``MetricsAI'', an Econometrics AI Agent built on the open-source MetaGPT framework. This agent exhibits outstanding performance in: (1) planning econometric tasks strategically, (2) generating and executing code, (3) employing error-based reflection for improved robustness, and (4) allowing iterative refinement through multi-round conversations. We construct two datasets from academic coursework materials and published research papers to evaluate performance against real-world challenges. Comparative testing shows our domain-specialized AI agent significantly outperforms both benchmark large language models (LLMs) and general-purpose AI agents. This work establishes a testbed for exploring AI's impact on social science research and enables cost-effective integration of domain expertise, making advanced econometric methods accessible to users with minimal coding skills. Furthermore, our AI agent enhances research reproducibility and offers promising pedagogical applications for econometrics teaching.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-01T06:34:42Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Qiang Chen</name>
+    </author>
+    <author>
+      <name>Tianyang Han</name>
+    </author>
+    <author>
+      <name>Jin Li</name>
+    </author>
+    <author>
+      <name>Ye Luo</name>
+    </author>
+    <author>
+      <name>Zigan Wang</name>
+    </author>
+    <author>
+      <name>Yuxiao Wu</name>
+    </author>
+    <author>
+      <name>Xiaowei Zhang</name>
+    </author>
+    <author>
+      <name>Tuo Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.14673v1</id>
+    <title>Recent developments in spatial econometrics</title>
+    <updated>2026-11-10T19:29:23Z</updated>
+    <link href="https://arxiv.org/abs/2611.14673v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.14673v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We conduct a non-exhaustive survey of the recent spatial econometrics literature by placing it in historical context and mapping current trends. The focus will be primarily on methodological aspects. Starting from the canonical spatial autoregressive model, we cover its many extensions and richer parameterizations. We discuss spatial panel data models and advancements in the study of nonlinear and nonparametric models. Specification testing for spatial econometric models, with its roots in the $J$-test of Davidson and MacKinnon (1981), is also covered, as is spatial correlation robust inference. Finally, we review advancements in general limit theory, limited dependent variable models, spatial weight matrix estimation and endogeneity, recent attempts at uniting the network formation and spatial literature, and sundry important topics. We take stock of the current paradigm and critically evaluate the impact of the spatial literature on applied practice.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.OT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-10T19:29:23Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Abhimanyu Gupta</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.07781v2</id>
+    <title>Econometric Models of Network Formation</title>
+    <updated>2020-01-11T09:07:10Z</updated>
+    <link href="https://arxiv.org/abs/1910.07781v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.07781v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article provides a selective review on the recent literature on econometric models of network formation. The survey starts with a brief exposition on basic concepts and tools for the statistical description of networks. I then offer a review of dyadic models, focussing on statistical models on pairs of nodes and describe several developments of interest to the econometrics literature. The article also presents a discussion of non-dyadic models where link formation might be influenced by the presence or absence of additional links, which themselves are subject to similar influences. This is related to the statistical literature on conditionally specified models and the econometrics of game theoretical models. I close with a (non-exhaustive) discussion of potential areas for further development.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-17T09:18:59Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Aureo de Paula</name>
+    </author>
+    <arxiv:doi>10.1146/annurev-economics-093019-113859</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1146/annurev-economics-093019-113859" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.00041v3</id>
+    <title>Econometric vs. Causal structure learning for time-series data: Implications for policy interventions using COVID-19 data</title>
+    <updated>2026-11-21T06:14:01Z</updated>
+    <link href="https://arxiv.org/abs/2603.00041v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.00041v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study compares regression-based and causal structure-learning approaches to recovering temporal dependencies in UK COVID-19 data and assesses their suitability for policy analysis. We evaluate four econometric methods and eleven structure-learning algorithms using a common lag-expanded dataset that permits edges only from past to current variables. The dataset comprises 866 daily observations and 45 variables, represented by 55 numeric series after categorical encoding. Maximum lags of 1, 7, 14, 17 and 21 days are examined; all four econometric methods and ten structure-learning algorithms successfully return structures at every lag specification.
+  We compare graph structure, complexity, fit and temporal-edge stability across lag specifications. The resulting graphs vary substantially in density, complexity, fit and stability. Agreement with the knowledge graph is limited, while low structural Hamming distance sometimes reflects sparsity rather than recovery of known relationships. Edge recurrence also varies markedly by method, revealing sensitivity to the allowed history window. Diagnostics for VAR models using all lagged predictors indicate residual dependence, non-normality and instability; estimation becomes infeasible at longer lag orders. Policy evaluation raises further concerns: few mobility-to-infection links emerge, few meet the empirical coverage criterion, and none do so in longer-lag analyses. Common temporal constraints therefore do not resolve methodological disagreement. Learnt dependency structures should not be treated as policy-ready causal models without stronger identification assumptions, robustness checks and sufficient empirical support for the interventions assessed.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-09T05:20:49Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Bruno Petrungaro</name>
+    </author>
+    <author>
+      <name>Anthony C. Constantinou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.11691v2</id>
+    <title>Causal Inference for Qualitative Outcomes</title>
+    <updated>2025-06-26T22:33:02Z</updated>
+    <link href="https://arxiv.org/abs/2502.11691v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.11691v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Causal inference methods such as instrumental variables, regression discontinuity, and difference-in-differences are widely used to identify and estimate treatment effects. However, when outcomes are qualitative, their application poses fundamental challenges. This paper highlights these challenges and proposes an alternative framework that focuses on well-defined and interpretable estimands. We show that conventional identification assumptions suffice for identifying the new estimands and outline simple, intuitive estimation strategies that remain fully compatible with conventional econometric methods. We provide an accompanying open-source R package, $\texttt{causalQual}$, which is publicly available on CRAN.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-17T11:29:33Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Riccardo Di Francesco</name>
+    </author>
+    <author>
+      <name>Giovanni Mellace</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.06729v3</id>
+    <title>Optimal Recovery for Causal Inference</title>
+    <updated>2023-12-20T01:24:44Z</updated>
+    <link href="https://arxiv.org/abs/2208.06729v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.06729v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Problems in causal inference can be fruitfully addressed using signal processing techniques. As an example, it is crucial to successfully quantify the causal effects of an intervention to determine whether the intervention achieved desired outcomes. We present a new geometric signal processing approach to classical synthetic control called ellipsoidal optimal recovery (EOpR), for estimating the unobservable outcome of a treatment unit. EOpR provides policy evaluators with both worst-case and typical outcomes to help in decision making. It is an approximation-theoretic technique that relates to the theory of principal components, which recovers unknown observations given a learned signal class and a set of known observations. We show EOpR can improve pre-treatment fit and mitigate bias of the post-treatment estimate relative to other methods in causal inference. Beyond recovery of the unit of interest, an advantage of EOpR is that it produces worst-case limits over the estimates produced. We assess our approach on artificially-generated data, on datasets commonly used in the econometrics literature, and in the context of the COVID-19 pandemic, showing better performance than baseline techniques</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-13T20:59:59Z</published>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Ibtihal Ferwana</name>
+    </author>
+    <author>
+      <name>Lav R. Varshney</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2211.09502v1</id>
+    <title>On the Role of the Zero Conditional Mean Assumption for Causal Inference in Linear Models</title>
+    <updated>2022-11-17T12:52:02Z</updated>
+    <link href="https://arxiv.org/abs/2211.09502v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2211.09502v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many econometrics textbooks imply that under mean independence of the regressors and the error term, the OLS parameters have a causal interpretation. We show that even when this assumption is satisfied, OLS might identify a pseudo-parameter that does not have a causal interpretation. Even assuming that the linear model is "structural" creates some ambiguity in what the regression error represents and whether the OLS estimand is causal. This issue applies equally to linear IV and panel data models. To give these estimands a causal interpretation, one needs to impose assumptions on a "causal" model, e.g., using the potential outcome framework. This highlights that causal inference requires causal, and not just stochastic, assumptions.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-11-17T12:52:02Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Federico Crudu</name>
+    </author>
+    <author>
+      <name>Michael C. Knaus</name>
+    </author>
+    <author>
+      <name>Giovanni Mellace</name>
+    </author>
+    <author>
+      <name>Joeri Smits</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.00263v3</id>
+    <title>Robust Econometrics for Growth-at-Risk</title>
+    <updated>2026-03-13T17:32:35Z</updated>
+    <link href="https://arxiv.org/abs/2508.00263v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.00263v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Growth-at-Risk (GaR) framework has garnered attention in recent econometric literature, yet current approaches implicitly assume a constant Pareto exponent. We introduce novel and robust econometrics to estimate the tails of GaR based on a rigorous theoretical framework and establish validity and effectiveness. Simulations demonstrate consistent outperformance relative to existing alternatives in terms of predictive accuracy. We perform a long-term GaR analysis that provides accurate and insightful predictions, effectively capturing financial anomalies better than current methods.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-01T02:10:16Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Tobias Adrian</name>
+    </author>
+    <author>
+      <name>Yuya Sasaki</name>
+    </author>
+    <author>
+      <name>Yulong Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.07811v3</id>
+    <title>A primer on optimal transport for causal inference with observational data</title>
+    <updated>2026-08-07T15:23:01Z</updated>
+    <link href="https://arxiv.org/abs/2503.07811v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.07811v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The theory of optimal transportation has developed into a powerful and elegant framework for comparing probability distributions, with wide-ranging applications in all areas of science. The fundamental idea of analyzing probabilities by comparing their underlying state space naturally aligns with the core idea of causal inference, where understanding and quantifying counterfactual states is paramount. Despite this intuitive connection, explicit research at the intersection of optimal transport and causal inference is only beginning to develop. Yet, many foundational models in causal inference have implicitly relied on optimal transport principles for decades, without recognizing the underlying connection. Therefore, the goal of this review is to offer an introduction to the surprisingly deep existing connections between optimal transport and the identification of causal effects with observational data -- where optimal transport is not just a set of potential tools, but actually builds the foundation of model assumptions. As a result, this review is intended to unify the language and notation between different areas of statistics, mathematics, and econometrics, by pointing out these existing connections, and to explore novel problems and directions for future work in both areas derived from this realization.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-10T19:51:37Z</published>
+    <arxiv:comment>Updated section 4.2</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Florian F Gunsilius</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.10770v1</id>
+    <title>Econometric Inference with Machine-Learned Proxies: Partial Identification via Data Combination</title>
+    <updated>2026-04-12T18:41:47Z</updated>
+    <link href="https://arxiv.org/abs/2604.10770v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.10770v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Empirical researchers increasingly use upstream machine-learning (ML) methods to construct proxies for latent target variables from complex, unstructured data. A naive plug-in use of such proxies in downstream econometric models, however, can lead to biased estimation and invalid inference. This paper develops a framework for partial identification and inference in general moment models with ML-generated proxies. Our approach does not require restrictive assumptions on the upstream ML procedure, such as consistency or known convergence rates, nor does it require a complete validation sample containing all variables used in the downstream analysis. Instead, we assume access to two datasets: a downstream sample containing observed covariates and the proxy, and an auxiliary validation sample containing joint observations on the proxy and its target variable. We treat the proxy as a linking variable between these two samples, rather than as a literal noisy substitute for the latent target variable. Building on this idea, we develop a sharp identification strategy based on an unconditional optimal transport characterization and an inference procedure that controls asymptotic size using analytical critical values without resampling. Monte Carlo simulations show reliable size control and informative confidence sets across a range of predictive-accuracy scenarios.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-12T18:41:47Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Lixiong Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.22957v1</id>
+    <title>Identification and Inference for Causal Effects in Extremes under General Conditions</title>
+    <updated>2026-08-24T08:23:27Z</updated>
+    <link href="https://arxiv.org/abs/2608.22957v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.22957v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Understanding the propagation of extreme events is important in many economic and environmental applications, yet most econometric methods for causal inference focus on average effects rather than tail behavior. This paper studies the identification of causal relations in extremes and derives resulting estimators and their asymptotic inference. As measure of causal dependence between extreme realizations of variables, we analyze the asymptotic behavior of the Causal Tail Coefficient (CTC) within a linear structural causal model with heavy-tailed regularly varying innovations. In contrast to the existing literature, we allow the variables in the system to exhibit heterogeneous tail indices and consider the presence of potentially heavy-tailed confounders. We derive theoretical results assessing the limiting behavior of the CTC under these conditions and show how differences in tail behavior can help to reach identification of the causal structure. Light-tailed confounders are asymptotically negligible, but sufficiently heavy-tailed confounders can induce extremal dependence patterns that are observationally indistinguishable from direct causal effects. When suitable proxy information is available, identification can be recovered using an adjusted Causal Tail Coefficient. Based on these results, we develop estimation and inference procedures for causal relations in extremes under general conditions. We establish asymptotic properties of the proposed estimators and derive tests for the causal direction and heavy-tailed confounding. Simulation evidence examines their finite-sample performance and provides guidance on their implementation. Applications to climate and financial extremes illustrate how the proposed methods can uncover causal relations that may remain undetected by approaches targeting average dependence.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-24T08:23:27Z</published>
+    <arxiv:comment>51 pages, 20 figures</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Lisa Leimenstoll</name>
+    </author>
+    <author>
+      <name>Melanie Schienle</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.10341v1</id>
+    <title>Scalable Econometrics on Big Data -- The Logistic Regression on Spark</title>
+    <updated>2021-06-18T20:10:34Z</updated>
+    <link href="https://arxiv.org/abs/2106.10341v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.10341v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Extra-large datasets are becoming increasingly accessible, and computing tools designed to handle huge amount of data efficiently are democratizing rapidly. However, conventional statistical and econometric tools are still lacking fluency when dealing with such large datasets. This paper dives into econometrics on big datasets, specifically focusing on the logistic regression on Spark. We review the robustness of the functions available in Spark to fit logistic regression and introduce a package that we developed in PySpark which returns the statistical summary of the logistic regression, necessary for statistical inference.</summary>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-18T20:10:34Z</published>
+    <arxiv:primary_category term="stat.CO"/>
+    <author>
+      <name>Aurélien Ouattara</name>
+    </author>
+    <author>
+      <name>Matthieu Bulté</name>
+    </author>
+    <author>
+      <name>Wan-Ju Lin</name>
+    </author>
+    <author>
+      <name>Philipp Scholl</name>
+    </author>
+    <author>
+      <name>Benedikt Veit</name>
+    </author>
+    <author>
+      <name>Christos Ziakas</name>
+    </author>
+    <author>
+      <name>Florian Felice</name>
+    </author>
+    <author>
+      <name>Julien Virlogeux</name>
+    </author>
+    <author>
+      <name>George Dikos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.00725v1</id>
+    <title>Causal Inference on Outcomes Learned from Text</title>
+    <updated>2025-03-02T04:36:27Z</updated>
+    <link href="https://arxiv.org/abs/2503.00725v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.00725v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a machine-learning tool that yields causal inference on text in randomized trials. Based on a simple econometric framework in which text may capture outcomes of interest, our procedure addresses three questions: First, is the text affected by the treatment? Second, which outcomes is the effect on? And third, how complete is our description of causal effects? To answer all three questions, our approach uses large language models (LLMs) that suggest systematic differences across two groups of text documents and then provides valid inference based on costly validation. Specifically, we highlight the need for sample splitting to allow for statistical validation of LLM outputs, as well as the need for human labeling to validate substantive claims about how documents differ across groups. We illustrate the tool in a proof-of-concept application using abstracts of academic manuscripts.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-02T04:36:27Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Iman Modarressi</name>
+    </author>
+    <author>
+      <name>Jann Spiess</name>
+    </author>
+    <author>
+      <name>Amar Venugopal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.08726v4</id>
+    <title>Econometrics For Decision Making: Building Foundations Sketched By Haavelmo And Wald</title>
+    <updated>2021-02-22T20:12:07Z</updated>
+    <link href="https://arxiv.org/abs/1912.08726v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.08726v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Haavelmo (1944) proposed a probabilistic structure for econometric modeling, aiming to make econometrics useful for decision making. His fundamental contribution has become thoroughly embedded in subsequent econometric research, yet it could not answer all the deep issues that the author raised. Notably, Haavelmo struggled to formalize the implications for decision making of the fact that models can at most approximate actuality. In the same period, Wald (1939, 1945) initiated his own seminal development of statistical decision theory. Haavelmo favorably cited Wald, but econometrics did not embrace statistical decision theory. Instead, it focused on study of identification, estimation, and statistical inference. This paper proposes statistical decision theory as a framework for evaluation of the performance of models in decision making. I particularly consider the common practice of as-if optimization: specification of a model, point estimation of its parameters, and use of the point estimate to make a decision that would be optimal if the estimate were accurate. A central theme is that one should evaluate as-if optimization or any other model-based decision rule by its performance across the state space, listing all states of nature that one believes feasible, not across the model space. I apply the theme to prediction and treatment choice. Statistical decision theory is conceptually simple, but application is often challenging. Advancement of computation is the primary task to continue building the foundations sketched by Haavelmo and Wald.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-17T18:47:30Z</published>
+    <arxiv:comment>arXiv admin note: substantial text overlap with arXiv:1909.06853</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Charles F. Manski</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.01194v3</id>
+    <title>What's Trending in Difference-in-Differences? A Synthesis of the Recent Econometrics Literature</title>
+    <updated>2023-01-09T21:11:02Z</updated>
+    <link href="https://arxiv.org/abs/2201.01194v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.01194v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper synthesizes recent advances in the econometrics of difference-in-differences (DiD) and provides concrete recommendations for practitioners. We begin by articulating a simple set of ``canonical'' assumptions under which the econometrics of DiD are well-understood. We then argue that recent advances in DiD methods can be broadly classified as relaxing some components of the canonical DiD setup, with a focus on $(i)$ multiple periods and variation in treatment timing, $(ii)$ potential violations of parallel trends, or $(iii)$ alternative frameworks for inference. Our discussion highlights the different ways that the DiD literature has advanced beyond the canonical model, and helps to clarify when each of the papers will be relevant for empirical work. We conclude by discussing some promising areas for future research.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-04T15:21:33Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Jonathan Roth</name>
+    </author>
+    <author>
+      <name>Pedro H. C. Sant'Anna</name>
+    </author>
+    <author>
+      <name>Alyssa Bilinski</name>
+    </author>
+    <author>
+      <name>John Poe</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1806.04517v3</id>
+    <title>A hybrid econometric-machine learning approach for relative importance analysis: Prioritizing food policy</title>
+    <updated>2020-08-22T16:45:37Z</updated>
+    <link href="https://arxiv.org/abs/1806.04517v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1806.04517v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A measure of relative importance of variables is often desired by researchers when the explanatory aspects of econometric methods are of interest. To this end, the author briefly reviews the limitations of conventional econometrics in constructing a reliable measure of variable importance. The author highlights the relative stature of explanatory and predictive analysis in economics and the emergence of fruitful collaborations between econometrics and computer science. Learning lessons from both, the author proposes a hybrid approach based on conventional econometrics and advanced machine learning (ML) algorithms, which are otherwise, used in predictive analytics. The purpose of this article is two-fold, to propose a hybrid approach to assess relative importance and demonstrate its applicability in addressing policy priority issues with an example of food inflation in India, followed by a broader aim to introduce the possibility of conflation of ML and conventional econometrics to an audience of researchers in economics and social sciences, in general.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-06-09T10:17:58Z</published>
+    <arxiv:comment>arXiv admin note: substantial text overlap with arXiv:1701.08789</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Akash Malhotra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.11486v1</id>
+    <title>Machine Learning Econometrics: Bayesian algorithms and methods</title>
+    <updated>2020-04-23T23:15:33Z</updated>
+    <link href="https://arxiv.org/abs/2004.11486v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.11486v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As the amount of economic and other data generated worldwide increases vastly, a challenge for future generations of econometricians will be to master efficient algorithms for inference in empirical models with large information sets. This Chapter provides a review of popular estimation algorithms for Bayesian inference in econometrics and surveys alternative algorithms developed in machine learning and computing science that allow for efficient computation in high-dimensional settings. The focus is on scalability and parallelizability of each algorithm, as well as their ability to be adopted in various empirical settings in economics and finance.</summary>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-23T23:15:33Z</published>
+    <arxiv:primary_category term="stat.CO"/>
+    <author>
+      <name>Dimitris Korobilis</name>
+    </author>
+    <author>
+      <name>Davide Pettenuzzo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1607.00698v1</id>
+    <title>The Econometrics of Randomized Experiments</title>
+    <updated>2016-07-03T22:57:14Z</updated>
+    <link href="https://arxiv.org/abs/1607.00698v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1607.00698v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this review, we present econometric and statistical methods for analyzing randomized experiments. For basic experiments we stress randomization-based inference as opposed to sampling-based inference. In randomization-based inference, uncertainty in estimates arises naturally from the random assignment of the treatments, rather than from hypothesized sampling from a large population. We show how this perspective relates to regression analyses for randomized experiments. We discuss the analyses of stratified, paired, and clustered randomized experiments, and we stress the general efficiency gains from stratification. We also discuss complications in randomized experiments such as non-compliance. In the presence of non-compliance we contrast intention-to-treat analyses with instrumental variables analyses allowing for general treatment effect heterogeneity. We consider in detail estimation and inference for heterogeneous treatment effects in settings with (possibly many) covariates. These methods allow researchers to explore heterogeneity by identifying subpopulations with different treatment effects while maintaining the ability to construct valid confidence intervals. We also discuss optimal assignment to treatment based on covariates in such settings. Finally, we discuss estimation and inference in experiments in settings with interactions between units, both in general network settings and in settings where the population is partitioned into groups with all interactions contained within these groups.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-07-03T22:57:14Z</published>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Susan Athey</name>
+    </author>
+    <author>
+      <name>Guido Imbens</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.25720v1</id>
+    <title>Endogenous Selection and Spillovers: Bayesian Inference for Policy-Relevant Causal Effects</title>
+    <updated>2026-08-26T12:37:15Z</updated>
+    <link href="https://arxiv.org/abs/2608.25720v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.25720v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper develops a new econometric framework to identify and estimate policy-relevant causal effects in contexts with endogenous selection into treatment and spillovers within single large networks or spatial settings. Conventional causal inference methods relying on either unconfoundedness or no-interference assumptions are generally inadequate in these scenarios. We introduce a Spillover Roy model that jointly models endogenous treatment selection and potential outcomes while allowing spillovers through a low-dimensional exposure mapping of neighbors' treatments. The model captures heterogeneous treatment responses across levels of latent resistance to treatment and neighborhood exposure. Within this framework, we define policy-relevant direct, spillover, and total effects under feasible policy changes and show that the total effect decomposes into a direct component from policy-induced participation and a spillover component from policy-induced changes in neighborhood treatment exposure. For estimation and inference, we develop a Bayesian data-augmentation algorithm with parameter expansion that enables efficient posterior computation and coherent uncertainty quantification for heterogeneous causal effects and policy counterfactuals. An application to the U.S. Opportunity Zones program finds positive direct effects on housing development but limited spillover benefits, while counterfactual policy analysis reveals diminishing returns from program expansion.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-26T12:37:15Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Duong Trinh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.17385v1</id>
+    <title>Bayesian Semi-supervised Inference via a Debiased Modeling Approach</title>
+    <updated>2025-09-22T06:49:10Z</updated>
+    <link href="https://arxiv.org/abs/2509.17385v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.17385v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inference in semi-supervised (SS) settings has gained substantial attention in recent years due to increased relevance in modern big-data problems. In a typical SS setting, there is a much larger-sized unlabeled data, containing only observations of predictors, and a moderately sized labeled data containing observations for both an outcome and the set of predictors. Such data naturally arises when the outcome, unlike the predictors, is costly or difficult to obtain. One of the primary statistical objectives in SS settings is to explore whether parameter estimation can be improved by exploiting the unlabeled data. We propose a novel Bayesian method for estimating the population mean in SS settings. The approach yields estimators that are both efficient and optimal for estimation and inference. The method itself has several interesting artifacts. The central idea behind the method is to model certain summary statistics of the data in a targeted manner, rather than the entire raw data itself, along with a novel Bayesian notion of debiasing. Specifying appropriate summary statistics crucially relies on a debiased representation of the population mean that incorporates unlabeled data through a flexible nuisance function while also learning its estimation bias. Combined with careful usage of sample splitting, this debiasing approach mitigates the effect of bias due to slow rates or misspecification of the nuisance parameter from the posterior of the final parameter of interest, ensuring its robustness and efficiency. Concrete theoretical results, via Bernstein--von Mises theorems, are established, validating all claims, and are further supported through extensive numerical studies. To our knowledge, this is possibly the first work on Bayesian inference in SS settings, and its central ideas also apply more broadly to other Bayesian semi-parametric inference problems.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-22T06:49:10Z</published>
+    <arxiv:comment>60 pages (including supplement); to appear in Econometrics and Statistics</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <arxiv:journal_ref>Econometrics and Statistics (2025)</arxiv:journal_ref>
+    <author>
+      <name>Gözde Sert</name>
+    </author>
+    <author>
+      <name>Abhishek Chakrabortty</name>
+    </author>
+    <author>
+      <name>Anirban Bhattacharya</name>
+    </author>
+    <arxiv:doi>10.1016/j.ecosta.2025.05.001</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ecosta.2025.05.001" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.02098v3</id>
+    <title>The Econometrics of Financial Duration Modeling</title>
+    <updated>2022-12-01T10:31:10Z</updated>
+    <link href="https://arxiv.org/abs/2208.02098v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.02098v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish new results for estimation and inference in financial durations models, where events are observed over a given time span, such as a trading day, or a week. For the classical autoregressive conditional duration (ACD) models by Engle and Russell (1998, Econometrica 66, 1127-1162), we show that the large sample behavior of likelihood estimators is highly sensitive to the tail behavior of the financial durations. In particular, even under stationarity, asymptotic normality breaks down for tail indices smaller than one or, equivalently, when the clustering behaviour of the observed events is such that the unconditional distribution of the durations has no finite mean. Instead, we find that estimators are mixed Gaussian and have non-standard rates of convergence. The results are based on exploiting the crucial fact that for duration data the number of observations within any given time span is random. Our results apply to general econometric models where the number of observed events is random.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-03T14:28:03Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Giuseppe Cavaliere</name>
+    </author>
+    <author>
+      <name>Thomas Mikosch</name>
+    </author>
+    <author>
+      <name>Anders Rahbek</name>
+    </author>
+    <author>
+      <name>Frederik Vilandt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.05621v1</id>
+    <title>Minimum Sliced Distance Estimation in a Class of Nonregular Econometric Models</title>
+    <updated>2024-12-07T11:29:38Z</updated>
+    <link href="https://arxiv.org/abs/2412.05621v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.05621v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes minimum sliced distance estimation in structural econometric models with possibly parameter-dependent supports. In contrast to likelihood-based estimation, we show that under mild regularity conditions, the minimum sliced distance estimator is asymptotically normally distributed leading to simple inference regardless of the presence/absence of parameter dependent supports. We illustrate the performance of our estimator on an auction model.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-07T11:29:38Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Yanqin Fan</name>
+    </author>
+    <author>
+      <name>Hyeonseok Park</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1106.5242v2</id>
+    <title>High Dimensional Sparse Econometric Models: An Introduction</title>
+    <updated>2011-09-02T02:20:42Z</updated>
+    <link href="https://arxiv.org/abs/1106.5242v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1106.5242v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this chapter we discuss conceptually high dimensional sparse econometric models as well as estimation of these models using L1-penalization and post-L1-penalization methods. Focusing on linear and nonparametric regression frameworks, we discuss various econometric examples, present basic theoretical results, and illustrate the concepts and methods with Monte Carlo simulations and an empirical application. In the application, we examine and confirm the empirical validity of the Solow-Swan model for international economic growth.</summary>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-06-26T18:21:14Z</published>
+    <arxiv:primary_category term="stat.AP"/>
+    <arxiv:journal_ref>Inverse Problems and High-Dimensional Estimation, Lecture Notes in Statistics, Vol. 203, 2011, pp. 121-156</arxiv:journal_ref>
+    <author>
+      <name>Alexandre Belloni</name>
+    </author>
+    <author>
+      <name>Victor Chernozhukov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2107.02650v3</id>
+    <title>Gravity models of networks: integrating maximum-entropy and econometric approaches</title>
+    <updated>2022-05-09T13:36:44Z</updated>
+    <link href="https://arxiv.org/abs/2107.02650v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.02650v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The World Trade Web (WTW) is the network of international trade relationships among world countries. Characterizing both the local link weights (observed trade volumes) and the global network structure (large-scale topology) of the WTW via a single model is still an open issue. While the traditional Gravity Model (GM) successfully replicates the observed trade volumes by employing macroeconomic properties such as GDP and geographic distance, it, unfortunately, predicts a fully connected network, thus returning a completely unrealistic topology of the WTW. To overcome this problem, two different classes of models have been introduced in econometrics and statistical physics. Econometric approaches interpret the traditional GM as the expected value of a probability distribution that can be chosen arbitrarily and tested against alternative distributions. Statistical physics approaches construct maximum-entropy probability distributions of (weighted) graphs from a chosen set of measurable structural constraints and test distributions resulting from different constraints. Here we compare and integrate the two approaches by considering a class of maximum-entropy models that can incorporate macroeconomic properties used in standard econometric models. We find that the integrated approach achieves a better performance than the purely econometric one. These results suggest that the maximum-entropy construction can serve as a viable econometric framework wherein extensive and intensive margins can be separately controlled for, by combining topological constraints and dyadic macroeconomic variables.</summary>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.data-an" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-06T14:43:01Z</published>
+    <arxiv:comment>22 pages, 5 figures, 4 tables</arxiv:comment>
+    <arxiv:primary_category term="physics.soc-ph"/>
+    <arxiv:journal_ref>Phys. Rev. Research 4 (033105) (2022)</arxiv:journal_ref>
+    <author>
+      <name>Marzio Di Vece</name>
+    </author>
+    <author>
+      <name>Diego Garlaschelli</name>
+    </author>
+    <author>
+      <name>Tiziano Squartini</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevResearch.4.033105</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevResearch.4.033105" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1806.01888v2</id>
+    <title>High-Dimensional Econometrics and Regularized GMM</title>
+    <updated>2018-06-10T15:21:13Z</updated>
+    <link href="https://arxiv.org/abs/1806.01888v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1806.01888v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This chapter presents key concepts and theoretical results for analyzing estimation and inference in high-dimensional models. High-dimensional models are characterized by having a number of unknown parameters that is not vanishingly small relative to the sample size. We first present results in a framework where estimators of parameters of interest may be represented directly as approximate means. Within this context, we review fundamental results including high-dimensional central limit theorems, bootstrap approximation of high-dimensional limit distributions, and moderate deviation theory. We also review key concepts underlying inference when many parameters are of interest such as multiple testing with family-wise error rate or false discovery rate control. We then turn to a general high-dimensional minimum distance framework with a special focus on generalized method of moments problems where we present results for estimation and inference about model parameters. The presented results cover a wide array of econometric applications, and we discuss several leading special cases including high-dimensional linear regression and linear instrumental variables models to illustrate the general results.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-06-05T18:46:12Z</published>
+    <arxiv:comment>104 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>Alexandre Belloni</name>
+    </author>
+    <author>
+      <name>Victor Chernozhukov</name>
+    </author>
+    <author>
+      <name>Denis Chetverikov</name>
+    </author>
+    <author>
+      <name>Christian Hansen</name>
+    </author>
+    <author>
+      <name>Kengo Kato</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1803.00149v1</id>
+    <title>Deep Learning for Causal Inference</title>
+    <updated>2018-03-01T01:01:16Z</updated>
+    <link href="https://arxiv.org/abs/1803.00149v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1803.00149v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we propose deep learning techniques for econometrics, specifically for causal inference and for estimating individual as well as average treatment effects. The contribution of this paper is twofold: 1. For generalized neighbor matching to estimate individual and average treatment effects, we analyze the use of autoencoders for dimensionality reduction while maintaining the local neighborhood structure among the data points in the embedding space. This deep learning based technique is shown to perform better than simple k nearest neighbor matching for estimating treatment effects, especially when the data points have several features/covariates but reside in a low dimensional manifold in high dimensional space. We also observe better performance than manifold learning methods for neighbor matching. 2. Propensity score matching is one specific and popular way to perform matching in order to estimate average and individual treatment effects. We propose the use of deep neural networks (DNNs) for propensity score matching, and present a network called PropensityNet for this. This is a generalization of the logistic regression technique traditionally used to estimate propensity scores and we show empirically that DNNs perform better than logistic regression at propensity score matching. Code for both methods will be made available shortly on Github at: https://github.com/vikas84bf</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-03-01T01:01:16Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Vikas Ramachandra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.02306v2</id>
+    <title>Leveraging Causal Graphs for Blocking in Randomized Experiments</title>
+    <updated>2023-02-19T01:44:58Z</updated>
+    <link href="https://arxiv.org/abs/2111.02306v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.02306v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Randomized experiments are often performed to study the causal effects of interest. Blocking is a technique to precisely estimate the causal effects when the experimental material is not homogeneous. It involves stratifying the available experimental material based on the covariates causing non-homogeneity and then randomizing the treatment within those strata (known as blocks). This eliminates the unwanted effect of the covariates on the causal effects of interest. We investigate the problem of finding a stable set of covariates to be used to form blocks, that minimizes the variance of the causal effect estimates. Using the underlying causal graph, we provide an efficient algorithm to obtain such a set for a general semi-Markovian causal model.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-03T15:46:25Z</published>
+    <arxiv:comment>22 pages, 6 figures, and 1 table; Accepted for presentation at the 2nd Conference on Causal Learning and Reasoning (CLeaR 2023), Tübingen, Germany; To be published in the Proceedings of Machine Learning Research (PMLR)</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Abhishek Kumar Umrawal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.04442v2</id>
+    <title>A Primer on Deep Learning for Causal Inference</title>
+    <updated>2023-11-28T21:08:05Z</updated>
+    <link href="https://arxiv.org/abs/2110.04442v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.04442v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This review systematizes the emerging literature for causal inference using deep neural networks under the potential outcomes framework. It provides an intuitive introduction on how deep learning can be used to estimate/predict heterogeneous treatment effects and extend causal inference to settings where confounding is non-linear, time varying, or encoded in text, networks, and images. To maximize accessibility, we also introduce prerequisite concepts from causal inference and deep learning. The survey differs from other treatments of deep learning and causal inference in its sharp focus on observational causal estimation, its extended exposition of key algorithms, and its detailed tutorials for implementing, training, and selecting among deep estimators in Tensorflow 2 available at github.com/kochbj/Deep-Learning-for-Causal-Inference.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-09T03:25:01Z</published>
+    <arxiv:comment>Forthcoming in Sociological Methods and Research</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Bernard Koch</name>
+    </author>
+    <author>
+      <name>Tim Sainburg</name>
+    </author>
+    <author>
+      <name>Pablo Geraldo</name>
+    </author>
+    <author>
+      <name>Song Jiang</name>
+    </author>
+    <author>
+      <name>Yizhou Sun</name>
+    </author>
+    <author>
+      <name>Jacob Gates Foster</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1609.09035v1</id>
+    <title>Fractional order statistic approximation for nonparametric conditional quantile inference</title>
+    <updated>2016-09-28T18:34:27Z</updated>
+    <link href="https://arxiv.org/abs/1609.09035v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1609.09035v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Using and extending fractional order statistic theory, we characterize the $O(n^{-1})$ coverage probability error of the previously proposed confidence intervals for population quantiles using $L$-statistics as endpoints in Hutson (1999). We derive an analytic expression for the $n^{-1}$ term, which may be used to calibrate the nominal coverage level to get $O\bigl(n^{-3/2}[\log(n)]^3\bigr)$ coverage error. Asymptotic power is shown to be optimal. Using kernel smoothing, we propose a related method for nonparametric inference on conditional quantiles. This new method compares favorably with asymptotic normality and bootstrap methods in theory and in simulations. Code is available from the second author's website for both unconditional and conditional methods, simulations, and empirical examples.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-09-28T18:34:27Z</published>
+    <arxiv:comment>Authors' accepted manuscript (Journal of Econometrics); DOI TBD</arxiv:comment>
+    <arxiv:primary_category term="math.ST"/>
+    <arxiv:journal_ref>Journal of Econometrics 196 (2017) 331-346</arxiv:journal_ref>
+    <author>
+      <name>Matt Goldman</name>
+    </author>
+    <author>
+      <name>David M. Kaplan</name>
+    </author>
+    <arxiv:doi>10.1016/j.jeconom.2016.09.015</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jeconom.2016.09.015" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.11058v1</id>
+    <title>Econometrics and Formalism of Psychological Archetypes of Scientific Workers with Introverted Thinking Type</title>
+    <updated>2024-11-17T12:45:25Z</updated>
+    <link href="https://arxiv.org/abs/2411.11058v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.11058v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The chronological hierarchy and classification of psychological types of individuals are examined. The anomalous nature of psychological activity in individuals involved in scientific work is highlighted. Certain aspects of the introverted thinking type in scientific activities are analyzed. For the first time, psychological archetypes of scientists with pronounced introversion are postulated in the context of twelve hypotheses about the specifics of professional attributes of introverted scientific activities.
+  A linear regression and Bayesian equation are proposed for quantitatively assessing the econometric degree of introversion in scientific employees, considering a wide range of characteristics inherent to introverts in scientific processing. Specifically, expressions for a comprehensive assessment of introversion in a linear model and the posterior probability of the econometric (scientometric) degree of introversion in a Bayesian model are formulated.
+  The models are based on several econometric (scientometric) hypotheses regarding various aspects of professional activities of introverted scientists, such as a preference for solo publications, low social activity, narrow specialization, high research depth, and so forth. Empirical data and multiple linear regression methods can be used to calibrate the equations. The model can be applied to gain a deeper understanding of the psychological characteristics of scientific employees, which is particularly useful in ergonomics and the management of scientific teams and projects. The proposed method also provides scientists with pronounced introversion the opportunity to develop their careers, focusing on individual preferences and features.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-17T12:45:25Z</published>
+    <arxiv:comment>30 pages, 2 table</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Eldar Knar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.30999v1</id>
+    <title>Estimating Supply Incrementality in Two-sided Marketplaces: A Causal Machine Learning Approach</title>
+    <updated>2026-06-30T00:23:00Z</updated>
+    <link href="https://arxiv.org/abs/2606.30999v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.30999v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In two-sided marketplaces with heterogeneous products, it is important to understand the causal relationship between additional supply and marketplace outcomes, such as the total quantity transacted or transaction value in the marketplace. This paper studies a causal machine learning approach to estimating this relationship across product segments. We use the Airbnb marketplace as an example, focusing on the impact of additional listing supply on total bookings, but the methodology applies to other two-sided marketplaces. Our approach combines double/debiased machine learning with a hierarchical Bayesian framework that leverages pre-existing knowledge as priors. We construct tractable and informative features for the model by leveraging measures of product segment similarity from the geospatial literature. We find that such a model provides plausible estimates of the marketplace returns to additional supply and strong out of sample performance.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-30T00:23:00Z</published>
+    <arxiv:comment>5 pages, 3 figures. Accepted at the KDD 2025 Workshop on Causal Inference and Machine Learning in Practice (not presented)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yufei Wu</name>
+    </author>
+    <author>
+      <name>Daniel Schmierer</name>
+    </author>
+    <author>
+      <name>Dan Zylberglejd</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.21950v1</id>
+    <title>Regional Price Dynamics and Market Integration in the U.S. Beef Industry: An Econometric Analysis</title>
+    <updated>2025-07-29T16:02:21Z</updated>
+    <link href="https://arxiv.org/abs/2507.21950v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.21950v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The United States, a leading global producer and consumer of beef, continues to face substantial challenges in achieving price harmonization across its regional markets. This paper evaluates the validity of the Law of One Price (LOP) in the U.S. beef industry and investigates causal relationships among regional price dynamics. Through a series of econometric tests, we establish that regional price series are integrated of order one, displaying non-stationarity in levels and stationarity in first differences. The analysis reveals partial LOP compliance in the Northeast and West, while full convergence remains elusive at the national level. Although no region demonstrates persistent price leadership, Southern prices appear particularly sensitive to exogenous shocks. These findings reflect asymmetrical integration across U.S. beef markets and suggest the presence of structural frictions that hinder complete market unification.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-29T16:02:21Z</published>
+    <arxiv:comment>19 pages, 2 figures, 13 tables</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Leonardo Manríquez-Méndez</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.01179v3</id>
+    <title>Reconciling econometrics with continuous maximum-entropy network models</title>
+    <updated>2022-12-20T05:31:23Z</updated>
+    <link href="https://arxiv.org/abs/2210.01179v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.01179v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the study of economic networks, econometric approaches interpret the traditional Gravity Model specification as the expected link weight coming from a probability distribution whose functional form can be chosen arbitrarily, while statistical-physics approaches construct maximum-entropy distributions of weighted graphs, constrained to satisfy a given set of measurable network properties. In a recent, companion paper, we integrated the two approaches and applied them to the World Trade Web, i.e. the network of international trade among world countries. While the companion paper dealt only with discrete-valued link weights, the present paper extends the theoretical framework to continuous-valued link weights. In particular, we construct two broad classes of maximum-entropy models, namely the integrated and the conditional ones, defined by different criteria to derive and combine the probabilistic rules for placing links and loading them with weights. In the integrated models, both rules follow from a single, constrained optimization of the continuous Kullback-Leibler divergence; in the conditional models, the two rules are disentangled and the functional form of the weight distribution follows from a conditional, optimization procedure. After deriving the general functional form of the two classes, we turn each of them into a proper family of econometric models via a suitable identification of the econometric function relating the corresponding, expected link weights to macroeconomic factors. After testing the two classes of models on World Trade Web data, we discuss their strengths and weaknesses.</summary>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.dis-nn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.app-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-03T18:52:46Z</published>
+    <arxiv:comment>21 pages, 4 figures, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="physics.soc-ph"/>
+    <arxiv:journal_ref>Chaos Solit. Fractals 166 (112958) (2023)</arxiv:journal_ref>
+    <author>
+      <name>Marzio Di Vece</name>
+    </author>
+    <author>
+      <name>Diego Garlaschelli</name>
+    </author>
+    <author>
+      <name>Tiziano Squartini</name>
+    </author>
+    <arxiv:doi>10.1016/j.chaos.2022.112958</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.chaos.2022.112958" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.07031v4</id>
+    <title>Large Language Models: An Applied Econometric Framework</title>
+    <updated>2025-12-05T03:36:39Z</updated>
+    <link href="https://arxiv.org/abs/2412.07031v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.07031v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) enable researchers to analyze text at unprecedented scale and minimal cost. Researchers can now revisit old questions and tackle novel ones with rich data. We provide an econometric framework for realizing this potential in two empirical uses. For prediction problems -- forecasting outcomes from text -- valid conclusions require ``no training leakage'' between the LLM's training data and the researcher's sample, which can be enforced through careful model choice and research design. For estimation problems -- automating the measurement of economic concepts for downstream analysis -- valid downstream inference requires combining LLM outputs with a small validation sample to deliver consistent and precise estimates. Absent a validation sample, researchers cannot assess possible errors in LLM outputs, and consequently seemingly innocuous choices (which model, which prompt) can produce dramatically different parameter estimates. When used appropriately, LLMs are powerful tools that can expand the frontier of empirical economics.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-09T22:37:48Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Jens Ludwig</name>
+    </author>
+    <author>
+      <name>Sendhil Mullainathan</name>
+    </author>
+    <author>
+      <name>Ashesh Rambachan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.10103v1</id>
+    <title>Recent Developments on Factor Models and its Applications in Econometric Learning</title>
+    <updated>2020-09-21T18:02:20Z</updated>
+    <link href="https://arxiv.org/abs/2009.10103v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.10103v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper makes a selective survey on the recent development of the factor model and its application on statistical learnings. We focus on the perspective of the low-rank structure of factor models, and particularly draws attentions to estimating the model from the low-rank recovery point of view. The survey mainly consists of three parts: the first part is a review on new factor estimations based on modern techniques on recovering low-rank structures of high-dimensional models. The second part discusses statistical inferences of several factor-augmented models and applications in econometric learning models. The final part summarizes new developments dealing with unbalanced panels from the matrix completion perspective.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-21T18:02:20Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Jianqing Fan</name>
+    </author>
+    <author>
+      <name>Kunpeng Li</name>
+    </author>
+    <author>
+      <name>Yuan Liao</name>
+    </author>
+    <arxiv:doi>10.1146/annurev-financial-091420-011735</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1146/annurev-financial-091420-011735" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1804.08218v1</id>
+    <title>Econometric Modeling of Regional Electricity Spot Prices in the Australian Market</title>
+    <updated>2018-04-23T01:52:35Z</updated>
+    <link href="https://arxiv.org/abs/1804.08218v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1804.08218v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wholesale electricity markets are increasingly integrated via high voltage interconnectors, and inter-regional trade in electricity is growing. To model this, we consider a spatial equilibrium model of price formation, where constraints on inter-regional flows result in three distinct equilibria in prices. We use this to motivate an econometric model for the distribution of observed electricity spot prices that captures many of their unique empirical characteristics. The econometric model features supply and inter-regional trade cost functions, which are estimated using Bayesian monotonic regression smoothing methodology. A copula multivariate time series model is employed to capture additional dependence -- both cross-sectional and serial-- in regional prices. The marginal distributions are nonparametric, with means given by the regression means. The model has the advantage of preserving the heavy right-hand tail in the predictive densities of price. We fit the model to half-hourly spot price data in the five interconnected regions of the Australian national electricity market. The fitted model is then used to measure how both supply and price shocks in one region are transmitted to the distribution of prices in all regions in subsequent periods. Finally, to validate our econometric model, we show that prices forecast using the proposed model compare favorably with those from some benchmark alternatives.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-04-23T01:52:35Z</published>
+    <arxiv:comment>Key Words: Bayesian Monotonic Function Estimation, Intraday Electricity Prices, Copula Time Series Model. JEL: C11, C14, C32, C53</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Michael Stanley Smith</name>
+    </author>
+    <author>
+      <name>Thomas S. Shively</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.11922v1</id>
+    <title>Modeling the Dynamic Relationship Between Brent Crude Oil Prices and the Nepal Stock Exchange: An Integrated Econometric and Explainable Machine Learning Approach</title>
+    <updated>2026-07-09T02:59:00Z</updated>
+    <link href="https://arxiv.org/abs/2607.11922v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.11922v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study examines the dynamic relationship between the global oil prices and Nepal Stock Exchange (NEPSE) using an integrated approach which combines traditional econometric techniques with machine learning and explainable AI techniques. For this, Daily data of International Oil prices and NEPSE index is analyzed from approximately thirteen years (June 2013 to June 2026) using Granger causality, EGARCH(1,1), and DCC-GARCH models to examine different properties like predictive relationships, asymmetric volatility behaviour, and time-varying correlations. To further supplement the econometric analysis, Machine Learning Models like Random Forest, LightGBM, and XGBoost algorithms were used to capture nonlinear relationships, along with explainable artificial intelligence techniques like SHAP values, Partial Dependence Plots, and Individual Conditional Expectation plots to further interpret the results of the model. The results from the econometric analysis showed a statistically significant unidirectional Granger causality from Brent crude oil to NEPSE with a four-day lag, high volatility persistence in both markets, and weak yet highly time-varying conditional correlations. Among the machine learning models, XGBoost achieves the best performance, and explainability analysis reveals that NEPSE own momentum and short-term volatility mainly influence its own behaviour and oil-related information serves as a minor, method-dependent contributor. The findings demonstrate that econometric and explainable machine learning approaches provide insights into the oil and equity market relationship in a way that each approach complements the result of one another.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-09T02:59:00Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Anamol Khadka</name>
+    </author>
+    <author>
+      <name>Milan Arjel</name>
+    </author>
+    <author>
+      <name>Ayush Lataula</name>
+    </author>
+    <author>
+      <name>Aayam Dhakal</name>
+    </author>
+    <author>
+      <name>Prajun Trital</name>
+    </author>
+    <author>
+      <name>Mingmar Sherpa</name>
+    </author>
+    <author>
+      <name>Biman Rimal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.07462v4</id>
+    <title>Estimating Representative Causal Effects with Double Machine Learning</title>
+    <updated>2026-06-19T21:01:32Z</updated>
+    <link href="https://arxiv.org/abs/2506.07462v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.07462v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Double Machine Learning is widely used to estimate treatment effects from non-experimental data. The "residuals-on-residuals" regression (RORR) is especially popular for its simplicity and computational tractability. However, with heterogeneous treatment effects, the proper interpretation of RORR may not be well understood. We show that, for non-binary treatments with continuous dose-response functions, RORR estimates a conditional variance-weighted average of derivatives evaluated at treatment values not in the observed dataset. This estimand does not equal the Average Causal Derivative (ACD) in general. Hence, even if all units share the same dose-response function, RORR does not estimate an average treatment effect in the population represented by the sample. We propose an alternative estimator for the ACD that is well suited to the large datasets found in applied data science settings. We demonstrate the pitfalls of RORR and the favorable properties of the proposed estimator through an illustrative numerical example and with real-world data from Netflix. Our methodology is used by default in Netflix's observational causal inference platform, where it regularly powers causal research and decision-making at scale.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-09T06:11:08Z</published>
+    <arxiv:comment>To appear in Proceedings of European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML PKDD '26). Formerly circulated under the title "Does Residuals-on-Residuals Regression Produce Representative Estimates of Causal Effects?"</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Apoorva Lal</name>
+    </author>
+    <author>
+      <name>Winston Chou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.07848v1</id>
+    <title>Time Series Analysis and Forecasting of the US Housing Starts using Econometric and Machine Learning Model</title>
+    <updated>2019-05-20T02:17:28Z</updated>
+    <link href="https://arxiv.org/abs/1905.07848v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.07848v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this research paper, I have performed time series analysis and forecasted the monthly value of housing starts for the year 2019 using several econometric methods - ARIMA(X), VARX, (G)ARCH and machine learning algorithms - artificial neural networks, ridge regression, K-Nearest Neighbors, and support vector regression, and created an ensemble model. The ensemble model stacks the predictions from various individual models, and gives a weighted average of all predictions. The analyses suggest that the ensemble model has performed the best among all the models as the prediction errors are the lowest, while the econometric models have higher error rates.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-20T02:17:28Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Sudiksha Joshi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.21749v2</id>
+    <title>fixest: A fast and feature-rich framework for econometric estimations in R</title>
+    <updated>2026-04-03T12:33:10Z</updated>
+    <link href="https://arxiv.org/abs/2601.21749v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.21749v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>fixest is an R package for fast and flexible econometric estimation. It provides a unified framework for applied research, with comprehensive support for a diverse class of models: ordinary least squares, instrumental variables, generalized linear models, maximum likelihood, and difference-in-differences. The package particularly excels at fixed-effects estimation, supported by a novel fixed-point acceleration algorithm implemented in C++. This algorithm achieves rapid convergence across a variety of data contexts and enables efficient estimation of complex models, including those with varying slopes. An expressive formula interface facilitates multiple estimations, stepwise regressions, and variable interpolation in a single call. Users can adjust inference strategies on the fly, choosing from an array of built-in robust standard errors. The package also provides methods for publication-ready regression tables and coefficient plots. Benchmarks demonstrate that fixest offers best-in-class performance against leading alternatives in R, PYTHON, and JULIA.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-29T14:03:39Z</published>
+    <arxiv:comment>56 pages, 12 tables, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Laurent R. Bergé</name>
+    </author>
+    <author>
+      <name>Kyle Butts</name>
+    </author>
+    <author>
+      <name>Grant McDermott</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.04208v5</id>
+    <title>Validating Causal Inference Methods</title>
+    <updated>2022-07-29T17:26:41Z</updated>
+    <link href="https://arxiv.org/abs/2202.04208v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.04208v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The fundamental challenge of drawing causal inference is that counterfactual outcomes are not fully observed for any unit. Furthermore, in observational studies, treatment assignment is likely to be confounded. Many statistical methods have emerged for causal inference under unconfoundedness conditions given pre-treatment covariates, including propensity score-based methods, prognostic score-based methods, and doubly robust methods. Unfortunately for applied researchers, there is no `one-size-fits-all' causal method that can perform optimally universally. In practice, causal methods are primarily evaluated quantitatively on handcrafted simulated data. Such data-generative procedures can be of limited value because they are typically stylized models of reality. They are simplified for tractability and lack the complexities of real-world data. For applied researchers, it is critical to understand how well a method performs for the data at hand. Our work introduces a deep generative model-based framework, Credence, to validate causal inference methods. The framework's novelty stems from its ability to generate synthetic data anchored at the empirical distribution for the observed sample, and therefore virtually indistinguishable from the latter. The approach allows the user to specify ground truth for the form and magnitude of causal effects and confounding bias as functions of covariates. Thus simulated data sets are used to evaluate the potential performance of various causal estimation methods when applied to data similar to the observed sample. We demonstrate Credence's ability to accurately assess the relative performance of causal estimation techniques in an extensive simulation study and two real-world data applications from Lalonde and Project STAR studies.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-09T00:21:22Z</published>
+    <arxiv:comment>5 figures, 13 pages</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <arxiv:journal_ref>PMLR 162:17346-17358, 2022</arxiv:journal_ref>
+    <author>
+      <name>Harsh Parikh</name>
+    </author>
+    <author>
+      <name>Carlos Varjao</name>
+    </author>
+    <author>
+      <name>Louise Xu</name>
+    </author>
+    <author>
+      <name>Eric Tchetgen Tchetgen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.22885v2</id>
+    <title>Causal Inference for Aggregated Treatment</title>
+    <updated>2026-01-07T17:26:36Z</updated>
+    <link href="https://arxiv.org/abs/2506.22885v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.22885v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study causal inference when the treatment variable is an aggregation of multiple sub-treatment variables. Researchers often report marginal causal effects for the aggregated treatment, implicitly assuming that the target parameter corresponds to a well-defined average of sub-treatment effects. We show that, even in an ideal scenario for causal inference such as random assignment, the weights underlying this average have some key undesirable properties: they are not unique, they can be negative, and, holding all else constant, these issues become exponentially more likely to occur as the number of sub-treatments increases and the support of each sub-treatment grows. We propose approaches to avoid these problems, depending on whether or not the sub-treatment variables are observed.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-28T13:47:59Z</published>
+    <arxiv:comment>56 pages, 3 figures, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Carolina Caetano</name>
+    </author>
+    <author>
+      <name>Gregorio Caetano</name>
+    </author>
+    <author>
+      <name>Brantly Callaway</name>
+    </author>
+    <author>
+      <name>Derek Dyal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.16992v1</id>
+    <title>The Curious Case of Aid and Conflict: Causal Evidence from Panel Econometrics and Composite Indices</title>
+    <updated>2026-01-09T05:03:33Z</updated>
+    <link href="https://arxiv.org/abs/2601.16992v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.16992v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper examines the relationship between Official Development Assistance (ODA) and conflict in the ten largest aid-receiving African countries between 2009 and 2023. Using Ordinary Least Squares, Principal Component Analysis, and Ridge (L2) regression, the study assesses whether conflict, proxied by political stability, governance indicators, and macroeconomic conditions, systematically influences aid inflows. Results reveal a nuanced relationship. Pooled regressions indicate that aid is positively associated with poverty, inflation, and fragility, while voice and accountability are negatively related to ODA. Fixed-effects estimates instead show positive associations between aid, political stability, and GDP per capita over time, alongside negative correlations with perceived corruption. Ridge regression confirms the robustness of various governance variables under multicollinearity. Overall, donors appear responsive to both humanitarian need and institutional quality, producing an aid-conflict-institutions trilemma: aid is most concentrated where conflict risk and institutional weakness are greatest, yet these same conditions which constrain aid effectiveness. The paper contributes by integrating theory with panel-econometric tools to to explore international development aid allocation.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-09T05:03:33Z</published>
+    <arxiv:comment>V1.0: Further robustness checks and extensions in progress for this version. Comments welcome</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Muhammad Usman Anwar Goraya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1812.09081v2</id>
+    <title>Econometric modelling and forecasting of intraday electricity prices</title>
+    <updated>2019-09-23T13:28:52Z</updated>
+    <link href="https://arxiv.org/abs/1812.09081v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1812.09081v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the following paper, we analyse the ID$_3$-Price in the German Intraday Continuous electricity market using an econometric time series model. A multivariate approach is conducted for hourly and quarter-hourly products separately. We estimate the model using lasso and elastic net techniques and perform an out-of-sample, very short-term forecasting study. The model's performance is compared with benchmark models and is discussed in detail. Forecasting results provide new insights to the German Intraday Continuous electricity market regarding its efficiency and to the ID$_3$-Price behaviour.</summary>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-12-21T12:36:07Z</published>
+    <arxiv:comment>Accepted for publication in the Journal of Commodity Markets</arxiv:comment>
+    <arxiv:primary_category term="q-fin.ST"/>
+    <author>
+      <name>Michał Narajewski</name>
+    </author>
+    <author>
+      <name>Florian Ziel</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcomm.2019.100107</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcomm.2019.100107" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.16395v2</id>
+    <title>Philip G. Wright, directed acyclic graphs, and instrumental variables</title>
+    <updated>2025-03-27T14:34:20Z</updated>
+    <link href="https://arxiv.org/abs/2501.16395v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.16395v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wright (1928) deals with demand and supply of oils and butter. In Appendix B of this book, Philip Wright made several fundamental contributions to causal inference. He introduced a structural equation model of supply and demand, established the identification of supply and demand elasticities via the method of moments and directed acyclical graphs, developed empirical methods for estimating demand elasticities using weather conditions as instruments, and proposed methods for counterfactual analysis of the welfare effect of imposing tariffs and taxes. Moreover, he took all of these methods to data. These ideas were far ahead, and much more profound than, any contemporary theoretical and empirical developments on causal inference in statistics or econometrics. This editorial aims to present P. Wright's work in a more modern framework, in a lecture note format that can be useful for teaching and linking to contemporary research.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-26T16:29:40Z</published>
+    <arxiv:comment>21 pages, 5 figures, this version fixes a typo in the previous version</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <arxiv:journal_ref>The Econometrics Journal 28(1), (2025)</arxiv:journal_ref>
+    <author>
+      <name>Jaap H. Abbring</name>
+    </author>
+    <author>
+      <name>Victor Chernozhukov</name>
+    </author>
+    <author>
+      <name>Iván Fernández-Val</name>
+    </author>
+    <arxiv:doi>10.1093/ectj/utaf006</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/ectj/utaf006" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.17952v1</id>
+    <title>Causal inference for social network formation</title>
+    <updated>2026-04-20T08:32:06Z</updated>
+    <link href="https://arxiv.org/abs/2604.17952v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.17952v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper develops a framework for identification, estimation, and inference on the causal mechanisms driving endogenous social network formation. Identification is challenging because of unobserved confounders and reverse causality; inference is complicated by questions of equilibrium and sampling. We leverage repeated observations of a network over time and random variation in initial ties to address challenges to causal identification. Our design-based approach sidesteps questions of sampling and asymptotics by treating both the set of nodes (individuals) and potential outcomes as non-random. We apply our approach to data from a large professional services firm, where new hires are randomly assigned to project teams within offices. We estimate the causal effect on tie formation of indirect ties, network degree, and local network density. Indirect ties have a strong and significant positive effect on tie formation, while the effects of degree and density are smaller and less robust.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-20T08:32:06Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Maximilian Kasy</name>
+    </author>
+    <author>
+      <name>Elizabeth Linos</name>
+    </author>
+    <author>
+      <name>Sanaz Mobasseri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.16427v1</id>
+    <title>Causal Inference for Banking Finance and Insurance A Survey</title>
+    <updated>2023-07-31T06:22:34Z</updated>
+    <link href="https://arxiv.org/abs/2307.16427v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.16427v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Causal Inference plays an significant role in explaining the decisions taken by statistical models and artificial intelligence models. Of late, this field started attracting the attention of researchers and practitioners alike. This paper presents a comprehensive survey of 37 papers published during 1992-2023 and concerning the application of causal inference to banking, finance, and insurance. The papers are categorized according to the following families of domains: (i) Banking, (ii) Finance and its subdomains such as corporate finance, governance finance including financial risk and financial policy, financial economics, and Behavioral finance, and (iii) Insurance. Further, the paper covers the primary ingredients of causal inference namely, statistical methods such as Bayesian Causal Network, Granger Causality and jargon used thereof such as counterfactuals. The review also recommends some important directions for future research. In conclusion, we observed that the application of causal inference in the banking and insurance sectors is still in its infancy, and thus more research is possible to turn it into a viable method.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-31T06:22:34Z</published>
+    <arxiv:comment>52 pages, 9 figures, 7 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Satyam Kumar</name>
+    </author>
+    <author>
+      <name>Yelleti Vivek</name>
+    </author>
+    <author>
+      <name>Vadlamani Ravi</name>
+    </author>
+    <author>
+      <name>Indranil Bose</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.02467v1</id>
+    <title>Applied Causal Inference Powered by ML and AI</title>
+    <updated>2024-03-04T20:28:28Z</updated>
+    <link href="https://arxiv.org/abs/2403.02467v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.02467v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An introduction to the emerging fusion of machine learning and causal inference. The book presents ideas from classical structural equation models (SEMs) and their modern AI equivalent, directed acyclical graphs (DAGs) and structural causal models (SCMs), and covers Double/Debiased Machine Learning methods to do inference in such models using modern predictive tools.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-04T20:28:28Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Victor Chernozhukov</name>
+    </author>
+    <author>
+      <name>Christian Hansen</name>
+    </author>
+    <author>
+      <name>Nathan Kallus</name>
+    </author>
+    <author>
+      <name>Martin Spindler</name>
+    </author>
+    <author>
+      <name>Vasilis Syrgkanis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.05291v2</id>
+    <title>Forecasting Realized Volatility with Time Series Foundation Models: A Comparison with Econometric Benchmarks</title>
+    <updated>2026-11-20T16:11:24Z</updated>
+    <link href="https://arxiv.org/abs/2607.05291v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.05291v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Time series foundation models (TSFMs) are pretrained on large collections of series and forecast a new series without being trained on it. We compare nine TSFMs, used in this zero-shot setting, with eight econometric models, including the Heterogeneous Autoregressive (HAR) family. We forecast the realized volatility of 50 assets in equities, currencies and futures from the VOLARE dataset one, five and 22 days ahead, and compare the forecasts with pairwise and multi-model tests. The foundation models do not outperform the econometric benchmarks as a class. Only Tiny Time Mixers (TTM), the smallest of them, has a lower average QLIKE loss than the logarithmic HAR (Log-HAR) at every tested horizon, by a narrow margin. For most assets, the Model Confidence Set (MCS) contains TTM together with Log-HAR and several other models. Accuracy differs far more across the foundation models than between the best of them and Log-HAR, so which foundation model one chooses matters more than whether one uses a foundation model or an econometric one. For an investor who targets a constant volatility, TTM's edge is worth a few basis points a year before trading costs. Since TTM and Log-HAR make different errors, their equal-weight average matches the best single model and enters the MCS for nearly every asset.</summary>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-06T16:30:41Z</published>
+    <arxiv:comment>67 pages, 5 figures, 28 tables</arxiv:comment>
+    <arxiv:primary_category term="q-fin.ST"/>
+    <author>
+      <name>Alessio Brini</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.08291v3</id>
+    <title>Inference on Strongly Identified Functionals of Weakly Identified Functions</title>
+    <updated>2023-07-01T01:08:47Z</updated>
+    <link href="https://arxiv.org/abs/2208.08291v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.08291v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a variety of applications, including nonparametric instrumental variable (NPIV) analysis, proximal causal inference under unmeasured confounding, and missing-not-at-random data with shadow variables, we are interested in inference on a continuous linear functional (e.g., average causal effects) of nuisance function (e.g., NPIV regression) defined by conditional moment restrictions. These nuisance functions are generally weakly identified, in that the conditional moment restrictions can be severely ill-posed as well as admit multiple solutions. This is sometimes resolved by imposing strong conditions that imply the function can be estimated at rates that make inference on the functional possible. In this paper, we study a novel condition for the functional to be strongly identified even when the nuisance function is not; that is, the functional is amenable to asymptotically-normal estimation at $\sqrt{n}$-rates. The condition implies the existence of debiasing nuisance functions, and we propose penalized minimax estimators for both the primary and debiasing nuisance functions. The proposed nuisance estimators can accommodate flexible function classes, and importantly they can converge to fixed limits determined by the penalization regardless of the identifiability of the nuisances. We use the penalized nuisance estimators to form a debiased estimator for the functional of interest and prove its asymptotic normality under generic high-level conditions, which provide for asymptotically valid confidence intervals. We also illustrate our method in a novel partially linear proximal causal inference problem and a partially linear instrumental variable regression problem.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-17T13:38:31Z</published>
+    <arxiv:comment>This supersedes the previous version titled "Debiased Inference on Identified Linear Functionals of Underidentified Nuisances via Penalized Minimax Estimation"</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Andrew Bennett</name>
+    </author>
+    <author>
+      <name>Nathan Kallus</name>
+    </author>
+    <author>
+      <name>Xiaojie Mao</name>
+    </author>
+    <author>
+      <name>Whitney Newey</name>
+    </author>
+    <author>
+      <name>Vasilis Syrgkanis</name>
+    </author>
+    <author>
+      <name>Masatoshi Uehara</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.11284v3</id>
+    <title>The Logic of Counterfactuals and the Epistemology of Causal Inference</title>
+    <updated>2025-03-12T02:08:24Z</updated>
+    <link href="https://arxiv.org/abs/2405.11284v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.11284v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The 2021 Nobel Prize in Economics recognized an epistemology of causal inference based on the Rubin causal model (Rubin 1974), which merits broader attention in philosophy. This model, in fact, presupposes a logical principle of counterfactuals, Conditional Excluded Middle (CEM), the locus of a pivotal debate between Stalnaker (1968) and Lewis (1973) on the semantics of counterfactuals. Proponents of CEM should recognize that this connection points to a new argument for CEM -- a Quine-Putnam indispensability argument grounded in the Nobel-winning applications of the Rubin model in health and social sciences. To advance the dialectic, I challenge this argument with an updated Rubin causal model that retains its successes while dispensing with CEM. This novel approach combines the strengths of the Rubin causal model and a causal model familiar in philosophy, the causal Bayes net. The takeaway: deductive logic and inductive inference, often studied in isolation, are deeply interconnected.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.OT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-18T13:09:33Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Hanti Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.05705v1</id>
+    <title>Econstellar: An Open-Source AI-Augmented Research Engine for Computational Financial Econometrics</title>
+    <updated>2026-06-04T04:56:04Z</updated>
+    <link href="https://arxiv.org/abs/2606.05705v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.05705v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Turning a promising economic idea into a credible empirical finding is, in practice, an expensive undertaking: it demands a great deal of specialised computation, and the results are seldom released in a form that others can check or build upon. Econstellar is our response. It is an open, publicly served research engine that runs publication-grade financial econometrics from an ordinary web browser and explains what the results mean, so that a reader does not merely read a finding but can re-run it, vary its inputs, and trace exactly how it was produced. Three choices give the system its character. The heavy computation is placed on the processor that suits it, rather than forced onto hardware ill-matched to the task, which is much of the reason analysis of this kind is so rarely served to the public. An artificial-intelligence assistant selects and interprets the analyses but never originates a number, so every quantity it reports is a real computation the reader can reproduce. And the engine a visitor exercises is the same code that produced the figures in our published research. We expose seventeen econometric methods, each reported with a verified live value and reproducible at the public endpoint, computed under a single discipline: prices are treated as non-stationary and all methods are applied to returns. The system also regenerates, on demand, the headline result of an accompanying study of financial contagion, from the package that generated it. The platform is the working core of an active research programme spanning three software releases and three preprints, and it is available now, free and open-source, at a live public address. Our aim is a simple one: to shorten the distance between a research claim and the moment another person can independently verify it.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-04T04:56:04Z</published>
+    <arxiv:comment>13 pages, 1 figure, 3 tables. Open-source code and live demonstration: https://avishekb9.github.io/econstellar/ . JEL: C58, C63, C88, G15</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Avishek Bhandari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.11659v1</id>
+    <title>Credible causal inference beyond toy models</title>
+    <updated>2024-02-18T17:33:14Z</updated>
+    <link href="https://arxiv.org/abs/2402.11659v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.11659v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Causal inference with observational data critically relies on untestable and extra-statistical assumptions that have (sometimes) testable implications. Well-known sets of assumptions that are sufficient to justify the causal interpretation of certain estimators are called identification strategies. These templates for causal analysis, however, do not perfectly map into empirical research practice. Researchers are often left in the disjunctive of either abstracting away from their particular setting to fit in the templates, risking erroneous inferences, or avoiding situations in which the templates cannot be applied, missing valuable opportunities for conducting empirical analysis. In this article, I show how directed acyclic graphs (DAGs) can help researchers to conduct empirical research and assess the quality of evidence without excessively relying on research templates. First, I offer a concise introduction to causal inference frameworks. Then I survey the arguments in the methodological literature in favor of using research templates, while either avoiding or limiting the use of causal graphical models. Third, I discuss the problems with the template model, arguing for a more flexible approach to DAGs that helps illuminating common problems in empirical settings and improving the credibility of causal claims. I demonstrate this approach in a series of worked examples, showing the gap between identification strategies as invoked by researchers and their actual applications. Finally, I conclude highlighting the benefits that routinely incorporating causal graphical models in our scientific discussions would have in terms of transparency, testability, and generativity.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-18T17:33:14Z</published>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Pablo Geraldo Bastías</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.04216v1</id>
+    <title>DoWhy: An End-to-End Library for Causal Inference</title>
+    <updated>2020-11-09T06:22:11Z</updated>
+    <link href="https://arxiv.org/abs/2011.04216v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.04216v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In addition to efficient statistical estimators of a treatment's effect, successful application of causal inference requires specifying assumptions about the mechanisms underlying observed data and testing whether they are valid, and to what extent. However, most libraries for causal inference focus only on the task of providing powerful statistical estimators. We describe DoWhy, an open-source Python library that is built with causal assumptions as its first-class citizens, based on the formal framework of causal graphs to specify and test causal assumptions. DoWhy presents an API for the four steps common to any causal analysis---1) modeling the data using a causal graph and structural assumptions, 2) identifying whether the desired effect is estimable under the causal model, 3) estimating the effect using statistical estimators, and finally 4) refuting the obtained estimate through robustness checks and sensitivity analyses. In particular, DoWhy implements a number of robustness checks including placebo tests, bootstrap tests, and tests for unoberved confounding. DoWhy is an extensible library that supports interoperability with other implementations, such as EconML and CausalML for the the estimation step. The library is available at https://github.com/microsoft/dowhy</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-09T06:22:11Z</published>
+    <arxiv:comment>5 pages</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Amit Sharma</name>
+    </author>
+    <author>
+      <name>Emre Kiciman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.00032v1</id>
+    <title>Methodological Foundations of Modern Causal Inference in Social Science Research</title>
+    <updated>2024-07-31T11:36:30Z</updated>
+    <link href="https://arxiv.org/abs/2408.00032v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.00032v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper serves as a literature review of methodology concerning the (modern) causal inference methods to address the causal estimand with observational/survey data that have been or will be used in social science research. Mainly, this paper is divided into two parts: inference from statistical estimand for the causal estimand, in which we reviewed the assumptions for causal identification and the methodological strategies addressing the problems if some of the assumptions are violated. We also discuss the asymptotical analysis concerning the measure from the observational data to the theoretical measure and replicate the deduction of the efficient/doubly robust average treatment effect estimator, which is commonly used in current social science analysis.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-31T11:36:30Z</published>
+    <arxiv:comment>63 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Guanghui Pan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.15119v2</id>
+    <title>Functional CLTs for subordinated Lévy models in physics, finance, and econometrics</title>
+    <updated>2024-01-25T10:04:38Z</updated>
+    <link href="https://arxiv.org/abs/2312.15119v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.15119v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a simple unifying treatment of a broad class of applications from statistical mechanics, econometrics, mathematical finance, and insurance mathematics, where (possibly subordinated) Lévy noise arises as a scaling limit of some form of continuous-time random walk (CTRW). For each application, it is natural to rely on weak convergence results for stochastic integrals on Skorokhod space in Skorokhod's J1 or M1 topologies. As compared to earlier and entirely separate works, we are able to give a more streamlined account while also allowing for greater generality and providing important new insights. For each application, we first elucidate how the fundamental conclusions for J1 convergent CTRWs emerge as special cases of the same general principles, and we then illustrate how the specific settings give rise to different results for strictly M1 convergent CTRWs.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-22T23:39:26Z</published>
+    <arxiv:comment>13 pages. arXiv admin note: text overlap with arXiv:2309.12197</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Andreas Søjmark</name>
+    </author>
+    <author>
+      <name>Fabrice Wunderlich</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1807.11835v3</id>
+    <title>The econometrics of happiness: Are we underestimating the returns to education and income?</title>
+    <updated>2024-01-19T19:18:12Z</updated>
+    <link href="https://arxiv.org/abs/1807.11835v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1807.11835v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper describes a fundamental and empirically conspicuous problem inherent to surveys of human feelings and opinions in which subjective responses are elicited on numerical scales. The paper also proposes a solution. The problem is a tendency by some individuals -- particularly those with low levels of education -- to simplify the response scale by considering only a subset of possible responses such as the lowest, middle, and highest. In principle, this ``focal value rounding'' (FVR) behavior renders invalid even the weak ordinality assumption often used in analysis of such data. With ``happiness'' or life satisfaction data as an example, descriptive methods and a multinomial logit model both show that the effect is large and that education and, to a lesser extent, income level are predictors of FVR behavior.
+  A model simultaneously accounting for the underlying wellbeing and for the degree of FVR is able to estimate the latent subjective wellbeing, i.e.~the counterfactual full-scale responses for all respondents, the biases associated with traditional estimates, and the fraction of respondents who exhibit FVR. Addressing this problem helps to resolve a longstanding puzzle in the life satisfaction literature, namely that the returns to education, after adjusting for income, appear to be small or negative. Due to the same econometric problem, the marginal utility of income in a subjective wellbeing sense has been consistently underestimated.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-07-31T14:20:49Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <arxiv:journal_ref>Journal of Public Economics, 2024</arxiv:journal_ref>
+    <author>
+      <name>Christopher P Barrington-Leigh</name>
+    </author>
+    <arxiv:doi>10.1016/j.jpubeco.2023.105052</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jpubeco.2023.105052" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.14623v1</id>
+    <title>Quantitative Theory of Money or Prices? A Historical, Theoretical, and Econometric Analysis</title>
+    <updated>2025-01-24T16:42:04Z</updated>
+    <link href="https://arxiv.org/abs/2501.14623v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.14623v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This research studies the relation between money and prices and its practical implications analyzing quarterly data from United States (1959-2022), Canada (1961-2022), United Kingdom (1986-2022), and Brazil (1996-2022). The historical, logical, and econometric consistency of the logical core of the two main theories of money is analyzed using objective bayesian and frequentist machine learning models, bayesian regularized artificial neural networks, and ensemble learning. It is concluded that money is not neutral at any time horizon and that, despite money is ultimately subordinated to prices, there is a reciprocal influence over time between money and prices which constitute a complex system. Non-neutrality is transmitted through aggregate demand and is based on the exchange value of money as a monetary unit.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.TH" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-24T16:42:04Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Jose Mauricio Gomez Julian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.26106v2</id>
+    <title>Causal Inference with Groupwise Matching</title>
+    <updated>2026-03-20T23:47:06Z</updated>
+    <link href="https://arxiv.org/abs/2510.26106v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.26106v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper examines methods of causal inference based on groupwise matching when we observe multiple large groups of individuals over several periods. We formulate causal inference validity through a generalized matching condition, generalizing the parallel trend assumption in difference-in-differences designs. We show that difference-in-differences, synthetic control, and synthetic difference-in-differences designs are distinguished by the specific matching conditions that they invoke. Through regret analysis, we demonstrate that difference-in-differences and synthetic control with differencing are complementary; the former dominates the latter if and only if the latter's extrapolation error exceeds the former's matching error up to a term vanishing at the parametric rate. The analysis also reveals that synthetic control with differencing is equivalent to difference-in-differences when the parallel trend assumption holds for both the pre-treatment and post-treatment periods. We develop a statistical inference procedure based on synthetic control with differencing and present an empirical application demonstrating its usefulness.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-30T03:31:49Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Ratzanyel Rincón</name>
+    </author>
+    <author>
+      <name>Kyungchul Song</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.19412v3</id>
+    <title>Robust Time Series Causal Discovery for Agent-Based Model Validation</title>
+    <updated>2026-02-20T20:37:30Z</updated>
+    <link href="https://arxiv.org/abs/2410.19412v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.19412v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agent-Based Model (ABM) validation is crucial as it helps ensuring the reliability of simulations, and causal discovery has become a powerful tool in this context. However, current causal discovery methods often face accuracy and robustness challenges when applied to complex and noisy time series data, which is typical in ABM scenarios. This study addresses these issues by proposing a Robust Cross-Validation (RCV) approach to enhance causal structure learning for ABM validation. We develop RCV-VarLiNGAM and RCV-PCMCI, novel extensions of two prominent causal discovery algorithms. These aim to reduce the impact of noise better and give more reliable causal relation results, even with high-dimensional, time-dependent data. The proposed approach is then integrated into an enhanced ABM validation framework, which is designed to handle diverse data and model structures.
+  The approach is evaluated using synthetic datasets and a complex simulated fMRI dataset. The results demonstrate greater reliability in causal structure identification. The study examines how various characteristics of datasets affect the performance of established causal discovery methods. These characteristics include linearity, noise distribution, stationarity, and causal structure density. This analysis is then extended to the RCV method to see how it compares in these different situations. This examination helps confirm whether the results are consistent with existing literature and also reveals the strengths and weaknesses of the novel approaches.
+  By tackling key methodological challenges, the study aims to enhance ABM validation with a more resilient valuation framework presented. These improvements increase the reliability of model-driven decision making processes in complex systems analysis.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-25T09:13:26Z</published>
+    <arxiv:comment>A peer-reviewed version titled "VCDF: A Validated Consensus-Driven Framework for Time Series Causal Discovery" is accepted to Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD) 2026. Please cite the PAKDD version</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Gene Yu</name>
+    </author>
+    <author>
+      <name>Ce Guo</name>
+    </author>
+    <author>
+      <name>Wayne Luk</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.19956v3</id>
+    <title>Three Scores and 15 Years (1948-2023) of Rao's Score Test: A Brief History</title>
+    <updated>2024-10-06T11:15:47Z</updated>
+    <link href="https://arxiv.org/abs/2406.19956v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.19956v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Rao (1948) introduced the score test statistic as an alternative to the likelihood ratio and Wald test statistics. In spite of the optimality properties of the score statistic shown in Rao and Poti (1946), the Rao score (RS) test remained unnoticed for almost 20 years. Today, the RS test is part of the ``Holy Trinity'' of hypothesis testing and has found its place in the Statistics and Econometrics textbooks and related software. Reviewing the history of the RS test we note that remarkable test statistics proposed in the literature earlier or around the time of Rao (1948) mostly from intuition, such as Pearson (1900) goodness-fit-test, Moran (1948) I test for spatial dependence and Durbin and Watson (1950) test for serial correlation, can be given RS test statistic interpretation. At the same time, recent developments in the robust hypothesis testing under certain forms of misspecification, make the RS test an active area of research in Statistics and Econometrics. From our brief account of the history the RS test we conclude that its impact in science goes far beyond its calendar starting point with promising future research activities for many years to come.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-28T14:41:13Z</published>
+    <arxiv:comment>Hypothesis Testing; Rao's Score; Applications to Econometrics and Statistics; Sequential Testing; Robust Tests</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Anil K. Bera</name>
+    </author>
+    <author>
+      <name>Yannis Bilias</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1806.10423v2</id>
+    <title>Implementing Convex Optimization in R: Two Econometric Examples</title>
+    <updated>2019-08-03T16:35:22Z</updated>
+    <link href="https://arxiv.org/abs/1806.10423v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1806.10423v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Economists specify high-dimensional models to address heterogeneity in empirical studies with complex big data. Estimation of these models calls for optimization techniques to handle a large number of parameters. Convex problems can be effectively executed in modern statistical programming languages. We complement Koenker and Mizera (2014)'s work on numerical implementation of convex optimization, with focus on high-dimensional econometric estimators. Combining R and the convex solver MOSEK achieves faster speed and equivalent accuracy, demonstrated by examples from Su, Shi, and Phillips (2016) and Shi (2016). Robust performance of convex optimization is witnessed cross platforms. The convenience and reliability of convex optimization in R make it easy to turn new ideas into prototypes.</summary>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-06-27T11:50:26Z</published>
+    <arxiv:primary_category term="stat.CO"/>
+    <author>
+      <name>Zhan Gao</name>
+    </author>
+    <author>
+      <name>Zhentao Shi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.06996v1</id>
+    <title>Focused econometric estimation for noisy and small datasets: A Bayesian Minimum Expected Loss estimator approach</title>
+    <updated>2018-09-19T03:25:17Z</updated>
+    <link href="https://arxiv.org/abs/1809.06996v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.06996v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Central to many inferential situations is the estimation of rational functions of parameters. The mainstream in statistics and econometrics estimates these quantities based on the plug-in approach without consideration of the main objective of the inferential situation. We propose the Bayesian Minimum Expected Loss (MELO) approach focusing explicitly on the function of interest, and calculating its frequentist variability. Asymptotic properties of the MELO estimator are similar to the plug-in approach. Nevertheless, simulation exercises show that our proposal is better in situations characterized by small sample sizes and noisy models. In addition, we observe in the applications that our approach gives lower standard errors than frequently used alternatives when datasets are not very informative.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-09-19T03:25:17Z</published>
+    <arxiv:comment>46 pages, 7 tables</arxiv:comment>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Andres Ramirez-Hassan</name>
+    </author>
+    <author>
+      <name>Manuel Correa-Giraldo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.06377v1</id>
+    <title>Evaluating Large Language Model Capabilities in Assessing Spatial Econometrics Research</title>
+    <updated>2025-06-04T16:30:57Z</updated>
+    <link href="https://arxiv.org/abs/2506.06377v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.06377v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates Large Language Models (LLMs) ability to assess the economic soundness and theoretical consistency of empirical findings in spatial econometrics. We created original and deliberately altered "counterfactual" summaries from 28 published papers (2005-2024), which were evaluated by a diverse set of LLMs. The LLMs provided qualitative assessments and structured binary classifications on variable choice, coefficient plausibility, and publication suitability. The results indicate that while LLMs can expertly assess the coherence of variable choices (with top models like GPT-4o achieving an overall F1 score of 0.87), their performance varies significantly when evaluating deeper aspects such as coefficient plausibility and overall publication suitability. The results further revealed that the choice of LLM, the specific characteristics of the paper and the interaction between these two factors significantly influence the accuracy of the assessment, particularly for nuanced judgments. These findings highlight LLMs' current strengths in assisting with initial, more surface-level checks and their limitations in performing comprehensive, deep economic reasoning, suggesting a potential assistive role in peer review that still necessitates robust human oversight.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-04T16:30:57Z</published>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Giuseppe Arbia</name>
+    </author>
+    <author>
+      <name>Luca Morandini</name>
+    </author>
+    <author>
+      <name>Vincenzo Nardelli</name>
+    </author>
+  </entry>
+</feed>

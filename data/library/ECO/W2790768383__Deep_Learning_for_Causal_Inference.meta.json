@@ -1,0 +1,38 @@
+{
+  "title": "Deep Learning for Causal Inference",
+  "title_overridden": true,
+  "authors": [
+    "Vikas Ramachandra"
+  ],
+  "abstract": "In this paper, we propose deep learning techniques for econometrics, specifically for causal inference and for estimating individual as well as average treatment effects. The contribution of this paper is twofold: 1. For generalized neighbor matching to estimate individual and average treatment effects, we analyze the use of autoencoders for dimensionality reduction while maintaining the local neighborhood structure among the data points in the embedding space. This deep learning based technique is shown to perform better than simple k nearest neighbor matching for estimating treatment effects, especially when the data points have several features/covariates but reside in a low dimensional manifold in high dimensional space. We also observe better performance than manifold learning methods for neighbor matching. 2. Propensity score matching is one specific and popular way to perform matching in order to estimate average and individual treatment effects. We propose the use of deep neural networks (DNNs) for propensity score matching, and present a network called PropensityNet for this. This is a generalization of the logistic regression technique traditionally used to estimate propensity scores and we show empirically that DNNs perform better than logistic regression at propensity score matching. Code for both methods will be made available shortly on Github at: https://github.com/vikas84bf",
+  "venue": "RePEc: Research Papers in Economics",
+  "published_year": 2018,
+  "published_date": "2018-01-01",
+  "source": "university_library",
+  "original_source": "openalex",
+  "source_id": "W2790768383__Deep_Learning_for_Causal_Inference.pdf",
+  "doi": "10.13140/rg.2.2.30501.60641",
+  "arxiv_id": "1803.00149",
+  "openalex_id": "W2790768383",
+  "source_url": "https://arxiv.org/pdf/1803.00149.pdf",
+  "department": "ECO",
+  "topics": [
+    "Advanced Causal Inference Techniques",
+    "Machine Learning in Healthcare",
+    "Reinforcement Learning in Robotics",
+    "causal inference",
+    "financial fraud detection",
+    "time-series forecasting"
+  ],
+  "cited_by_count": 19,
+  "referenced_works": [
+    "W2100495367",
+    "W2132917208",
+    "W2150291618",
+    "W2305754340",
+    "W2783117537",
+    "W3147600416"
+  ],
+  "sha256": "f55475006422b84374b7ca66202248ea50b654d99cff719757dfa851eb840f66",
+  "page_count": 12
+}

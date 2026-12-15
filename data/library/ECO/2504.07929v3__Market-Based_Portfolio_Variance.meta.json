@@ -1,0 +1,31 @@
+{
+  "title": "Market-Based Portfolio Variance",
+  "title_overridden": true,
+  "authors": [
+    "Victor Olkhov"
+  ],
+  "abstract": "The variance measures the portfolio risks the investors are taking. The investor, who holds his portfolio and doesn't trade his shares, at the current time can use the time series of the market trades that were made during the averaging interval with the securities of his portfolio and assess the current return, variance, and hence the current risks of his portfolio. We show how the time series of trades with the securities of the portfolio determine the time series of trades with the portfolio as a single market security. The time series of trades with the portfolio determine its return and variance in the same form as the time series of trades with securities determine their returns and variances. The description of any portfolio and any single market security is equal. The time series of the portfolio trades define the decomposition of the portfolio variance by its securities, which is a quadratic form in the variables of relative amounts invested into securities. Its coefficients themselves are quadratic forms in the variables of relative numbers of shares of its securities. If one assumes that the volumes of all consecutive deals with each security are constant, the decomposition of the portfolio variance coincides with Markowitz's (1952) variance, which ignores the effects of random trade volumes. The use of the variance that accounts for the randomness of trade volumes could help majors like BlackRock, JP Morgan, and the U.S. Fed to adjust their models, like Aladdin and Azimov, to the reality of random markets.",
+  "venue": "arXiv",
+  "published_year": 2025,
+  "published_date": "2025-04-10",
+  "source": "university_library",
+  "original_source": "arxiv",
+  "source_id": "2504.07929v3__Market-Based_Portfolio_Variance.pdf",
+  "doi": null,
+  "arxiv_id": "2504.07929v3",
+  "openalex_id": null,
+  "source_url": "https://arxiv.org/pdf/2504.07929v3",
+  "department": "ECO",
+  "topics": [
+    "econ.GN",
+    "q-fin.GN",
+    "q-fin.PM",
+    "q-fin.PR",
+    "causal inference",
+    "financial fraud detection"
+  ],
+  "cited_by_count": 0,
+  "referenced_works": [],
+  "sha256": "d173ba4d91d350e1d37fbc6662f2282dd33a2dc5d84d409c09282fb3e57c76ab",
+  "page_count": 17
+}
